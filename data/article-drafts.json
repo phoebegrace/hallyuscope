@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2026-11-29T10:33:25.298Z",
+  "updatedAt": "2026-11-29T19:21:58.226Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "e712584f58a6",
+      "createdAt": "2026-11-29T19:21:37.619Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T19:21:37.619Z",
+      "sourcePublishedAt": "2026-11-29T16:44:02.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ateez-leads-billboard-world-albums-chart-as-lngshot-and-xlov-debut",
+      "source": {
+        "publisher": "Soompi",
+        "title": "ATEEZ, Stray Kids, LNGSHOT, XLOV, TXT, Chaeryeong, P1Harmony, ILLIT, And More Sweep Top Spots On Billboard World Albums Chart",
+        "url": "https://www.soompi.com/article/1891836wpp/ateez-stray-kids-lngshot-xlov-txt-chaeryeong-p1harmony-illit-and-more-sweep-top-spots-on-billboard-world-albums-chart"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891836wpp/ateez-stray-kids-lngshot-xlov-txt-chaeryeong-p1harmony-illit-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+          "chars": 2251,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 392,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "TXT's “PERFECT STORM” debuted at No. 11 based on digital performance",
+          "ITZY member Chaeryeong's solo debut mini album “Lovesick” entered at No. 15."
+        ],
+        "missingKeyFacts": [
+          "ILLIT's “BREAK EVEN” became the group's first album to spend three weeks on the Billboard 200.",
+          "ATEEZ's “GOLDEN HOUR : Part.5” climbed to No. 19 in its 21st week on the World Albums chart.",
+          "NewJeans' “Get Up” ranked No. 21 in its 167th week on the World Albums chart."
+        ],
+        "checkedAt": "2026-11-29T19:21:37.618Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e712584f58a6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30014027/ATEEZ-Stray-Kids-LNGSHOT-XLOV.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "ATEEZ Leads Billboard World Albums Chart as LNGSHOT and XLOV Debut",
+      "dek": "ATEEZ's “GOLDEN HOUR : Part.6” opened at No. 1 on the World Albums and Billboard 200 charts, while Stray Kids placed three releases on the world ranking.",
+      "body": [
+        "ATEEZ has claimed the top spot on Billboard's World Albums chart with its new mini album “GOLDEN HOUR : Part.6.” The release also debuted at No. 1 on the Billboard 200, making ATEEZ the K-pop group with the most top 10 albums on that chart, according to Soompi.",
+        "On the World Albums chart for the week ending November 28, Stray Kids followed at No. 2 with “THIS & THAT,” which rose in its 15th week. The group also appeared at No. 12 with “KARMA” and No. 20 with “DO IT.”",
+        "LNGSHOT's “S.W.I.S.H.” debuted at No. 3 and became the group's first album to enter the Billboard 200. P1Harmony's “BLOW UP” placed fourth in its second week on the World Albums chart, while ILLIT's “BREAK EVEN” came in fifth.",
+        "CORTIS held two spots, with “GREENGREEN” at No. 6 and debut EP “COLOR OUTSIDE THE LINES” at No. 24. XLOV's “i=!” entered at No. 7, followed by ENHYPEN's “THE SIN : BLISS” at No. 8.",
+        "BTS also charted three albums: “Proof” at No. 9, “Map of the Soul: 7 ~The Journey~” at No. 14 and “BTS, THE BEST” at No. 23. TXT's “PERFECT STORM” debuted at No. 11 based on digital performance, as its physical US release was delayed. ITZY member Chaeryeong's solo debut mini album “Lovesick” entered at No. 15."
+      ],
+      "socialCaption": "ATEEZ tops Billboard's World Albums chart, with new entries from LNGSHOT, XLOV and more. Read the full chart roundup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ATEEZ",
+        "#StrayKids",
+        "#LNGSHOT",
+        "#BillboardWorldAlbums"
+      ],
+      "seoDescription": "ATEEZ tops Billboard's World Albums chart with GOLDEN HOUR : Part.6, while Stray Kids, LNGSHOT and XLOV also land spots in the latest rankings.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "a510893a2375",
+      "createdAt": "2026-11-29T19:21:47.835Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T19:21:47.835Z",
+      "sourcePublishedAt": "2026-11-29T11:27:29.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "park-min-young-and-yook-sungjae-share-laughs-in-nine-to-six-making-of-video",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Park Min Young And Yook Sungjae Light Up The Set Of &#8220;Nine To Six&#8221; With Bright Energy And Laughter",
+        "url": "https://www.soompi.com/article/1891789wpp/watch-park-min-young-and-yook-sungjae-light-up-the-set-of-nine-to-six-with-bright-energy-and-laughter"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891789wpp/watch-park-min-young-and-yook-sungjae-light-up-the-set-of-nine-to-six-with-bright-energy-and-laughter",
+          "chars": 1418,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-29T19:21:47.834Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a510893a2375.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29202518/nine-to-six-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Park Min Young and Yook Sungjae Share Laughs in 'Nine to Six' Making-of Video",
+      "dek": "The SBS romance drama's new behind-the-scenes video follows its leads through cherry blossom and coffee-spray scenes from the first two episodes.",
+      "body": [
+        "Park Min Young and Yook Sungjae bring a playful energy to the set of SBS romance drama “Nine to Six” in a newly released making-of video covering its first two episodes.",
+        "The clip shows the pair filming beneath falling cherry blossoms, with Yook brushing a petal off Park. Another scene, involving protesters and a spray of coffee, gives the actors a chance to test how Yook might shield his co-star.",
+        "As they face each other to film, both burst into laughter. Yook asks what they should do if he cannot block the coffee, and Park jokes that she will simply get hit again. After he tries to stop the spray, he checks whether it reached her. Park laughs and nods.",
+        "In the drama, Park plays Kang Yi Ji, a workaholic who has put romance aside to focus on her career. Yook plays the warm and considerate Han Sun Woo, whose arrival helps Yi Ji learn about love as they grow in their personal and professional lives.",
+        "“Nine to Six” airs on Wednesdays and Thursdays at 9 p.m. KST."
+      ],
+      "socialCaption": "Cherry blossoms and a coffee-spray mishap bring laughs to the set of Nine to Six. Read more about the making-of video on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NineToSix",
+        "#ParkMinYoung",
+        "#YookSungjae",
+        "#KDrama"
+      ],
+      "seoDescription": "Park Min Young and Yook Sungjae share laughs while filming cherry blossom and coffee-spray scenes in a new Nine to Six making-of video.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "8e76bed4801b",
+      "createdAt": "2026-11-29T19:21:57.567Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T19:21:57.567Z",
+      "sourcePublishedAt": "2026-11-29T10:47:28.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "yim-si-wan-and-seol-in-ah-say-goodbye-to-love-in-disguise-in-final-making-of-video",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Yim Si Wan And Seol In Ah Share Affectionate Goodbyes At Final Filming For &#8220;Love In Disguise&#8221;",
+        "url": "https://www.soompi.com/article/1891775wpp/watch-yim-si-wan-and-seol-in-ah-share-affectionate-goodbyes-at-final-filming-for-love-in-disguise"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891775wpp/watch-yim-si-wan-and-seol-in-ah-share-affectionate-goodbyes-at-final-filming-for-love-in-disguise",
+          "chars": 2303,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Yim Si Wan thanked Kang Jae Hee for helping his character, Yoon Yi Jun, become complete through her affection and interest."
+        ],
+        "checkedAt": "2026-11-29T19:21:57.566Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8e76bed4801b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29194649/love-in-disguise-10.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Yim Si Wan and Seol In Ah Say Goodbye to Love in Disguise in Final Making-of Video",
+      "dek": "The tvN drama's stars look back on their favorite scenes and share farewell messages in a new behind-the-scenes video.",
+      "body": [
+        "Yim Si Wan and Seol In Ah are looking back on their time together in Love in Disguise. A new making-of video from tvN captures the pair filming the drama's final episodes and sharing emotional goodbyes to their characters.",
+        "As Soompi reported, the footage shows the two actors laughing on set, including while filming a kiss scene. Seol In Ah compliments Yim Si Wan's white suit and jokes that he should act as her human reflector.",
+        "The video also features Kim Se Jeong, who makes a special appearance in the drama. She and Seol In Ah exchange flying hearts on set.",
+        "In his closing remarks, Yim Si Wan said he was grateful for how happy he felt while filming. He chose Seol In Ah's emotional performance in a scene about revoking the detectives' dismissal as his most memorable moment.",
+        "Seol In Ah said she had become so immersed in her character, Kang Jae Hee, that saying goodbye was difficult. Among her favorite scenes was a moment when Jae Hee questions Yoon Yi Jun while already believing he is innocent.",
+        "Addressing Yi Jun, Seol In Ah said she treasured her filming partner and hoped they could meet again in another project. The drama recently concluded with No. 1 ratings."
+      ],
+      "socialCaption": "Yim Si Wan and Seol In Ah revisit their favorite Love in Disguise moments. Read more about their final filming day on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LoveInDisguise",
+        "#YimSiWan",
+        "#SeolInAh",
+        "#KimSeJeong"
+      ],
+      "seoDescription": "Yim Si Wan and Seol In Ah share favorite scenes and farewell messages in the final making-of video for tvN's Love in Disguise.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "e5ce24080e89",
       "createdAt": "2026-11-29T10:32:40.958Z",
