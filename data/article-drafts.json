@@ -1,8 +1,323 @@
 {
-  "updatedAt": "2026-11-29T02:11:21.295Z",
+  "updatedAt": "2026-11-29T10:33:25.298Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "e5ce24080e89",
+      "createdAt": "2026-11-29T10:32:40.958Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T10:32:40.958Z",
+      "sourcePublishedAt": "2026-11-29T09:46:01.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "park-bo-gum-faces-a-tricky-first-request-in-the-village-barber-2-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Park Bo Gum And Lee Sang Yi Run Into An Unexpected Challenge With Their First Customer In &#8220;The Village Barber 2&#8221; Preview",
+        "url": "https://www.soompi.com/article/1891757wpp/watch-park-bo-gum-and-lee-sang-yi-run-into-an-unexpected-challenge-with-their-first-customer-in-the-village-barber-2-preview"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891757wpp/watch-park-bo-gum-and-lee-sang-yi-run-into-an-unexpected-challenge-with-their-first-customer-in-the-village-barber-2-preview",
+          "chars": 1030,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Fans can also watch the first season of The Village Barber on Viki."
+        ],
+        "copiedPhrases": [
+          "runs a barbershop in a small seaside village with his close friend Lee"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-29T10:32:40.956Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e5ce24080e89.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29184550/the-village-barber-1.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Park Bo Gum Faces a Tricky First Request in The Village Barber 2 Preview",
+      "dek": "Park Bo Gum and Lee Sang Yi prepare to welcome their first customer in a preview of the upcoming variety show.",
+      "body": [
+        "Park Bo Gum and Lee Sang Yi are ready to open their seaside barbershop, but their first customer's request gives them an early challenge in a preview of The Village Barber 2.",
+        "The variety show follows Park as he runs a barbershop in a small seaside village with his close friend Lee. Ahead of the premiere, a teaser for the first episode shows the pair preparing their business before their first customer arrives.",
+        "Park helps the customer up the stairs, and he and Lee welcome them into the shop. The visit takes a complicated turn when the customer asks to have their hair permed and dyed at the same time.",
+        "Park hesitates as he recalls that doing both treatments together could damage the customer's hair. The preview leaves his decision for the first episode.",
+        "The Village Barber 2 premieres November 29 at 7:45 p.m. KST and will be available on Viki. Fans can also watch the first season of The Village Barber on the platform."
+      ],
+      "socialCaption": "Park Bo Gum and Lee Sang Yi meet their first barbershop customer. Read on HallyuScope to find out what makes the request tricky.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ParkBoGum",
+        "#LeeSangYi",
+        "#TheVillageBarber2",
+        "#TheVillageBarber"
+      ],
+      "seoDescription": "Park Bo Gum and Lee Sang Yi welcome their first customer in The Village Barber 2 preview, but a request puts Park's barber skills to the test.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "a59e8f942ff9",
+      "createdAt": "2026-11-29T10:32:52.224Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T10:32:52.224Z",
+      "sourcePublishedAt": "2026-11-29T09:37:11.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-nara-kim-hye-yoon-and-park-hae-jin-share-playful-moments-on-good-partner-2-set",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Jang Nara, Kim Hye Yoon, And Park Hae Jin Are Both Professional And Playful On Set Of &#8220;Good Partner 2&#8221;",
+        "url": "https://www.soompi.com/article/1891732wpp/watch-jang-nara-kim-hye-yoon-and-park-hae-jin-are-both-professional-and-playful-on-set-of-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891732wpp/watch-jang-nara-kim-hye-yoon-and-park-hae-jin-are-both-professional-and-playful-on-set-of-good-partner-2",
+          "chars": 1138,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the lawyer is now the CEO of her own law firm"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-29T10:32:52.224Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a59e8f942ff9.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29180454/good-partner-2-3-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Nara, Kim Hye Yoon and Park Hae Jin Share Playful Moments on Good Partner 2 Set",
+      "dek": "A new making-of video takes viewers behind the scenes of the SBS drama, from an awards ceremony to a rejected business card.",
+      "body": [
+        "SBS has released a behind-the-scenes video for Good Partner 2, offering a look at Jang Nara, Kim Hye Yoon and Park Hae Jin at work on the drama's second season.",
+        "The video opens with filming for the season's first scene, in which Jang Nara's character, Cha Eun Kyung, receives an award. Jang jokes that she knew the award was coming and had really wanted to receive it.",
+        "Jang also highlights a change for Cha Eun Kyung since the first season: the lawyer is now the CEO of her own law firm. During another moment on set, she tells Kim Hye Yoon that she looks like a bunny, drawing a bright smile from her co-star.",
+        "Park Hae Jin has a playful exchange with Kim, too. After her character rejects his business card in a scene, he pretends to be upset. The pair later discuss the sets for REBOM Law Firm and TAESU Law Firm in an interview.",
+        "When Park asks why Kim is being cautious in her response, she describes REBOM as brightly lit and TAESU as dark. Good Partner 2 recently premiered and is available on Viki."
+      ],
+      "socialCaption": "Jang Nara, Kim Hye Yoon and Park Hae Jin bring some playful energy to the Good Partner 2 set. Read on HallyuScope for their behind-the-scenes moments.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#ParkHaeJin"
+      ],
+      "seoDescription": "Go behind the scenes of Good Partner 2 with Jang Nara, Kim Hye Yoon and Park Hae Jin in a new SBS video featuring playful moments on set.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "9e0ad02bf6d7",
+      "createdAt": "2026-11-29T10:33:03.689Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T10:33:03.689Z",
+      "sourcePublishedAt": "2026-11-29T08:24:20.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ahn-hyo-seop-faces-a-risky-offer-in-final-table-finale",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Ahn Hyo Seop Receives A Suspicious Offer From Cha Ji Yeon In &#8220;Final Table&#8221; Finale",
+        "url": "https://www.soompi.com/article/1891713wpp/ahn-hyo-seop-receives-a-suspicious-offer-from-cha-ji-yeon-in-final-table-finale"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891713wpp/ahn-hyo-seop-receives-a-suspicious-offer-from-cha-ji-yeon-in-final-table-finale",
+          "chars": 1655,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/445/0000494322",
+          "chars": 773,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "ordered the fire that led to his father's death"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-29T10:33:03.688Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9e0ad02bf6d7.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29172627/Final-Table-9.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Ahn Hyo Seop Faces a Risky Offer in 'Final Table' Finale",
+      "dek": "Cha Ji Yeon's character offers Kang Han a route back into the cooking competition as his revenge plan hangs in the balance.",
+      "body": [
+        "Ahn Hyo Seop's Kang Han faces a difficult choice in the finale of JTBC's \"Final Table\" after an unexpected offer gives him another chance to pursue revenge.",
+        "The drama follows Korean chefs from around the world as they compete in \"The Table: K-Chef 2026.\" Kang Han entered the competition hoping to win and take revenge on his estranged mother, Moon Hae Sun, played by Jang Young Nam. He blames her for his father's death, but his plan stalled when he was eliminated in the semifinals.",
+        "Baek Hyun Joo, played by Cha Ji Yeon, then approaches him with an offer to compete in the final round and a proposal to work together against Moon Hae Sun. She tells Kang Han that his mother will be the final's sole judge.",
+        "Kang Han has reason to be wary. Baek Hyun Joo exposed his relationship with Moon Hae Sun and was responsible for eliminating his team, Famiglia, from the competition. She also ordered the fire that led to his father's death.",
+        "The finale will reveal whether Kang Han accepts her offer. It airs November 29 at 10:30 p.m. KST on JTBC. The drama is also available on Disney+ in South Korea and Amazon Prime Video overseas."
+      ],
+      "socialCaption": "Kang Han gets another shot at the final, but the offer comes from a dangerous source. Read what is at stake in the finale on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#FinalTable",
+        "#AhnHyoSeop",
+        "#ChaJiYeon",
+        "#JangYoungNam"
+      ],
+      "seoDescription": "Ahn Hyo Seop's Kang Han receives an offer from Cha Ji Yeon's Baek Hyun Joo as revenge and a cooking competition collide in the Final Table finale.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "7b862cb1b91e",
+      "createdAt": "2026-11-29T10:33:12.556Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T10:33:12.556Z",
+      "sourcePublishedAt": "2026-11-29T06:15:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "katseye-postpone-second-mexico-city-concert-due-to-illness",
+      "source": {
+        "publisher": "Soompi",
+        "title": "KATSEYE Postpones Today&#8217;s Mexico City Concert At Last Minute",
+        "url": "https://www.soompi.com/article/1891690wpp/katseye-postpones-todays-mexico-city-concert-at-last-minute"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891690wpp/katseye-postpones-todays-mexico-city-concert-at-last-minute",
+          "chars": 1017,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "“We know how much you’ve been looking forward to it, and we’re truly sorry for the inconvenience,”",
+          "Megan initially performed seated and wearing dark sunglasses before leaving the stage midway through the show.",
+          "KATSEYE had previously postponed three North American tour stops after Megan suffered a concussion."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-29T10:33:12.555Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7b862cb1b91e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29161337/KATSEYE.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "KATSEYE Postpone Second Mexico City Concert Due to Illness",
+      "dek": "The group announced the postponement hours before the show and said tickets will remain valid for a new date.",
+      "body": [
+        "KATSEYE have postponed the second Mexico City concert of their THE WILDWORLD TOUR due to illness, announcing the change just hours before the show was scheduled to begin on November 28.",
+        "In a statement posted to their official social media accounts, the group apologized to fans who had been looking forward to the performance. Their teams are working to find a new date, and existing tickets will remain valid once it is announced.",
+        "“We know how much you’ve been looking forward to it, and we’re truly sorry for the inconvenience,” the group said, asking fans to hold on to their tickets.",
+        "The postponement followed KATSEYE’s first Mexico City show on November 27. During that concert, member Megan initially performed seated and wearing dark sunglasses before leaving the stage midway through the show.",
+        "KATSEYE had previously postponed three North American tour stops after Megan suffered a concussion."
+      ],
+      "socialCaption": "KATSEYE have postponed their second Mexico City show. Read on HallyuScope for the group’s ticket update and what happened at their first concert.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KATSEYE",
+        "#THEWILDWORLDTOUR",
+        "#KATSEYEMegan",
+        "#KATSEYEMexicoCity"
+      ],
+      "seoDescription": "KATSEYE postponed their second Mexico City concert due to illness. The group says tickets will remain valid when a new tour date is announced.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "c77a9e1f0ae9",
+      "createdAt": "2026-11-29T10:33:24.879Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T10:33:24.879Z",
+      "sourcePublishedAt": "2026-11-29T04:38:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jyp-apologizes-after-stage-malfunction-delays-nmixx-concert-in-incheon",
+      "source": {
+        "publisher": "Soompi",
+        "title": "JYP Apologizes For NMIXX Concert Delay Caused By Stage Equipment Malfunction",
+        "url": "https://www.soompi.com/article/1891662wpp/jyp-apologizes-for-nmixx-concert-delay-caused-by-stage-equipment-malfunction"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891662wpp/jyp-apologizes-for-nmixx-concert-delay-caused-by-stage-equipment-malfunction",
+          "chars": 2330,
+          "depth": 1
+        },
+        {
+          "publisher": "T",
+          "url": "https://t.co/hZuiIBIUvS",
+          "chars": 337,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a comprehensive technical inspection of the equipment",
+          "strengthen procedures for identifying and addressing potential hazards"
+        ],
+        "missingKeyFacts": [
+          "Most fans did not know what had caused the delay until after the show."
+        ],
+        "checkedAt": "2026-11-29T10:33:24.878Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c77a9e1f0ae9.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29143749/NMIXX.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "JYP apologizes after stage malfunction delays NMIXX concert in Incheon",
+      "dek": "The agency said it inspected the equipment and took corrective measures before the finale concert resumed.",
+      "body": [
+        "JYP Entertainment has apologized after a stage equipment malfunction delayed the second day of NMIXX’s world tour finale in Incheon on November 28.",
+        "The incident happened as the members were waiting on an elevated platform to enter the stage at INSPIRE Arena, Soompi reported. Part of the equipment began swaying and struck the members. Some appeared to lose their balance, and at least one fell.",
+        "The concert began approximately 30 minutes late. JYP said the performance was paused while an urgent safety inspection was carried out. The agency said it checked the equipment and took corrective measures before confirming it was safe to proceed.",
+        "In a statement released later that evening, JYP apologized to NMIXX, attendees and fans concerned about the incident. The company said it took both the malfunction and the safety risk seriously.",
+        "JYP also pledged a comprehensive technical inspection of the equipment and a review of safety procedures across its concert production. It said it would strengthen procedures for identifying and addressing potential hazards before future incidents occur.",
+        "The show was part of the finale for NMIXX’s first world tour, “EPISODE 1: ZERO FRONTIER.”"
+      ],
+      "socialCaption": "JYP has apologized after a stage malfunction delayed NMIXX’s Incheon concert. Read on HallyuScope for what happened and the agency’s response.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NMIXX",
+        "#JYPEntertainment",
+        "#ZEROFRONTIER",
+        "#NMIXXWorldTour"
+      ],
+      "seoDescription": "JYP Entertainment apologized after a stage equipment malfunction delayed NMIXX’s Incheon concert, and said it will review concert safety procedures.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a1d2d8c5e2e9",
       "createdAt": "2026-11-29T02:11:09.404Z",
