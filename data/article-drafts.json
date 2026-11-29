@@ -1,8 +1,128 @@
 {
-  "updatedAt": "2026-11-28T20:58:56.685Z",
+  "updatedAt": "2026-11-29T02:11:21.295Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a1d2d8c5e2e9",
+      "createdAt": "2026-11-29T02:11:09.404Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T02:11:09.404Z",
+      "sourcePublishedAt": "2026-11-29T00:38:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ateez-leads-november-rising-singer-brand-reputation-rankings",
+      "source": {
+        "publisher": "Soompi",
+        "title": "November Rising Singer Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1891637wpp/november-rising-singer-brand-reputation-rankings-announced"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891637wpp/november-rising-singer-brand-reputation-rankings-announced",
+          "chars": 1046,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "media coverage, consumer participation, interaction and community awareness"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-29T02:11:09.403Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a1d2d8c5e2e9.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29103722/ATEEZ-Kang-Hyeyeon-Kim-Yong-Bin.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "ATEEZ Leads November Rising Singer Brand Reputation Rankings",
+      "dek": "Kang Hyeyeon climbed to second place as ATEEZ topped the Korean Business Research Institute's November list.",
+      "body": [
+        "ATEEZ took first place in the November brand reputation rankings for rising singers, with BESTie's Kang Hyeyeon moving up to second after a sharp increase in her score.",
+        "The Korean Business Research Institute calculated the rankings using data collected from October 26 to November 26, Soompi reported. Its analysis considered media coverage, consumer participation, interaction and community awareness.",
+        "ATEEZ recorded a brand reputation index of 4,077,774, up 18.05 percent from October. Kang Hyeyeon's index rose 566.03 percent to 2,219,812, putting her ahead of Kim Yong Bin, who retained third place with 2,163,734.",
+        "Seongri followed in fourth with an index of 2,028,875, while Jang Han Byul completed the top five with 1,675,684. Less than 200,000 points separated Kang Hyeyeon, Kim Yong Bin and Seongri.",
+        "The monthly ranking reflects the institute's analysis of several measures of public engagement and awareness across the data collection period."
+      ],
+      "socialCaption": "ATEEZ leads the November rising singer rankings, while Kang Hyeyeon climbs to second. Read the top five results on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ATEEZ",
+        "#KangHyeyeon",
+        "#KimYongBin",
+        "#BrandReputation"
+      ],
+      "seoDescription": "ATEEZ tops November's rising singer brand reputation rankings, followed by Kang Hyeyeon, Kim Yong Bin, Seongri and Jang Han Byul.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "803686f2b4d7",
+      "createdAt": "2026-11-29T02:11:20.681Z",
+      "status": "published",
+      "publishedAt": "2026-11-29T02:11:20.681Z",
+      "sourcePublishedAt": "2026-11-29T00:05:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "5-republican-era-c-dramas-for-fans-of-the-lament-of-autumn",
+      "source": {
+        "publisher": "Soompi",
+        "title": "6 Republican Era C-Dramas To Watch If You Loved &#8220;The Lament Of Autumn&#8221;",
+        "url": "https://www.soompi.com/article/1891453wpp/6-republican-era-c-dramas-to-watch-if-you-loved-the-lament-of-autumn"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891453wpp/6-republican-era-c-dramas-to-watch-if-you-loved-the-lament-of-autumn",
+          "chars": 6494,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The headline promises five dramas, but the draft lists only four."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The draft omits a fifth drama entry, such as the story of Peking opera performer Shang Xi Rui and businessman Cheng Feng Tai."
+        ],
+        "checkedAt": "2026-11-29T02:11:20.681Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/803686f2b4d7.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29085924/The-Lament-of-Autumn-City-of-Streamer-Arsenal-Military-Academy.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "5 Republican-Era C-Dramas for Fans of The Lament of Autumn",
+      "dek": "From undercover revenge to military academy intrigue, these dramas offer romance and conflict against Republican-era settings.",
+      "body": [
+        "Fans looking for more of the tangled relationships and power struggles in The Lament of Autumn have several Republican-era C-dramas to explore. A Soompi watch list ranges from short-form revenge melodrama to stories of friendship and political turmoil.",
+        "In Sadistic Love, Dai Gao Zheng plays He Zheng, a warlord who returns home five years after witnessing his mother's imprisonment and death. His revenge includes forcing his stepsister, He An Ran, played by Hu Yi Yao, into marriage. The return of Mo Yu Tang, played by Guan Yue, adds another fraught relationship to the mix.",
+        "Hot Blooded Youth follows Wu Qian, played by Huang Zi Tao, through the Shanghai concessions of the 1920s. A gambling competition draws him into a conflict involving warlords and foreign powers, while his relationship with He Hong Yi, played by Zhang Xue Ying, begins to change his outlook.",
+        "For a romance built around a hidden agenda, City of Streamer stars Jing Tian as Feng Shi Zhen, a woman seeking revenge against the influential Rong family. She enters its household as a governess and grows close to the patriarch's son, Rong Jia Shang, played by Timmy Xu.",
+        "Arsenal Military Academy takes a different route, with Bai Lu playing Xie Xiang, who disguises herself as a man to attend a military academy in her late brother's place. There she meets cadets played by Xu Kai and Li Cheng Bin, while trying to protect her secret amid dangerous conspiracies."
+      ],
+      "socialCaption": "Looking for your next C-drama after The Lament of Autumn? Read HallyuScope's guide to five stories of revenge, romance and intrigue.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheLamentOfAutumn",
+        "#SadisticLove",
+        "#CityOfStreamer",
+        "#ArsenalMilitaryAcademy"
+      ],
+      "seoDescription": "Find five Republican-era C-dramas to watch after The Lament of Autumn, including City of Streamer and Arsenal Military Academy.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "bef71050d555",
       "createdAt": "2026-11-28T13:08:02.440Z",
