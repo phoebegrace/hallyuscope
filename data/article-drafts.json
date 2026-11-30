@@ -1,8 +1,316 @@
 {
-  "updatedAt": "2026-11-29T19:21:58.226Z",
+  "updatedAt": "2026-11-30T01:59:06.158Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "09cc92b49d26",
+      "createdAt": "2026-11-30T01:58:27.190Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T01:58:27.191Z",
+      "sourcePublishedAt": "2026-11-30T01:22:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-s-perfect-storm-debuts-at-no-3-on-billboard-200",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT's 'Perfect Storm' debuts at No. 3 on Billboard 200",
+        "url": "https://www.soompi.com/article/1891876wpp/txts-perfect-storm-debuts-in-top-3-of-billboard-200"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891876wpp/txts-perfect-storm-debuts-in-top-3-of-billboard-200",
+          "chars": 1455,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+          "chars": 6317,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "collectibles such as photocards and stickers, with some items randomized"
+        ],
+        "missingKeyFacts": [
+          "“PERFECT STORM” is TXT's ninth top-five album on the Billboard 200."
+        ],
+        "checkedAt": "2026-11-30T01:58:27.189Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/09cc92b49d26.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "TXT's 'PERFECT STORM' debuts at No. 3 on Billboard 200",
+      "dek": "The mini album becomes TOMORROW X TOGETHER's ninth top 10 entry on the U.S. albums chart.",
+      "body": [
+        "TOMORROW X TOGETHER, also known as TXT, have landed another top 10 album in the United States. Their mini album “PERFECT STORM” debuted at No. 3 on the Billboard 200 chart dated December 5, Soompi reported.",
+        "The release earned 63,000 equivalent album units in the U.S. during the week ending November 26, according to Luminate. That total included 60,000 traditional album sales and 3,000 streaming equivalent album units, representing 3.53 million on-demand audio streams.",
+        "“PERFECT STORM” also entered Billboard's Top Album Sales chart at No. 2. The “Grand Theft Auto VI” soundtrack led both that chart and the Billboard 200, while Olivia Rodrigo's “you seem pretty sad for a girl so in love” placed No. 2 on the albums chart.",
+        "Billboard reported that first-week sales of TXT's mini album were helped by its availability in more than 25 variants, including signed editions. The versions contained collectibles such as photocards and stickers, with some items randomized.",
+        "The debut marks TXT's ninth top 10 and 14th overall entry on the Billboard 200. Their previous top 10 releases include the No. 1 album “The Name Chapter: TEMPTATION” and “The Star Chapter: SANCTUARY,” which peaked at No. 2."
+      ],
+      "socialCaption": "TXT's “PERFECT STORM” has opened at No. 3 on the Billboard 200. Read more on HallyuScope for the first-week numbers and chart milestones.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#TOMORROW_X_TOGETHER",
+        "#PERFECTSTORM",
+        "#Billboard200"
+      ],
+      "seoDescription": "TXT's mini album PERFECT STORM debuts at No. 3 on the Billboard 200, earning the group its ninth top 10 entry with 63,000 equivalent album units.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "05d8c4304095",
+      "createdAt": "2026-11-30T01:58:37.315Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T01:58:37.315Z",
+      "sourcePublishedAt": "2026-11-29T22:48:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "day6-s-young-k-heo-nam-jun-and-kim-do-hoon-trade-jokes-in-the-manager-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: DAY6&#8217;s Young K, Heo Nam Jun, And Kim Do Hoon Mercilessly Tease Each Other In &#8220;The Manager&#8221; Preview",
+        "url": "https://www.soompi.com/article/1891885wpp/watch-day6s-young-k-heo-nam-jun-and-kim-do-hoon-mercilessly-tease-each-other-in-the-manager-preview"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891885wpp/watch-day6s-young-k-heo-nam-jun-and-kim-do-hoon-mercilessly-tease-each-other-in-the-manager-preview",
+          "chars": 1161,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "imitate the way Heo calls for their server"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T01:58:37.315Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/05d8c4304095.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30074711/Heo-Nam-Jun-Young-K-Kim-Do-Hoon.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "DAY6's Young K, Heo Nam Jun and Kim Do Hoon Trade Jokes in 'The Manager' Preview",
+      "dek": "The three friends share a meal and tease one another in a preview of MBC's upcoming episode.",
+      "body": [
+        "DAY6's Young K, Heo Nam Jun and Kim Do Hoon are bringing their friendship to MBC's \"The Manager.\" A preview of the next episode shows the trio sharing a meal and taking turns teasing one another.",
+        "As Soompi reported, Kim Do Hoon makes it clear he enjoys their playful dynamic. At one point, he says he hopes they will continue making fun of each other for the rest of their lives.",
+        "Heo Nam Jun jokes about Kim Do Hoon not having completed his military service, while Kim Do Hoon and Young K team up to imitate the way Heo calls for their server.",
+        "The conversation also turns to the friends' affection for one another. When Kim Do Hoon tells Young K how he feels about him, Heo Nam Jun jokingly asks whether Kim loves him too.",
+        "Young K responds by saying he loves both friends, keeping a serious expression as he makes the declaration. Heo Nam Jun laughs and questions whether he means it.",
+        "The next episode of \"The Manager\" airs December 5 at 11:10 p.m. KST."
+      ],
+      "socialCaption": "Young K, Heo Nam Jun and Kim Do Hoon take their teasing to The Manager. Read more about their preview on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#DAY6",
+        "#YoungK",
+        "#HeoNamJun",
+        "#KimDoHoon"
+      ],
+      "seoDescription": "DAY6's Young K joins Heo Nam Jun and Kim Do Hoon for a meal full of teasing in a preview of the next episode of MBC's The Manager.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "c37b2a7ecaa8",
+      "createdAt": "2026-11-30T01:58:48.059Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T01:58:48.059Z",
+      "sourcePublishedAt": "2026-11-29T22:18:47.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-s-perfect-storm-opens-at-no-3-on-billboard-200",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT&#8217;s &#8220;PERFECT STORM&#8221; Debuts In Top 3 Of Billboard 200",
+        "url": "https://www.soompi.com/article/1891876wpp/txts-perfect-storm-debuts-in-top-3-of-billboard-200"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891876wpp/txts-perfect-storm-debuts-in-top-3-of-billboard-200",
+          "chars": 1455,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+          "chars": 6317,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "photocards and stickers, with some items randomized"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T01:58:48.058Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c37b2a7ecaa8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30071735/TXT_dccec1.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "TXT's 'PERFECT STORM' Opens at No. 3 on Billboard 200",
+      "dek": "The mini album becomes TOMORROW X TOGETHER's ninth top 10 entry on the U.S. albums chart.",
+      "body": [
+        "TOMORROW X TOGETHER's “PERFECT STORM” has debuted at No. 3 on the Billboard 200, giving the group its ninth top 10 album on the U.S. chart.",
+        "The mini album earned 63,000 equivalent album units in the United States during the week ending November 26, according to Luminate data reported by Billboard. Traditional album sales accounted for 60,000 units, while streaming contributed 3,000 units, equivalent to 3.53 million on-demand audio streams.",
+        "“PERFECT STORM” also entered Billboard's Top Album Sales chart at No. 2, behind the “Grand Theft Auto VI” soundtrack. Billboard reported that TXT's first-week sales were supported by more than 25 album variants, including signed editions. The editions contained collectibles such as photocards and stickers, with some items randomized.",
+        "The new release is TXT's 14th Billboard 200 entry overall and ninth to reach the top five, according to Soompi. It follows “7TH YEAR: A Moment of Stillness in the Thorns,” which also peaked at No. 3.",
+        "Among the group's earlier releases, “The Name Chapter: TEMPTATION” reached No. 1, while “The Star Chapter: SANCTUARY” peaked at No. 2. “The Chaos Chapter: FREEZE,” “minisode 2: Thursday's Child,” “The Name Chapter: FREEFALL,” “minisode 3: TOMORROW” and “The Star Chapter: TOGETHER” also reached the chart's top five."
+      ],
+      "socialCaption": "TXT's “PERFECT STORM” has landed at No. 3 on the Billboard 200. Read on HallyuScope for the first-week numbers and the group's chart history.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#TOMORROW_X_TOGETHER",
+        "#PERFECTSTORM",
+        "#Billboard200"
+      ],
+      "seoDescription": "TXT's PERFECT STORM debuts at No. 3 on the Billboard 200 with 63,000 equivalent album units, marking the group's ninth top 10 album.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "4b5ea86c3cd0",
+      "createdAt": "2026-11-30T01:58:56.098Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T01:58:56.098Z",
+      "sourcePublishedAt": "2026-11-29T21:56:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "got7-s-mark-tuan-announces-plans-to-marry-in-handwritten-letter",
+      "source": {
+        "publisher": "Soompi",
+        "title": "GOT7&#8217;s Mark Tuan Announces Marriage With Heartfelt Letter",
+        "url": "https://www.soompi.com/article/1891869wpp/got7s-mark-tuan-announces-marriage-with-heartfelt-letter"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891869wpp/got7s-mark-tuan-announces-marriage-with-heartfelt-letter",
+          "chars": 847,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "I still hope to keep this part of my life private, but I felt it was important for you to hear it from me first",
+          "both as Mark Tuan and as a member of GOT7"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T01:58:56.097Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4b5ea86c3cd0.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30065530/Mark-Tuan.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "GOT7's Mark Tuan Announces Plans to Marry in Handwritten Letter",
+      "dek": "The GOT7 member shared the personal news with fans and promised to continue giving his all as an artist and group member.",
+      "body": [
+        "GOT7's Mark Tuan has announced that he plans to get married, sharing the news with fans in a handwritten letter on November 29.",
+        "Mark said he had decided to spend the rest of his life with someone important to him. He acknowledged that the announcement might surprise fans and said he had thought carefully about how to share it.",
+        "\"I still hope to keep this part of my life private, but I felt it was important for you to hear it from me first,\" he wrote, according to Soompi.",
+        "The singer also thanked fans for their support as he looks ahead to a new chapter. He said his love and appreciation for them would remain unchanged and promised to keep giving his all, both as Mark Tuan and as a member of GOT7.",
+        "He ended the message by expressing hope that he and his fans would continue making memories together."
+      ],
+      "socialCaption": "GOT7's Mark Tuan has shared plans to marry in a handwritten letter. Read his message to fans on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MarkTuan",
+        "#GOT7",
+        "#GOT7Mark",
+        "#MarkTuanMarriage"
+      ],
+      "seoDescription": "GOT7's Mark Tuan announces plans to marry in a handwritten letter, telling fans he hopes to keep his personal life private while continuing his work.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "a2072bef26ca",
+      "createdAt": "2026-11-30T01:59:05.395Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T01:59:05.395Z",
+      "sourcePublishedAt": "2026-11-29T19:31:07.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "nayeon-chaeryeong-and-wonhee-join-a-supernatural-mystery-on-running-man",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: TWICE&#8217;s Nayeon, ILLIT&#8217;s Wonhee, And ITZY&#8217;s Chaeryeong Search For Vampires And Werewolves In &#8220;Running Man&#8221; Preview",
+        "url": "https://www.soompi.com/article/1891863wpp/watch-twices-nayeon-illits-wonhee-and-itzys-chaeryeong-search-for-vampires-and-werewolves-in-running-man-preview"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891863wpp/watch-twices-nayeon-illits-wonhee-and-itzys-chaeryeong-search-for-vampires-and-werewolves-in-running-man-preview",
+          "chars": 1037,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T01:59:05.394Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a2072bef26ca.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30042945/Wonhee-Nayeon-Chaeryeong-Running-Man.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Nayeon, Chaeryeong and Wonhee Join a Supernatural Mystery on 'Running Man'",
+      "dek": "The three K-pop idols will guest on a vampire and werewolf-themed episode of the SBS variety show airing December 6.",
+      "body": [
+        "TWICE's Nayeon, ITZY's Chaeryeong and ILLIT's Wonhee are headed to “Running Man” for an episode filled with hidden identities and supernatural surprises.",
+        "SBS aired a preview of the upcoming episode on November 29, showing the three guests taking part in the variety show's games. The clip highlights both their playful sides and their competitive instincts before revealing the episode's spooky theme, according to Soompi.",
+        "The guests and cast discover that vampires and werewolves are among them, setting off a scramble to work out who is human. Preview captions frame the challenge as a fight for the humans to protect their lives from the creatures concealed within the group.",
+        "The clip also shows Nayeon, Chaeryeong and Wonhee reacting with surprise and fear as the mystery unfolds. Their episode airs December 6 at 6:10 p.m. KST on SBS."
+      ],
+      "socialCaption": "Nayeon, Chaeryeong and Wonhee face a supernatural mystery on Running Man. Read on HallyuScope for the preview and air time.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Nayeon",
+        "#Chaeryeong",
+        "#Wonhee",
+        "#RunningMan"
+      ],
+      "seoDescription": "TWICE's Nayeon, ITZY's Chaeryeong and ILLIT's Wonhee join a vampire and werewolf mystery in a new Running Man preview. Find out when it airs.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "e712584f58a6",
       "createdAt": "2026-11-29T19:21:37.619Z",
