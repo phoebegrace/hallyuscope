@@ -1,8 +1,968 @@
 {
-  "updatedAt": "2026-11-30T01:59:06.158Z",
+  "updatedAt": "2026-11-30T11:48:01.262Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "f9b3ea561648",
+      "createdAt": "2026-11-30T11:44:46.807Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:44:46.807Z",
+      "sourcePublishedAt": "2026-11-30T11:25:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ryu-seung-ryong-and-park-hae-joon-s-cattle-run-moves-to-january-2027",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Ryu Seung Ryong And Park Hae Joon’s Film “Cattle Run” Sets New Release Date With Intriguing Teaser",
+        "url": "https://www.soompi.com/article/1892375wpp/watch-ryu-seung-ryong-and-park-hae-joons-film-cattle-run-sets-new-release-date-with-intriguing-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892375wpp/watch-ryu-seung-ryong-and-park-hae-joons-film-cattle-run-sets-new-release-date-with-intriguing-teaser",
+          "chars": 2149,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/312/0000786747",
+          "chars": 1432,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Their rivalry intensifies when Byung Soo defeats Man Soo for the first time at the 17th Hoengsan Best Cattle Festival."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:44:46.806Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f9b3ea561648.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30202536/cattle-run-01.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Ryu Seung Ryong and Park Hae Joon's Cattle Run Moves to January 2027",
+      "dek": "A new poster and teaser introduce the feuding brothers and the calf who brings them together in the upcoming film.",
+      "body": [
+        "Cattle Run, starring Ryu Seung Ryong and Park Hae Joon, will open in theaters on January 13, 2027, after a change from its previously scheduled December 2 release, Soompi reports.",
+        "The film follows Man Soo, played by Ryu, and his younger brother Byung Soo, played by Park. The two have not spoken in 30 years, but a crisis in their village pushes them to work together to protect a calf named Jang Soo.",
+        "A newly released poster captures the brothers grabbing each other by the collars while Jang Soo walks past them. The accompanying teaser introduces Man Soo's devotion to cattle before showing how quickly his mood changes when he finds Byung Soo asleep on the sofa after drinking.",
+        "Their rivalry intensifies when Byung Soo defeats Man Soo for the first time at the 17th Hoengsan Best Cattle Festival. The brothers come to blows, but the birth of Jang Soo on Man Soo's farm brings a new turn to their relationship.",
+        "Directed by Kim Ji Hyun, Cattle Run is a remake of Grímur Hákonarson's Rams and marks Ryu and Park's first film together. Ong Seong Wu plays Jeong Hun, a new veterinarian caught between the brothers, while Lee Sang Hee plays their sister Gyeong Eun."
+      ],
+      "socialCaption": "Cattle Run has a new release date and a teaser featuring Ryu Seung Ryong and Park Hae Joon as estranged brothers. Read on HallyuScope for the film's story and cast.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CattleRun",
+        "#RyuSeungRyong",
+        "#ParkHaeJoon",
+        "#OngSeongWu"
+      ],
+      "seoDescription": "Cattle Run, starring Ryu Seung Ryong and Park Hae Joon, sets a January 2027 release as a new teaser introduces feuding brothers and a calf.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "2a5dd85e9c67",
+      "createdAt": "2026-11-30T11:44:58.806Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:44:58.806Z",
+      "sourcePublishedAt": "2026-11-30T09:29:50.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-joon-gi-s-character-collapses-in-new-kidnap-game-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Joon Gi Falls Unconscious Just As The Game Nears Its End In “kiDnap GAME”",
+        "url": "https://www.soompi.com/article/1892331wpp/lee-joon-gi-falls-unconscious-just-as-the-game-nears-its-end-in-kidnap-game"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892331wpp/lee-joon-gi-falls-unconscious-just-as-the-game-nears-its-end-in-kidnap-game",
+          "chars": 1813,
+          "depth": 1
+        },
+        {
+          "publisher": "Topstarnews",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289329#google_vignette",
+          "chars": 6824,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "watches him through a gap in the curtains",
+          "as the characters continue trying to complete the game and save everyone involved"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:44:58.805Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2a5dd85e9c67.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30182945/kidnap-game-9-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Joon Gi's Character Collapses in New 'kiDnap GAME' Stills",
+      "dek": "Han Ki Joo faces a new crisis at Janice Lau's home as the Channel A thriller approaches its ninth episode.",
+      "body": [
+        "Lee Joon Gi's Han Ki Joo is in danger in newly released stills from Channel A's thriller \"kiDnap GAME.\" The images show the Korean doctor unconscious on a sofa at Janice Lau's home, while Janice, played by Carrie Wong, watches him through a gap in the curtains.",
+        "The preview puts the pair's alliance under scrutiny after Han helped Janice save her lover in the previous episode. Soompi reported that the new episode will test Han as the characters continue trying to complete the game and save everyone involved.",
+        "In the previous episode, Han traveled to Singapore, where Janice was running out of time to finish her mission. She misread a clue and went to the wrong place, but Han worked out the correct location. His intervention helped her clear the fourth stage and keep her lover alive.",
+        "\"kiDnap GAME\" follows seven people caught up in a kidnapping case unfolding across Seoul, Tokyo, Taipei, Singapore, Bangkok, Naha and Manila. Each participant must complete a different assignment in a deadly race to protect their loved ones and survive.",
+        "The drama also stars Kentaro Sakaguchi alongside Lee. Episode 9 airs on December 1 at 10 p.m. KST on Channel A."
+      ],
+      "socialCaption": "Lee Joon Gi's Han Ki Joo is unconscious in the latest \"kiDnap GAME\" stills. Read on HallyuScope for what the preview reveals about his alliance with Janice Lau.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeJoonGi",
+        "#kiDnapGAME",
+        "#CarrieWong",
+        "#KentaroSakaguchi"
+      ],
+      "seoDescription": "New kiDnap GAME stills show Lee Joon Gi's character unconscious at Janice Lau's home. Here's what to know before episode 9 airs on Channel A.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "4b8cd0a7ecf8",
+      "createdAt": "2026-11-30T11:45:15.083Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:45:15.083Z",
+      "sourcePublishedAt": "2026-11-30T09:15:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "what-to-watch-after-the-remarried-empress-six-k-dramas-with-romance-and-fantasy",
+      "source": {
+        "publisher": "Soompi",
+        "title": "9 K-Dramas To Watch If You Are Missing &#8220;The Remarried Empress&#8221;",
+        "url": "https://www.soompi.com/article/1889535wpp/9-k-dramas-to-watch-if-you-are-missing-the-remarried-empress"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1889535wpp/9-k-dramas-to-watch-if-you-are-missing-the-remarried-empress",
+          "chars": 8572,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "In The Story of Park's Marriage Contract, the man who resembles the heroine's late husband asks her to enter a contract marriage.",
+          "In The First Night With the Duke, the heroine spends an unexpected night with Prince Yi Beon, disrupting the novel's storyline."
+        ],
+        "checkedAt": "2026-11-30T11:45:15.082Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4b8cd0a7ecf8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29093737/The-Remarried-Empress-My-Princess-W-Two-Worlds.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "What to Watch After The Remarried Empress: Six K-Dramas With Romance and Fantasy",
+      "dek": "From an arranged royal marriage to a supernatural hotel, these dramas offer more stories of love, power and unexpected new worlds.",
+      "body": [
+        "Fans looking for their next drama after The Remarried Empress have plenty of options beyond the palace. In a recent watch list, Soompi recommended shows that share its interest in complicated relationships, fantasy and women navigating unfamiliar worlds.",
+        "Princess Hours offers another royal role for Ju Ji Hoon, who plays Emperor Sovieshu in The Remarried Empress. Set in an alternate modern South Korea with a monarchy, it follows student Shin Chae Kyung, played by Yoon Eun Hye, as she prepares to marry Ju's Crown Prince Lee Shin. Their grandfathers arranged the match, but the prince has feelings for someone else.",
+        "For a different kind of leap into fiction, W: Two Worlds stars Han Hyo Joo as surgeon Oh Yeon Joo, who enters a webtoon created by her father and meets its protagonist, Kang Chul, played by Lee Jong Suk. In The First Night With the Duke, Seohyun plays a college student who wakes up as a minor character in her favorite web novel and disrupts its story after meeting Prince Yi Beon, played by Taecyeon.",
+        "The Story of Park's Marriage Contract sends Lee Se Young's Joseon-era character into present-day South Korea, where she meets a man who resembles her late husband. Meanwhile, The Remarried Empress star Shin Min Ah plays a ghost searching for answers about her death in Tale of Arang.",
+        "For supernatural romance with a lavish setting, Hotel Del Luna follows IU's Jang Man Wol, the long-bound owner of a hotel for the dead, and Yeo Jin Goo's hotel manager Gu Chan Sung."
+      ],
+      "socialCaption": "Missing The Remarried Empress? Find your next royal romance or fantasy drama on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheRemarriedEmpress",
+        "#PrincessHours",
+        "#ShinMinAh",
+        "#HotelDelLuna"
+      ],
+      "seoDescription": "Looking for a drama after The Remarried Empress? Explore six K-dramas with royal romance, fantasy worlds and stars including Shin Min Ah and Ju Ji Hoon.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "daf6555c26ab",
+      "createdAt": "2026-11-30T11:45:30.441Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:45:30.441Z",
+      "sourcePublishedAt": "2026-11-30T09:05:41.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-takes-on-a-new-role-as-a-baseball-agent-in-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Han Hyo Joo Talks About Why She Chose To Star In &#8220;On Your Ground,&#8221; Her Character, Acting With Gong Myoung, And More",
+        "url": "https://www.soompi.com/article/1892083wpp/han-hyo-joo-talks-about-why-she-chose-to-star-in-on-your-ground-her-character-acting-with-gong-myoung-and-more"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892083wpp/han-hyo-joo-talks-about-why-she-chose-to-star-in-on-your-ground-her-character-acting-with-gong-myoung-and-more",
+          "chars": 3262,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/408/0000329544",
+          "chars": 1358,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Han told Soompi that she was drawn to the drama's focus on people who keep trying even when hard work does not deliver the results they hoped for."
+        ],
+        "copiedPhrases": [
+          "assessing an athlete's value, protecting their interests and helping with major decisions"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:45:30.440Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/daf6555c26ab.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30150827/han-hyo-joo_f88fbf.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Hyo Joo Takes on a New Role as a Baseball Agent in 'On Your Ground'",
+      "dek": "The actress discussed her character, her preparation and working with Gong Myoung on the upcoming MBC romance.",
+      "body": [
+        "Han Hyo Joo is stepping into the world of professional baseball in “On Your Ground,” an upcoming romance starring Gong Myoung as a player trying to return to the field after a setback.",
+        "The actress plays Seo Hee Seung, a former star lawyer who becomes a sports agent and reunites with her first love, Kang Hae Hwan, after 13 years. As his agent, she enters an unfamiliar industry to help him get back on the mound.",
+        "Han told Soompi that she was drawn to the drama's focus on people who keep trying even when hard work does not deliver the results they hoped for. She also saw something familiar in Hee Seung's determination, comparing her to the way she approached life in her 20s and to some of the spirited characters she played then.",
+        "To shape the role, Han spoke with the director about balancing Hee Seung's drive with the risk that her passion could come across as recklessness. She also met a real sports agent and learned about responsibilities beyond contracts and salary negotiations, including assessing an athlete's value, protecting their interests and helping with major decisions.",
+        "“On Your Ground” marks Han's first acting collaboration with Gong Myoung. She praised him for creating a comfortable atmosphere on set and for his enthusiasm when discussing their work.",
+        "The actress said she hopes the story offers viewers comfort and encouragement as it follows people continuing their lives after failure. The MBC drama is scheduled to premiere in December."
+      ],
+      "socialCaption": "Han Hyo Joo is heading into the baseball world with Gong Myoung. Read on HallyuScope for how she prepared for her role in On Your Ground.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#OnYourGround",
+        "#KDrama"
+      ],
+      "seoDescription": "Han Hyo Joo discusses playing a baseball agent, preparing for her role and working with Gong Myoung in the upcoming MBC romance On Your Ground.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "7a596db54a35",
+      "createdAt": "2026-11-30T11:45:42.533Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:45:42.533Z",
+      "sourcePublishedAt": "2026-11-30T08:46:25.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hyun-jin-faces-dating-rumors-about-joy-s-character-in-one-of-a-kind-romance",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hyun Jin Is Left Dejected By Rumors That Joy And Shin Hyun Soo Are Dating In “One-Of-A-Kind Romance”",
+        "url": "https://www.soompi.com/article/1892320wpp/kim-hyun-jin-is-left-dejected-by-rumors-that-joy-and-shin-hyun-soo-are-dating-in-one-of-a-kind-romance"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892320wpp/kim-hyun-jin-is-left-dejected-by-rumors-that-joy-and-shin-hyun-soo-are-dating-in-one-of-a-kind-romance",
+          "chars": 2230,
+          "depth": 1
+        },
+        {
+          "publisher": "Topstarnews",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289464#google_vignette",
+          "chars": 1134,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The dating rumor is a romantic misunderstanding; the sources do not establish whether it is true or false."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:45:42.532Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7a596db54a35.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30174618/one-of-a-kind-romance-7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Hyun Jin Faces Dating Rumors About Joy's Character in 'One-of-a-Kind Romance'",
+      "dek": "New stills preview a romantic misunderstanding as Tak Mu I hears that Gong Yu Il and Kang Hee Soo are dating.",
+      "body": [
+        "Tak Mu I has a new reason to worry about his growing feelings for Gong Yu Il in “One-of-a-Kind Romance.” Ahead of episodes 7 and 8, newly released stills hint at a dating rumor involving Gong Yu Il, played by Red Velvet's Joy, and Kang Hee Soo, played by Shin Hyun Soo.",
+        "The webtoon-based drama follows job seeker Gong Yu Il after she unexpectedly becomes the manager of top star Tak Mu I, played by Kim Hyun Jin. Tak Mu I carries emotional scars from a stalking incident and once found strength in a novel Gong Yu Il wrote years earlier. As their paths cross, the two gradually grow closer.",
+        "Tak Mu I has shown an interest in Gong Yu Il, but he has also been watching her relationship with Kang Hee Soo, a restaurant owner and head chef. He is bothered by how much time the pair spend together and by the sides of Gong Yu Il that Kang Hee Soo knows.",
+        "Fellow actor Joo Da Hong, played by Kang Na Eon, tells Tak Mu I that the two are dating. In the new stills, Gong Yu Il and Kang Hee Soo chat at the restaurant and smile with their arms around each other's shoulders outside. Another image shows Tak Mu I after hearing the rumor from Joo Da Hong, who has a crush on him.",
+        "Episodes 7 and 8 will be released on November 30 at 6 p.m. KST. Topstarnews reported that they will premiere on TVING, Viu and Japan's ABEMA."
+      ],
+      "socialCaption": "A dating rumor puts Tak Mu I on edge in One-of-a-Kind Romance. Read on HallyuScope for a look at the new stills.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OneOfAKindRomance",
+        "#Joy",
+        "#KimHyunJin",
+        "#ShinHyunSoo"
+      ],
+      "seoDescription": "New One-of-a-Kind Romance stills preview a dating rumor involving Joy and Shin Hyun Soo's characters, leaving Kim Hyun Jin's Tak Mu I shaken.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "17613cb59194",
+      "createdAt": "2026-11-30T11:45:55.783Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:45:55.783Z",
+      "sourcePublishedAt": "2026-11-30T08:40:21.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-yoon-and-yoon-kyung-ho-team-up-in-new-teen-cop-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Yoon, Yoon Kyung Ho, Ryujin, And More Navigate School Life Amid An Unexpected Case In New Film “Teen Cop”",
+        "url": "https://www.soompi.com/article/1892019wpp/kim-hye-yoon-yoon-kyung-ho-ryujin-and-more-navigate-school-life-amid-an-unexpected-case-in-new-film-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892019wpp/kim-hye-yoon-yoon-kyung-ho-ryujin-and-more-navigate-school-life-amid-an-unexpected-case-in-new-film-teen-cop",
+          "chars": 2389,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/465/0000021374",
+          "chars": 1197,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a gentle 19-year-old who is mistaken for a detective because of his mature appearance"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:45:55.783Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/17613cb59194.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30141216/teen-cop-13.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Hye Yoon and Yoon Kyung Ho Team Up in New 'Teen Cop' Stills",
+      "dek": "The comedy-action film follows an undercover detective and a mature-looking teenager whose arrival at the same school leads to an unlikely partnership.",
+      "body": [
+        "Kim Hye Yoon and Yoon Kyung Ho are an unlikely investigative duo in newly released stills from the upcoming film “Teen Cop,” Soompi reports. The cast also includes ITZY's Ryujin, Kang Han Na, Lee Seo Hwan and Yoo Su Bin.",
+        "Kim plays Hui Yeon, a 30-year-old detective whose youthful looks help her go undercover as a high school student. Yoon plays Gyu Jin, a gentle 19-year-old who is mistaken for a detective because of his mature appearance.",
+        "The two transfer to Taeyang High School on the same day and become caught up in an unexpected case after a string of misunderstandings. The new images trace their uneasy partnership, from an awkward first meeting to a late-night scene in which they observe their surroundings from behind a wall.",
+        "At school, Kang Han Na's character, homeroom teacher Min Jung, mistakes Gyu Jin for an undercover detective and tries to help him. Ryujin plays Seol Ah, the school's top student, whose standing is threatened by Hui Yeon's arrival.",
+        "The film also follows Major Crimes Team 2, where Lee Seo Hwan's Team Leader Kang and Yoo Su Bin's Detective Park take pride in their teamwork despite the unit's low rankings in case performance and investigative funding.",
+        "Directed by Yang Jun Ho, “Teen Cop” is scheduled to open in theaters in January 2027."
+      ],
+      "socialCaption": "Kim Hye Yoon and Yoon Kyung Ho make an unusual team in the new “Teen Cop” stills. Read on HallyuScope for a closer look at their characters and the supporting cast.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#KimHyeYoon",
+        "#YoonKyungHo",
+        "#Ryujin"
+      ],
+      "seoDescription": "Kim Hye Yoon, Yoon Kyung Ho and ITZY's Ryujin appear in new stills for comedy-action film Teen Cop, set for a January 2027 theatrical release.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "2e63f0593d1f",
+      "createdAt": "2026-11-30T11:46:11.610Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:46:11.610Z",
+      "sourcePublishedAt": "2026-11-30T08:27:05.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-substitute-previews-a-fracture-in-its-exam-day-deal",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Bae Hyeon Seong And Cha Kang Yoon Struggle To Keep Their Plan On Track Amid Park Yoon Ho’s Interference In “The Substitute”",
+        "url": "https://www.soompi.com/article/1891933wpp/bae-hyeon-seong-and-cha-kang-yoon-struggle-to-keep-their-plan-on-track-amid-park-yoon-hos-interference-in-the-substitute"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891933wpp/bae-hyeon-seong-and-cha-kang-yoon-struggle-to-keep-their-plan-on-track-amid-park-yoon-hos-interference-in-the-substitute",
+          "chars": 2519,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001307460",
+          "chars": 808,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:46:11.609Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2e63f0593d1f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30115344/the-substitute-10.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "The Substitute Previews a Fracture in Its Exam-Day Deal",
+      "dek": "New stills show Bae Hyeon Seong, Cha Kang Yoon and Park Yoon Ho facing mounting tension at the college entrance exam center.",
+      "body": [
+        "A high-stakes exam deal is about to face new obstacles in “The Substitute.” Ahead of episodes 3 and 4, the crime thriller has released stills showing Nam Jae Yeop, Kang Geon Tae and Joo Hee Dong caught in a tense situation on test day.",
+        "Bae Hyeon Seong plays Jae Yeop, who has asked Geon Tae, played by Cha Kang Yoon, to take the College Scholastic Ability Test in his place. The newly released images show the pair at the examination center in matching outfits, with bandages around their hands.",
+        "Another image hints at trouble between Geon Tae and Hee Dong, played by Park Yoon Ho. Hee Dong tries to hold on to Geon Tae, who turns away from him. Outside the center, police stop Jae Yeop and Hee Dong while Geon Tae leaves through the entrance alone.",
+        "Geon Tae, a scholarship student from a low-income family at the private Jeongkyung High School, had been denied a university recommendation despite ranking first at school. He regained the opportunity after exposing Jae Yeop’s involvement in trading test papers. Jae Yeop then obtained evidence that Geon Tae had previously taken an exam for someone else and proposed the proxy test.",
+        "The production team said the characters’ choices and unexpected developments would collide in the upcoming episodes, raising questions about the outcome of the deal. Episodes 3 and 4 air on November 30, Soompi reported. The first two episodes are available on Viki."
+      ],
+      "socialCaption": "A risky exam deal faces new pressure in The Substitute. Read on HallyuScope for what the latest stills reveal.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheSubstitute",
+        "#BaeHyeonSeong",
+        "#ChaKangYoon",
+        "#ParkYoonHo"
+      ],
+      "seoDescription": "New The Substitute stills preview exam-day tension for Bae Hyeon Seong, Cha Kang Yoon and Park Yoon Ho ahead of episodes 3 and 4.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "6d2b2cd04eb1",
+      "createdAt": "2026-11-30T11:46:27.438Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:46:27.438Z",
+      "sourcePublishedAt": "2026-11-30T07:40:34.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "five-baseball-k-dramas-to-watch-for-in-2026-and-2027",
+      "source": {
+        "publisher": "Soompi",
+        "title": "5 Upcoming K-Dramas About Baseball",
+        "url": "https://www.soompi.com/article/1891702wpp/5-upcoming-k-dramas-about-baseball"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891702wpp/5-upcoming-k-dramas-about-baseball",
+          "chars": 4119,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The men in “Sunning Baseball Club” get their wives’ permission to play each weekend.",
+          "In “Fullcount,” Hwang Jin Ho faces internal conflict within the Stars organization, where he is an outsider because of its preference for homegrown talent."
+        ],
+        "checkedAt": "2026-11-30T11:46:27.438Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6d2b2cd04eb1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/29174138/baseball-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Five Baseball K-Dramas to Watch for in 2026 and 2027",
+      "dek": "Kim Woo Bin, Han Hyo Joo and Kim Rae Won are among the stars heading to the field in upcoming dramas.",
+      "body": [
+        "Baseball fans have a new lineup of Korean dramas to look forward to. Soompi has highlighted five upcoming series spanning high school sports, romance, amateur leagues and the pressures of professional baseball.",
+        "First up is “GIFT,” a webtoon-based drama starring Kim Woo Bin as Jung Min Yong, a former professional pitching coach who takes charge of a last-place high school team. After an accident, he gains the ability to recognize a person's baseball talent at a glance. Seo Eun Soo, Cha Been and Han Si Hyun also star. The series premieres December 5 at 9:10 p.m. KST.",
+        "Also arriving in December is “On Your Ground,” starring Gong Myoung as Kang Hae Hwan, a baseball player working toward a comeback, and Han Hyo Joo as Seo Hee Seung, a former lawyer who becomes his agent. The pair were each other's first loves in high school and reunite years later as they try to rebuild his career.",
+        "“Sunning Baseball Club,” a literal title, follows married men who play in an amateur league on weekends while keeping an eye on the time they need to return home. Oh Jung Se plays the club's coach, Son Jung Ho, a former broadcast producer looking to regain his confidence through baseball.",
+        "“Green Light,” scheduled for the second half of 2027, takes viewers back to 1997. Choi Hyun Wook plays a high school pitching star who enters law school in pursuit of his first love, played by Jung Chaeyeon.",
+        "The professional game takes center stage in “Fullcount,” due in February 2027. Kim Rae Won plays Hwang Jin Ho, a battery coach appointed acting manager of the Stars as the team faces the possibility of missing the postseason."
+      ],
+      "socialCaption": "From high school teams to the professional league, five baseball dramas are on the way. Read HallyuScope for the cast and premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDrama",
+        "#GIFT",
+        "#OnYourGround",
+        "#Fullcount"
+      ],
+      "seoDescription": "Explore five upcoming baseball K-dramas, from Kim Woo Bin's GIFT to Fullcount, starring Kim Rae Won, plus romances On Your Ground and Green Light.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "f86fd00f1ba5",
+      "createdAt": "2026-11-30T11:46:42.055Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:46:42.055Z",
+      "sourcePublishedAt": "2026-11-30T07:12:14.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "crash-2-teases-a-new-traffic-crime-case-and-min-so-hee-s-past",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki, Kwak Sun Young, Jisung, And Team Join Forces To Catch A Criminal On A Rampage In “Crash 2”",
+        "url": "https://www.soompi.com/article/1892179wpp/lee-min-ki-kwak-sun-young-jisung-and-team-join-forces-to-catch-a-criminal-on-a-rampage-in-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892179wpp/lee-min-ki-kwak-sun-young-jisung-and-team-join-forces-to-catch-a-criminal-on-a-rampage-in-crash-2",
+          "chars": 2050,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001307435",
+          "chars": 757,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "lying on a road with bite marks on his arm",
+          "a story from So Hee's past that she has kept buried"
+        ],
+        "missingKeyFacts": [
+          "The original 2024 drama “Crash” was the first Korean drama to focus on traffic crime investigations."
+        ],
+        "checkedAt": "2026-11-30T11:46:42.055Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f86fd00f1ba5.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30161117/crash-2-5.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Crash 2 Teases a New Traffic Crime Case and Min So Hee's Past",
+      "dek": "New stills show Lee Min Ki, Kwak Sun Young and the investigation team pursuing a dangerous case in Episode 5.",
+      "body": [
+        "The Traffic Crime Investigation team is joining forces with the National Office of Investigation for a new case in Episode 5 of \"Crash 2,\" according to newly released stills and details shared by the production team.",
+        "The images show Cha Yeon Ho, played by Lee Min Ki, making door-to-door inquiries for clues, while Kwak Sun Young's Min So Hee studies records connected to the case. In an earlier preview, So Hee warned that the situation could worsen if the suspect is not caught quickly.",
+        "Another still shows Ji Dae Se, played by Jisung, lying on a road with bite marks on his arm. The team is also pictured together in a renovated office as its collaboration with the national agency gets underway.",
+        "The production team said the episode will reveal a story from So Hee's past that she has kept buried. The new investigation follows the team's rescue of missing colleague Eo Hyun Kyung, played by Moon Hee, and its takedown of a criminal organization.",
+        "The second installment of 2024's \"Crash\" follows the team from Namgang Police Station as it becomes a regional unit handling traffic crime cases nationwide. Episode 5 airs November 30 at 10 p.m. KST."
+      ],
+      "socialCaption": "The Crash 2 team is on a new case, and Min So Hee's past is coming into focus. Read more about Episode 5 on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#Jisung"
+      ],
+      "seoDescription": "Crash 2 Episode 5 brings a new traffic crime case for Lee Min Ki and Kwak Sun Young's team, while revealing a story from Min So Hee's past.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "a87da65c3f36",
+      "createdAt": "2026-11-30T11:46:55.690Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:46:55.690Z",
+      "sourcePublishedAt": "2026-11-30T06:27:46.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "viki-s-november-k-drama-top-five-includes-good-partner-and-crash-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Top 5 K-Dramas On Viki In November 2026",
+        "url": "https://www.soompi.com/article/1889741wpp/top-5-k-dramas-on-viki-in-november-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1889741wpp/top-5-k-dramas-on-viki-in-november-2026",
+          "chars": 1897,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Soompi's roundup was published in November 2026."
+        ],
+        "copiedPhrases": [
+          "a star lawyer who sees divorce as her calling",
+          "a woman whose voice he heard on an album"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:46:55.689Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a87da65c3f36.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/27153056/viki-top-5-nov.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Viki's November K-Drama Top Five Includes Good Partner and Crash 2",
+      "dek": "Soompi's November 2026 roundup highlights returning legal and crime dramas alongside three romances on Viki.",
+      "body": [
+        "A new season of Good Partner and the crime drama sequel Crash 2 are among five K-dramas highlighted in Soompi's November 2026 roundup of popular shows on Viki. The list also features Summer Vacation, What a Boss Wants and Make Me Tingle.",
+        "Good Partner brings together Jang Nara as Cha Eun Kyung, a star lawyer who sees divorce as her calling, and Kim Hye Yoon as Kang Hye Seong, an experienced lawyer who takes divorce seriously. The new season follows the two as they become partners.",
+        "Crash 2 returns to the traffic crime investigators from the 2024 drama Crash. The Namgang Police Station team is now a regional investigation unit handling cases nationwide. Lee Min Ki, Kwak Sun Young and NCT's Jisung are among the cast.",
+        "For romance fans, Summer Vacation stars Cho Yi Hyun as high school student Kim Ha Yeon, who has a mysterious experience during her vacation. Jin Young plays Jo Yu Gyeom, a boy her age.",
+        "Based on a web novel, What a Boss Wants stars Sung Hoon as chaebol boss Kwon Do Hyuk and Oh Se Young as indie band vocalist Lee Eun Chae. The boss sets out to find a woman whose voice he heard on an album.",
+        "In romantic comedy Make Me Tingle, Nam Ji Hyun plays Gong Yeon Su, a woman still trying to understand what love means to her. Kim Jae Yeong plays Dokgo Dal, the CEO of a sex-toy startup."
+      ],
+      "socialCaption": "Good Partner and Crash 2 are among Viki's November favorites. Read HallyuScope for the full five-drama lineup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner",
+        "#Crash2",
+        "#SummerVacation",
+        "#MakeMeTingle"
+      ],
+      "seoDescription": "Explore Viki's five popular K-dramas for November 2026, including Good Partner, Crash 2, Summer Vacation, What a Boss Wants and Make Me Tingle.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "d25d917d3853",
+      "createdAt": "2026-11-30T11:47:11.270Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:47:11.270Z",
+      "sourcePublishedAt": "2026-11-30T06:19:25.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "go-ara-signs-with-jun-ji-hyun-s-agency-peachy",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Go Ara Signs With Jun Ji Hyun&#8217;s Agency",
+        "url": "https://www.soompi.com/article/1892099wpp/go-ara-signs-with-jun-ji-hyuns-agency"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892099wpp/go-ara-signs-with-jun-ji-hyuns-agency",
+          "chars": 557,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/421/0009316721",
+          "chars": 529,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:47:11.269Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d25d917d3853.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30151843/go-ara.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Go Ara signs with Jun Ji Hyun's agency PEACHY",
+      "dek": "The actor has joined PEACHY after ending her contract with King Kong by Starship in January.",
+      "body": [
+        "Go Ara has signed an exclusive contract with PEACHY, the management agency founded by actor Jun Ji Hyun.",
+        "Soompi reported on November 30 that a PEACHY representative confirmed the signing after News1 reported that Go Ara was joining the company. The move comes after the actor ended her exclusive contract with King Kong by Starship in January.",
+        "Jun Ji Hyun established PEACHY in 2025. Its roster also includes actor Kim So Hyun, THE BOYZ member Q and rookie actor Cha Yu Bin.",
+        "Go Ara made her acting debut in the 2003 KBS youth drama “Sharp.” Her television credits since then include tvN's “Reply 1994,” KBS's “Hwarang” and JTBC's “Miss Hammurabi.”",
+        "She also appeared in the 2023 film “The Childe” and the TVING original series “The Scandal of Chunhwa.”"
+      ],
+      "socialCaption": "Go Ara has joined PEACHY, the agency founded by Jun Ji Hyun. Read on HallyuScope for more on her new agency and career.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoAra",
+        "#JunJiHyun",
+        "#PEACHY",
+        "#THEBOYZ"
+      ],
+      "seoDescription": "Go Ara has signed with PEACHY, the agency founded by Jun Ji Hyun, joining a roster that includes Kim So Hyun and THE BOYZ member Q.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "4d6babdb6e0f",
+      "createdAt": "2026-11-30T11:47:23.929Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:47:23.929Z",
+      "sourcePublishedAt": "2026-11-30T06:17:11.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-soo-and-lee-je-hoon-reunite-in-new-signal-part-2-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hye Soo And Lee Je Hoon Reunite To Face The Past Again In &#8220;Signal Part 2&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1892063wpp/watch-kim-hye-soo-and-lee-je-hoon-reunite-to-face-the-past-again-in-signal-part-2-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892063wpp/watch-kim-hye-soo-and-lee-je-hoon-reunite-to-face-the-past-again-in-signal-part-2-teaser",
+          "chars": 1523,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/117/0004129201",
+          "chars": 934,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "following controversy involving Cho, who subsequently announced his retirement"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:47:23.928Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4d6babdb6e0f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30145429/signal-part-2-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Hye Soo and Lee Je Hoon reunite in new Signal Part 2 teaser",
+      "dek": "The second season of the crime drama premieres December 7 with two consecutive episodes.",
+      "body": [
+        "Kim Hye Soo and Lee Je Hoon are back as Cha Soo Hyun and Park Hae Young in a new teaser for \"Signal Part 2,\" the follow-up to the 2016 crime drama.",
+        "The preview opens with the two characters facing each other in a scene that connects to the end of the first season, according to MyDaily. Park Hae Young's narration holds out hope for someone whose fate remains uncertain, while Cha Soo Hyun says she has waited 15 years.",
+        "The teaser also points to the consequences of the walkie-talkie at the center of the series. In the original drama, detectives in the past and present used the device to communicate as they worked on long-unsolved cases.",
+        "Ahn Jae Hong joins the new season as Bae Geum Joo, a character from the past. Cho Jin Woong, who played detective Lee Jae Han in the first season, does not appear in the teaser.",
+        "\"Signal Part 2\" was confirmed for broadcast after uncertainty surrounding the sequel following controversy involving Cho, who subsequently announced his retirement. The drama premieres December 7 at 10 p.m. KST, with its first two episodes airing consecutively."
+      ],
+      "socialCaption": "Kim Hye Soo and Lee Je Hoon return in a new Signal Part 2 teaser. Read on HallyuScope for the premiere details and a look at the new cast member.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Kim Hye Soo and Lee Je Hoon reunite in the Signal Part 2 teaser, with Ahn Jae Hong joining the cast ahead of the December 7 premiere.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "ebf5769d88fd",
+      "createdAt": "2026-11-30T11:47:35.576Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:47:35.576Z",
+      "sourcePublishedAt": "2026-11-30T05:44:58.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-ji-min-s-agency-reports-fine-in-online-threats-case",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Han Ji Min’s Agency Shares Update On Legal Action Against Malicious Posts",
+        "url": "https://www.soompi.com/article/1891989wpp/han-ji-mins-agency-shares-update-on-legal-action-against-malicious-posts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891989wpp/han-ji-mins-agency-shares-update-on-legal-action-against-malicious-posts",
+          "chars": 1323,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/468/0001284249",
+          "chars": 927,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:47:35.575Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ebf5769d88fd.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30123003/Han-Ji-Min.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Ji Min's Agency Reports Fine in Online Threats Case",
+      "dek": "BH Entertainment says a defendant received a fine for threats and insults targeting the actress and vowed to continue pursuing legal action.",
+      "body": [
+        "Han Ji Min's agency, BH Entertainment, has shared an update on its legal response to malicious posts and threats directed at the actress.",
+        "In a statement released on November 30, the agency said a defendant was sentenced to a fine for threats and insults at a first trial held on October 16. The case concerned online posts and threats targeting Han.",
+        "BH Entertainment said the ruling showed that malicious online attacks and threats should not be taken lightly. The agency has been pursuing legal action over the conduct.",
+        "The company also reaffirmed its broader policy on protecting its artists' rights and reputations. It said it would continue monitoring malicious comments, false information, insults and threats, and pursue available civil and criminal action without leniency or settlements.",
+        "The agency added that it would continue responding firmly to prevent malicious behavior targeting its artists from recurring."
+      ],
+      "socialCaption": "BH Entertainment has shared a legal update involving actress Han Ji Min. Read more about the ruling and the agency's response on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HanJiMin",
+        "#BHEntertainment",
+        "#KoreanActress",
+        "#KoreanEntertainment"
+      ],
+      "seoDescription": "BH Entertainment says a defendant was fined for threats and insults against Han Ji Min and pledges continued legal action to protect its artists.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "62360e64a351",
+      "createdAt": "2026-11-30T11:47:46.988Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:47:46.988Z",
+      "sourcePublishedAt": "2026-11-30T05:37:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-substitute-turns-a-school-rivalry-into-a-battle-of-secrets",
+      "source": {
+        "publisher": "Soompi",
+        "title": "First Impressions: &#8220;The Substitute&#8221; Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
+        "url": "https://www.soompi.com/article/1891578wpp/first-impressions-the-substitute-delivers-high-stakes-academic-rivalry-with-morally-grey-characters"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891578wpp/first-impressions-the-substitute-delivers-high-stakes-academic-rivalry-with-morally-grey-characters",
+          "chars": 6213,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-11-30T11:47:46.988Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/62360e64a351.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/10/22163506/The-Substitute.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "The Substitute Turns a School Rivalry Into a Battle of Secrets",
+      "dek": "Cha Kang Yoon and Bae Hyeon Seong play academic rivals whose cheating schemes collide in the K-drama's opening episodes.",
+      "body": [
+        "A coveted university recommendation sets off a dangerous contest between two students in The Substitute. The drama stars Cha Kang Yoon as Kang Geon Tae, a gifted scholarship student who earns money by illegally taking the college entrance exam for others, and Bae Hyeon Seong as his classmate and rival Nam Jae Yeop.",
+        "In its first-impressions review, Soompi highlights the pair's morally complicated rivalry. Geon Tae hopes to leave the proxy exam scheme behind after saving for his and his older sister's education. But his plans are threatened when Jae Yeop receives a regional recommendation that would let him apply early to Seoul National University.",
+        "Geon Tae discovers that Jae Yeop obtained school exam papers to get the higher scores that secured the recommendation, and exposes him. Jae Yeop retaliates after learning about Geon Tae's own secret, threatening to reveal the illegal work unless Geon Tae takes the college entrance exam for him.",
+        "The arrangement puts Geon Tae's academic future at risk, including his chance to sit his own exam. It also leaves both rivals with damaging information about each other.",
+        "Their conflict is not a simple contest between an honest student and a cheat. Geon Tae knew about Jae Yeop's exam papers before acting against him, while Jae Yeop used his parents' money to carry out a plan of his own."
+      ],
+      "socialCaption": "Two academic rivals have secrets that could ruin each other's futures in The Substitute. Read more about their conflict on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheSubstitute",
+        "#ChaKangYoon",
+        "#BaeHyeonSeong",
+        "#KDrama"
+      ],
+      "seoDescription": "The Substitute stars Cha Kang Yoon and Bae Hyeon Seong as academic rivals whose cheating schemes threaten their futures in the K-drama.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "1420842b31be",
+      "createdAt": "2026-11-30T11:48:00.991Z",
+      "status": "published",
+      "publishedAt": "2026-11-30T11:48:00.991Z",
+      "sourcePublishedAt": "2026-11-30T03:40:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-remarried-empress-cast-shares-smiles-in-new-behind-the-scenes-photos",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Shin Min Ah, Ju Ji Hoon, Lee Jong Suk, Lee Se Young, And More Pose For Adorable Photos On Set Of &#8220;The Remarried Empress&#8221;",
+        "url": "https://www.soompi.com/article/1891934wpp/shin-min-ah-ju-ji-hoon-lee-jong-suk-lee-se-young-and-more-pose-for-adorable-photos-on-set-of-the-remarried-empress"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1891934wpp/shin-min-ah-ju-ji-hoon-lee-jong-suk-lee-se-young-and-more-pose-for-adorable-photos-on-set-of-the-remarried-empress",
+          "chars": 976,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/117/0004129088",
+          "chars": 773,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Shin Min Ah makes a heart with her hands"
+        ],
+        "missingKeyFacts": [
+          "After the finale, viewers praised the actors’ performances and appearances, and some called for a second season."
+        ],
+        "checkedAt": "2026-11-30T11:48:00.990Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1420842b31be.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30115703/remarried-empress-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "The Remarried Empress Cast Shares Smiles in New Behind-the-Scenes Photos",
+      "dek": "Shin Min Ah, Ju Ji Hoon, Lee Jong Suk and their co-stars appear together in newly released photos from the Disney+ series.",
+      "body": [
+        "The cast of The Remarried Empress is giving fans another look at life on set following the conclusion of the Disney+ series.",
+        "Behind-the-scenes photos released on November 30 show the actors smiling and posing together, offering a contrast to the conflicts between their characters. Shin Min Ah makes a heart with her hands, while Lee Jong Suk poses alongside Lee Bong Ryun, Kim Bo Yoon and Han Yi Soo.",
+        "Another group photo brings together Ju Ji Hoon, Nam Yoon Ho, Ha Do Kwon and Lee Ki Taek. Lee Se Young also poses for the camera, and special appearance actors Uhm Ji Won and Kang Han Na are pictured smiling on set.",
+        "The romance fantasy follows Navier, empress of the Eastern Empire, after Emperor Sovieshu tells her he wants a divorce. She then pursues a marriage to Heinrey, a prince of the Western Kingdom.",
+        "The series stars Shin Min Ah, Ju Ji Hoon, Lee Jong Suk and Lee Se Young, with its story exploring the characters' complicated emotions and conflicts. The new photos arrive after the drama's finale."
+      ],
+      "socialCaption": "The Remarried Empress cast shares a lighter side of filming. Read on HallyuScope for a look at the new set photos.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheRemarriedEmpress",
+        "#ShinMinAh",
+        "#JuJiHoon",
+        "#LeeJongSuk"
+      ],
+      "seoDescription": "The Remarried Empress releases behind-the-scenes photos of Shin Min Ah, Ju Ji Hoon, Lee Jong Suk and more cast members after the finale.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "09cc92b49d26",
       "createdAt": "2026-11-30T01:58:27.190Z",
