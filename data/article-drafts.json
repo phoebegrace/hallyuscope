@@ -1,8 +1,132 @@
 {
-  "updatedAt": "2026-11-30T11:48:01.262Z",
+  "updatedAt": "2026-12-01T02:22:37.203Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c4bf9cbdef40",
+      "createdAt": "2026-12-01T02:22:24.016Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T02:22:24.016Z",
+      "sourcePublishedAt": "2026-12-01T01:28:24.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "seventeen-s-hoshi-medically-discharged-after-knee-surgery",
+      "source": {
+        "publisher": "Soompi",
+        "title": "SEVENTEEN&#8217;s Hoshi Medically Discharged From Military",
+        "url": "https://www.soompi.com/article/1892444wpp/seventeens-hoshi-medically-discharged-from-military"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892444wpp/seventeens-hoshi-medically-discharged-from-military",
+          "chars": 1422,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Hoshi sustained a complete tear of the anterior cruciate ligament, or ACL, in his right knee in September while rehearsing with the Ground Forces performance team.",
+          "He underwent surgery and has been receiving treatment and rehabilitation since then."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T02:22:24.014Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c4bf9cbdef40.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01101031/seventeen-hoshi.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "SEVENTEEN's Hoshi medically discharged after knee surgery",
+      "dek": "PLEDIS Entertainment says Hoshi will focus on rehabilitation after tearing his right ACL during a military rehearsal.",
+      "body": [
+        "SEVENTEEN member Hoshi has been medically discharged from military service after undergoing surgery for a knee injury, PLEDIS Entertainment said in a December 1 update reported by Soompi.",
+        "The agency said Hoshi sustained a complete tear of the anterior cruciate ligament, or ACL, in his right knee in September while rehearsing with the Ground Forces performance team. He underwent surgery and has been receiving treatment and rehabilitation since then.",
+        "Military authorities reviewed his case after it was determined that continuing regular military service would be difficult, PLEDIS said. His medical discharge took effect on November 30.",
+        "For now, Hoshi will concentrate on rehabilitation following the operation. PLEDIS said the timing of his return to official activities will depend on his recovery and consultations with medical professionals.",
+        "The agency also thanked fans for their support and encouragement, adding that it would help Hoshi as he recovers."
+      ],
+      "socialCaption": "Hoshi has been medically discharged from military service following knee surgery. Read the full health update on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SEVENTEEN",
+        "#Hoshi",
+        "#PLEDISEntertainment",
+        "#HoshiRecovery"
+      ],
+      "seoDescription": "SEVENTEEN's Hoshi has been medically discharged from military service after ACL surgery. PLEDIS says he will focus on rehabilitation.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "3b29c0cbde47",
+      "createdAt": "2026-12-01T02:22:36.649Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T02:22:36.649Z",
+      "sourcePublishedAt": "2026-11-30T12:02:09.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-earns-fourth-music-show-win-for-angel-bite-on-show-k-pop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: TXT Takes 4th Win For “Angel Bite” On &#8220;SHOW K-POP&#8221;; Performances By izna, KIIRAS, And More",
+        "url": "https://www.soompi.com/article/1892384wpp/watch-txt-takes-4th-win-for-angel-bite-on-show-k-pop-performances-by-izna-kiiras-and-more"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892384wpp/watch-txt-takes-4th-win-for-angel-bite-on-show-k-pop-performances-by-izna-kiiras-and-more",
+          "chars": 805,
+          "depth": 1
+        },
+        {
+          "publisher": "T",
+          "url": "https://t.co/dQdhG4nIwy",
+          "chars": 726,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "TXT became the first male artists to win on SHOW K-POP."
+        ],
+        "checkedAt": "2026-12-01T02:22:36.649Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3b29c0cbde47.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30210159/txt-show-kpop.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "TXT earns fourth music show win for 'Angel Bite' on SHOW K-POP",
+      "dek": "The group topped A2O LITE on the November 30 episode of Arirang TV's music show.",
+      "body": [
+        "TXT has picked up a fourth music show trophy for “Angel Bite,” winning first place on the November 30 episode of Arirang TV's “SHOW K-POP.”",
+        "The song was nominated alongside A2O LITE's “NEON,” with TXT taking the win with 7,349 points, according to Soompi.",
+        "The episode also featured performances by izna, H1-KEY, Keyveatz, KIIRAS, Gaho, Yoon Seobin, 1VERSE and RED OOPART. Peek, H&H BOYS, NAVILLERA, OF'CORE, Lee Byeong Chan, Dominoz and DIVA-X were also on the lineup.",
+        "Dominoz, the duo of Kogyeol and Dohyun, performed “The Sound of Sugar Cubes.”"
+      ],
+      "socialCaption": "TXT's “Angel Bite” has earned its fourth music show trophy. Read on HallyuScope for the result and the SHOW K-POP lineup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#AngelBite",
+        "#SHOWKPOP",
+        "#A2OLITE"
+      ],
+      "seoDescription": "TXT wins its fourth music show trophy for “Angel Bite” on Arirang TV's SHOW K-POP, topping A2O LITE's “NEON” with 7,349 points on November 30.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "f9b3ea561648",
       "createdAt": "2026-11-30T11:44:46.807Z",
