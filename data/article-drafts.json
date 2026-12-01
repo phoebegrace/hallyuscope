@@ -1,8 +1,785 @@
 {
-  "updatedAt": "2026-12-01T02:22:37.203Z",
+  "updatedAt": "2026-12-01T21:21:39.307Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "20597e524e60",
+      "createdAt": "2026-12-01T21:19:04.367Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:19:04.367Z",
+      "sourcePublishedAt": "2026-12-01T20:08:34.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-and-meomuru-take-two-circle-chart-titles-each-as-bestie-s-love-options-tops-global-ran",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT And MEOMURU Earn Double Crowns On Circle Weekly Charts + BESTie Hits No. 1 On Global Chart",
+        "url": "https://www.soompi.com/article/1892777wpp/txt-and-meomuru-earn-double-crowns-on-circle-weekly-charts-bestie-hits-no-1-on-global-chart"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892777wpp/txt-and-meomuru-earn-double-crowns-on-circle-weekly-charts-bestie-hits-no-1-on-global-chart",
+          "chars": 2514,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:19:04.366Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/20597e524e60.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02050138/TXT-BESTie.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "TXT and MEOMURU Take Two Circle Chart Titles Each as BESTie's 'Love Options' Tops Global Ranking",
+      "dek": "TXT led the album and download charts, while MEOMURU topped the digital and streaming rankings for November 15 to 21.",
+      "body": [
+        "TXT and AI project MEOMURU each claimed two No. 1 spots on Circle's weekly charts, while BESTie's 2013 song “Love Options” reached the top of the global K-pop ranking.",
+        "For the week of November 15 to 21, TXT's mini album “PERFECT STORM” debuted at No. 1 on the physical album chart, with its Weverse version charting separately at No. 2. The album's title track, “Angel Bite,” also opened at No. 1 on the digital download chart.",
+        "ATEEZ followed TXT on the album chart at No. 3 with “GOLDEN HOUR : Part.6,” after topping the previous week's ranking. AMPERS&ONE's “PATHFINDER” debuted at No. 4, and TWICE member Nayeon's solo single album “NA-sty” entered at No. 5.",
+        "MEOMURU's “The Adult I Dreamed Of” led both the overall digital and streaming charts. The song also rose to No. 3 on the download chart, behind “Angel Bite” and RESCENE's “With.”",
+        "On the global K-pop chart, BESTie's “Love Options” climbed to No. 1 following its belated viral success. A2O LITE's “NEON” ranked No. 2, followed by ILLIT's “You're Under Arrest,” MEOMURU's “The Adult I Dreamed Of” and HUNTR/X's “Golden” from the “Kpop Demon Hunters” soundtrack.",
+        "ILLIT remained No. 1 on the social chart, with BTS, PSY, A2O LITE and BESTie completing the top five."
+      ],
+      "socialCaption": "TXT and MEOMURU each claimed two Circle chart No. 1s, while BESTie's “Love Options” topped the global ranking. Read the full chart roundup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#MEOMURU",
+        "#BESTie",
+        "#CircleChart"
+      ],
+      "seoDescription": "TXT and MEOMURU each top two Circle weekly charts, while BESTie's viral 2013 song 'Love Options' reaches No. 1 on the global K-pop chart.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "caaa36304983",
+      "createdAt": "2026-12-01T21:19:15.152Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:19:15.152Z",
+      "sourcePublishedAt": "2026-12-01T18:19:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cortis-joins-bts-in-billboard-200-s-20-week-club",
+      "source": {
+        "publisher": "Soompi",
+        "title": "CORTIS Becomes 2nd K-Pop Boy Group In Billboard 200 History To Chart Album For 20 Weeks",
+        "url": "https://www.soompi.com/article/1892767wpp/cortis-becomes-2nd-k-pop-boy-group-in-billboard-200-history-to-chart-album-for-20-weeks"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892767wpp/cortis-becomes-2nd-k-pop-boy-group-in-billboard-200-history-to-chart-album-for-20-weeks",
+          "chars": 760,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 443,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "GREENGREEN also climbed back to No. 5 on Billboard's World Albums chart and No. 20 on the Top Album Sales chart."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:19:15.151Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/caaa36304983.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02031507/CORTIS.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "CORTIS Joins BTS in Billboard 200's 20-Week Club",
+      "dek": "The group's second EP, GREENGREEN, returned to the U.S. albums chart for its 20th non-consecutive week.",
+      "body": [
+        "CORTIS has become the second K-pop boy group to spend 20 weeks on the Billboard 200 with an album, joining BTS.",
+        "Billboard revealed on December 1 local time that the group's second EP, GREENGREEN, had re-entered the chart at No. 187. The return marked its 20th non-consecutive week on the ranking, which tracks the most popular albums in the United States.",
+        "GREENGREEN also climbed back to No. 5 on Billboard's World Albums chart and No. 20 on the Top Album Sales chart.",
+        "The EP's title track, REDRED, returned to the Billboard Global Excl. U.S. chart at No. 174."
+      ],
+      "socialCaption": "CORTIS has joined BTS with a Billboard 200 milestone. Read on HallyuScope for GREENGREEN's latest chart positions.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CORTIS",
+        "#GREENGREEN",
+        "#REDRED",
+        "#Billboard200"
+      ],
+      "seoDescription": "CORTIS joins BTS as the second K-pop boy group with an album on the Billboard 200 for 20 weeks, as GREENGREEN returns to the chart at No. 187.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "532b3d4bd381",
+      "createdAt": "2026-12-01T21:19:30.274Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:19:30.274Z",
+      "sourcePublishedAt": "2026-12-01T17:31:44.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "taeyeon-s-unspecial-reaches-no-1-on-itunes-in-10-regions",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Girls&#8217; Generation&#8217;s Taeyeon Tops iTunes Charts All Over The World With &#8220;Unspecial&#8221;",
+        "url": "https://www.soompi.com/article/1892758wpp/girls-generations-taeyeon-tops-itunes-charts-all-over-the-world-with-unspecial"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892758wpp/girls-generations-taeyeon-tops-itunes-charts-all-over-the-world-with-unspecial",
+          "chars": 725,
+          "depth": 1
+        },
+        {
+          "publisher": "News1",
+          "url": "https://www.news1.kr/entertain/music/6371657",
+          "chars": 317,
+          "depth": 2
+        },
+        {
+          "publisher": "Yna",
+          "url": "https://www.yna.co.kr/view/AKR20261201137100005?input=1195m",
+          "chars": 1337,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:19:30.274Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/532b3d4bd381.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02023020/Taeyeon.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "Taeyeon's 'Unspecial' reaches No. 1 on iTunes in 10 regions",
+      "dek": "The Girls' Generation singer's fourth full-length solo album also topped digital album sales charts on QQ Music and KuGou Music.",
+      "body": [
+        "Girls' Generation's Taeyeon has returned with her fourth full-length solo album, 'Unspecial,' and it is already making an impact on charts in multiple regions.",
+        "Released on November 30 alongside a title track of the same name, the album reached No. 1 on the iTunes Top Albums chart in at least 10 regions by the morning of December 1 KST, Soompi reported. Those regions included Taiwan, Macau, Thailand, Vietnam and Singapore.",
+        "The album also placed in the iTunes top 10 in at least 17 regions. In China, it reached No. 1 on the digital album sales charts of both QQ Music and KuGou Music, according to Yonhap News Agency.",
+        "Yonhap reported that 'Unspecial' topped both the overall and full-length album categories on QQ Music's digital album sales chart. Its sales on the platform exceeded 750,000 yuan, earning a triple gold certification. The album also reached No. 2 on Tencent Music's K-pop chart.",
+        "Taeyeon is set to hold her solo concert 'F.L.Y. in Seoul' from January 15 to 17 at KSPO Dome in Seoul's Olympic Park."
+      ],
+      "socialCaption": "Taeyeon's 'Unspecial' is topping charts across multiple regions. Read on HallyuScope for the album's early results and her upcoming concert dates.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Taeyeon",
+        "#GirlsGeneration",
+        "#Unspecial",
+        "#FLYinSeoul"
+      ],
+      "seoDescription": "Taeyeon's fourth solo album 'Unspecial' tops iTunes in 10 regions and leads digital album sales charts on China's QQ Music and KuGou Music.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "933445ce643f",
+      "createdAt": "2026-12-01T21:19:47.688Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:19:47.688Z",
+      "sourcePublishedAt": "2026-12-01T15:26:07.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "rescene-members-take-top-five-spots-in-rookie-idol-brand-reputation-rankings",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Individual Rookie Idol Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1892751wpp/individual-rookie-idol-brand-reputation-rankings-announced"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892751wpp/individual-rookie-idol-brand-reputation-rankings-announced",
+          "chars": 1469,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Geoje alpha female",
+          "clueless smile"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:19:47.687Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/933445ce643f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02002517/RESCENE-Keonho-Wonhee-Dohoon.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "RESCENE Members Take Top Five Spots in Rookie Idol Brand Reputation Rankings",
+      "dek": "Woni leads the latest individual rookie idol rankings, followed by fellow RESCENE members Zena, Minami, Liv and May.",
+      "body": [
+        "RESCENE has once again claimed all five top spots in the Korean Business Research Institute's individual rookie idol brand reputation rankings, with Woni leading the list.",
+        "Woni recorded a brand reputation index of 5,383,565, up 74.77 percent from the previous month, according to Soompi. Zena followed in second place with 4,170,475, an increase of 33.16 percent.",
+        "Minami rose to third with an index of 2,608,073 after a 221.14 percent jump. Liv placed fourth with 2,432,474, up 120.39 percent, while May completed the top five with 2,161,395, a 216.91 percent increase.",
+        "The institute based the rankings on data collected from October 5 to November 5. Its analysis considered consumer participation, media coverage, interaction and community awareness for individual rookie idols.",
+        "Woni's keyword analysis included the phrases “Geoje alpha female,” “clueless smile” and “that kid.” Her leading related terms included “prove,” “charming” and “honest.” The institute also found that 96.81 percent of reactions in its positivity and negativity analysis of Woni were positive.",
+        "While RESCENE retained its sweep of the top five, the members' individual positions shifted from the previous month's rankings."
+      ],
+      "socialCaption": "RESCENE swept the top five again, with Woni at No. 1. Read on HallyuScope for the members' scores and rankings.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RESCENE",
+        "#Woni",
+        "#RookieIdols",
+        "#BrandReputation"
+      ],
+      "seoDescription": "RESCENE's Woni leads the rookie idol brand reputation rankings as Zena, Minami, Liv and May complete the top five. See each member's score.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "a8bbe9869934",
+      "createdAt": "2026-12-01T21:20:03.145Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:20:03.145Z",
+      "sourcePublishedAt": "2026-12-01T10:44:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "inkigayo-addresses-ai-project-meomuru-s-music-show-win",
+      "source": {
+        "publisher": "Soompi",
+        "title": "“Inkigayo” Responds To Controversy Over AI Project MEOMURU’s Win",
+        "url": "https://www.soompi.com/article/1892711wpp/inkigayo-responds-to-controversy-over-ai-project-meomurus-win"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892711wpp/inkigayo-responds-to-controversy-over-ai-project-meomurus-win",
+          "chars": 2080,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/421/0009320698",
+          "chars": 979,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "restrictions on AI-generated songs in music charts or their exclusion from music show rankings",
+          "standards that respect artists' creativity and the value of music",
+          "the project's planning, lyrics and overall production"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:20:03.145Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a8bbe9869934.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01193941/meomuru-inkigayo.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "Inkigayo addresses AI project MEOMURU's music show win",
+      "dek": "The SBS music show says it will consider standards that respect artists' creativity after MEOMURU's AI-assisted song took first place.",
+      "body": [
+        "SBS music show Inkigayo has responded to criticism of AI project MEOMURU's first-place finish, saying its chart includes songs officially released on domestic music platforms.",
+        "MEOMURU's “The Adult I Dreamed Of” won on the November 29 broadcast with 4,997 points, ahead of ILLIT's “You're Under Arrest” with 4,834 and TXT's “Angel Bite” with 4,720.",
+        "The track earned no points for album sales, social media or live voting, but received 4,883 points in the digital music category, which accounts for half of the total score. Its win prompted some viewers to call for restrictions on AI-generated songs in music charts or their exclusion from music show rankings.",
+        "On December 1, the Inkigayo production team said it could not selectively exclude a track from its chart. The team noted that MEOMURU's song had also topped Korea's largest music platform.",
+        "The producers said discussions about AI and regulations were taking place across the music industry and at organizations including the Korea Music Copyright Association. Inkigayo will also consider standards that respect artists' creativity and the value of music, they added.",
+        "Production team GLORYWAVE handled the project's planning, lyrics and overall production, using generative AI service Suno for the melody and vocals. On November 13, the song became the first AI-assisted track to top Melon's TOP100 chart."
+      ],
+      "socialCaption": "Inkigayo has responded after MEOMURU's AI-assisted track won first place. Read more about the score and the show's statement on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MEOMURU",
+        "#Inkigayo",
+        "#AIMusic",
+        "#GLORYWAVE"
+      ],
+      "seoDescription": "Inkigayo responds to criticism of MEOMURU's AI-assisted music show win, explaining its chart rules and plans to consider standards for a changing industry.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "5d9e58afbf18",
+      "createdAt": "2026-12-01T21:20:19.411Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:20:19.411Z",
+      "sourcePublishedAt": "2026-12-01T08:43:32.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "from-swapped-lives-to-family-secrets-k-dramas-find-many-uses-for-twins",
+      "source": {
+        "publisher": "Soompi",
+        "title": "11 K-Dramas Exploring The Fascinating World Of Twins",
+        "url": "https://www.soompi.com/article/1887649wpp/11-k-dramas-exploring-the-fascinating-world-of-twins"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1887649wpp/11-k-dramas-exploring-the-fascinating-world-of-twins",
+          "chars": 8218,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Separated after their parents' divorce, they grow up in different countries",
+          "After Eun Bi loses her memory, she is mistaken for Eun Byul and begins living her sister's life."
+        ],
+        "missingKeyFacts": [
+          "The roundup also discusses twins in \"Kill Me, Heal Me,\" a royal drama in which Dam Yi assumes her deceased twin brother's identity, and a crime thriller about twins investigating their father's murder.",
+          "In \"The Penthouse,\" Seok Kyung's biological twin sister is revealed to be Min Seol Ah."
+        ],
+        "checkedAt": "2026-12-01T21:20:19.408Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/5d9e58afbf18.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/30233602/Kill-Me-Heal-Me-Dive-into-You.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "From Swapped Lives to Family Secrets, K-Dramas Find Many Uses for Twins",
+      "dek": "A Soompi roundup highlights dramas that turn twin relationships into stories of romance, mystery and contrasting lives.",
+      "body": [
+        "Twins have given K-dramas a route into everything from body swaps to family mysteries. A Soompi roundup highlights shows that use sibling bonds and mistaken identities across genres, including fantasy, school drama and romantic comedy.",
+        "In \"Dive into You,\" Kim Ji Yeon and Jang Se Hyuk play twins Yoon Ha Na and Yoon Ha Ru, who get a chance to travel back in time after Ha Na's first love dies protecting her. Their attempt to change his fate comes with a complication: the siblings swap bodies.",
+        "\"Last Summer\" takes a different approach, with Lee Jae Wook playing identical brothers Baek Do Ha and Baek Do Yeong. Separated after their parents' divorce, they grow up in different countries but share childhood summers with their neighbor Song Ha Gyeong, played by Choi Sung Eun. An incident in their past changes the relationship among the three.",
+        "In \"Who Are You: School 2015,\" Kim So Hyun plays sisters Go Eun Byul and Lee Eun Bi, who grew up apart. After Eun Bi loses her memory, she is mistaken for Eun Byul and begins living her sister's life. Nam Joo Hyuk and Yook Sungjae also star.",
+        "Twins are part of the family drama in \"The Penthouse,\" where Joo Seok Hoon and Joo Seok Kyung face manipulation and abuse from their father. In the lighter \"Strong Woman Do Bong Soon,\" Park Bo Young's super-strong heroine has a twin brother, Bong Ki, played by Ahn Woo Yeon, who works as a medical resident."
+      ],
+      "socialCaption": "From body swaps to family secrets, twins take K-dramas in different directions. Read on HallyuScope for the shows to know.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#DiveIntoYou",
+        "#LastSummer",
+        "#WhoAreYouSchool2015",
+        "#ThePenthouse"
+      ],
+      "seoDescription": "Explore K-dramas featuring twins, from the body swap in Dive into You to separated sisters in Who Are You: School 2015 and The Penthouse.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "ea3c4860c6cb",
+      "createdAt": "2026-12-01T21:20:33.076Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:20:33.076Z",
+      "sourcePublishedAt": "2026-12-01T07:01:35.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "disney-sets-panel-for-divorced-couples-dating-show-my-ex-is-getting-married",
+      "source": {
+        "publisher": "Soompi",
+        "title": "“My Ex Is Getting Married” Announces Panelist Lineup And Broadcast Plans",
+        "url": "https://www.soompi.com/article/1892512wpp/my-ex-is-getting-married-announces-panelist-lineup-and-broadcast-plans"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892512wpp/my-ex-is-getting-married-announces-panelist-lineup-and-broadcast-plans",
+          "chars": 1118,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/001/0016473276",
+          "chars": 452,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:20:33.075Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ea3c4860c6cb.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01121632/han-ga-in-kim-ji-suk-lee-hyun-yi.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Disney+ Sets Panel for Divorced Couples Dating Show ‘My Ex Is Getting Married’",
+      "dek": "Han Ga In, Kim Ji Seok and screenwriter Baek Mi Kyung are among the panelists joining the reality series, set to arrive in 2027.",
+      "body": [
+        "Disney+ is bringing divorced couples together for a new dating reality show, “My Ex Is Getting Married,” with a panel that includes actors, a comedian, a model and a drama screenwriter.",
+        "The streaming service announced on December 1 that the series will be released in 2027. Formerly married couples will live under one roof and watch as their exes meet new people. They will then decide whether to reunite or begin a new chapter.",
+        "Actors Han Ga In and Kim Ji Seok will join model and broadcaster Lee Hyun Yi and comedian Kim Won Hun on the panel. The four will follow the participants as they navigate new relationships and make their choices.",
+        "Screenwriter Baek Mi Kyung rounds out the lineup. Her drama credits include “Strong Woman Do Bong Soon,” “Melting Me Softly” and “Mine.” She also wrote “The Lady in Dignity.”",
+        "The series will mark Baek's first regular role on an entertainment show. She has previously made one-off appearances on programs including “You Quiz on the Block.”"
+      ],
+      "socialCaption": "Disney+ has revealed the panel for “My Ex Is Getting Married.” Read on HallyuScope for the lineup and the show's premise.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MyExIsGettingMarried",
+        "#HanGaIn",
+        "#KimJiSeok",
+        "#BaekMiKyung"
+      ],
+      "seoDescription": "Disney+ unveils the panel for My Ex Is Getting Married, a 2027 dating show featuring divorced couples deciding whether to reunite or move on.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "4ca2d5cc031d",
+      "createdAt": "2026-12-01T21:20:45.894Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:20:45.894Z",
+      "sourcePublishedAt": "2026-12-01T06:46:11.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-min-ki-and-kwak-sun-young-face-a-terror-threat-in-new-crash-2-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki And Kwak Sun Young Track Down A Terrorist Threat Suspect In “Crash 2”",
+        "url": "https://www.soompi.com/article/1892597wpp/lee-min-ki-and-kwak-sun-young-track-down-a-terrorist-threat-suspect-in-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892597wpp/lee-min-ki-and-kwak-sun-young-track-down-a-terrorist-threat-suspect-in-crash-2",
+          "chars": 1750,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001307817",
+          "chars": 623,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Another still shows Cha Yeon Ho searching for clues at the scene of an explosion.",
+          "previously raised the possibility of serial murders"
+        ],
+        "missingKeyFacts": [
+          "Episode 6 is scheduled to air on November 30 at 10 p.m. KST."
+        ],
+        "checkedAt": "2026-12-01T21:20:45.893Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4ca2d5cc031d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01145409/crash-2-4.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Min Ki and Kwak Sun Young Face a Terror Threat in New 'Crash 2' Stills",
+      "dek": "The Traffic Crime Investigation team pursues a suspect as Min So Hee faces the aftermath of a shooting in the drama's sixth episode.",
+      "body": [
+        "New stills from “Crash 2” offer a look at the danger facing Lee Min Ki and Kwak Sun Young's characters as their traffic crime investigation expands into a terrorism case.",
+        "In the previous episode, the Traffic Crime Investigation team, known as T.C.I., found terrorism-related materials at a suspect's home while looking into the murder of a taxi driver. The discovery led the team to begin a joint investigation with the National Investigation Headquarters.",
+        "The case took another turn when Cha Yeon Ho, played by Lee Min Ki, found a mysterious body inside a wardrobe. Meanwhile, Kwak Sun Young's Min So Hee was shot.",
+        "One of the newly released images shows Min So Hee aiming her gun shortly before the shooting. Her storyline in the upcoming episode will also revisit her past trauma as she faces another shooting incident.",
+        "Another still shows Cha Yeon Ho searching for clues at the scene of an explosion. Having previously raised the possibility of serial murders, he is working to stop the suspect from committing further crimes.",
+        "According to Soompi, the production team said T.C.I.'s pursuit of the terrorist threat suspect will continue in episode 6. The team also pointed to Min So Hee's efforts to overcome her trauma as a key part of the episode.",
+        "“Crash 2” follows the 2024 drama “Crash.” In the second installment, the Namgang Police Station team has become a regional investigative unit under the National Office of Investigation, handling traffic crime cases nationwide."
+      ],
+      "socialCaption": "The T.C.I. team faces a new threat in “Crash 2.” Read on HallyuScope for what the latest stills reveal about the investigation.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#KDrama"
+      ],
+      "seoDescription": "New Crash 2 stills show Lee Min Ki and Kwak Sun Young's characters facing a terrorism investigation after a shooting and an explosion.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "6be9adcfebe0",
+      "createdAt": "2026-12-01T21:20:59.450Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:20:59.450Z",
+      "sourcePublishedAt": "2026-12-01T06:36:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-sung-kyung-and-kim-do-hoon-consider-leads-in-webtoon-based-office-rom-com",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Sung Kyung And Kim Do Hoon In Talks To Star In New Webtoon-Based Office Rom-Com",
+        "url": "https://www.soompi.com/article/1892611wpp/lee-sung-kyung-and-kim-do-hoon-in-talks-to-star-in-new-webtoon-based-office-rom-com"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892611wpp/lee-sung-kyung-and-kim-do-hoon-in-talks-to-star-in-new-webtoon-based-office-rom-com",
+          "chars": 1834,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/052/0002440511",
+          "chars": 1479,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The drama would mark Lee Sung Kyung and Kim Do Hoon's first acting project together."
+        ],
+        "checkedAt": "2026-12-01T21:20:59.450Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6be9adcfebe0.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01153526/lee-sung-kyung-kim-do-hoon.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Sung Kyung and Kim Do Hoon Consider Leads in Webtoon-Based Office Rom-Com",
+      "dek": "The actors are reviewing offers to star in MBC's tentatively titled drama It's Just Business, their agencies say.",
+      "body": [
+        "Lee Sung Kyung and Kim Do Hoon could be heading to the same workplace for a new MBC romantic comedy. Both actors are positively reviewing offers to star in It's Just Business, their agencies told Soompi.",
+        "YTN Star initially reported on December 1 that the pair had been cast as the leads and that filming was set to begin soon. Lee's agency Fantagio and Kim's agency PEAK J Entertainment subsequently said the offers were still under review.",
+        "Based on a webtoon of the same name, the drama follows a work-focused team leader, a new hire who got the job through personal connections and a former first love whose lives intersect at work.",
+        "Lee has been offered the role of Ha Eun Ho, a successful advertising team leader who prioritizes her career over dating. Her orderly life is shaken up by unexpected developments, including the arrival of Seo Ji Ung.",
+        "Kim is in talks to play Seo, the easygoing new employee who confidently approaches his no-nonsense boss. Beneath his cheerful demeanor, he also has a sharp instinct for work.",
+        "Park Soo Won, whose directing credits include Work Later, Drink Now 2 and Take Charge of My Heart, is set to direct the drama."
+      ],
+      "socialCaption": "Lee Sung Kyung and Kim Do Hoon are considering a new office rom-com. Read on HallyuScope for the roles they could play.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeSungKyung",
+        "#KimDoHoon",
+        "#ItsJustBusiness",
+        "#KDrama"
+      ],
+      "seoDescription": "Lee Sung Kyung and Kim Do Hoon are reviewing offers to lead MBC's It's Just Business, an office romantic comedy based on a webtoon.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "7fc61220a8b2",
+      "createdAt": "2026-12-01T21:21:10.911Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:21:10.911Z",
+      "sourcePublishedAt": "2026-12-01T06:18:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-ji-won-s-agency-denies-dating-rumors-involving-ji-chang-wook",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Ji Won&#8217;s Agency Denies Her Dating Rumors With Ji Chang Wook",
+        "url": "https://www.soompi.com/article/1892593wpp/kim-ji-wons-agency-denies-her-dating-rumors-with-ji-chang-wook"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892593wpp/kim-ji-wons-agency-denies-her-dating-rumors-with-ji-chang-wook",
+          "chars": 625,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/076/0004471249",
+          "chars": 679,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The photos are not real, and the dating rumors are not true."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:21:10.910Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7fc61220a8b2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01150741/dating-rumor.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Ji Won's Agency Denies Dating Rumors Involving Ji Chang Wook",
+      "dek": "The agency said images circulating online were not real and denied that the former drama co-stars are dating.",
+      "body": [
+        "Kim Ji Won's agency has denied dating rumors involving the actor and her former co-star Ji Chang Wook after images circulated in online communities on December 1.",
+        "The posts claimed to show the two actors on a date, but the origin of the images was unclear. A representative for Kim Ji Won's agency told Soompi, \"The photos are not real, and the dating rumors are not true.\"",
+        "Ji Chang Wook's agency offered a brief response, saying it had no official statement.",
+        "Sports Chosun reported that an image circulating online showed two people with their faces covered by masks, walking arm in arm. The outlet reported that the image had been manipulated using generative artificial intelligence.",
+        "The rumors also drew attention to the actors' previous work together. Kim Ji Won and Ji Chang Wook starred in the 2020 drama \"Lovestruck in the City,\" playing characters whose romance begins with a meeting by the sea and continues in Seoul."
+      ],
+      "socialCaption": "Kim Ji Won's agency has denied dating rumors involving Ji Chang Wook. Read the agencies' responses on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimJiWon",
+        "#JiChangWook",
+        "#LovestruckInTheCity",
+        "#KDrama"
+      ],
+      "seoDescription": "Kim Ji Won's agency denies dating rumors involving Ji Chang Wook after images circulated online. The actors starred in Lovestruck in the City.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "395dcf5da1b6",
+      "createdAt": "2026-12-01T21:21:22.160Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:21:22.160Z",
+      "sourcePublishedAt": "2026-12-01T03:14:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "seventeen-s-hoshi-medically-discharged-from-military-after-acl-surgery",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Seventeen's Hoshi discharged from military due to injury",
+        "url": "https://www.soompi.com/article/1892444wpp/seventeens-hoshi-medically-discharged-from-military"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892444wpp/seventeens-hoshi-medically-discharged-from-military",
+          "chars": 1422,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Hoshi has been medically discharged from the military following surgery for a torn anterior cruciate ligament",
+          "Hoshi sustained a complete ACL tear in September while rehearsing with the Ground Forces performance team",
+          "He underwent surgery and has since been receiving treatment and rehabilitation",
+          "it would be difficult for Hoshi to continue regular military service",
+          "the timing of his return to official activities will be decided after monitoring his progress and consulting with medical professionals"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-01T21:21:22.160Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/395dcf5da1b6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "SEVENTEEN's Hoshi Medically Discharged From Military After ACL Surgery",
+      "dek": "PLEDIS Entertainment says Hoshi will focus on rehabilitation after a knee injury made it difficult for him to continue his military service.",
+      "body": [
+        "SEVENTEEN member Hoshi has been medically discharged from the military following surgery for a torn anterior cruciate ligament in his right knee, PLEDIS Entertainment announced on December 1.",
+        "Hoshi sustained a complete ACL tear in September while rehearsing with the Ground Forces performance team, the agency said. He underwent surgery and has since been receiving treatment and rehabilitation.",
+        "According to PLEDIS, authorities determined that it would be difficult for Hoshi to continue regular military service. Following a review by the military, his medical discharge took effect on November 30.",
+        "Hoshi will focus on rehabilitation as he recovers from the operation. PLEDIS said the timing of his return to official activities will be decided after monitoring his progress and consulting with medical professionals.",
+        "The agency also thanked fans for their continued support and said it would help Hoshi return to meet them in good health."
+      ],
+      "socialCaption": "Hoshi has been medically discharged from the military following knee surgery. Read on HallyuScope for PLEDIS Entertainment's update on his recovery.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Hoshi",
+        "#SEVENTEEN",
+        "#PLEDIS",
+        "#HoshiRecovery"
+      ],
+      "seoDescription": "SEVENTEEN's Hoshi has been medically discharged from the military after ACL surgery. PLEDIS says he will focus on rehabilitation and recovery.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "3441f5b8f507",
+      "createdAt": "2026-12-01T21:21:39.207Z",
+      "status": "published",
+      "publishedAt": "2026-12-01T21:21:39.207Z",
+      "sourcePublishedAt": "2026-12-01T03:11:36.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-and-gong-myoung-s-on-your-ground-sets-christmas-premiere",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Gong Myoung And Han Hyo Joo’s “On Your Ground” Announces Premiere Date With New Poster",
+        "url": "https://www.soompi.com/article/1892461wpp/gong-myoung-and-han-hyo-joos-on-your-ground-announces-premiere-date-with-new-poster"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892461wpp/gong-myoung-and-han-hyo-joos-on-your-ground-announces-premiere-date-with-new-poster",
+          "chars": 1812,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/465/0000021393",
+          "chars": 897,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Do you want to play baseball?"
+        ],
+        "missingKeyFacts": [
+          "The drama will air on Fridays and Saturdays."
+        ],
+        "checkedAt": "2026-12-01T21:21:39.207Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3441f5b8f507.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01110451/on-your-ground.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Hyo Joo and Gong Myoung's 'On Your Ground' Sets Christmas Premiere",
+      "dek": "MBC's new baseball romance will reunite two former first loves as a player and his agent.",
+      "body": [
+        "Han Hyo Joo and Gong Myoung are heading to the baseball field for MBC's new romance drama “On Your Ground,” which will premiere on December 25 at 9:50 p.m. KST.",
+        "MBC announced the date on December 1 alongside a teaser poster featuring the two leads, Soompi reported. Gong Myoung plays Kang Hae Hwan, a baseball player whose career is brought to a halt by a setback. Han Hyo Joo stars as Seo Hee Seung, a former lawyer who becomes his agent and helps him pursue a return to the field.",
+        "The characters are also each other's first loves, reunited after 13 years. As they begin working together, their relationship takes on a new shape and they rediscover dreams and feelings they had left behind.",
+        "In the poster, Hee Seung wears a suit and lawyer's badge as she offers Hae Hwan a baseball. He faces her in the uniform of professional team Miracles, with sunlight falling between them on the darkened field. The tagline is a question she asks him: “Do you want to play baseball?”",
+        "The production team said it had prepared a healing romance for Christmas, expressing hope that the story would bring viewers comfort and excitement."
+      ],
+      "socialCaption": "Han Hyo Joo and Gong Myoung's baseball romance has a Christmas premiere date. Read on HallyuScope for the story behind the new poster.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#MBCDrama"
+      ],
+      "seoDescription": "Han Hyo Joo and Gong Myoung's MBC romance On Your Ground premieres on Christmas, with a new poster teasing a reunion on the baseball field.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c4bf9cbdef40",
       "createdAt": "2026-12-01T02:22:24.016Z",
