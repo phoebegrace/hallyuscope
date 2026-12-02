@@ -1,8 +1,766 @@
 {
-  "updatedAt": "2026-12-01T21:21:39.307Z",
+  "updatedAt": "2026-12-02T17:34:10.383Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "77b99b90144b",
+      "createdAt": "2026-12-02T17:31:01.616Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:31:01.616Z",
+      "sourcePublishedAt": "2026-12-02T16:50:10.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "december-2026-k-drama-lineup-includes-signal-2-tantara-and-two-baseball-stories",
+      "source": {
+        "publisher": "Soompi",
+        "title": "11 New K-Dramas To Check Out In December 2026",
+        "url": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026",
+          "chars": 5240,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The KBS Drama Special titles are short films; the source describes them as short dramas."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "In Family Matters, Young Soo has the ability to edit people's memories."
+        ],
+        "checkedAt": "2026-12-02T17:31:01.615Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/77b99b90144b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03014849/december.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "December 2026 K-drama lineup includes Signal 2, Tantara and two baseball stories",
+      "dek": "Soompi's December watchlist spans returning crime dramas, historical adventures and KBS short films, alongside new stories about the entertainment industry and baseball.",
+      "body": [
+        "K-drama fans have plenty to choose from in December 2026, with returning favorites joining new sports stories, historical adventures and short dramas. Soompi's list of 11 titles includes the second seasons of Signal and Family Matters, plus Netflix's entertainment industry drama Tantara.",
+        "Signal returns with Kim Hye Soo, Lee Je Hoon and Cho Jin Woong as detectives connected across time by a walkie-talkie. Ahn Jae Hong joins the second season as con artist Bae Geum Ju. The drama airs Mondays and Tuesdays at 10 p.m. KST on tvN.",
+        "In Family Matters Season 2, Bae Doona's Young Soo and her family move to a new city as they confront their past and pursue revenge. The series is available on Viki on Fridays at 8 p.m. KST.",
+        "Song Hye Kyo and Gong Yoo lead Tantara, set in Korea's entertainment industry from the 1960s through the 1980s. Song plays Min Ja, who enters the music business after an impoverished childhood, while Gong plays her childhood friend Dong Gu. The Netflix drama is scheduled for Fridays at 5 p.m. KST.",
+        "Two dramas head to the baseball field. In tvN's webtoon adaptation GIFT, Kim Woo Bin plays a former professional pitching coach who gains an unusual ability and takes charge of a last-ranked high school team. On Your Ground stars Gong Myoung as a player trying to return to the game with help from a former lawyer turned agent, played by Han Hyo Joo. It airs on MBC and is available on Viki.",
+        "For historical action, Sacred Jewel follows an escort team searching for a sacred relic during the Goryeo Dynasty's war with the Mongols. Ahn Bo Hyun, Lee Sung Min and Claudia Kim are among its cast. It airs on JTBC on Saturdays and Sundays.",
+        "The KBS Drama Special anthology Sound:Track also features five short dramas. Bye, Summer reunites three friends at age 29 to make the film they once dreamed of creating, while Reminiscence follows a woman's revenge plan at a plastic surgery clinic. Autumn Morning centers on an investigator revisiting a serial murder case, Lie Lie Lie follows a former teacher tracking down a scammer, and Sillok depicts efforts to protect the Veritable Records of the Joseon Dynasty during the Imjin War."
+      ],
+      "socialCaption": "From Signal's return to Song Hye Kyo and Gong Yoo's Tantara, explore the December K-drama lineup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDrama",
+        "#Signal2",
+        "#Tantara",
+        "#FamilyMatters"
+      ],
+      "seoDescription": "Explore December 2026 K-dramas, from Signal and Family Matters returning for season 2 to Tantara, GIFT and the KBS Drama Special shorts.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "6aff92013dd3",
+      "createdAt": "2026-12-02T17:31:13.620Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:31:13.620Z",
+      "sourcePublishedAt": "2026-12-02T15:33:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "babymonster-adds-latin-america-and-europe-dates-to-choom-tour",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BABYMONSTER Announces New 2027 Tour Stops And Encore Concerts For &#8220;CHOOM&#8221;",
+        "url": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+          "chars": 1030,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The two Coachella performances are in 2027.",
+          "The new Latin American dates begin in March 2027."
+        ],
+        "copiedPhrases": [
+          "The group will perform in Mexico City on March 11, Bogotá on March 14, Santiago on March 16 and São Paulo on March 18.",
+          "will then return to Asia for two encore concerts in Saitama on April 24 and 25, followed by three final shows in Seoul from May 7 to 9"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:31:13.620Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6aff92013dd3.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03003136/BABYMONSTER.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "BABYMONSTER adds Latin America and Europe dates to CHOOM tour",
+      "dek": "The group will also play encore concerts in Saitama and Seoul after two Coachella performances in 2027.",
+      "body": [
+        "BABYMONSTER has announced new Latin American and European stops for its CHOOM world tour, along with five encore concerts in Japan and South Korea.",
+        "The new dates begin in Latin America in March 2027. The group will perform in Mexico City on March 11, Bogotá on March 14, Santiago on March 16 and São Paulo on March 18.",
+        "The European leg follows later that month, with a show in London on March 31. BABYMONSTER will then head to Brussels on April 2 and Amsterdam on April 4.",
+        "After the European dates, the group is scheduled to perform at Coachella on April 11 and 18. BABYMONSTER will then return to Asia for two encore concerts in Saitama on April 24 and 25, followed by three final shows in Seoul from May 7 to 9.",
+        "Soompi reported that the new dates and cities were announced on December 3 at midnight KST. The CHOOM tour began in Asia earlier in the year."
+      ],
+      "socialCaption": "BABYMONSTER has added new CHOOM tour stops and encore shows. Read on HallyuScope for the full list of announced dates.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BABYMONSTER",
+        "#CHOOM",
+        "#BABYMONSTERWorldTour",
+        "#BABYMONSTERCHOOM"
+      ],
+      "seoDescription": "BABYMONSTER adds Latin American and European dates to its CHOOM tour, plus 2027 encore concerts in Saitama and Seoul after Coachella.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "de16e1bfcd85",
+      "createdAt": "2026-12-02T17:31:30.347Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:31:30.347Z",
+      "sourcePublishedAt": "2026-12-02T11:15:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bigbang-earns-first-music-show-win-for-giiirip-on-show-champion",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: BIGBANG Takes 1st Win For “GiiiRIP” On &#8220;Show Champion&#8221;; Performances By AMPERS&#038;ONE, KIIRAS, And More",
+        "url": "https://www.soompi.com/article/1893136wpp/watch-rescene-takes-2nd-win-for-with-on-show-champion-performances-by-p1harmony-xlov-and-more-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893136wpp/watch-rescene-takes-2nd-win-for-with-on-show-champion-performances-by-p1harmony-xlov-and-more-2",
+          "chars": 799,
+          "depth": 1
+        },
+        {
+          "publisher": "T",
+          "url": "https://t.co/BdHBGyEnJD",
+          "chars": 383,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:31:30.346Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/de16e1bfcd85.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02201449/bigbang-giiirip.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BIGBANG earns first music show win for ‘GiiiRIP’ on Show Champion",
+      "dek": "The song took first place on the December 2 episode, ahead of nominees from ENHYPEN, AMPERS&ONE, KIIRAS and TXT.",
+      "body": [
+        "BIGBANG has picked up its first music show trophy for “GiiiRIP,” winning on the December 2 episode of “Show Champion.”",
+        "The song was nominated alongside ENHYPEN’s “I Want You,” AMPERS&ONE’s “King’s Way,” KIIRAS’s “OVER U” and TXT’s “Angel Bite.” BIGBANG ultimately took the top spot, Soompi reported.",
+        "The episode also featured performances by AMPERS&ONE, KIIRAS, Lovelyz’s Kei and XODIAC’s Hyunsik. AMPERS&ONE performed “King’s Way” and “Sorry Not Sorry,” while Hyunsik performed “I’m Alive.”",
+        "Other performers included Ji Suyeon, KEYVITUP, Keyveatz, Lee Ye Ji, N.TOP, NAVILLERA, Big Ocean, Lacuna, neu, SIX The Musical, OWALLOIL and RŌSIEN."
+      ],
+      "socialCaption": "BIGBANG’s “GiiiRIP” has its first music show win. Read on HallyuScope for the nominees and performers from Show Champion.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BIGBANG",
+        "#GiiiRIP",
+        "#ShowChampion",
+        "#AMPERSandONE"
+      ],
+      "seoDescription": "BIGBANG wins its first music show trophy for “GiiiRIP” on Show Champion, where AMPERS&ONE, KIIRAS and more artists took the stage.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "18f14bf583c6",
+      "createdAt": "2026-12-02T17:31:50.403Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:31:50.403Z",
+      "sourcePublishedAt": "2026-12-02T10:28:44.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-seo-hwan-takes-on-an-undercover-parenting-role-in-teen-cop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Seo Hwan Goes From Team Leader To Fake Dad When Kim Hye Yoon Goes Undercover In “Teen Cop”",
+        "url": "https://www.soompi.com/article/1893121wpp/lee-seo-hwan-goes-from-team-leader-to-fake-dad-when-kim-hye-yoon-goes-undercover-in-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893121wpp/lee-seo-hwan-goes-from-team-leader-to-fake-dad-when-kim-hye-yoon-goes-undercover-in-teen-cop",
+          "chars": 2735,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/408/0000329819",
+          "chars": 2076,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "puts his colleagues and social justice before his own interests",
+          "he grew fond of the character's readiness to sacrifice for the team's shared goals",
+          "the cinematographer laughed so hard during filming that the camera shook"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:31:50.402Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/18f14bf583c6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02192836/Teen-Cop-lee-seo-hwan-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Seo Hwan Takes on an Undercover Parenting Role in 'Teen Cop'",
+      "dek": "The actor plays a struggling narcotics team leader who becomes Kim Hye Yoon's pretend father in the upcoming comedy-action film.",
+      "body": [
+        "Lee Seo Hwan has an unusual assignment in the upcoming film “Teen Cop”: posing as the father of a detective working undercover at a high school. Newly released stills introduce the actor as Team Leader Kang, who heads Narcotics Crimes Unit 2.",
+        "The comedy-action film follows Hee Yeon, a 30-year-old detective played by Kim Hye Yoon, and Gyu Jin, a 19-year-old student played by Yoon Kyung Ho. Hee Yeon's youthful appearance helps her pass as a student, while the mature-looking Gyu Jin is mistaken for a detective.",
+        "Kang's team at Gangnam Central Police Station is struggling to produce results and faces disbandment. In an effort to keep the unit going, he puts the deposit for his own home toward investigation expenses. His responsibilities take another turn when Hee Yeon goes undercover as Su Ji, leaving him to play her father and attend parent-teacher meetings.",
+        "Lee described Kang as someone who puts his colleagues and social justice before his own interests. The actor said he grew fond of the character's readiness to sacrifice for the team's shared goals.",
+        "For the comedy, Lee said he focused on playing the character and situations sincerely rather than trying to force laughs. He recalled that the cinematographer laughed so hard during filming that the camera shook.",
+        "Kim Hye Yoon also thanked Lee for being a steady presence she could rely on during the shoot. Directed by Yang Jun Ho and also starring Yoo Su Bin, “Teen Cop” is scheduled for a theatrical release in January 2027."
+      ],
+      "socialCaption": "Lee Seo Hwan plays an undercover dad in “Teen Cop.” Read more about his role and the film on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#LeeSeoHwan",
+        "#KimHyeYoon",
+        "#YoonKyungHo"
+      ],
+      "seoDescription": "Lee Seo Hwan plays a team leader posing as Kim Hye Yoon's father in Teen Cop, a comedy-action film set for a January 2027 theatrical release.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "0b1c8d50df50",
+      "createdAt": "2026-12-02T17:32:09.222Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:32:09.222Z",
+      "sourcePublishedAt": "2026-12-02T09:24:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bae-doona-and-lomon-face-a-new-enemy-in-family-matters-2-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Bae Doona, Lomon, And More Embark On A New Mission After Moving To A New City In “Family Matters 2” Teasers",
+        "url": "https://www.soompi.com/article/1892948wpp/watch-bae-doona-lomon-and-more-embark-on-a-new-mission-after-moving-to-a-new-city-in-family-matters-2-teasers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892948wpp/watch-bae-doona-lomon-and-more-embark-on-a-new-mission-after-moving-to-a-new-city-in-family-matters-2-teasers",
+          "chars": 2388,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/438/0000082522",
+          "chars": 1068,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:32:09.221Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0b1c8d50df50.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02140730/family-matters.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Bae Doona and Lomon Face a New Enemy in 'Family Matters 2' Teaser",
+      "dek": "The family moves to a new city and takes on an armed group in the latest look at the upcoming season.",
+      "body": [
+        "Bae Doona's family is ready for another dangerous mission in “Family Matters 2.” The Coupang Play series has released a main poster and teaser ahead of its December 18 premiere at 8 p.m. KST, Soompi reported.",
+        "The new season follows Young Soo, played by Bae, and her family as they settle in a new city. There, Young Soo confronts the truth about the past while the family pursues the source of evil and seeks revenge. The series centers on a mother who can edit people's memories and uses that power alongside her family against wrongdoers.",
+        "In the poster, Young Soo stands behind Ji Hoon, played by Lomon, and Ji Woo, played by Lee Su Hyun. Park Byung Eun's Cheol Yong stands nearby, while Baek Yoon Sik's Kang Sung holds the family dog, Tiger. The portrait has an unsettling edge, with a backdrop resembling an operating room and blood on Young Soo's collar.",
+        "The teaser begins a new run of trouble after Ji Hoon and Ji Woo enroll at Gwangin High School. It shows the family in matching yellow protective suits, as well as Young Soo holding a chainsaw.",
+        "As the family tracks the people pursuing them, they launch their second operation and confront an armed villain group called the Gwangin Family. The preview also features hand-to-hand fighting in an MMA arena and action on a larger scale."
+      ],
+      "socialCaption": "Bae Doona's family is back with a new mission and a chainsaw. Read on HallyuScope for the latest teaser details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#FamilyMatters2",
+        "#BaeDoona",
+        "#Lomon",
+        "#CoupangPlay"
+      ],
+      "seoDescription": "Bae Doona and Lomon return in the Family Matters 2 teaser, as Young Soo's family faces a new enemy ahead of the December 18 premiere.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "8c5e0d6b0d93",
+      "createdAt": "2026-12-02T17:32:21.879Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:32:21.879Z",
+      "sourcePublishedAt": "2026-12-02T09:10:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-gun-woo-in-talks-for-the-judge-from-hell-season-2-as-kim-jae-yeong-exits",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Gun Woo In Talks To Star In &#8220;The Judge From Hell 2&#8221; Alongside Park Shin Hye",
+        "url": "https://www.soompi.com/article/1893082wpp/kim-gun-woo-in-talks-to-star-in-the-judge-from-hell-2-alongside-park-shin-hye"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893082wpp/kim-gun-woo-in-talks-to-star-in-the-judge-from-hell-2-alongside-park-shin-hye",
+          "chars": 1299,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/241/0003544594",
+          "chars": 557,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "A second report, cited by Soompi, described Kim Gun Woo as being considered for the male lead opposite Park Shin Hye."
+        ],
+        "copiedPhrases": [
+          "In the first season, Kang Bit Na crosses paths with Han Da On, a compassionate detective played by Kim Jae Yeong, as she begins a journey toward becoming a true judge."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:32:21.878Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8c5e0d6b0d93.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02180200/the-judge-from-hell-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Gun Woo in talks for The Judge from Hell season 2 as Kim Jae Yeong exits",
+      "dek": "SBS says Kim Gun Woo is positively considering joining Park Shin Hye in the drama's second season, which is scheduled to air in 2027.",
+      "body": [
+        "Kim Gun Woo is considering a role in the second season of The Judge from Hell, while first-season male lead Kim Jae Yeong will not return.",
+        "An SBS representative said on December 2 that Kim Jae Yeong is leaving because of the direction of the story and that Kim Gun Woo is positively considering joining the cast, Soompi reported. His appearance has not yet been confirmed.",
+        "The SBS fantasy drama premiered in 2024 with Park Shin Hye as Kang Bit Na, a demon who enters the body of a judge. In the first season, Kang Bit Na crosses paths with Han Da On, a compassionate detective played by Kim Jae Yeong, as she begins a journey toward becoming a true judge.",
+        "A second report, cited by Soompi, described Kim Gun Woo as being considered for the male lead opposite Park Shin Hye. The potential casting would bring a new pairing to the series when it returns in 2027.",
+        "Kim Gun Woo made his drama debut in 2017's Fight for My Way. His other credits include Live, Less Than Evil and Catch the Ghost. He also played Son Myeong Oh, a perpetrator of school violence, in Netflix's The Glory."
+      ],
+      "socialCaption": "Kim Gun Woo is considering joining The Judge from Hell season 2 as Kim Jae Yeong exits. Read on HallyuScope for the casting update.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimGunWoo",
+        "#ParkShinHye",
+        "#KimJaeYeong",
+        "#TheJudgeFromHell"
+      ],
+      "seoDescription": "Kim Gun Woo is in talks to join Park Shin Hye in The Judge from Hell season 2, as SBS confirms Kim Jae Yeong's departure from the drama.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "1b42ed2ab39c",
+      "createdAt": "2026-12-02T17:32:41.195Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:32:41.195Z",
+      "sourcePublishedAt": "2026-12-02T09:01:35.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "good-partner-2-shares-behind-the-scenes-photos-ahead-of-episode-5",
+      "source": {
+        "publisher": "Soompi",
+        "title": "“Good Partner 2” Stars Light Up The Set With Smiles In New Behind-The-Scenes Photos",
+        "url": "https://www.soompi.com/article/1892968wpp/good-partner-2-stars-light-up-the-set-with-smiles-in-new-behind-the-scenes-photos"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892968wpp/good-partner-2-stars-light-up-the-set-with-smiles-in-new-behind-the-scenes-photos",
+          "chars": 2438,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/416/0000328418",
+          "chars": 1430,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Good Partner 2 ranked first on Netflix’s South Korea Top 10 series chart."
+        ],
+        "checkedAt": "2026-12-02T17:32:41.194Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1b42ed2ab39c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02150441/good-partner-2-22.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Good Partner 2 Shares Behind-the-Scenes Photos Ahead of Episode 5",
+      "dek": "Jang Nara, Kim Hye Yoon and their co-stars show a lighter side of the SBS divorce drama in newly released set photos.",
+      "body": [
+        "SBS has released new behind-the-scenes photos from “Good Partner 2,” offering a look at the cast away from the divorce drama’s tense courtroom and family conflicts.",
+        "The images capture Jang Nara, Kim Hye Yoon, P.O and Park Hae Jin, as well as special guest actors who have appeared throughout the season. In contrast to the confrontations unfolding on screen, the cast members are seen smiling on set.",
+        "Jang Nara returns as star divorce lawyer Cha Eun Kyung, who forms a partnership with experienced attorney Kang Hye Seong, played by Kim Hye Yoon. P.O reprises his role as Jeon Eun Ho, a colleague who shares practical advice with Hye Seong, while Park Hae Jin plays Eun Kyung’s rival Park Tae Soo.",
+        "The drama also follows the characters’ family lives. Ji Seung Hyun and Yuna play a father and daughter adjusting to changes after his remarriage. Choi Hong Il and Lee Hang Na portray Hye Seong’s parents.",
+        "In episode 4, Eun Kyung and Hye Seong disagreed over the right time for a client to divorce. The episode also saw Eun Kyung grow angry after witnessing her daughter Jae Hee in tears because of her father, Kim Ji Sang.",
+        "According to SBS Entertainment News, episode 4 reached a peak rating of 12.2 percent, citing Nielsen Korea. Episode 5 is scheduled to air on December 4 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "The Good Partner 2 cast is all smiles in new set photos. Read on HallyuScope for the character details and what happened before episode 5.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#ParkHaeJin"
+      ],
+      "seoDescription": "Good Partner 2 releases behind-the-scenes photos of Jang Nara, Kim Hye Yoon and their co-stars ahead of the SBS drama's fifth episode on December 4.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "0bcd248e0b62",
+      "createdAt": "2026-12-02T17:32:57.265Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:32:57.265Z",
+      "sourcePublishedAt": "2026-12-02T08:43:09.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "guardian-the-lonely-and-great-god-marks-10-years-since-premiere",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;Guardian: The Lonely And Great God&#8221; Celebrates 10th Anniversary",
+        "url": "https://www.soompi.com/article/1893063wpp/guardian-the-lonely-and-great-god-celebrates-10th-anniversary"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893063wpp/guardian-the-lonely-and-great-god-celebrates-10th-anniversary",
+          "chars": 840,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:32:57.265Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0bcd248e0b62.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02174156/guardian-.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Guardian: The Lonely and Great God Marks 10 Years Since Premiere",
+      "dek": "The fantasy drama starring Gong Yoo, Kim Go Eun and Lee Dong Wook is celebrating its 10th anniversary.",
+      "body": [
+        "Guardian: The Lonely and Great God is marking 10 years since its premiere on December 2, 2016, with a look back at the fantasy drama and its characters.",
+        "Gong Yoo stars as Kim Shin, a goblin searching for a human bride who can bring his immortal life to an end. His journey brings him together with Ji Eun Tak, played by Kim Go Eun, a girl with an unusual fate. Lee Dong Wook plays a grim reaper who has lost his memories.",
+        "Earlier in the year, the drama's crew celebrated the milestone with a 10th anniversary variety special that revisited memorable moments from the series, Soompi reported. The publication also shared behind-the-scenes photos as part of its anniversary coverage.",
+        "Fans can revisit the original drama as well as the anniversary variety special."
+      ],
+      "socialCaption": "Guardian: The Lonely and Great God is celebrating 10 years. Read on HallyuScope for a look back at the drama and its anniversary special.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GuardianTheLonelyAndGreatGod",
+        "#GongYoo",
+        "#KimGoEun",
+        "#LeeDongWook"
+      ],
+      "seoDescription": "Guardian: The Lonely and Great God marks 10 years since its premiere, with an anniversary variety special revisiting moments from the fantasy drama.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "3ef277577b10",
+      "createdAt": "2026-12-02T17:33:15.156Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:33:15.156Z",
+      "sourcePublishedAt": "2026-12-02T07:48:16.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "5-k-dramas-to-watch-after-100-days-of-deception",
+      "source": {
+        "publisher": "Soompi",
+        "title": "5 K-Dramas To Watch If You Loved &#8220;100 Days Of Deception&#8221;",
+        "url": "https://www.soompi.com/article/1890876wpp/5-k-dramas-to-watch-if-you-loved-100-days-of-deception"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1890876wpp/5-k-dramas-to-watch-if-you-loved-100-days-of-deception",
+          "chars": 5149,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:33:15.156Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3ef277577b10.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/02095451/100-Days-of-Deception-Mr.-Sunshine-Youth-of-May.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "5 K-Dramas to Watch After '100 Days of Deception'",
+      "dek": "From historical romances to a dark story of ambition, these dramas offer familiar themes and stars for fans of the series.",
+      "body": [
+        "Fans looking for their next watch after “100 Days of Deception” have plenty of directions to explore. Soompi has highlighted five K-dramas that share elements with the series, from hidden identities and political intrigue to performances by its stars Kim You Jung and Park Jinyoung.",
+        "“Chicago Typewriter” follows celebrated writer Han Se Joo, played by Yoo Ah In, as he struggles with writer’s block. He meets devoted fan Jeon Seol, played by Lim Soo Jung, and mysterious ghostwriter Yoo Jin Oh, played by Ko Kyung Pyo. Its mystery unfolds across two timelines, as connections from the past shape the present.",
+        "For another historical romance with a heroine leading a secret life, “Mr. Sunshine” stars Lee Byung Hun as Eugene Choi and Kim Tae Ri as Joseon noblewoman Go Ae Shin. Set in the early 1900s, the drama follows their romance as Ae Shin secretly trains as a sniper and joins the fight for Korean independence.",
+        "“Youth of May” also places a love story against political upheaval. Lee Do Hyun plays medical student Hwang Hee Tae, who falls for nurse Kim Myung Hee, played by Go Min Si. Their relationship unfolds in Gwangju in May 1980, during the Gwangju Uprising.",
+        "Kim You Jung takes on a different kind of hidden identity in “Dear X,” playing successful actress Baek Ah Jin, whose manipulation of others and concealed past threaten to unravel her life. Meanwhile, “The Devil Judge” features Park Jinyoung as associate judge Kim Ga On, who begins to question the intentions of head judge Kang Yo Han, played by Ji Sung."
+      ],
+      "socialCaption": "Finished “100 Days of Deception”? Find five dramas with familiar stars, secret lives and historical intrigue on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#100DaysOfDeception",
+        "#KimYouJung",
+        "#ParkJinyoung",
+        "#KDrama"
+      ],
+      "seoDescription": "Discover five K-dramas to watch after 100 Days of Deception, including Dear X, Mr. Sunshine and The Devil Judge, with familiar stars and themes.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "cbe55f2a51c6",
+      "createdAt": "2026-12-02T17:33:34.783Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:33:34.783Z",
+      "sourcePublishedAt": "2026-12-02T06:55:01.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-keun-suk-reviews-offer-for-first-villain-role-in-sbs-drama",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Jang Keun Suk In Talks To Take On 1st-Ever Villain Role In New Drama",
+        "url": "https://www.soompi.com/article/1893014wpp/jang-keun-suk-in-talks-to-take-on-1st-ever-villain-role-in-new-drama"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893014wpp/jang-keun-suk-in-talks-to-take-on-1st-ever-villain-role-in-new-drama",
+          "chars": 1096,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/117/0004129574",
+          "chars": 748,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a second-generation chaebol heir who becomes an adversary to Yoo Il Han"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:33:34.782Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/cbe55f2a51c6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02155427/jang-keun-suk-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Jang Keun Suk Reviews Offer for First Villain Role in SBS Drama",
+      "dek": "The actor is considering a role opposite potential lead Heo Nam Jun in the webtoon adaptation “Currency Reform,” scheduled to air in 2027.",
+      "body": [
+        "Jang Keun Suk is considering a villain role in the upcoming SBS drama “Currency Reform,” according to his agency. If he accepts, it would mark his first time playing a villain since his debut.",
+        "Soompi reported on December 1 that an agency representative confirmed the actor was positively reviewing an offer to appear in the Friday-Saturday drama. MyDaily first reported that Jang was considering the role in the series, which is scheduled to air in 2027.",
+        "Based on a webtoon of the same name, “Currency Reform,” a literal translation of the title, follows Yoo Il Han, a man living at rock bottom. His life changes when he learns that a father he never knew has died, leaving him an opportunity to inherit 1 trillion won, approximately $754 million.",
+        "Jang has been offered the role of a second-generation chaebol heir who becomes an adversary to Yoo Il Han. Heo Nam Jun is also in talks to play the protagonist.",
+        "The proposed role would add a villain to Jang's screen credits more than three decades after his debut. He made his debut as a child model in 1993 and has since appeared in romantic comedies, historical dramas and other genres."
+      ],
+      "socialCaption": "Jang Keun Suk is considering his first villain role in a new SBS drama. Read on HallyuScope for the story and casting details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#JangKeunSuk",
+        "#HeoNamJun",
+        "#CurrencyReform",
+        "#KDrama"
+      ],
+      "seoDescription": "Jang Keun Suk is considering his first villain role in SBS drama Currency Reform, a webtoon adaptation with Heo Nam Jun also in talks to star.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "4fbe18a45ecb",
+      "createdAt": "2026-12-02T17:33:53.985Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:33:53.985Z",
+      "sourcePublishedAt": "2026-12-02T03:24:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-and-kim-seon-ho-s-portraits-of-delusion-unveils-poster-and-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Seon Ho Receives A Strange Commission To Draw Suzy&#8217;s Portrait In New Drama &#8220;Portraits Of Delusion&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1892880wpp/watch-kim-seon-ho-receives-a-strange-commission-to-draw-suzys-portrait-in-new-drama-portraits-of-delusion-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892880wpp/watch-kim-seon-ho-receives-a-strange-commission-to-draw-suzys-portrait-in-new-drama-portraits-of-delusion-teaser",
+          "chars": 1814,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/241/0003544586",
+          "chars": 958,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The series is directed by Han Jae-rim."
+        ],
+        "checkedAt": "2026-12-02T17:33:53.984Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4fbe18a45ecb.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02121813/portraits-of-delusion.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Suzy and Kim Seon Ho's Portraits of Delusion Unveils Poster and Teaser",
+      "dek": "The Disney+ vampire mystery follows a painter whose unusual commission leads him to a woman surrounded by decades of rumors.",
+      "body": [
+        "Disney+ has released a poster and teaser for Portraits of Delusion, starring Suzy and Kim Seon Ho in a vampire mystery set in 1935 Gyeongseong. The drama premieres on January 6, 2027.",
+        "Based on a webtoon, the series follows painter Yun Iho, played by Kim, after he is commissioned to paint Song Jeong Hwa, played by Suzy. Jeong Hwa has stayed out of public view for more than half a century, leaving rumors to grow around her.",
+        "The teaser takes Iho to the Nammun Hotel, once a prestigious destination that has become the subject of ominous rumors. He arrives expecting to paint a 70-year-old, only to meet the youthful Jeong Hwa.",
+        "His assignment is to imagine what she would look like at 70. A butler also warns him to keep everything he sees and hears at the hotel secret. As Iho begins painting, he encounters a series of mysterious events.",
+        "The poster places a framed portrait of Jeong Hwa between the two characters. She holds the picture close, with red-stained lips and sharp fingernails, while Iho appears captivated by her. Soompi reported that the new teaser also hints at Jeong Hwa's long-hidden story."
+      ],
+      "socialCaption": "A portrait commission brings Kim Seon Ho face to face with Suzy in Portraits of Delusion. Read on HallyuScope for the teaser and poster details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#PortraitsOfDelusion",
+        "#Suzy",
+        "#KimSeonHo",
+        "#KDrama"
+      ],
+      "seoDescription": "Suzy and Kim Seon Ho star in Portraits of Delusion, a Disney+ vampire mystery. See what the new poster and teaser reveal before its 2027 premiere.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "4c2b1e7fb1a6",
+      "createdAt": "2026-12-02T17:34:10.325Z",
+      "status": "published",
+      "publishedAt": "2026-12-02T17:34:10.325Z",
+      "sourcePublishedAt": "2026-12-01T23:19:52.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jennie-txt-and-kpop-demon-hunters-soundtrack-appear-on-billboard-s-2026-year-end-charts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Billboard Reveals 2026 Year-End Charts",
+        "url": "https://www.soompi.com/article/1892789wpp/billboard-reveals-2026-year-end-charts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892789wpp/billboard-reveals-2026-year-end-charts",
+          "chars": 1701,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/year-end/",
+          "chars": 8356,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-02T17:34:10.324Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4c2b1e7fb1a6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02081825/Billboard-2026-Year-End-Charts.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "Jennie, TXT and KPop Demon Hunters Soundtrack Appear on Billboard's 2026 Year-End Charts",
+      "dek": "Billboard's annual rankings feature K-pop collaborations, solo releases and songs from the animated film KPop Demon Hunters.",
+      "body": [
+        "Billboard's 2026 year-end charts feature BLACKPINK members Jennie and Rosé, TXT, BTS soloists and several songs from the KPop Demon Hunters soundtrack, according to Soompi.",
+        "Among the soundtrack entries, HUNTR/X's \"Golden,\" performed by EJAE, Audrey Nuna and Rei Ami, placed at No. 6 on one year-end chart. HUNTR/X also appeared at No. 20 on an artist ranking.",
+        "Tame Impala and Jennie's collaboration \"Dracula\" appeared on multiple lists, placing at Nos. 8, 10 and 11. Rosé and Bruno Mars' \"APT.\" also landed on more than one chart, at Nos. 27 and 22.",
+        "Other entries included \"One of the Girls\" by The Weeknd, Jennie and Lily-Rose Depp, and Jungkook's \"Seven,\" featuring Latto. LE SSERAFIM's \"SPAGHETTI,\" featuring BTS member j-hope, and Jin's \"Don't Say You Love Me\" appeared in the rankings as well.",
+        "TXT's album \"7TH YEAR: A Moment of Stillness in the Thorns\" placed at Nos. 37 and 15 on two year-end lists. The KPop Demon Hunters soundtrack also had entries from Saja Boys, including \"Soda Pop\" and \"Your Idol,\" alongside HUNTR/X songs \"How It's Done\" and \"What It Sounds Like.\""
+      ],
+      "socialCaption": "Jennie, TXT and KPop Demon Hunters made Billboard's 2026 year-end charts. Read on HallyuScope for more of the rankings.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Billboard",
+        "#BLACKPINK",
+        "#TXT",
+        "#KPopDemonHunters"
+      ],
+      "seoDescription": "Jennie, Rosé, TXT and the KPop Demon Hunters soundtrack appear on Billboard's 2026 year-end charts. See more of the K-pop rankings.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "20597e524e60",
       "createdAt": "2026-12-01T21:19:04.367Z",
