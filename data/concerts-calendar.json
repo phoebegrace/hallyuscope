@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T03:08:14.000Z",
+  "updatedAt": "2026-12-03T00:50:45.000Z",
   "note": "Upcoming Philippine K-pop events seeded only from currently verified official ticketing or venue sources. ticketUrl must remain an official promoter, venue, or ticketing destination.",
   "items": [
     {
@@ -268,6 +268,24 @@
       "relatedArticles": [],
       "poster": "https://blog.ticketmaster.ph/wp-content/uploads/2026/10/KATSEYE-TICKETMASTER-1150X500-2.jpg",
       "seatPlan": "https://www.wheninmanila.com/wp-content/uploads/2026/11/HWYAJzTa8AAE9HW.jpg"
+    },
+    {
+      "id": "nct-wish-face-our-wish-manila-2027",
+      "artist": "NCT WISH",
+      "tour": "FACE OUR WISH in Manila",
+      "date": "2027-02-13",
+      "venue": "Smart Araneta Coliseum",
+      "city": "Quezon City",
+      "type": "Concert",
+      "status": "Announced",
+      "ticketRange": "₱3,500–₱13,500",
+      "promoter": "Wish Us Luck Entertainment",
+      "ticketProvider": "TicketNet",
+      "ticketUrl": "https://www.ticketnet.com.ph/",
+      "description": "NCT WISH brings the Face Our Wish concert tour to the Smart Araneta Coliseum on February 13, 2027. The NCTzen WISH membership presale runs December 10, 2026 from 12:00 PM to 11:59 PM, and general sale opens December 11 at 12:00 PM via TicketNet online and outlets.",
+      "relatedArticles": [],
+      "poster": null,
+      "seatPlan": null
     },
     {
       "id": "bigbang-xx-cosmos-manila-2027",
