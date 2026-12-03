@@ -1,8 +1,134 @@
 {
-  "updatedAt": "2026-12-03T08:02:41.786Z",
+  "updatedAt": "2026-12-03T09:01:34.691Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "406aeb26e9ab",
+      "createdAt": "2026-12-03T09:01:09.584Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T09:01:09.584Z",
+      "sourcePublishedAt": "2026-12-03T08:39:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-nara-and-kim-hye-yoon-share-a-look-behind-the-scenes-of-good-partner-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Jang Nara, Kim Hye Yoon, P.O, Park Hae Jin, And More Showcase Playful Chemistry On Set Of &#8220;Good Partner 2&#8221;",
+        "url": "https://www.soompi.com/article/1893467wpp/watch-jang-nara-kim-hye-yoon-p-o-park-hae-jin-and-more-showcase-playful-chemistry-on-set-of-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893467wpp/watch-jang-nara-kim-hye-yoon-p-o-park-hae-jin-and-more-showcase-playful-chemistry-on-set-of-good-partner-2",
+          "chars": 1013,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "P.O complimenting Kim Hye Yoon's outfit for her character Kang Hye Seong's first day at REBOM law firm"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T09:01:09.582Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/406aeb26e9ab.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03174311/good-partner-3-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Nara and Kim Hye Yoon share a look behind the scenes of Good Partner 2",
+      "dek": "A new making-of video follows the SBS drama's cast as they joke and rehearse between takes.",
+      "body": [
+        "SBS has released a new behind-the-scenes video from Good Partner 2, offering a look at Jang Nara, Kim Hye Yoon, P.O and Park Hae Jin on set.",
+        "As Soompi reports, the video opens with P.O complimenting Kim Hye Yoon's outfit for her character Kang Hye Seong's first day at REBOM law firm. He jokes that Cha Eun Kyung, played by Jang Nara, will scold Hye Seong, and says he will work hard to keep her from leaving.",
+        "Park Hae Jin also appears in the footage, expressing his determination to defeat REBOM, Eun Kyung and Hye Seong. In another moment, Jang Nara and Kim Hye Yoon trade playful remarks between filming, with Jang Nara helping fix her co-star's hair before a take.",
+        "The two actresses later join Park Hae Jin and supporting cast members to discuss and rehearse a scene. Good Partner 2 airs on Fridays and Saturdays at 9:50 p.m. KST."
+      ],
+      "socialCaption": "The Good Partner 2 cast is sharing laughs between takes. Read on HallyuScope for more from the new behind-the-scenes video.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#ParkHaeJin"
+      ],
+      "seoDescription": "See what Jang Nara, Kim Hye Yoon, P.O and Park Hae Jin get up to in a new behind-the-scenes video from SBS's Good Partner 2, including jokes and rehearsal.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "7ad4b6c8389e",
+      "createdAt": "2026-12-03T09:01:33.047Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T09:01:33.047Z",
+      "sourcePublishedAt": "2026-12-03T08:20:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "yoo-su-bin-joins-the-investigation-as-a-rookie-detective-in-teen-cop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Yoo Su Bin Turns Into An Enthusiastic But Clumsy Detective In New Film “Teen Cop”",
+        "url": "https://www.soompi.com/article/1893302wpp/yoo-su-bin-turns-into-an-enthusiastic-but-clumsy-detective-in-new-film-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893302wpp/yoo-su-bin-turns-into-an-enthusiastic-but-clumsy-detective-in-new-film-teen-cop",
+          "chars": 2277,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/465/0000021470",
+          "chars": 1147,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Yoo told Soompi about developing the character and working with his fellow actors; the sources do not establish that he spoke directly to Soompi."
+        ],
+        "copiedPhrases": [
+          "The comedy-action film follows a youthful-looking detective and a high school student who has appeared mature since birth, as they become caught up in an unexpected incident."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T09:01:33.046Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7ad4b6c8389e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03134636/teen-cop.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Yoo Su Bin joins the investigation as a rookie detective in 'Teen Cop'",
+      "dek": "The actor plays a computer expert whose eagerness leads to trouble in the comedy-action film, due in theaters in January 2027.",
+      "body": [
+        "New stills from “Teen Cop” introduce Yoo Su Bin as Detective Park, the youngest member of an investigative team with a talent for computers and a habit of making mistakes in the field.",
+        "The comedy-action film follows a youthful-looking detective and a high school student who has appeared mature since birth, as they become caught up in an unexpected incident. Kim Hye Yoon plays Hui Yeon, while Yoon Kyung Ho appears as Gyu Jin.",
+        "Park previously worked in cybercrime investigations and has professional-level computer skills. But his enthusiasm can get in the way on the job, whether he is throwing himself into role-playing scenarios or arguing with team leader Kang, played by Lee Seo Hwan.",
+        "One of Park's assignments also calls for a disguise. He poses as Ma Su Ri, the older brother of Ma Su Ji, an undercover identity used by Hui Yeon.",
+        "Yoo told Soompi that he drew on his own early working life to develop the character, recalling how his enthusiasm was often accompanied by mistakes. He also said he had enjoyed working with the actors playing his fellow detectives, whose chemistry allowed him to have fun with the role.",
+        "“Teen Cop,” directed by Yang Jun Ho, is scheduled for a theatrical release in January 2027."
+      ],
+      "socialCaption": "Yoo Su Bin is bringing a rookie detective's enthusiasm to the big screen. Read more about his role in Teen Cop on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#YooSuBin",
+        "#TeenCop",
+        "#KimHyeYoon",
+        "#YoonKyungHo"
+      ],
+      "seoDescription": "Yoo Su Bin plays an eager rookie detective in Teen Cop, a comedy-action film with Kim Hye Yoon and Yoon Kyung Ho, coming to theaters in January 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c6324ae8c4bf",
       "createdAt": "2026-12-03T08:01:34.801Z",
