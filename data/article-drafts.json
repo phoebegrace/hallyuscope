@@ -1,8 +1,128 @@
 {
-  "updatedAt": "2026-12-02T17:34:10.383Z",
+  "updatedAt": "2026-12-03T00:40:00.684Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a9ad4fd705d1",
+      "createdAt": "2026-12-03T00:39:47.969Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T00:39:47.969Z",
+      "sourcePublishedAt": "2026-12-02T20:08:57.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "hearts2hearts-rude-tops-youtube-korea-s-2026-songs-list",
+      "source": {
+        "publisher": "Soompi",
+        "title": "YouTube Reveals Korea&#8217;s Top 10 Most Popular Songs Of 2026",
+        "url": "https://www.soompi.com/article/1893205wpp/youtube-reveals-koreas-top-10-most-popular-songs-of-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893205wpp/youtube-reveals-koreas-top-10-most-popular-songs-of-2026",
+          "chars": 1271,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "tracks that saw significant growth in popularity compared with the previous year",
+          "The lists counted views from users in Korea or Shorts created by users in Korea."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T00:39:47.967Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a9ad4fd705d1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03050531/YouTube-Korea-2026-Top-10.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Hearts2Hearts' 'RUDE!' Tops YouTube Korea's 2026 Songs List",
+      "dek": "CORTIS and RESCENE rounded out the top three, while ILLIT and Yena appeared on both the main songs and Shorts rankings.",
+      "body": [
+        "Hearts2Hearts' “RUDE!” leads YouTube Korea's Top Songs list for 2026, according to the platform's year-end recap. CORTIS followed at No. 2 with “REDRED,” while RESCENE's “LOVE ATTACK” placed third.",
+        "ILLIT's “It's Me” and Yena's “Catch Catch” were the only tracks to appear on both the Top Songs and Top Songs on Shorts lists, Soompi reported. The two songs placed higher on different charts: “It's Me” ranked No. 4 on Top Songs and No. 9 on Shorts, while “Catch Catch” took No. 10 on Top Songs and No. 4 on Shorts.",
+        "YouTube Korea's year-end rankings considered songs released in 2026 as well as tracks that saw significant growth in popularity compared with the previous year. The lists counted views from users in Korea or Shorts created by users in Korea.",
+        "For the Top Songs ranking, the platform included views of lyric videos and art track videos alongside official music videos. The recap also included a separate ranking for songs on Shorts."
+      ],
+      "socialCaption": "Hearts2Hearts lead YouTube Korea's 2026 songs list. Read HallyuScope for the top tracks and the artists who also made the Shorts ranking.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Hearts2Hearts",
+        "#CORTIS",
+        "#RESCENE",
+        "#YouTubeKorea"
+      ],
+      "seoDescription": "Hearts2Hearts' RUDE! tops YouTube Korea's 2026 songs list, with CORTIS and RESCENE in the top three and ILLIT and Yena also ranking on Shorts.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "6c6969b6cf0d",
+      "createdAt": "2026-12-03T00:40:00.545Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T00:40:00.545Z",
+      "sourcePublishedAt": "2026-12-01T07:00:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "seventeen-s-hoshi-medically-discharged-after-acl-surgery",
+      "source": {
+        "publisher": "Soompi",
+        "title": "K-pop group Seventeen’s Hoshi medically discharged from military following knee injury",
+        "url": "https://www.soompi.com/article/1892444wpp/seventeens-hoshi-medically-discharged-from-military"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892444wpp/seventeens-hoshi-medically-discharged-from-military",
+          "chars": 1422,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Hoshi sustained a complete ACL tear in September while rehearsing with the Ground Forces performance team. He underwent surgery and has been receiving treatment and rehabilitation since.",
+          "the timing of Hoshi's return to official activities will depend on his recovery progress and consultations with medical professionals",
+          "do its utmost to help Hoshi recover and return to meet them in good health"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T00:40:00.545Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6c6969b6cf0d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "SEVENTEEN's Hoshi medically discharged after ACL surgery",
+      "dek": "PLEDIS Entertainment says Hoshi will focus on rehabilitation after military authorities determined he could not continue regular service.",
+      "body": [
+        "SEVENTEEN member Hoshi has been medically discharged from military service following surgery for a torn anterior cruciate ligament in his right knee, PLEDIS Entertainment announced on December 1.",
+        "The discharge took effect on November 30 after a review by military authorities, the agency said. Hoshi sustained a complete ACL tear in September while rehearsing with the Ground Forces performance team. He underwent surgery and has been receiving treatment and rehabilitation since.",
+        "According to PLEDIS, it was determined that continuing regular military service would be difficult for the singer. He will now concentrate on rehabilitation as he recovers from the operation.",
+        "The agency said the timing of Hoshi's return to official activities will depend on his recovery progress and consultations with medical professionals.",
+        "PLEDIS also thanked fans for their continued support and said it would do its utmost to help Hoshi recover and return to meet them in good health. The health and military service update was reported by Soompi."
+      ],
+      "socialCaption": "SEVENTEEN's Hoshi has been medically discharged following knee surgery. Read HallyuScope for the agency's update on his recovery and return to activities.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SEVENTEEN",
+        "#Hoshi",
+        "#PLEDISEntertainment",
+        "#SEVENTEENHoshi"
+      ],
+      "seoDescription": "SEVENTEEN's Hoshi has been medically discharged after ACL surgery. PLEDIS says his return to activities will depend on his recovery progress.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "77b99b90144b",
       "createdAt": "2026-12-02T17:31:01.616Z",
