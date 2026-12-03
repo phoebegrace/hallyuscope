@@ -1,8 +1,66 @@
 {
-  "updatedAt": "2026-12-03T09:01:34.691Z",
+  "updatedAt": "2026-12-03T10:01:08.065Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "fdb73f3da25e",
+      "createdAt": "2026-12-03T10:01:05.290Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T10:01:05.290Z",
+      "sourcePublishedAt": "2026-12-03T09:35:34.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jisoo-s-coups-and-suho-join-guest-lineup-for-ena-board-game-show",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: BLACKPINK’s Jisoo, SEVENTEEN’s S.Coups, EXO’s Suho, And More Appear As Guests On New Board Game Variety Show",
+        "url": "https://www.soompi.com/article/1893472wpp/watch-blackpinks-jisoo-seventeens-s-coups-exos-suho-and-more-appear-as-guests-on-new-board-game-variety-show"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893472wpp/watch-blackpinks-jisoo-seventeens-s-coups-exos-suho-and-more-appear-as-guests-on-new-board-game-variety-show",
+          "chars": 1523,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T10:01:05.289Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/fdb73f3da25e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03185205/Who-Knew-a-Card-Could-Do-This-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jisoo, S.Coups and Suho join guest lineup for ENA board game show",
+      "dek": "Pani Bottle and Orbit will host a rotating lineup of guests on “Who Knew a Card Could Do This?,” premiering December 18.",
+      "body": [
+        "BLACKPINK’s Jisoo, SEVENTEEN’s S.Coups and EXO’s Suho are among the guests set to appear on ENA’s upcoming board game variety show “Who Knew a Card Could Do This?”",
+        "Hosted by YouTuber Pani Bottle and science communicator Orbit, the program will bring in guests to compete in a series of games. Around 50 guests are expected across its 12 episodes, according to Soompi.",
+        "The K-pop lineup also includes TXT’s Hueningkai, ITZY’s Ryujin, DAY6’s Young K, MEOVV’s Sooin and Narin, RESCENE’s Woni and Minami, and fromis_9’s Lee Chaeyoung. Kwon Eun Bi and Yena are also among the announced participants.",
+        "Actors Byun Yo Han, Kim Do Hoon and Cha Tae Hyun, as well as entertainer Joo Woo Jae, are part of a wider guest roster that spans music, entertainment, sports and magic.",
+        "The games will test more than players’ knowledge and strategy. Reading opponents, making quick decisions and having luck on their side can also affect the outcome. Alliances may shift during play, putting friends on opposing sides as they compete for a win.",
+        "“Who Knew a Card Could Do This?” premieres December 18 at 8:30 p.m. KST on ENA. It will also be available on Disney+."
+      ],
+      "socialCaption": "Jisoo, S.Coups and Suho are heading to a new board game show. Read on HallyuScope for the guest lineup and premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Jisoo",
+        "#SCoups",
+        "#Suho",
+        "#WhoKnewACardCouldDoThis"
+      ],
+      "seoDescription": "Jisoo, S.Coups and Suho join ENA’s new board game variety show. See the guest lineup and premiere details for Who Knew a Card Could Do This?",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "406aeb26e9ab",
       "createdAt": "2026-12-03T09:01:09.584Z",
