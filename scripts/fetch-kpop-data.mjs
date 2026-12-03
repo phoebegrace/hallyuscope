@@ -109,9 +109,46 @@ function looksLikeKpop(item) {
 
 function looksLikeConcert(item) {
   const text = `${item.title} ${item.description}`.toLowerCase();
-  const event = /(concert|world tour|tour date|fancon|fan concert|fan meeting|arena|philippine arena|araneta|mall of asia|moa arena|new frontier theater)/i.test(text);
-  const ph = /(philippines|philippine|manila|pasay|quezon city|bulacan|moa|araneta|new frontier)/i.test(text);
+  const event = /(concert|world tour|tour date|fancon|fan concert|fan meeting|fan meet|fanmeet|arena|philippine arena|araneta|mall of asia|moa arena|new frontier theater|ticket prices|seat plan)/i.test(text);
+  const ph = /(philippines|philippine|manila|pasay|quezon city|bulacan|cebu|davao|moa|araneta|new frontier)/i.test(text);
   return event && ph;
+}
+
+// Artist names from the K-Profiles directory, used to recognise a Korean act
+// in a headline that never says "K-pop" ("NCT WISH to return to Manila").
+// All-caps names are matched case-sensitively as whole words; the hand-picked
+// featured names are matched in any case.
+async function loadArtistNames() {
+  try {
+    const items = JSON.parse(await readFile(new URL('directory/index.json', OUT), 'utf8')).items || [];
+    const caps = [], featured = [];
+    for (const x of items) {
+      const n = String(x.n || '').trim();
+      if (n.length < 2) continue;
+      if (/^[A-Z0-9][A-Z0-9 .:&!'-]+$/.test(n)) caps.push(n);
+      else if (x.f && n.length >= 4) featured.push(n);
+    }
+    // Longest first, so "NCT WISH" wins over "NCT".
+    return { caps: caps.sort((a, b) => b.length - a.length), featured: featured.sort((a, b) => b.length - a.length) };
+  } catch { return { caps: [], featured: [] }; }
+}
+const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function findArtist(title, names) {
+  const hit = (n, flags) => new RegExp('(^|[^A-Za-z0-9])' + escRe(n) + '($|[^A-Za-z0-9])', flags).test(title);
+  // Short all-caps names (IU, KEY, RM) must match exactly; longer ones in any case.
+  for (const n of names.caps) if (hit(n, n.length >= 5 ? 'i' : '')) return n;
+  for (const n of names.featured) if (hit(n, 'i')) return n;
+  return null;
+}
+const KOREAN_SIGNAL = /(k-?pop|k-?drama|korean (singer|actor|actress|star|group|idol|band|boy group|girl group)|oppa|fancon|fan ?meet)/i;
+// A headline about a show that is still to come, as opposed to a review.
+const UPCOMING_SIGNAL = /(set to|to hold|to stage|to perform|to bring|to return|returns? to|coming to|is coming|heading to|announc|confirm|adds?\b|added|ticket prices|seat plan|ticketing|presale|pre-sale|on sale|\b2027\b|\b2028\b|new date|second (show|night|day))/i;
+const PAST_SIGNAL = /(conclude|wrapped|recap|review|highlights|looked back|lets the music|thrill|wow|performs? ["“]|during the|at first manila|photos:|in photos|sold-out crowd)/i;
+function tagConcertCandidates(items, names) {
+  return items
+    .map((item) => ({ ...item, artist: findArtist(item.title, names) }))
+    .filter((item) => item.artist || KOREAN_SIGNAL.test(`${item.title} ${item.description}`))
+    .map((item) => ({ ...item, upcoming: UPCOMING_SIGNAL.test(item.title) && !PAST_SIGNAL.test(item.title) }));
 }
 
 function looksLikeComeback(item) {
@@ -182,6 +219,8 @@ const feedDefs = [
   ['Kpopmap', 'https://www.kpopmap.com/en/feed/'],
   ['Google News · K-pop', googleNewsUrl('K-pop when:7d')],
   ['Google News · PH concerts', googleNewsUrl('(K-pop OR Kpop) (Manila OR Philippines) (concert OR tour OR fancon OR "fan meeting") when:60d')],
+  ['Google News · PH shows', googleNewsUrl('("in Manila" OR "Manila concert" OR "Philippine Arena" OR "Araneta Coliseum" OR "MOA Arena" OR Bulacan OR Cebu) ("ticket prices" OR "seat plan" OR fancon OR "fan meeting" OR "fan concert" OR "world tour") when:30d')],
+  ['Google News · PH announcements', googleNewsUrl('(Korean OR K-pop OR Kpop OR idol) ("to hold" OR "set to" OR "coming to" OR "returns to" OR announces) (Manila OR Philippines) (concert OR fancon OR "fan meeting") when:30d')],
   ['Google News · comebacks', googleNewsUrl('(K-pop OR Kpop) (comeback OR album OR single OR teaser) when:21d')]
 ];
 
@@ -202,10 +241,13 @@ const editorialFeeds = [
 ];
 
 const latest = clean(editorialFeeds.filter(looksLikeKpop), MAX_LATEST);
-const concertCandidates = clean([
+const artistNames = await loadArtistNames();
+const concertCandidates = tagConcertCandidates(clean([
   ...(bySource['Google News · PH concerts'] || []),
+  ...(bySource['Google News · PH shows'] || []),
+  ...(bySource['Google News · PH announcements'] || []),
   ...editorialFeeds
-].filter(looksLikeConcert), MAX_CANDIDATES);
+].filter(looksLikeConcert), MAX_CANDIDATES * 2), artistNames).slice(0, MAX_CANDIDATES);
 const comebackCandidates = clean([
   ...(bySource['Google News · comebacks'] || []),
   ...editorialFeeds

@@ -144,8 +144,44 @@
     main.classList.toggle('concert-list-mode',btn.dataset.concertView==='list');
   }));
 
+  // "In the news": Philippine show reports from the news feed that are not on
+  // the calendar yet. Headlines only, each linked to its source.
+  function renderReported() {
+    const box = document.getElementById('concertReported');
+    const ul = document.getElementById('concertReportedList');
+    if (!box || !ul) return;
+    const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const today = new Date().toISOString().slice(0, 10);
+    const known = [];
+    events.filter(e => e.date >= today).forEach(e => {
+      const a = String(e.artist || '');
+      [a.replace(/\(.*?\)/g, ''), (a.match(/\((.*?)\)/) || [])[1]].forEach(n => { n = norm(n); if (n.length >= 2) known.push(n); });
+    });
+    fetch('https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/data/concert-candidates.json?v=' + Math.floor(Date.now() / 6e5))
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(data => {
+        const cutoff = Date.now() - 21 * 864e5;
+        const seen = new Set();
+        const rows = (data.items || []).filter(x => {
+          if (!x.upcoming || !x.title || !/^https?:\/\//.test(x.url || '')) return false;
+          if ((Date.parse(x.publishedAt || 0) || 0) < cutoff) return false;
+          const t = norm(x.title), a = norm(x.artist);
+          if (known.some(k => (a && a === k) || t.includes(k))) return false;
+          const key = a || t.slice(0, 40);
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        }).slice(0, 6);
+        if (!rows.length) return;
+        ul.innerHTML = rows.map(x => '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener nofollow">' +
+          (x.artist ? '<b>' + esc(x.artist) + '</b>' : '') + '<span>' + esc(x.title) + '</span>' +
+          '<small>' + esc(x.source || 'News') + ' · ' + esc(fmt(new Date(x.publishedAt), {month:'short', day:'numeric'})) + ' ↗</small></a></li>').join('');
+        box.hidden = false;
+      }).catch(() => {});
+  }
+
   fetch('https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/data/concerts-calendar.json?v='+Date.now(),{cache:'no-store'})
     .then(r=>r.ok?r.json():Promise.reject())
-    .then(data=>{events=(data.items||[]).filter(e=>e.id&&e.date);renderGrid();render();})
+    .then(data=>{events=(data.items||[]).filter(e=>e.id&&e.date);renderGrid();render();renderReported();})
     .catch(()=>{events=[];renderGrid();render();});
 })();
