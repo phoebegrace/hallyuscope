@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-03T06:01:49.320Z",
+  "updatedAt": "2026-12-03T07:01:42.889Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "aa2bf42a281b",
+      "createdAt": "2026-12-03T07:01:42.160Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T07:01:42.160Z",
+      "sourcePublishedAt": "2026-12-03T06:48:08.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "twice-s-dahyun-and-stray-kids-lee-know-join-singapore-cooking-show",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TWICE’s Dahyun, Stray Kids’ Lee Know, And Choo Young Woo Join Chef Choi Kang Rok For New Cooking Variety Show",
+        "url": "https://www.soompi.com/article/1893363wpp/twices-dahyun-stray-kids-lee-know-and-choo-young-woo-join-chef-choi-kang-rok-for-new-cooking-variety-show"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893363wpp/twices-dahyun-stray-kids-lee-know-and-choo-young-woo-join-chef-choi-kang-rok-for-new-cooking-variety-show",
+          "chars": 1984,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T07:01:42.159Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/aa2bf42a281b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03154333/Pocha-Rhapsody.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "TWICE’s Dahyun and Stray Kids’ Lee Know join Singapore cooking show",
+      "dek": "Dahyun, Lee Know and actor Choo Young Woo are part of the cast of Pocha Rhapsody in Singapore, a cooking reality series set to premiere in the first half of 2027.",
+      "body": [
+        "TWICE’s Dahyun, Stray Kids’ Lee Know and actor Choo Young Woo are heading to the table for Pocha Rhapsody in Singapore, a new cooking reality show bringing together Korean and Singaporean food cultures.",
+        "Production companies Mr. Romance and Moving Pictures announced the series on December 3, according to Soompi. The first season is set to pair Korea’s pojangmacha, or street food stall, tradition with Singapore’s zi char dining culture.",
+        "Chef Choi Kang Rok, winner of the second season of Netflix’s Culinary Class Wars, will lead the Korean kitchen team with Lee Know as his sous-chef. Dahyun and Choo Young Woo will serve customers in the dining area. Singaporean chef Wayne Liew and actress Chantalle Ng also join the cast, with Ng working as a sous-chef.",
+        "Customers will choose dishes using only their menu descriptions, without knowing who cooked them. Their reactions will become part of a food matchup between the Korean and Singaporean teams.",
+        "Filming in Singapore has wrapped. The 10-episode series is scheduled to premiere in the first half of 2027 and will be available worldwide through global platforms. Further release and streaming information will be announced later."
+      ],
+      "socialCaption": "Dahyun, Lee Know and Choo Young Woo are joining a new cooking show in Singapore. Read on HallyuScope for the cast roles and premiere plans.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TWICE",
+        "#Dahyun",
+        "#LeeKnow",
+        "#PochaRhapsody"
+      ],
+      "seoDescription": "TWICE’s Dahyun, Stray Kids’ Lee Know and Choo Young Woo join Pocha Rhapsody in Singapore, a cooking show set to premiere in the first half of 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "42bb68868264",
       "createdAt": "2026-12-03T06:01:48.753Z",
