@@ -52,7 +52,7 @@ async function createDraft({ name, subject, preheader, html, tag }) {
   if (!Number.isInteger(listId) || listId <= 0) throw new Error('BREVO_LIST_ID is not configured');
   return brevo('/emailCampaigns', {
     method: 'POST',
-    body: JSON.stringify({ name, subject, previewText: preheader, sender: SENDER, replyTo: REPLY_TO, htmlContent: html, recipients: { listIds: [listId] }, tag }),
+    body: JSON.stringify({ name, subject, previewText: preheader, sender: SENDER, replyTo: REPLY_TO, htmlContent: html, recipients: { listIds: [listId] } }),
   });
 }
 
