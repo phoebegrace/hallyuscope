@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-03T11:02:03.550Z",
+  "updatedAt": "2026-12-03T12:01:18.364Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "edf218ef726f",
+      "createdAt": "2026-12-03T12:01:15.620Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T12:01:15.620Z",
+      "sourcePublishedAt": "2026-12-03T11:51:44.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "seo-hyun-jin-s-suspect-leaves-police-custody-in-new-the-perfect-lie-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Seo Hyun Jin Faces A Crowd Of Reporters After Being Released From Police Custody In “The Perfect Lie”",
+        "url": "https://www.soompi.com/article/1893523wpp/seo-hyun-jin-faces-a-crowd-of-reporters-after-being-released-from-police-custody-in-the-perfect-lie"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893523wpp/seo-hyun-jin-faces-a-crowd-of-reporters-after-being-released-from-police-custody-in-the-perfect-lie",
+          "chars": 2042,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/408/0000329929",
+          "chars": 1591,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "She maintained her innocence during questioning and suspected that someone was framing her."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T12:01:15.618Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/edf218ef726f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03205129/The-Perfect-Lie-11-3.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Seo Hyun Jin's Suspect Leaves Police Custody in New The Perfect Lie Stills",
+      "dek": "The psychological thriller's latest preview shows Kang Ji Sun facing reporters after her arrest in connection with Min Joon Ho's death.",
+      "body": [
+        "Seo Hyun Jin's Kang Ji Sun is out of police custody in newly released stills from MBC's psychological thriller \"The Perfect Lie,\" setting up a new turn in the investigation into Min Joon Ho's death.",
+        "The photos show Ji Sun leaving the police station with detective Hwang Myung Soo, played by Choi Dae Hoon. She appears startled by the crowd of reporters outside and gives Hwang a sharp look as she faces their attention. In another image, she tries to leave with her lawyer.",
+        "Ji Sun was arrested on suspicion of murdering Min Joon Ho, played by Yoo Yeon Seok, after Hwang and fellow officer Jang Doo Il, played by Jung Seung Gil, found evidence connected to the case on her phone and in her car. She maintained her innocence during questioning and suspected that someone was framing her.",
+        "In Episode 10, however, Ji Sun told Hwang that she had wanted to kill Min Joon Ho. The detective continued to treat her as the leading suspect and investigated her movements on the night of the murder. The series also revealed that Min Joon Ho had broken into Ji Sun's home before his death.",
+        "Directed by Jo Young Min, \"The Perfect Lie\" follows Ji Sun and Min Joon Ho as they offer conflicting accounts of the same event. Episode 11 airs December 4 at 9:50 p.m. KST, with two episodes left in the series."
+      ],
+      "socialCaption": "Kang Ji Sun faces reporters after leaving police custody in The Perfect Lie. Read on HallyuScope for what the new stills reveal.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ThePerfectLie",
+        "#SeoHyunJin",
+        "#YooYeonSeok",
+        "#ChoiDaeHoon"
+      ],
+      "seoDescription": "New The Perfect Lie stills show Seo Hyun Jin's Kang Ji Sun leaving police custody as reporters gather outside ahead of the drama's 11th episode.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "fdb73f3da25e",
       "createdAt": "2026-12-03T10:01:05.290Z",
