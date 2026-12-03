@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-03T05:01:37.671Z",
+  "updatedAt": "2026-12-03T06:01:49.320Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "42bb68868264",
+      "createdAt": "2026-12-03T06:01:48.753Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T06:01:48.753Z",
+      "sourcePublishedAt": "2026-12-03T04:56:10.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-nara-confronts-ji-seung-hyun-in-new-good-partner-2-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Jang Nara Steps In As Yuna Struggles With Ji Seung Hyun’s New Family In “Good Partner 2”",
+        "url": "https://www.soompi.com/article/1893232wpp/jang-nara-steps-in-as-yuna-struggles-with-ji-seung-hyuns-new-family-in-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893232wpp/jang-nara-steps-in-as-yuna-struggles-with-ji-seung-hyuns-new-family-in-good-partner-2",
+          "chars": 1913,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/312/0000787297",
+          "chars": 768,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Eun Kyung suspected that her daughter Kim Jae Hee, played by Yuna, was lying and attended an admissions information session.",
+          "another incident awaiting Ji Sang following his remarriage"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T06:01:48.752Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/42bb68868264.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03112617/good-partner.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Nara Confronts Ji Seung Hyun in New Good Partner 2 Stills",
+      "dek": "Cha Eun Kyung faces her ex-husband after seeing their daughter in tears, while tensions grow within his new family.",
+      "body": [
+        "SBS has released new stills from “Good Partner 2” showing Jang Nara’s Cha Eun Kyung confronting her ex-husband, Kim Ji Sang, played by Ji Seung Hyun, after their daughter is left in tears.",
+        "In the previous episode, Eun Kyung suspected that her daughter Kim Jae Hee, played by Yuna, was lying and attended an admissions information session. There, she saw Ji Sang introduce himself as Kim Ji Yoon’s father while Jae Hee watched and quietly cried.",
+        "The new images show an angry Eun Kyung looking at a flustered Ji Sang. In an earlier preview, she warned him not to make Jae Hee cry again.",
+        "The stills also point to tension between Ji Sang and his wife Jin Yu Hee, played by Kim So Eun, whom he married after his divorce. During an outing, Yu Hee appears uncomfortable and focused on her phone, while Ji Sang watches her mood. Jae Hee, too, seems wary of the atmosphere between them.",
+        "According to the production team, episodes 5 and 6 will continue to follow the family’s conflicts after the divorce, with another incident awaiting Ji Sang following his remarriage. The team also encouraged viewers to watch how Jae Hee and Eun Kyung’s emotions change.",
+        "The second season follows star divorce lawyer Eun Kyung and fellow lawyer Kang Hye Seong, played by Kim Hye Yoon, as they become partners. Episode 5 airs December 4 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Jang Nara’s Cha Eun Kyung confronts her ex-husband in new Good Partner 2 stills. Read on HallyuScope for what the images reveal about the family tensions.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#JiSeungHyun",
+        "#Yuna"
+      ],
+      "seoDescription": "New Good Partner 2 stills show Jang Nara confronting Ji Seung Hyun as tensions involving Yuna's character and her father's new family grow.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a9ad4fd705d1",
       "createdAt": "2026-12-03T00:39:47.969Z",
