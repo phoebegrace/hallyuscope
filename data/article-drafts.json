@@ -1,8 +1,273 @@
 {
-  "updatedAt": "2026-12-03T07:01:42.889Z",
+  "updatedAt": "2026-12-03T08:02:41.786Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c6324ae8c4bf",
+      "createdAt": "2026-12-03T08:01:34.801Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T08:01:34.801Z",
+      "sourcePublishedAt": "2026-12-03T07:55:53.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-sets-her-sights-on-gong-myoung-s-comeback-in-on-your-ground-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Han Hyo Joo Is Determined To Become Gong Myoung’s Baseball Agent In “On Your Ground” Teaser",
+        "url": "https://www.soompi.com/article/1893303wpp/watch-han-hyo-joo-is-determined-to-become-gong-myoungs-baseball-agent-in-on-your-ground-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893303wpp/watch-han-hyo-joo-is-determined-to-become-gong-myoungs-baseball-agent-in-on-your-ground-teaser",
+          "chars": 1555,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/445/0000495400",
+          "chars": 865,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T08:01:34.799Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c6324ae8c4bf.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03165420/on-your-ground-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Han Hyo Joo Sets Her Sights on Gong Myoung's Comeback in 'On Your Ground' Teaser",
+      "dek": "The upcoming MBC romance brings a former lawyer and a sidelined baseball pitcher back together as agent and player.",
+      "body": [
+        "Han Hyo Joo is ready to take on a new challenge in the latest teaser for MBC's upcoming drama “On Your Ground.” She plays Seo Hee Seung, a former lawyer determined to represent Kang Hae Hwan, a pitcher played by Gong Myoung whose baseball career has stalled.",
+        "The romance follows Hae Hwan as he begins working toward a return to the field after a setback. Once an ace pitcher for the Miracles, he is struggling with a sense of loss when Hee Seung enters his life as a sports agent.",
+        "The pair have a history beyond their new professional relationship. They were each other's first loves 13 years earlier, and the teaser finds Hee Seung reflecting on a memory from long ago. Now, she approaches Hae Hwan with questions about what happened to him and what he is thinking.",
+        "Hae Hwan initially urges her to give up on him and represent another player. Hee Seung, however, makes it clear that she intends to follow through, declaring her determination to become his agent. Her efforts begin to bring a change to the pitcher as he faces the possibility of returning to baseball.",
+        "“On Your Ground” premieres on December 25 at 9:50 p.m. KST on MBC."
+      ],
+      "socialCaption": "Han Hyo Joo and Gong Myoung reunite as an agent and a pitcher in “On Your Ground.” Read more about their characters on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#OnYourGround",
+        "#KDrama"
+      ],
+      "seoDescription": "Han Hyo Joo plays a sports agent determined to help Gong Myoung's pitcher return to baseball in MBC's upcoming drama “On Your Ground.”",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "1951e4c07383",
+      "createdAt": "2026-12-03T08:01:54.864Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T08:01:54.864Z",
+      "sourcePublishedAt": "2026-12-03T07:35:08.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-soo-lee-jae-hoon-and-ahn-jae-hong-face-new-signals-in-sequel-teasers",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hye Soo, Lee Jae Hoon, And Ahn Jae Hong Share Intriguing Messages In “Signal: Part 2” Teasers",
+        "url": "https://www.soompi.com/article/1893315wpp/watch-kim-hye-soo-lee-jae-hoon-and-ahn-jae-hong-share-intriguing-messages-in-signal-part-2-teasers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893315wpp/watch-kim-hye-soo-lee-jae-hoon-and-ahn-jae-hong-share-intriguing-messages-in-signal-part-2-teasers",
+          "chars": 1603,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/312/0000787307",
+          "chars": 1147,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "I simply did what needed to be done.",
+          "I’ll put everything you’ve messed up back the way it was."
+        ],
+        "missingKeyFacts": [
+          "The completed sequel was postponed indefinitely after Cho Jin Woong’s past juvenile offense became public.",
+          "Cho’s scenes will be partially adjusted for broadcast; replacing him using AI was considered but rejected due to technical limitations."
+        ],
+        "checkedAt": "2026-12-03T08:01:54.863Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1951e4c07383.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03143353/signal.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Hye Soo, Lee Jae Hoon and Ahn Jae Hong face new signals in sequel teasers",
+      "dek": "The new character posters and videos introduce a figure from the past as “Signal: Part 2” prepares for its December 7 premiere.",
+      "body": [
+        "“Signal: Part 2” has unveiled character posters and teasers featuring Kim Hye Soo, Lee Jae Hoon and new cast member Ahn Jae Hong ahead of its December 7 premiere.",
+        "The sequel to the 2016 drama brings back Kim as Cha Soo Hyeon and Lee as Park Hae Young, while Ahn joins the story as Bae Geum Joo, a character from the past. The original series followed detectives in different time periods who used a walkie-talkie to communicate and investigate long-unsolved cases.",
+        "The new posters focus on close-ups of the three characters. Cha’s poster reads, “I simply did what needed to be done.” In her accompanying video, she asks whether uncovering the truth is what matters.",
+        "Park’s poster and teaser carry the same message: “I’ll put everything you’ve messed up back the way it was.” Bae’s poster, meanwhile, asks what someone would do if they received a radio transmission from the future. His video suggests that a chance transmission changed everything.",
+        "Soompi reported that the sequel’s release had been uncertain after controversy involving original cast member Cho Jin Woong, who announced his retirement. The premiere has since been confirmed for December 7 at 10 p.m. KST, with two episodes airing consecutively."
+      ],
+      "socialCaption": "The new “Signal: Part 2” teasers put three characters in focus. Read on HallyuScope for their messages and the premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJaeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Kim Hye Soo, Lee Jae Hoon and Ahn Jae Hong appear in new Signal: Part 2 teasers ahead of the Korean drama sequel's December 7 premiere.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "226b95c71ed5",
+      "createdAt": "2026-12-03T08:02:18.284Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T08:02:18.284Z",
+      "sourcePublishedAt": "2026-12-03T07:21:48.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cha-seung-won-and-kim-do-hoon-team-up-in-retired-personnel-management-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Cha Seung Won And Kim Do Hoon Form An Unlikely Duo In New Drama “Retired Personnel Management” Teaser",
+        "url": "https://www.soompi.com/article/1893298wpp/watch-cha-seung-won-and-kim-do-hoon-form-an-unlikely-duo-in-new-drama-retired-personnel-management-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893298wpp/watch-cha-seung-won-and-kim-do-hoon-form-an-unlikely-duo-in-new-drama-retired-personnel-management-teaser",
+          "chars": 1851,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/609/0001193632",
+          "chars": 854,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a former National Intelligence Service black agent who now runs a neighborhood car wash"
+        ],
+        "missingKeyFacts": [
+          "The story centers on the two men helping to save each other."
+        ],
+        "checkedAt": "2026-12-03T08:02:18.283Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/226b95c71ed5.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/03125157/retired-personnel-management-11.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Cha Seung Won and Kim Do Hoon Team Up in Retired Personnel Management Teaser",
+      "dek": "The tvN drama pairs a former intelligence agent with the demoted operative assigned to keep an eye on him.",
+      "body": [
+        "Cha Seung Won and Kim Do Hoon are heading into an uneasy partnership in a new teaser for tvN’s “Retired Personnel Management.” The drama premieres January 4, 2027, at 8:45 p.m. KST.",
+        "Cha plays Kim Chul Soo, a former National Intelligence Service black agent who now runs a neighborhood car wash. Kim Do Hoon stars as Go Yo Han, an elite agent demoted to the team responsible for managing retired personnel.",
+        "The teaser contrasts Chul Soo’s past with his present as a family man. A comment from his gaming-obsessed son leaves him hurt, while exercise results in muscle aches. He also wonders aloud when he got so old.",
+        "Yo Han soon enters his life and starts closely tracking his movements. Chul Soo is unhappy about having him assigned to the job, but the pair eventually head out on a mission in matching clothes. Their teamwork looks less polished than the praise they receive from people around them suggests.",
+        "The series puts the relationship between its two leads at the center of the story. It also features Jeon So Young as NIS agent Lee Hyun, who trained alongside Yo Han.",
+        "“Retired Personnel Management” will air on Mondays and Tuesdays, following “Signal: Part 2.”"
+      ],
+      "socialCaption": "A retired agent and his reluctant handler join forces in tvN’s new teaser. Read on HallyuScope for the premiere date and story details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RetiredPersonnelManagement",
+        "#ChaSeungWon",
+        "#KimDoHoon",
+        "#tvNDrama"
+      ],
+      "seoDescription": "Cha Seung Won and Kim Do Hoon form an uneasy team in the new teaser for tvN drama Retired Personnel Management, premiering January 4, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "2c1b2502b9d1",
+      "createdAt": "2026-12-03T08:02:41.085Z",
+      "status": "published",
+      "publishedAt": "2026-12-03T08:02:41.085Z",
+      "sourcePublishedAt": "2026-12-03T07:03:43.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "gong-myoung-trains-as-a-pitcher-for-baseball-romance-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Gong Myoung Talks About His Character In “On Your Ground,” Why He Chose To Star In The Drama, And More",
+        "url": "https://www.soompi.com/article/1893012wpp/gong-myoung-talks-about-his-character-in-on-your-ground-why-he-chose-to-star-in-the-drama-and-more"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893012wpp/gong-myoung-talks-about-his-character-in-on-your-ground-why-he-chose-to-star-in-the-drama-and-more",
+          "chars": 3600,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/465/0000021425",
+          "chars": 1534,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-03T08:02:41.084Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2c1b2502b9d1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/02153712/Gong-myoung.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Gong Myoung Trains as a Pitcher for Baseball Romance 'On Your Ground'",
+      "dek": "The actor plays a pitcher seeking a return to the mound alongside Han Hyo Joo in the upcoming MBC drama.",
+      "body": [
+        "Gong Myoung is stepping onto the baseball field for “On Your Ground,” a romance starring the actor as a pitcher whose career is interrupted by a setback.",
+        "As Soompi reported, Gong Myoung said his longtime love of baseball drew him to the role of Kang Hae Hwan. He was especially interested in playing a pitcher and welcomed the chance to work with director Lee Sang Yeob and co-star Han Hyo Joo.",
+        "The MBC drama follows Hae Hwan as he works toward a comeback after a traffic accident and two years of rehabilitation. Along the way, he reunites with his first love, Seo Hee Seung, a former lawyer who has become an agent. Han plays Hee Seung.",
+        "Gong Myoung described his character through innocence, passion and sensitivity. He said he related to Hae Hwan's persistence and competitive streak when exercising, while recognizing that the pitcher's natural talent sets them apart.",
+        "To prepare, the actor practiced pitching with former professional player Shin Jae Young, the drama's baseball consultant. Because Hae Hwan is a power pitcher, Gong Myoung worked on the details of his form, from the windup to the follow-through. He said learning to coordinate his upper and lower body was difficult, and that throwing initially left his arms and shoulders sore.",
+        "The training also helped him connect with Hae Hwan's emotions. Gong Myoung saw baseball as central to the character's identity, making the interruption of his career a profound loss. Through Hee Seung, he said, Hae Hwan learns to open up and face difficulties with someone else.",
+        "“On Your Ground” premieres December 25 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Gong Myoung is taking on the role of a pitcher in On Your Ground. Read on HallyuScope to learn how he prepared and what drew him to the drama.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GongMyoung",
+        "#HanHyoJoo",
+        "#OnYourGround",
+        "#KDrama"
+      ],
+      "seoDescription": "Gong Myoung discusses his pitching training, his character's comeback and working with Han Hyo Joo in the upcoming drama On Your Ground.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "aa2bf42a281b",
       "createdAt": "2026-12-03T07:01:42.160Z",
