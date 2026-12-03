@@ -51,6 +51,26 @@ export default async function handler(req,res){
       return send(res,502,{error:'We could not add you right now. Please try again.'});
     }
 
+    // Tell the site owner about each NEW subscriber (201 = created; 204 means
+    // the address was already on the list). A failed notice never blocks signup.
+    if(brevoRes.status===201){
+      try{
+        const when=new Intl.DateTimeFormat('en-PH',{timeZone:'Asia/Manila',dateStyle:'medium',timeStyle:'short'}).format(new Date());
+        const safe=email.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        const note=await fetch('https://api.brevo.com/v3/smtp/email',{
+          method:'POST',
+          headers:{'accept':'application/json','api-key':apiKey,'content-type':'application/json'},
+          body:JSON.stringify({
+            sender:{name:'HallyuScope',email:'hello@hallyuscope.com'},
+            to:[{email:'hello@hallyuscope.com',name:'HallyuScope'}],
+            subject:'New Weekly Scope subscriber: '+email,
+            htmlContent:'<p style="font:16px/1.5 Arial,sans-serif"><b>'+safe+'</b> just joined The Weekly Scope.</p><p style="font:14px/1.5 Arial,sans-serif;color:#5b6075">'+when+' (Manila time) · signed up on hallyuscope.com</p>'
+          })
+        });
+        if(!note.ok) console.error('Subscriber notice failed',note.status,await note.text());
+      }catch(error){console.error('Subscriber notice error',error);}
+    }
+
     return send(res,200,{message:'You’re on the list. Check your inbox for future HallyuScope updates.'});
   }catch(error){
     console.error('Newsletter subscribe error',error);

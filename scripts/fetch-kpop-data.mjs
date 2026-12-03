@@ -133,19 +133,30 @@ async function loadArtistNames() {
   } catch { return { caps: [], featured: [] }; }
 }
 const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// All-caps directory names that are also everyday words or months.
+const NAME_STOP = new Set(['APRIL','MAY','JUNE','JULY','AUGUST','SECOND','VISION','UP','DNA','ONE','DAY','WHY','KEY','RAIN','SUNDAY','MONDAY','FRIDAY','NOW','NEW','HOT','LIVE','TOUR','STAR','SOLO','HOME','TIME','LOVE','YOUNG','GOLD','BLUE','FIRST','FINAL','ASIA','MANILA','WORLD','DREAM','WISH','MUSIC','SHOW','NEWS']);
 function findArtist(title, names) {
-  const hit = (n, flags) => new RegExp('(^|[^A-Za-z0-9])' + escRe(n) + '($|[^A-Za-z0-9])', flags).test(title);
-  // Short all-caps names (IU, KEY, RM) must match exactly; longer ones in any case.
-  for (const n of names.caps) if (hit(n, n.length >= 5 ? 'i' : '')) return n;
-  for (const n of names.featured) if (hit(n, 'i')) return n;
+  const hit = (pattern, flags) => new RegExp('(^|[^A-Za-z0-9])' + pattern + '($|[^A-Za-z0-9])', flags).test(title);
+  for (const n of names.caps) {
+    if (NAME_STOP.has(n)) continue;
+    // Multi-word names (NCT WISH, KISS OF LIFE) match in any case. One-word
+    // names match as written or capitalised (BLACKPINK / Blackpink); short
+    // ones (IU, RM) only exactly.
+    if (/[ 0-9]/.test(n) && n.length >= 5) { if (hit(escRe(n), 'i')) return n; continue; }
+    if (hit(escRe(n), '')) return n;
+    if (n.length >= 5 && hit(escRe(n[0]) + escRe(n.slice(1).toLowerCase()), '')) return n;
+  }
+  for (const n of names.featured) if (hit(escRe(n), 'i')) return n;
   return null;
 }
 const KOREAN_SIGNAL = /(k-?pop|k-?drama|korean (singer|actor|actress|star|group|idol|band|boy group|girl group)|oppa|fancon|fan ?meet)/i;
 // A headline about a show that is still to come, as opposed to a review.
 const UPCOMING_SIGNAL = /(set to|to hold|to stage|to perform|to bring|to return|returns? to|coming to|is coming|heading to|announc|confirm|adds?\b|added|ticket prices|seat plan|ticketing|presale|pre-sale|on sale|\b2027\b|\b2028\b|new date|second (show|night|day))/i;
-const PAST_SIGNAL = /(conclude|wrapped|recap|review|highlights|looked back|lets the music|thrill|wow|performs? ["“]|during the|at first manila|photos:|in photos|sold-out crowd)/i;
+const PAST_SIGNAL = /(this (week|weekend|month)|next (week|weekend)|tonight|tomorrow|conclude|wrapped|recap|review|highlights|looked back|lets the music|thrill|wow|performs? ["“]|during the|at first manila|photos:|in photos|sold-out crowd)/i;
 function tagConcertCandidates(items, names) {
   return items
+    // Google News ignores the "when:" window at times, so drop old stories here.
+    .filter((item) => (Date.parse(item.publishedAt || 0) || 0) > Date.now() - 45 * 864e5)
     .map((item) => ({ ...item, artist: findArtist(item.title, names) }))
     .filter((item) => item.artist || KOREAN_SIGNAL.test(`${item.title} ${item.description}`))
     .map((item) => ({ ...item, upcoming: UPCOMING_SIGNAL.test(item.title) && !PAST_SIGNAL.test(item.title) }));
