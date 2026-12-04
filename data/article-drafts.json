@@ -1,8 +1,134 @@
 {
-  "updatedAt": "2026-12-04T03:31:46.037Z",
+  "updatedAt": "2026-12-04T04:32:08.276Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8314ec48d2f5",
+      "createdAt": "2026-12-04T04:31:52.378Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T04:31:52.378Z",
+      "sourcePublishedAt": "2026-12-04T04:04:48.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-legend-of-kitchen-soldier-wins-best-comedy-at-asian-academy-creative-awards",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;The Legend Of Kitchen Soldier&#8221; Wins At 2026 Asian Academy Creative Awards",
+        "url": "https://www.soompi.com/article/1893711wpp/the-legend-of-kitchen-soldier-wins-at-2026-asian-academy-creative-awards"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893711wpp/the-legend-of-kitchen-soldier-wins-at-2026-asian-academy-creative-awards",
+          "chars": 1147,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/076/0004472227",
+          "chars": 872,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a path toward becoming a legendary cook"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T04:31:52.377Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8314ec48d2f5.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04123619/legend-of-kitchen-soldier-1-.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "The Legend of Kitchen Soldier Wins Best Comedy at Asian Academy Creative Awards",
+      "dek": "The Park Ji Hoon-led military fantasy comedy earned the international award after a three-win showing at the Blue Dragon Series Awards.",
+      "body": [
+        "The Legend of Kitchen Soldier has won Best Comedy at the 2026 Asian Academy Creative Awards, adding an international prize to its awards run.",
+        "The ceremony took place in Singapore on December 3 local time. The TVING original series was nominated in two categories, Best Comedy and Best Original Production by a Streamer, after being selected as South Korea's representative in both.",
+        "This year's competition brought together 335 national winners from 18 countries and regions, who competed across 39 categories. The Asian Academy Creative Awards recognizes content from across the Asia-Pacific region.",
+        "Park Ji Hoon stars as army cook Kang Sung Jae in The Legend of Kitchen Soldier, which blends military life, food and fantasy. His character's journey begins when a mysterious quest window appears before him, setting him on a path toward becoming a legendary cook. The series also stars Yoon Kyung Ho.",
+        "The Best Comedy prize follows three wins for the series at the 5th Blue Dragon Series Awards. It took Best Drama, while Yoon Kyung Ho won Best Supporting Actor and IVE's An Yu Jin received the OST Popularity Award for \"Sad Saltiness.\""
+      ],
+      "socialCaption": "The Legend of Kitchen Soldier has picked up an international comedy award. Read about its latest win and awards run on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheLegendOfKitchenSoldier",
+        "#ParkJiHoon",
+        "#YoonKyungHo",
+        "#AsianAcademyCreativeAwards"
+      ],
+      "seoDescription": "The Legend of Kitchen Soldier, starring Park Ji Hoon, wins Best Comedy at the 2026 Asian Academy Creative Awards after three Blue Dragon Series Awards wins.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "2153d0743dd7",
+      "createdAt": "2026-12-04T04:32:05.359Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T04:32:05.359Z",
+      "sourcePublishedAt": "2026-12-04T03:57:46.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "six-k-pop-tracks-for-fans-of-early-2000s-emo-rock",
+      "source": {
+        "publisher": "Soompi",
+        "title": "7 K-Pop Songs To Listen To If You Love Some Early 2000s Emo Rock",
+        "url": "https://www.soompi.com/article/1892937wpp/7-k-pop-songs-to-listen-to-if-you-love-some-early-2000s-emo-rock"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892937wpp/7-k-pop-songs-to-listen-to-if-you-love-some-early-2000s-emo-rock",
+          "chars": 3007,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Soompi's playlist was published recently."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The source also features a Japanese rock release by former IZ*ONE member Yena."
+        ],
+        "checkedAt": "2026-12-04T04:32:05.358Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2153d0743dd7.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04120951/rock.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Six K-pop Tracks for Fans of Early 2000s Emo Rock",
+      "dek": "From TXT's anthemic vocals to Dreamcatcher's rock-driven sound, these songs offer a guitar-heavy route into K-pop.",
+      "body": [
+        "K-pop has plenty to offer listeners who miss the guitars, drums and full-throated vocals of early 2000s emo rock. In a recent playlist, Soompi highlighted tracks from bands, idol groups and soloists that draw on that energy.",
+        "Xdinary Heroes' \"LOVE ME 2 DEATH\" opens with an intense rock sound and emotional vocals, while TXT's \"0X1=LOVESONG (I Know I Love You)\" takes a more restrained approach to its guitar and drums, giving the voices room to stand out.",
+        "Dreamcatcher's \"GOOD NIGHT\" brings variety to its heavier sound, moving through a rap verse and a melodic bridge. DAY6's \"SHOOT ME\" also puts guitar and vocals at the center, with a rock style that Soompi described as a departure from the band's usual sound.",
+        "For a live performance, Girls' Generation leader Taeyeon's \"Devil's Cry\" offers a grungier side of the singer. The concert intro has not received a studio version, making its live vocals part of the experience.",
+        "Stray Kids' Han rounds out the selection with \"back to life,\" a solo track that pairs his voice with a prominent guitar line and emo-rock influences. The picks show how artists across K-pop have made room for rock sounds in different ways."
+      ],
+      "socialCaption": "Looking for K-pop with an emo-rock edge? Read HallyuScope for six guitar-driven tracks to add to your playlist.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#XdinaryHeroes",
+        "#TXT",
+        "#Dreamcatcher",
+        "#DAY6"
+      ],
+      "seoDescription": "Explore six K-pop tracks with emo-rock energy, from TXT and Dreamcatcher to DAY6, Taeyeon, Xdinary Heroes and Stray Kids' Han.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9206e60bce8c",
       "createdAt": "2026-12-04T03:31:43.773Z",
