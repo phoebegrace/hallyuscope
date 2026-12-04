@@ -1,8 +1,208 @@
 {
-  "updatedAt": "2026-12-04T01:30:54.267Z",
+  "updatedAt": "2026-12-04T02:32:26.897Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c6ad442f6ef1",
+      "createdAt": "2026-12-04T02:31:59.518Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T02:31:59.518Z",
+      "sourcePublishedAt": "2026-12-04T02:20:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-yoon-s-mother-seeks-legal-help-in-good-partner-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Yoon Faces Her Mother Lee Hang Na As A Potential Client In &#8220;Good Partner 2&#8221;",
+        "url": "https://www.soompi.com/article/1893630wpp/kim-hye-yoon-faces-her-mother-lee-hang-na-as-a-potential-client-in-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893630wpp/kim-hye-yoon-faces-her-mother-lee-hang-na-as-a-potential-client-in-good-partner-2",
+          "chars": 1567,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001308439",
+          "chars": 667,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "why Ji Young has sought out Eun Kyung and whether the lawyers will take her case"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T02:31:59.516Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c6ad442f6ef1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04111716/good-partner-2-1204.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Hye Yoon's Mother Seeks Legal Help in 'Good Partner 2'",
+      "dek": "Kang Hye Seong is shaken when her mother visits the law firm in a preview of the SBS drama's fifth episode.",
+      "body": [
+        "A new client brings a painful family connection to the office in the fifth episode of SBS drama “Good Partner 2.” Newly released stills show lawyer Kang Hye Seong, played by Kim Hye Yoon, facing her mother Jung Ji Young, played by Lee Hang Na.",
+        "Ji Young visits the law firm where Hye Seong works with star divorce lawyer Cha Eun Kyung, played by Jang Nara. While Eun Kyung greets the visitor with a relaxed smile, Hye Seong appears shocked and uncomfortable at the sight of her mother, according to Soompi.",
+        "The encounter follows a disagreement between the two lawyers over the timing of a divorce. In the previous episode, memories of Ji Young, who had hurt Hye Seong and continued to ask her for money, influenced Hye Seong's advice to a client. She later reflected on her actions after unexpected consequences followed.",
+        "It remains to be seen why Ji Young has sought out Eun Kyung and whether the lawyers will take her case. Another preview image shows Kim Ji Sang, played by Ji Seung Hyun, hiding and covering his mouth after witnessing something shocking.",
+        "The production team said an unexpected incident will help Eun Kyung and Hye Seong recognize feelings they had overlooked. Episode 5 airs December 4 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "A surprise visitor shakes Kim Hye Yoon's character in Good Partner 2. Read HallyuScope for a closer look at the episode 5 preview.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#KimHyeYoon",
+        "#JangNara",
+        "#LeeHangNa"
+      ],
+      "seoDescription": "Kim Hye Yoon's character faces her mother as a potential client in new Good Partner 2 stills, ahead of the SBS drama's fifth episode.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "1992ef4f2e67",
+      "createdAt": "2026-12-04T02:32:12.982Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T02:32:12.982Z",
+      "sourcePublishedAt": "2026-12-04T02:11:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "signal-part-2-teaser-links-ahn-jae-hong-to-a-case-from-the-past",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hye Soo And Lee Je Hoon Become Intertwined With Ahn Jae Hong In &#8220;Signal: Part 2&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1893573wpp/watch-kim-hye-soo-and-lee-je-hoon-become-intertwined-with-ahn-jae-hong-in-signal-part-2-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893573wpp/watch-kim-hye-soo-and-lee-je-hoon-become-intertwined-with-ahn-jae-hong-in-signal-part-2-teaser",
+          "chars": 1632,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/108/0003491918",
+          "chars": 1008,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "detectives in the past and present who communicated through a walkie-talkie to investigate long-unsolved cases"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T02:32:12.981Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1992ef4f2e67.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04105320/signal-2-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Signal: Part 2 Teaser Links Ahn Jae Hong to a Case From the Past",
+      "dek": "Kim Hye Soo and Lee Je Hoon return as detectives facing unresolved questions in a new preview of tvN's Signal sequel.",
+      "body": [
+        "Ahn Jae Hong's character is on the run in a new teaser for tvN's Signal: Part 2, setting up a mystery that appears to connect him with detectives played by Kim Hye Soo and Lee Je Hoon.",
+        "The sequel to the 2016 drama Signal premieres December 7 at 10 p.m. KST. The original series followed detectives in the past and present who communicated through a walkie-talkie to investigate long-unsolved cases.",
+        "In the new preview, Bae Geum Joo, played by Ahn Jae Hong, flees from someone and questions whether anyone would believe a man with two fraud convictions. The character comes from the past, according to Star News.",
+        "Kim Hye Soo's Cha Soo Hyun asks why horrific incidents happening around them could not be stopped, while Lee Je Hoon's Park Hae Young insists that he witnessed something himself. On-screen text points to a case believed to be over and a truth still waiting to be uncovered.",
+        "Bae Geum Joo also mentions a police officer who died, hinting at a connection to the case. The teaser closes with Cha Soo Hyun holding a walkie-talkie as a message announces that communication has resumed."
+      ],
+      "socialCaption": "Ahn Jae Hong joins the mystery in a new Signal: Part 2 teaser. Read on HallyuScope for the clues and premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "The new Signal: Part 2 teaser introduces Ahn Jae Hong's character as Kim Hye Soo and Lee Je Hoon face a mystery tied to the past. See the premiere date.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "d458bf016737",
+      "createdAt": "2026-12-04T02:32:24.429Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T02:32:24.429Z",
+      "sourcePublishedAt": "2026-12-04T01:30:53.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-s-jin-marks-birthday-with-donations-to-three-hospitals",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS&#8217;s Jin Makes Meaningful Birthday Donations",
+        "url": "https://www.soompi.com/article/1893554wpp/btss-jin-makes-meaningful-birthday-donations"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893554wpp/btss-jin-makes-meaningful-birthday-donations",
+          "chars": 1577,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/076/0004472247",
+          "chars": 751,
+          "depth": 2
+        },
+        {
+          "publisher": "Newsis",
+          "url": "https://www.newsis.com/view/NISX20261204_0003895466",
+          "chars": 2594,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T02:32:24.428Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d458bf016737.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04093639/jin.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "BTS's Jin marks birthday with donations to three hospitals",
+      "dek": "Jin donated 300 million won to support hospital care and youth mental health services, including a gift made in ARMY's name.",
+      "body": [
+        "BTS member Jin has marked his birthday by donating a total of 300 million won to three hospitals, with one contribution made in the name of the group's fans, ARMY.",
+        "Announced on December 4, the donations amounted to 100 million won each for Soonchunhyang University Seoul Hospital, Seoul Asan Medical Center and Korea University Anam Hospital, according to Soompi.",
+        "Soonchunhyang University Seoul Hospital will use its share to help patients facing financial difficulties pay for care. The donation will also support outpatient mental health counseling for adolescents experiencing a crisis.",
+        "At Seoul Asan Medical Center, the funds are intended to cover treatment and surgery costs for patients experiencing financial hardship. Jin said he hoped the birthday donation would offer some help to people struggling to continue treatment because of the cost.",
+        "Jin made the contribution to Korea University Anam Hospital under ARMY's name as a way to thank fans for their longstanding support. He said he was happy to share that gesture with them.",
+        "The gifts follow earlier medical donations by the singer. The previous year, he gave 100 million won to Korea University Medicine for patients with intractable diseases in underdeveloped countries, and another 100 million won to Seoul Asan Medical Center's children's hospital for Children's Day."
+      ],
+      "socialCaption": "Jin marked his birthday with hospital donations, including one in ARMY's name. Read how the gifts will support patients on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Jin",
+        "#BTS",
+        "#ARMY",
+        "#BTSJin"
+      ],
+      "seoDescription": "BTS's Jin donated 300 million won to three hospitals for his birthday, including a gift in ARMY's name to thank fans for their support over the years.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1b02e58a16ca",
       "createdAt": "2026-12-04T00:31:20.059Z",
