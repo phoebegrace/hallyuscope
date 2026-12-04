@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-04T08:31:28.990Z",
+  "updatedAt": "2026-12-04T09:31:44.928Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1c2d4c133651",
+      "createdAt": "2026-12-04T09:31:41.252Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T09:31:41.252Z",
+      "sourcePublishedAt": "2026-12-04T09:25:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "sung-joon-steps-onto-the-mound-for-his-first-athlete-role-in-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Sung Joon Dishes On Playing A Hardworking Baseball Ace With A Soft Spot For Han Hyo Joo In “On Your Ground”",
+        "url": "https://www.soompi.com/article/1893836wpp/sung-joon-dishes-on-playing-a-hardworking-baseball-ace-with-a-soft-spot-for-han-hyo-joo-in-on-your-ground"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893836wpp/sung-joon-dishes-on-playing-a-hardworking-baseball-ace-with-a-soft-spot-for-han-hyo-joo-in-on-your-ground",
+          "chars": 3343,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/109/0005649150",
+          "chars": 1845,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T09:31:41.251Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1c2d4c133651.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04182538/On-Your-Ground-1-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Sung Joon Steps Onto the Mound for His First Athlete Role in 'On Your Ground'",
+      "dek": "The actor plays a hard-won baseball ace whose competitive side gives way to a different personality around Han Hyo Joo's character.",
+      "body": [
+        "Sung Joon is taking on his first athlete role in the upcoming MBC romance 'On Your Ground,' playing a pitcher who worked his way up from the minor leagues.",
+        "The drama follows baseball player Kang Hae Hwan, played by Gong Myoung, as he tries to return to the field after a setback interrupts his career. Han Hyo Joo plays Seo Hee Seung, a former lawyer who has become an agent.",
+        "Sung Joon's character, Yoon Yi Seok, is the Miracles' ace pitcher. After years in the minor leagues, he reached the top through hard work and continues to pursue bigger ambitions. The actor told Soompi that he was drawn to the drama by both its baseball setting and the relationships and emotions among its characters.",
+        "To prepare for the role, Sung Joon practiced baseball, built muscle and attended games to study how players move and behave. He also recalled feeling nervous when he first filmed at a real stadium. The presence of a professional baseball broadcast crew helped make the scene feel authentic and eased his nerves.",
+        "Sung Joon said he wanted to portray Yi Seok's competitive nature without making it overly direct or simple. While the pitcher is seasoned and driven on the field, a more honest, childlike side emerges when he is with Hee Seung.",
+        "'On Your Ground' premieres December 25 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Sung Joon plays a baseball ace in 'On Your Ground.' Read more on HallyuScope about how he prepared for his first athlete role.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SungJoon",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung"
+      ],
+      "seoDescription": "Sung Joon shares how he prepared to play a baseball ace in 'On Your Ground,' the upcoming romance starring Han Hyo Joo and Gong Myoung.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8467d25d9e19",
       "createdAt": "2026-12-04T07:31:51.719Z",
