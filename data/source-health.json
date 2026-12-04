@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:31:23.010Z",
+  "updatedAt": "2026-12-04T05:31:29.741Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 184
+      "ms": 151
     },
     {
       "source": "JYP Entertainment",
@@ -17,7 +17,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": true,
       "count": 15,
-      "ms": 177
+      "ms": 213
     },
     {
       "source": "Soompi",
@@ -25,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 414
+      "ms": 206
     },
     {
       "source": "Kpopmap",
@@ -33,7 +33,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 198
+      "ms": 164
     },
     {
       "source": "Google News · K-pop",
@@ -41,31 +41,31 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 736
+      "ms": 956
     },
     {
       "source": "Google News · PH concerts",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 70,
-      "ms": 560
+      "count": 29,
+      "ms": 603
     },
     {
       "source": "Google News · PH shows",
       "url": "https://news.google.com/rss/search?q=%28%22in+Manila%22+OR+%22Manila+concert%22+OR+%22Philippine+Arena%22+OR+%22Araneta+Coliseum%22+OR+%22MOA+Arena%22+OR+Bulacan+OR+Cebu%29+%28%22ticket+prices%22+OR+%22seat+plan%22+OR+fancon+OR+%22fan+meeting%22+OR+%22fan+concert%22+OR+%22world+tour%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 100,
-      "ms": 575
+      "count": 27,
+      "ms": 486
     },
     {
       "source": "Google News · PH announcements",
       "url": "https://news.google.com/rss/search?q=%28Korean+OR+K-pop+OR+Kpop+OR+idol%29+%28%22to+hold%22+OR+%22set+to%22+OR+%22coming+to%22+OR+%22returns+to%22+OR+announces%29+%28Manila+OR+Philippines%29+%28concert+OR+fancon+OR+%22fan+meeting%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 71,
-      "ms": 612
+      "count": 33,
+      "ms": 625
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +73,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 615
+      "ms": 773
     }
   ]
 }
