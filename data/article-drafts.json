@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-04T06:31:37.883Z",
+  "updatedAt": "2026-12-04T07:31:53.923Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8467d25d9e19",
+      "createdAt": "2026-12-04T07:31:51.719Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T07:31:51.719Z",
+      "sourcePublishedAt": "2026-12-04T07:12:59.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-hyuk-and-yang-hyun-min-face-a-pivotal-battle-in-sword-silence",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Jang Hyuk And Yang Hyun Min Lead Their Armies Toward A Decisive Battle In “Sword &#038; Silence”",
+        "url": "https://www.soompi.com/article/1893792wpp/jang-hyuk-and-yang-hyun-min-lead-their-armies-toward-a-decisive-battle-in-sword-silence"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893792wpp/jang-hyuk-and-yang-hyun-min-lead-their-armies-toward-a-decisive-battle-in-sword-silence",
+          "chars": 2140,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/112/0003815234",
+          "chars": 903,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T07:31:51.717Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8467d25d9e19.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04161253/sword-silence-7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Hyuk and Yang Hyun Min Face a Pivotal Battle in 'Sword & Silence'",
+      "dek": "New stills preview the Battle of Mount Jupil as Goguryeo and Tang move closer to a decisive confrontation.",
+      "body": [
+        "Jang Hyuk and Yang Hyun Min are preparing for a major clash in \"Sword & Silence,\" with new stills offering a look at their characters ahead of the Battle of Mount Jupil.",
+        "The battle begins in episode 7 of the KBS 2TV historical drama, airing December 5 at 9:20 p.m. KST. Jang Hyuk plays Goguryeo's Yeon Gaesomun, while Yang Hyun Min portrays Tang Emperor Li Shimin.",
+        "In the previous episode, Yeon Gaesomun imprisoned Tang envoy Jang Eom, played by Yoon To Wang, in an underground cave. His defiance came as Tang threatened to invade Goguryeo.",
+        "Li Shimin, meanwhile, persuaded Zhangsun Wuji, played by Jung Sun Il, to support an invasion after he had previously opposed it. The emperor then led an army of 400,000 into Goguryeo. He also burned his army's bridges and declared that he would not return home until Goguryeo was conquered.",
+        "The newly released images show Yeon Gaesomun away from the battlefield, smiling in an open field after leaving Pyongyang Fortress. Another still shows him with a serious expression after he secretly watched citizens grieve over a prophecy predicting Goguryeo's defeat. Li Shimin is also pictured after entering Goguryeo with his troops.",
+        "Directed by Kim Yeong Jo and Goo Sung Jun, \"Sword & Silence\" follows Silla's journey toward unifying the Three Kingdoms amid conflict with Goguryeo, Baekje and Tang."
+      ],
+      "socialCaption": "A decisive battle is approaching in Sword & Silence. Read on HallyuScope for what the new stills reveal about Jang Hyuk and Yang Hyun Min's characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SwordAndSilence",
+        "#JangHyuk",
+        "#YangHyunMin",
+        "#KDrama"
+      ],
+      "seoDescription": "New Sword & Silence stills preview Jang Hyuk and Yang Hyun Min's characters ahead of the Battle of Mount Jupil in episode 7 of the KBS historical drama.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8314ec48d2f5",
       "createdAt": "2026-12-04T04:31:52.378Z",
