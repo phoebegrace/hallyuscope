@@ -1,8 +1,70 @@
 {
-  "updatedAt": "2026-12-04T02:32:26.897Z",
+  "updatedAt": "2026-12-04T03:31:46.037Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9206e60bce8c",
+      "createdAt": "2026-12-04T03:31:43.773Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T03:31:43.773Z",
+      "sourcePublishedAt": "2026-12-04T02:51:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-s-arirang-ranks-no-26-on-rolling-stone-s-best-albums-of-2026-list",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS Makes Rolling Stone&#8217;s List Of &#8220;The 100 Best Albums Of 2026&#8221;",
+        "url": "https://www.soompi.com/article/1893589wpp/bts-makes-rolling-stones-list-of-the-100-best-albums-of-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893589wpp/bts-makes-rolling-stones-list-of-the-100-best-albums-of-2026",
+          "chars": 994,
+          "depth": 1
+        },
+        {
+          "publisher": "Rollingstone",
+          "url": "https://www.rollingstone.com/music/music-lists/best-albums-of-2026-1235656512/",
+          "chars": 16000,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T03:31:43.772Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9206e60bce8c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04114923/BTS_1d0511.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "BTS's ARIRANG Ranks No. 26 on Rolling Stone's Best Albums of 2026 List",
+      "dek": "The group's first new album in more than five years earned a place on the magazine's year-end ranking.",
+      "body": [
+        "BTS's ARIRANG has been named one of Rolling Stone's best albums of 2026, placing No. 26 on the American magazine's annual list of 100 records.",
+        "In his write-up, Rolling Stone's Rob Sheffield highlighted the album as BTS's first new album in more than five years, following the members' completion of their mandatory military service. He noted its production contributions from artists including Diplo, Flume, Ryan Tedder, Tame Impala's Kevin Parker, Mike WiLL Made It and JPEGMAFIA.",
+        "Sheffield also pointed to the Korean folk song that gives ARIRANG its name and is sampled on the track \"Body to Body.\" Another track, \"No. 29,\" features the sound of the sacred bell of King Seongdeok, a Korean cultural treasure cast more than 1,200 years ago.",
+        "Rolling Stone's list spans a range of genres. Olivia Rodrigo's You Seem Pretty Sad for a Girl So in Love took the top spot, while the magazine also highlighted releases by artists including Phoebe Bridgers, Raye and Tinashe."
+      ],
+      "socialCaption": "BTS's ARIRANG has landed on Rolling Stone's year-end albums list. Read on HallyuScope for its ranking and the tracks the magazine highlighted.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#ARIRANG",
+        "#RollingStone",
+        "#BestAlbums2026"
+      ],
+      "seoDescription": "BTS's ARIRANG ranks No. 26 on Rolling Stone's best albums of 2026 list, with the magazine highlighting its Korean cultural references and production.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c6ad442f6ef1",
       "createdAt": "2026-12-04T02:31:59.518Z",
