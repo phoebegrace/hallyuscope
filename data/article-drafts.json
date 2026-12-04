@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-03T23:30:54.833Z",
+  "updatedAt": "2026-12-04T00:31:22.727Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1b02e58a16ca",
+      "createdAt": "2026-12-04T00:31:20.059Z",
+      "status": "published",
+      "publishedAt": "2026-12-04T00:31:20.059Z",
+      "sourcePublishedAt": "2026-12-03T23:55:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "galaxy-corporation-denies-g-dragon-contract-expiration-rumors",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BIGBANG&#8217;s G-Dragon&#8217;s Agency Denies Rumors Of His Departure",
+        "url": "https://www.soompi.com/article/1893538wpp/bigbangs-g-dragons-agency-denies-rumors-of-his-departure"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893538wpp/bigbangs-g-dragons-agency-denies-rumors-of-his-departure",
+          "chars": 598,
+          "depth": 1
+        },
+        {
+          "publisher": "Mk",
+          "url": "https://www.mk.co.kr/news/hot-issues/12224830",
+          "chars": 608,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Galaxy Corporation has denied rumors that G-Dragon is leaving the agency"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-04T00:31:20.058Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1b02e58a16ca.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04085310/G-Dragon.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Galaxy Corporation Denies G-Dragon Contract Expiration Rumors",
+      "dek": "The agency says it plans to keep working with the BIGBANG member after rumors that his exclusive contract had expired.",
+      "body": [
+        "Galaxy Corporation has denied rumors that G-Dragon is leaving the agency, saying the BIGBANG member's exclusive contract has not expired.",
+        "A representative addressed the speculation on December 3, telling Maeil Business Newspaper's Star Today that the agency plans to continue working with the artist. The representative declined to share specifics about the length of his contract.",
+        "G-Dragon signed an exclusive contract with Galaxy Corporation in December 2023, following his departure from longtime agency YG Entertainment in June of that year.",
+        "The agency's response comes as G-Dragon marks BIGBANG's 20th anniversary with fellow members Taeyang and Daesung. The group released the song “GiiiRIP” and is currently on an anniversary world tour."
+      ],
+      "socialCaption": "Galaxy Corporation has responded to rumors about G-Dragon's contract. Read on HallyuScope for the agency's statement and the latest on BIGBANG.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GDragon",
+        "#BIGBANG",
+        "#GalaxyCorporation",
+        "#GiiiRIP"
+      ],
+      "seoDescription": "Galaxy Corporation denies rumors that G-Dragon's exclusive contract has expired and says it plans to continue working with the BIGBANG member.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "edf218ef726f",
       "createdAt": "2026-12-03T12:01:15.620Z",
