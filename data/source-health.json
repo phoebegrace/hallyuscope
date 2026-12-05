@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:01:21.012Z",
+  "updatedAt": "2026-12-05T02:01:15.790Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 58
+      "ms": 304
     },
     {
       "source": "JYP Entertainment",
@@ -17,7 +17,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": true,
       "count": 15,
-      "ms": 54
+      "ms": 129
     },
     {
       "source": "Soompi",
@@ -25,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 225
+      "ms": 330
     },
     {
       "source": "Kpopmap",
@@ -33,7 +33,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 144
+      "ms": 162
     },
     {
       "source": "Google News · K-pop",
@@ -41,7 +41,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 640
+      "ms": 602
     },
     {
       "source": "Google News · PH concerts",
@@ -49,7 +49,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 68,
-      "ms": 499
+      "ms": 495
     },
     {
       "source": "Google News · PH shows",
@@ -57,7 +57,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 470
+      "ms": 490
     },
     {
       "source": "Google News · PH announcements",
@@ -65,7 +65,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 72,
-      "ms": 451
+      "ms": 563
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +73,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 554
+      "ms": 589
     }
   ]
 }
