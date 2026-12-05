@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-05T18:01:35.534Z",
+  "updatedAt": "2026-12-05T19:01:47.913Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "5d5a7682e8ec",
+      "createdAt": "2026-12-05T19:01:46.051Z",
+      "status": "published",
+      "publishedAt": "2026-12-05T19:01:46.051Z",
+      "sourcePublishedAt": "2026-12-05T16:56:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ateez-itzy-and-monsta-x-perform-at-2026-asia-artist-awards-day-1",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Performances From 2026 Asia Artist Awards &#8211; DAY 1",
+        "url": "https://www.soompi.com/article/1894035wpp/performances-from-2026-asia-artist-awards-day-1"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894035wpp/performances-from-2026-asia-artist-awards-day-1",
+          "chars": 1929,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The performances took place at the 2026 Asia Artist Awards."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-05T19:01:46.046Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/5d5a7682e8ec.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06031439/aaa_75aa67.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "ATEEZ, ITZY and MONSTA X perform at 2026 Asia Artist Awards Day 1",
+      "dek": "The first day of the Asia Artist Awards brought soloists, groups and collaborations to the stage at Kaohsiung National Stadium.",
+      "body": [
+        "ATEEZ, ITZY and MONSTA X were among the artists who performed on the first day of the 2026 Asia Artist Awards, held December 5 at Kaohsiung National Stadium.",
+        "According to Soompi, ATEEZ performed “UP,” “Drip” and “BAD,” while ITZY took the stage with “THAT’S A NO NO,” “Imaginary Friend” and “Motto.” MONSTA X presented “Type X,” “Tuscan Leather” and “MAGIC.”",
+        "The performance lineup also included collaborations. Kihyun and Wonpil performed “Youth” and “Welcome to the Show” together. Yena was joined by Lee Da Hee for “U” before performing “Catch Catch,” while WOODZ performed “To My January” with Yoon Kyung Ho, followed by “Stray” and “Come into my world!”",
+        "Among the other solo stages, Joohoney performed “Gwang” and “STING,” Yeonjun presented “Baby Wassup?” and “Ice Cream,” and Wonpil sang “Toxic Love” and “Highs and Lows.” Dayoung performed “What’s a girl to do.”",
+        "Group performances included RIIZE with “Overdrive” and “Do your dance,” KISS OF LIFE with “Who is she” and “WHAT!,” and Hearts2Hearts with “Lemon Tang” and “RUDE!” ALLDAY PROJECT performed “DO IT LIKE THIS,” “TALK” and “CRASH.”",
+        "The first day also featured stages from OURBIRTHDAY, LNGSHOT, KickFlip, RESCENE, &TEAM, Accusefive, Xdinary Heroes and SUPER JUNIOR-D&E."
+      ],
+      "socialCaption": "ATEEZ, ITZY, MONSTA X and more took the stage at the 2026 Asia Artist Awards. Read on HallyuScope for the Day 1 performance roundup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#AsiaArtistAwards",
+        "#ATEEZ",
+        "#ITZY",
+        "#MONSTAX"
+      ],
+      "seoDescription": "See the 2026 Asia Artist Awards Day 1 performance lineup, featuring ATEEZ, ITZY, MONSTA X, RIIZE, KISS OF LIFE and more artists in Kaohsiung.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "00cc2de7a8de",
       "createdAt": "2026-12-05T17:01:39.528Z",
