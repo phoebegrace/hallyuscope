@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:50:45.000Z",
+  "updatedAt": "2026-12-05T13:00:38.012Z",
   "note": "Upcoming Philippine K-pop events seeded only from currently verified official ticketing or venue sources. ticketUrl must remain an official promoter, venue, or ticketing destination.",
   "items": [
     {
@@ -82,6 +82,23 @@
       "guideUrl": "/article/le-sserafim-manila-concert-2026-guide"
     },
     {
+      "id": "le-sserafim-2026-12-06",
+      "artist": "LE SSERAFIM",
+      "tour": "2026 LE SSERAFIM TOUR PUREFLOW IN MANILA DECEMBER 6",
+      "date": "2026-12-06",
+      "venue": "SM Mall Of Asia Arena",
+      "city": "Pasay",
+      "type": "Concert",
+      "status": "Ticket listing available",
+      "ticketUrl": "https://www.smtickets.com/events/view/18422",
+      "ticketProvider": "SM Tickets",
+      "sourceUrl": "https://www.smtickets.com/events/view/18422",
+      "sourceName": "SM Tickets",
+      "sourceClass": "official",
+      "poster": "https://images1.smtickets.com/images/portrait_25082026140214.jpg",
+      "lastCheckedAt": "2026-12-05T13:00:38.012Z"
+    },
+    {
       "id": "nct-127-neo-city-redline-manila-2026",
       "artist": "NCT 127",
       "tour": "NCT 127 5TH TOUR NEO CITY MANILA - THE REDLINE",
@@ -101,7 +118,7 @@
       "sourceUrl": "https://www.smtickets.com/events/view/18436",
       "sourceName": "SM Tickets",
       "sourceClass": "official",
-      "lastCheckedAt": "2026-12-05T12:30:38.762Z",
+      "lastCheckedAt": "2026-12-05T13:00:38.012Z",
       "guideUrl": "/article/nct-127-manila-concert-2026-guide"
     },
     {
@@ -396,5 +413,5 @@
       "seatPlan": null
     }
   ],
-  "lastCheckedAt": "2026-12-05T12:30:38.762Z"
+  "lastCheckedAt": "2026-12-05T13:00:38.012Z"
 }
