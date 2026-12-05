@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-05T06:31:31.165Z",
+  "updatedAt": "2026-12-05T07:31:46.748Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a8a52f6402b3",
+      "createdAt": "2026-12-05T07:31:42.507Z",
+      "status": "published",
+      "publishedAt": "2026-12-05T07:31:42.507Z",
+      "sourcePublishedAt": "2026-12-05T07:05:57.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "white-blast-passes-1-million-moviegoers-after-17-days-atop-korean-box-office",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;White Blast&#8221; Surpasses 1 Million Moviegoers After Topping Box Office For 17 Days In A Row",
+        "url": "https://www.soompi.com/article/1893959wpp/white-blast-surpasses-1-million-moviegoers-after-topping-box-office-for-17-days-in-a-row"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893959wpp/white-blast-surpasses-1-million-moviegoers-after-topping-box-office-for-17-days-in-a-row",
+          "chars": 852,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/408/0000330242",
+          "chars": 437,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Soompi cited a report that White Blast topped the weekend box office for two consecutive weeks."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-05T07:31:42.506Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a8a52f6402b3.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/05160437/White-Blast.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "White Blast Passes 1 Million Moviegoers After 17 Days Atop Korean Box Office",
+      "dek": "The mystery thriller starring Kim Yun Seok and Koo Kyo Hwan reached the milestone on its 18th day in theaters.",
+      "body": [
+        "White Blast has passed 1 million moviegoers in South Korea after spending 17 consecutive days at No. 1 at the box office.",
+        "The Korean Film Council announced on December 5 that the thriller had recorded 1,000,105 admissions as of 2:15 p.m. KST, according to Soompi. The film reached the mark on its 18th day in theaters following its November 18 release.",
+        "White Blast also topped the weekend box office for two consecutive weeks, according to a report cited by Soompi.",
+        "Set at a rural train station cut off by a heavy snowstorm, the film follows stationmaster Gap Soo, played by Kim Yun Seok, and his newly appointed successor Hyun Taek, played by Koo Kyo Hwan. Gap Soo is nearing retirement when the two encounter a mysterious body at the station."
+      ],
+      "socialCaption": "White Blast has crossed 1 million admissions after a 17-day run at No. 1. Read more about the thriller's box office milestone on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#WhiteBlast",
+        "#KimYunSeok",
+        "#KooKyoHwan",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "White Blast, starring Kim Yun Seok and Koo Kyo Hwan, passes 1 million moviegoers after 17 consecutive days atop the South Korean box office.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "22487e17b1db",
       "createdAt": "2026-12-05T03:31:36.391Z",
