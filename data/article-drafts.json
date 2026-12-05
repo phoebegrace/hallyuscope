@@ -1,8 +1,136 @@
 {
-  "updatedAt": "2026-12-05T02:28:40.524Z",
+  "updatedAt": "2026-12-05T03:31:49.343Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "22487e17b1db",
+      "createdAt": "2026-12-05T03:31:36.391Z",
+      "status": "published",
+      "publishedAt": "2026-12-05T03:31:36.391Z",
+      "sourcePublishedAt": "2026-12-05T03:23:04.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "good-partner-2-hits-10-5-percent-as-the-perfect-lie-rises-ahead-of-finale",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;Good Partner 2&#8221; Ratings Break Into Double Digits + &#8220;The Perfect Lie&#8221; Heads Into Finale On Rise",
+        "url": "https://www.soompi.com/article/1893906wpp/good-partner-2-ratings-break-into-double-digits-the-perfect-lie-heads-into-finale-on-rise"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893906wpp/good-partner-2-ratings-break-into-double-digits-the-perfect-lie-heads-into-finale-on-rise",
+          "chars": 695,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/311/0002087253",
+          "chars": 1735,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Meanwhile, MBC's The Perfect Lie rose to an average nationwide rating of 5.1 percent ahead of its series finale."
+        ],
+        "missingKeyFacts": [
+          "Kim Ji Sang discovers that Jin Yoo Hee is having an affair, while she plans to divorce him.",
+          "A recording of hurtful remarks about Kim Jae Hee prompts Cha Eun Kyung to seek Kang Hye Sung's help."
+        ],
+        "checkedAt": "2026-12-05T03:31:36.390Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/22487e17b1db.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/05122046/Good-Partner-2-The-Perfect-Lie.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Good Partner 2 Hits 10.5 Percent as The Perfect Lie Rises Ahead of Finale",
+      "dek": "The SBS drama reached a season high with its fifth episode, while MBC's The Perfect Lie climbed to 5.1 percent.",
+      "body": [
+        "SBS's Good Partner 2 has crossed the double-digit ratings mark just five episodes into its second season. Its December 4 broadcast earned an average nationwide rating of 10.5 percent, according to Nielsen Korea.",
+        "Soompi reported that the figure was a season high and the highest rating for any program that week. The episode also recorded a 10.2 percent rating in the Seoul metropolitan area and reached a peak of 11.9 percent, according to Xports News.",
+        "Meanwhile, MBC's The Perfect Lie rose to an average nationwide rating of 5.1 percent ahead of its series finale. That placed it just below its personal best of 5.2 percent, recorded two weeks earlier.",
+        "In Good Partner 2, the latest episode followed Cha Eun Kyung, played by Jang Nara, as tensions involving her daughter Kim Jae Hee and former husband Kim Ji Sang intensified. Kim Ji Sang later approached Eun Kyung to handle his divorce case.",
+        "The episode ended with Eun Kyung asking Kang Hye Sung, played by Kim Hye Yoon, to work with her on a divorce plan intended to protect the family. Kim Hye Yoon joined the cast for the second season, while Jang Nara returns after winning the 2024 SBS Drama Awards' top prize for the first season."
+      ],
+      "socialCaption": "Good Partner 2 has reached double-digit ratings, while The Perfect Lie is gaining viewers before its finale. Read the ratings and episode details on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#ThePerfectLie",
+        "#JangNara",
+        "#KimHyeYoon"
+      ],
+      "seoDescription": "Good Partner 2 reaches a 10.5 percent nationwide rating with episode 5, while The Perfect Lie rises to 5.1 percent ahead of its series finale.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "1aa057b66d27",
+      "createdAt": "2026-12-05T03:31:47.414Z",
+      "status": "published",
+      "publishedAt": "2026-12-05T03:31:47.414Z",
+      "sourcePublishedAt": "2026-12-05T02:30:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "soompi-s-k-drama-watchlist-spans-murder-mysteries-and-second-chance-romance",
+      "source": {
+        "publisher": "Soompi",
+        "title": "8 K-Dramas That Aren&#8217;t Recommended Enough",
+        "url": "https://www.soompi.com/article/1890013wpp/8-k-dramas-that-arent-recommended-enough"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1890013wpp/8-k-dramas-that-arent-recommended-enough",
+          "chars": 7312,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Soompi also recommends a romance starring Ju Ji Hoon and Jung Yu Mi as childhood enemies who reunite after 18 years.",
+          "The watchlist includes “A Gentleman’s Dignity,” starring Jang Dong Gun and Kim Ha Neul."
+        ],
+        "checkedAt": "2026-12-05T03:31:47.414Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1aa057b66d27.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/24115045/come-and-hug-me-cinderella-at-2am.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Soompi’s K-drama watchlist spans murder mysteries and second-chance romance",
+      "dek": "From the acclaimed thriller “Beyond Evil” to the office romance “Cinderella at 2AM,” the recommendations offer several ways to refresh a watchlist.",
+      "body": [
+        "Looking for a K-drama to add to your queue? Soompi has highlighted a mix of series it believes deserve more recommendations, including a Baeksang-winning thriller, romantic comedies and a 50-episode family drama.",
+        "“Beyond Evil” follows Han Joo Won, played by Yeo Jin Goo, as the police officer transfers from Seoul to a small town and investigates murders from 20 years earlier. His partner Lee Dong Sik, played by Shin Ha Kyun, becomes his main suspect. The series earned three wins from seven nominations at the 57th Baeksang Arts Awards.",
+        "For a lighter reunion story, “Serendipity’s Embrace” stars Kim So Hyun as Lee Hong Joo, who unexpectedly meets her first love Kang Hoo Young, played by Chae Jong Hyeop, a decade after their relationship ended.",
+        "Another former couple faces a different obstacle in “Cinderella at 2AM.” Shin Hyun Been plays team leader Ha Yun Seo, who accepts money from the mother of her younger boyfriend Seo Ju Won, played by Moon Sang Min, to end their relationship. Ju Won, the son of the family that owns their company, hopes to win her back.",
+        "Viewers in the mood for family secrets can turn to “Seo Yeong, My Daughter,” starring Lee Bo Young and Lee Sang Yoon as a married couple whose relationship is tested by revelations about her family. For a darker romance, “Hundred Million Stars From the Sky” pairs Seo In Guk and Jung So Min as two people drawn together despite a difficult first impression."
+      ],
+      "socialCaption": "From a small-town murder mystery to a second-chance romance, these K-dramas offer plenty to explore. Read on HallyuScope for the watchlist picks.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDramas",
+        "#BeyondEvil",
+        "#SerendipitysEmbrace",
+        "#CinderellaAt2AM"
+      ],
+      "seoDescription": "Explore Soompi’s K-drama recommendations, from the thriller Beyond Evil to Serendipity’s Embrace and the office romance Cinderella at 2AM.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1c2d4c133651",
       "createdAt": "2026-12-04T09:31:41.252Z",
