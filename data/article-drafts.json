@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-05T16:01:18.935Z",
+  "updatedAt": "2026-12-05T17:01:41.344Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "00cc2de7a8de",
+      "createdAt": "2026-12-05T17:01:39.528Z",
+      "status": "published",
+      "publishedAt": "2026-12-05T17:01:39.528Z",
+      "sourcePublishedAt": "2026-12-05T16:58:57.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ateez-itzy-and-riize-take-top-music-honors-on-first-day-of-2026-asia-artist-awards",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Winners Of 2026 Asia Artist Awards &#8211; DAY 1",
+        "url": "https://www.soompi.com/article/1894079wpp/winners-of-2026-asia-artist-awards-day-1"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894079wpp/winners-of-2026-asia-artist-awards-day-1",
+          "chars": 1463,
+          "depth": 1
+        },
+        {
+          "publisher": "Starnewskorea",
+          "url": "https://www.starnewskorea.com/music/2026/12/05/2026120523435617666",
+          "chars": 723,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "ATEEZ received the Album of the Year grand prize, while ITZY won Music Icon of the Year and RIIZE took Stage of the Year."
+        ],
+        "missingKeyFacts": [
+          "The event was streamed worldwide exclusively on Disney+ and broadcast locally by SETTV on a one-hour delay."
+        ],
+        "checkedAt": "2026-12-05T17:01:39.526Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/00cc2de7a8de.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06014726/aaa.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "ATEEZ, ITZY and RIIZE take top music honors on first day of 2026 Asia Artist Awards",
+      "dek": "Go Youn Jung and Kim Seon Ho also received acting grand prizes at the ceremony in Kaohsiung.",
+      "body": [
+        "ATEEZ, ITZY and RIIZE were among the major winners as the 2026 Asia Artist Awards opened on December 5 at Kaohsiung National Stadium.",
+        "ATEEZ received the Album of the Year grand prize, while ITZY won Music Icon of the Year and RIIZE took Stage of the Year. TWICE's Tzuyu and ZEROBASEONE's Sung Han Bin hosted the first day of the two-day event.",
+        "On the acting side, Go Youn Jung and Kim Seon Ho of “Can This Love Be Translated?” received grand prizes for Best Actress and Best Actor of the Year in the OTT category. The pair also won the Best Couple award, according to Star News.",
+        "Other music winners included Hearts2Hearts, who received Best Music Video for “RUDE!” as well as a Best Artist award. Yena, Naniwa Danshi, &TEAM and DAY6's Wonpil were also named Best Artist winners in the singer category.",
+        "TXT's Yeonjun and MONSTA X's Joohoney won Best Musician in the solo category, while NEXZ and ALLDAY PROJECT won in the group category. KISS OF LIFE received Best Dance Performance for a group.",
+        "TWICE's Dahyun won Rookie of the Year in the actor category and shared the Best Presence of K-pop honor with Yeonjun. LNGSHOT and OURBIRTHDAY received Rookie of the Year awards in the singer category."
+      ],
+      "socialCaption": "ATEEZ, ITZY and RIIZE picked up major honors at the 2026 Asia Artist Awards. Read on HallyuScope for more first-day winners.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#AsiaArtistAwards",
+        "#ATEEZ",
+        "#ITZY",
+        "#RIIZE"
+      ],
+      "seoDescription": "ATEEZ, ITZY and RIIZE won major music honors on day one of the 2026 Asia Artist Awards, while Go Youn Jung and Kim Seon Ho took acting prizes.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a8a52f6402b3",
       "createdAt": "2026-12-05T07:31:42.507Z",
