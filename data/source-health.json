@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:30:42.930Z",
+  "updatedAt": "2026-12-06T11:31:14.919Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 58
+      "ms": 108
     },
     {
       "source": "JYP Entertainment",
@@ -17,7 +17,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": true,
       "count": 15,
-      "ms": 55
+      "ms": 96
     },
     {
       "source": "Soompi",
@@ -25,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 290
+      "ms": 314
     },
     {
       "source": "Kpopmap",
@@ -33,7 +33,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 141
+      "ms": 120
     },
     {
       "source": "Google News · K-pop",
@@ -41,15 +41,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 566
+      "ms": 632
     },
     {
       "source": "Google News · PH concerts",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 64,
-      "ms": 448
+      "count": 63,
+      "ms": 399
     },
     {
       "source": "Google News · PH shows",
@@ -57,7 +57,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 559
+      "ms": 527
     },
     {
       "source": "Google News · PH announcements",
@@ -65,15 +65,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 68,
-      "ms": 436
+      "ms": 572
     },
     {
       "source": "Google News · comebacks",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28comeback+OR+album+OR+single+OR+teaser%29+when%3A21d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 99,
-      "ms": 502
+      "count": 100,
+      "ms": 550
     }
   ]
 }
