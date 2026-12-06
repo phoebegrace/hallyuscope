@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-06T01:01:34.344Z",
+  "updatedAt": "2026-12-06T02:01:09.138Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "862babf45e6c",
+      "createdAt": "2026-12-06T02:01:07.326Z",
+      "status": "published",
+      "publishedAt": "2026-12-06T02:01:07.326Z",
+      "sourcePublishedAt": "2026-12-06T01:52:46.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "gift-and-sacred-jewel-debut-as-good-partner-2-hits-ratings-high",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;GIFT&#8221; And &#8220;Sacred Jewel&#8221; Premiere To Promising Ratings + &#8220;Good Partner 2&#8221; Soars To New High",
+        "url": "https://www.soompi.com/article/1894126wpp/gift-and-sacred-jewel-premiere-to-promising-ratings-good-partner-2-soars-to-new-high"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894126wpp/gift-and-sacred-jewel-premiere-to-promising-ratings-good-partner-2-soars-to-new-high",
+          "chars": 1669,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/465/0000021545",
+          "chars": 955,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-06T02:01:07.325Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/862babf45e6c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06104953/GIFT-Sacred-Jewel-Good-Partner-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "GIFT and Sacred Jewel debut as Good Partner 2 hits ratings high",
+      "dek": "The two new weekend dramas opened above 3 percent nationwide, while Good Partner 2 reached a season best with its sixth episode.",
+      "body": [
+        "tvN's GIFT and JTBC's Sacred Jewel joined the weekend drama lineup on December 5, debuting with nationwide ratings of 3.8 percent and 3.1 percent, respectively, according to Nielsen Korea.",
+        "SBS's Good Partner 2, meanwhile, climbed to a new high of 14.6 percent nationwide with its sixth episode. It led its time slot and was Saturday's most-watched miniseries.",
+        "The drama also drew a 5.0 percent rating among viewers ages 20 to 49, making it the most-watched program across all genres in that demographic in December so far.",
+        "Airing opposite Good Partner 2, MBC's The Perfect Lie ended its run with a 5.2 percent nationwide rating. The finale matched the show's previous personal best.",
+        "KBS 2TV's Love on the Menu recorded 16.2 percent nationwide, its highest Saturday rating yet and the highest for any program during the week. Fellow KBS 2TV drama Sword & Silence also reached a new personal best, rising to 4.9 percent.",
+        "In GIFT, Kim Woo Bin plays Jung Min Yong, a professional baseball pitching coach who gains the ability to see players' talent grades and detailed abilities after an accident. The first episode sets up his move to coach the baseball team at Deokcheon High School."
+      ],
+      "socialCaption": "GIFT and Sacred Jewel are off to a start, while Good Partner 2 has a new ratings high. Read the weekend breakdown on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GIFT",
+        "#SacredJewel",
+        "#GoodPartner2",
+        "#KimWooBin"
+      ],
+      "seoDescription": "GIFT and Sacred Jewel premiere above 3 percent nationwide as Good Partner 2 reaches a new ratings high. See the weekend K-drama ratings.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "5d5a7682e8ec",
       "createdAt": "2026-12-05T19:01:46.051Z",
