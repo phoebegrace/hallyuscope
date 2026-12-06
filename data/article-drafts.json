@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-06T08:31:37.664Z",
+  "updatedAt": "2026-12-06T09:31:31.057Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "7ecdfa6fa5ed",
+      "createdAt": "2026-12-06T09:31:29.083Z",
+      "status": "published",
+      "publishedAt": "2026-12-06T09:31:29.083Z",
+      "sourcePublishedAt": "2026-12-06T08:58:50.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "park-min-young-and-yook-sungjae-share-laughs-in-new-nine-to-six-making-of-video",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Park Min Young And Yook Sungjae Are All Smiles While Filming Romantic Scenes On Set Of &#8220;Nine To Six&#8221;",
+        "url": "https://www.soompi.com/article/1894200wpp/watch-park-min-young-and-yook-sungjae-are-all-smiles-while-filming-romantic-scenes-on-set-of-nine-to-six"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894200wpp/watch-park-min-young-and-yook-sungjae-are-all-smiles-while-filming-romantic-scenes-on-set-of-nine-to-six",
+          "chars": 1006,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Yook Sungjae playfully signals to the behind-the-scenes camera that he wants to go home and sleep once filming is over.",
+          "ride the merry-go-round, pose for pictures and eat ice cream"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-06T09:31:29.081Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7ecdfa6fa5ed.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06175528/nine-to-six-2.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Park Min Young and Yook Sungjae Share Laughs in New Nine to Six Making-of Video",
+      "dek": "The SBS drama's latest behind-the-scenes video follows the actors as they film romantic moments and an amusement park outing.",
+      "body": [
+        "Park Min Young and Yook Sungjae bring their own ideas to the set in a new making-of video for SBS's Nine to Six, with plenty of laughs along the way.",
+        "The video goes behind the scenes of episodes 3 and 4, including a romantic scene in which the two actors lie on the ground together. As they work through the moment, they exchange suggestions that keep each other laughing, Soompi reported.",
+        "The footage also follows the pair to an amusement park, where they film in extreme heat. Yook Sungjae playfully signals to the behind-the-scenes camera that he wants to go home and sleep once filming is over.",
+        "Despite the weather, the actors continue to enjoy themselves as they ride the merry-go-round, pose for pictures and eat ice cream.",
+        "Nine to Six airs on Wednesdays and Thursdays at 9 p.m. KST."
+      ],
+      "socialCaption": "Park Min Young and Yook Sungjae share laughs between takes on Nine to Six. Read on HallyuScope for a look at their latest behind-the-scenes moments.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ParkMinYoung",
+        "#YookSungjae",
+        "#NineToSix",
+        "#SBSDRAMA"
+      ],
+      "seoDescription": "Park Min Young and Yook Sungjae share laughs while filming romantic scenes and an amusement park outing in a new Nine to Six making-of video.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "137a59a0864d",
       "createdAt": "2026-12-06T05:31:41.971Z",
