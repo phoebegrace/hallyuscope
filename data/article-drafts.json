@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-06T17:01:24.882Z",
+  "updatedAt": "2026-12-06T18:01:54.410Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c42262ab5bff",
+      "createdAt": "2026-12-06T18:01:52.251Z",
+      "status": "published",
+      "publishedAt": "2026-12-06T18:01:52.251Z",
+      "sourcePublishedAt": "2026-12-06T17:16:57.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cortis-wins-two-grand-prizes-on-final-day-of-2026-asia-artist-awards",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Winners Of 2026 Asia Artist Awards – DAY 2",
+        "url": "https://www.soompi.com/article/1894303wpp/winners-of-2026-asia-artist-awards-day-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894303wpp/winners-of-2026-asia-artist-awards-day-2",
+          "chars": 1880,
+          "depth": 1
+        },
+        {
+          "publisher": "Starnewskorea",
+          "url": "https://www.starnewskorea.com/star/2026/12/07/2026120623232640691",
+          "chars": 4737,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "TXT received Artist of the Year, while NMIXX won Performance of the Year.",
+          "Kim You Jung and Byeon Woo Seok took Best Actress and Best Actor, respectively, and Park Ji Hoon was named Actor of the Year."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-06T18:01:52.249Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c42262ab5bff.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07021547/2026-Asia-Artist-Awards-Day-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "CORTIS wins two grand prizes on final day of 2026 Asia Artist Awards",
+      "dek": "TXT, NMIXX, Kim You Jung, Byeon Woo Seok and Park Ji Hoon also received grand prizes at the ceremony in Kaohsiung.",
+      "body": [
+        "CORTIS took home two grand prizes as the 2026 Asia Artist Awards concluded on December 6 at Kaohsiung National Stadium. The group won Music Frontier of the Year and Song of the Year for “REDRED,” Soompi reported.",
+        "TXT received Artist of the Year, while NMIXX won Performance of the Year. In the acting categories, Kim You Jung and Byeon Woo Seok took Best Actress and Best Actor, respectively, and Park Ji Hoon was named Actor of the Year.",
+        "NMIXX and Byeon Woo Seok each finished the second day with three awards. NMIXX also won Best Vocal Performance and a female Popularity Award. Byeon added a male Popularity Award and an Asia Celebrity Award to his grand prize.",
+        "TXT also received Best Vocal Performance, while Park Ji Hoon won Iconic Artist. IVE's Jang Won Young and actor Ji Chang Wook hosted the second day of the ceremony. Jang also received the Muse and Asia Celebrity awards.",
+        "The Best Artist awards for singers went to BTS, IVE, ZEROBASEONE, TWS, RESCENE and KiiiKiii. Ji Chang Wook, Kim Hye Yoon and Michieda Shunsuke received the acting equivalent. TWS also won Best Dance Performance in the group category alongside NEXZ.",
+        "ALPHA DRIVE ONE and TUIDE were named Rookie of the Year in the singer category, while Lee Jong Won received the acting award. The Next Generation Award went to tripleS, CLOSE YOUR EYES and LNGSHOT."
+      ],
+      "socialCaption": "CORTIS claimed two grand prizes at the 2026 Asia Artist Awards. Read on HallyuScope for more winners from the final day.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#AsiaArtistAwards",
+        "#CORTIS",
+        "#TXT",
+        "#NMIXX"
+      ],
+      "seoDescription": "CORTIS won two grand prizes at the 2026 Asia Artist Awards. See more Day 2 winners, including TXT, NMIXX, Byeon Woo Seok and Kim You Jung.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "7ecdfa6fa5ed",
       "createdAt": "2026-12-06T09:31:29.083Z",
