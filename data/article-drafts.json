@@ -1,8 +1,138 @@
 {
-  "updatedAt": "2026-12-06T04:31:45.797Z",
+  "updatedAt": "2026-12-06T05:31:55.009Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "137a59a0864d",
+      "createdAt": "2026-12-06T05:31:41.971Z",
+      "status": "published",
+      "publishedAt": "2026-12-06T05:31:41.971Z",
+      "sourcePublishedAt": "2026-12-06T05:24:05.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "stray-kids-this-that-returns-to-billboard-200-top-100",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Stray Kids&#8217; &#8220;THIS &#038; THAT&#8221; Re-Enters Top 100 Of Billboard 200 4 Months After Release",
+        "url": "https://www.soompi.com/article/1894168wpp/stray-kids-this-that-re-enters-top-100-of-billboard-200-4-months-after-release"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894168wpp/stray-kids-this-that-re-enters-top-100-of-billboard-200-4-months-after-release",
+          "chars": 888,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/top-album-sales/",
+          "chars": 8595,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Stray Kids also held at No. 65 on Billboard's Artist 100, marking their 158th overall week on the chart."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-06T05:31:41.969Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/137a59a0864d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06142202/Stray-Kids.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Stray Kids' 'THIS & THAT' Returns to Billboard 200 Top 100",
+      "dek": "The group's 10th mini album climbed to No. 90 in its 16th consecutive week on the chart, four months after its release.",
+      "body": [
+        "Stray Kids' “THIS & THAT” is back in the top 100 of the Billboard 200. The mini album rose 15 places to No. 90, extending its run on the chart to 16 consecutive weeks, Soompi reported.",
+        "The group's 10th mini album debuted at No. 1 on the Billboard 200 in August. Four months after its release, it also placed No. 8 on Billboard's Top Album Sales chart and No. 3 on the World Albums chart.",
+        "“THIS & THAT” was one of four Stray Kids releases on the World Albums chart. The group's latest Japanese mini album, “SUIATSU,” entered at No. 20, while “KARMA” ranked No. 12 and “DO IT” came in at No. 17.",
+        "Stray Kids also held at No. 65 on Billboard's Artist 100, marking their 158th overall week on the chart."
+      ],
+      "socialCaption": "Stray Kids' “THIS & THAT” is back in the Billboard 200 top 100. Read on HallyuScope for the group's latest chart positions.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#StrayKids",
+        "#THISandTHAT",
+        "#SUIATSU",
+        "#Billboard200"
+      ],
+      "seoDescription": "Stray Kids' THIS & THAT climbs to No. 90 on the Billboard 200, while Japanese mini album SUIATSU joins three group releases on the World Albums chart.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "67fde876967d",
+      "createdAt": "2026-12-06T05:31:53.058Z",
+      "status": "published",
+      "publishedAt": "2026-12-06T05:31:53.058Z",
+      "sourcePublishedAt": "2026-12-06T04:42:56.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "illit-s-break-even-marks-fourth-week-on-billboard-200",
+      "source": {
+        "publisher": "Soompi",
+        "title": "ILLIT&#8217;s &#8220;BREAK EVEN&#8221; Becomes Their 1st Album To Chart For 4 Weeks On Billboard 200",
+        "url": "https://www.soompi.com/article/1894149wpp/illits-break-even-becomes-their-1st-album-to-chart-for-4-weeks-on-billboard-200"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894149wpp/illits-break-even-becomes-their-1st-album-to-chart-for-4-weeks-on-billboard-200",
+          "chars": 842,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 8650,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the group's first release to spend four weeks on the Billboard 200",
+          "climbed back to No. 4 on Billboard's World Albums chart",
+          "ILLIT's previous title track, \"It's Me,\" rose to No. 162 on Global Excl. U.S."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-06T05:31:53.057Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/67fde876967d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06133934/ILLIT_bf5055.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "ILLIT's BREAK EVEN marks fourth week on Billboard 200",
+      "dek": "The mini album extends ILLIT's Billboard 200 run after becoming the group's first top 10 entry on the chart.",
+      "body": [
+        "ILLIT's mini album \"BREAK EVEN\" has become the group's first release to spend four weeks on the Billboard 200, ranking No. 178 in its latest week, Soompi reported.",
+        "The album debuted at No. 6 in November, giving ILLIT its first top 10 entry on the chart. Its fourth week on the Billboard 200 comes about a month after the mini album's release.",
+        "\"BREAK EVEN\" also climbed back to No. 4 on Billboard's World Albums chart and placed No. 23 on Top Album Sales.",
+        "On Billboard's global song charts, the mini album's title track \"You're Under Arrest\" ranked No. 40 on Global Excl. U.S. and No. 57 on the Global 200. ILLIT's previous title track, \"It's Me,\" rose to No. 162 on Global Excl. U.S."
+      ],
+      "socialCaption": "ILLIT's BREAK EVEN has reached a new Billboard 200 milestone. Read on HallyuScope for the album and song chart rankings.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ILLIT",
+        "#BREAKEVEN",
+        "#YoureUnderArrest",
+        "#Billboard200"
+      ],
+      "seoDescription": "ILLIT's BREAK EVEN becomes the group's first album to spend four weeks on the Billboard 200, while its title track appears on global charts.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "edcc6135088e",
       "createdAt": "2026-12-06T04:31:43.876Z",
