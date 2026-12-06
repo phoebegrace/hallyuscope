@@ -1,8 +1,69 @@
 {
-  "updatedAt": "2026-12-06T03:31:28.004Z",
+  "updatedAt": "2026-12-06T04:31:45.797Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "edcc6135088e",
+      "createdAt": "2026-12-06T04:31:43.876Z",
+      "status": "published",
+      "publishedAt": "2026-12-06T04:31:43.876Z",
+      "sourcePublishedAt": "2026-12-06T03:55:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "justb-cancels-december-6-japan-concert-over-members-health",
+      "source": {
+        "publisher": "Soompi",
+        "title": "JUSTB Cancels Today&#8217;s Concert In Japan After All Members Fall Ill",
+        "url": "https://www.soompi.com/article/1894141wpp/justb-cancels-todays-concert-in-japan-due-to-all-members-falling-ill"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894141wpp/justb-cancels-todays-concert-in-japan-due-to-all-members-falling-ill",
+          "chars": 1265,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Bain, Siwoo and Sangwoo were experiencing flu-like symptoms due to a cold.",
+          "a doctor advised that it would be difficult to proceed with the concert",
+          "would do its utmost to help the artists recover as quickly as possible"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-06T04:31:43.874Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/edcc6135088e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06125427/JUSTB.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "JUSTB Cancels December 6 Japan Concert Over Members' Health",
+      "dek": "BLUEDOT Entertainment said Lim Jimin has influenza and three other members have flu-like symptoms.",
+      "body": [
+        "JUSTB has canceled its December 6 concert in Japan after several members became ill, agency BLUEDOT Entertainment announced on December 5.",
+        "The agency said Lim Jimin had been diagnosed with influenza and was isolating in separate accommodations from the other members. Bain, Siwoo and Sangwoo were experiencing flu-like symptoms due to a cold.",
+        "BLUEDOT said a doctor advised that it would be difficult to proceed with the concert, also citing the need to look after the health of Geonu and DY. The agency decided to cancel the show with the members' health in mind.",
+        "The canceled performance was part of the group's “2026 JUSTB LIVE IN JAPAN” schedule. BLUEDOT said decisions about subsequent concerts would depend on the progress of the members' recovery.",
+        "In its announcement, the agency apologized to JUSTB's fans, known as ONLYB, for causing concern and said it would do its utmost to help the artists recover as quickly as possible."
+      ],
+      "socialCaption": "JUSTB has canceled its December 6 concert in Japan over health concerns. Read the agency's update on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#JUSTB",
+        "#ONLYB",
+        "#LimJimin",
+        "#JUSTBLIVEINJAPAN"
+      ],
+      "seoDescription": "JUSTB cancels its December 6 concert in Japan after Lim Jimin is diagnosed with influenza and three other members develop flu-like symptoms.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "862babf45e6c",
       "createdAt": "2026-12-06T02:01:07.326Z",
