@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-06T18:01:54.410Z",
+  "updatedAt": "2026-12-06T19:01:04.506Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "868374c02134",
+      "createdAt": "2026-12-06T19:01:01.929Z",
+      "status": "published",
+      "publishedAt": "2026-12-06T19:01:01.929Z",
+      "sourcePublishedAt": "2026-12-06T18:39:59.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-leads-billboard-world-albums-chart-as-stray-kids-and-bts-land-four-entries-each",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT, ATEEZ, Stray Kids, ILLIT, CORTIS, ENHYPEN, P1Harmony, BTS, LNGSHOT, And NewJeans Sweep Top Spots On Billboard World Albums Chart",
+        "url": "https://www.soompi.com/article/1894322wpp/txt-ateez-stray-kids-illit-cortis-enhypen-p1harmony-bts-lngshot-and-newjeans-sweep-top-spots-on-billboard-world-albums-chart"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894322wpp/txt-ateez-stray-kids-illit-cortis-enhypen-p1harmony-bts-lngshot-and-newjeans-sweep-top-spots-on-billboard-world-albums-chart",
+          "chars": 2108,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums/",
+          "chars": 8654,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "LNGSHOT's “S.W.I.S.H.” held No. 14 for a second consecutive week."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "CORTIS became only the second K-pop boy group to have an album spend 20 weeks on the Billboard 200."
+        ],
+        "checkedAt": "2026-12-06T19:01:01.928Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/868374c02134.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07031859/TXT-ATEEZ-Stray-Kids-ILLIT.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "TXT leads Billboard World Albums chart as Stray Kids and BTS land four entries each",
+      "dek": "TXT's “PERFECT STORM” takes the top spot on the chart for the week ending December 5, followed by albums from ATEEZ and Stray Kids.",
+      "body": [
+        "TXT's “PERFECT STORM” has claimed No. 1 on Billboard's World Albums chart, with ATEEZ, Stray Kids and ILLIT also placing in the top five for the week ending December 5.",
+        "The mini album also became TXT's seventh release to debut in the top three of the Billboard 200, Soompi reported. ATEEZ's “GOLDEN HOUR : Part.6” followed at No. 2 on World Albums in its second week, while ranking No. 12 on the Billboard 200.",
+        "Stray Kids had four albums on the World Albums chart. “THIS & THAT” placed No. 3 in its 16th week and returned to the top half of the Billboard 200. Elsewhere, “KARMA” held at No. 12, “DO IT” climbed to No. 17 and Japanese mini album “SUIATSU” entered at No. 20.",
+        "ILLIT's “BREAK EVEN” rose to No. 4 and became the group's first album to spend four weeks on the Billboard 200. CORTIS took No. 5 with “GREENGREEN,” which returned to the Billboard 200 for its 20th week. The group's debut EP, “COLOR OUTSIDE THE LINES,” reached No. 21 on World Albums.",
+        "ENHYPEN's “THE SIN : BLISS” climbed to No. 6, followed by P1Harmony's “BLOW UP” at No. 7. BTS also had four entries, led by “Proof” at No. 9 in its 228th week. “Map of the Soul: 7 ~The Journey~” ranked No. 11, “BTS, THE BEST” rose to No. 15 and “BE” returned at No. 24.",
+        "LNGSHOT's “S.W.I.S.H.” held No. 14 for a second consecutive week, while NewJeans' “Get Up” placed No. 23 in its 168th week on the chart."
+      ],
+      "socialCaption": "TXT tops Billboard's World Albums chart, while Stray Kids and BTS each land four entries. Read the full chart roundup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#StrayKids",
+        "#BTS",
+        "#BillboardWorldAlbums"
+      ],
+      "seoDescription": "TXT tops Billboard's World Albums chart with PERFECT STORM, while Stray Kids and BTS each land four entries. See the week's K-pop chart roundup.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c42262ab5bff",
       "createdAt": "2026-12-06T18:01:52.251Z",
