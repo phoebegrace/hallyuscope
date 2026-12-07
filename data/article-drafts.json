@@ -1,8 +1,135 @@
 {
-  "updatedAt": "2026-12-07T05:01:39.593Z",
+  "updatedAt": "2026-12-07T06:02:03.051Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "ccc992f2b274",
+      "createdAt": "2026-12-07T06:01:47.078Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T06:01:47.078Z",
+      "sourcePublishedAt": "2026-12-07T05:44:38.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-and-lee-jin-uk-face-different-kinds-of-heartbreak-in-new-film-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Suzy And Lee Jin Uk Find Comfort In Shared Heartbreak In “Seven O’Clock Breakfast Club For The Brokenhearted” Teaser",
+        "url": "https://www.soompi.com/article/1894488wpp/watch-suzy-and-lee-jin-uk-find-comfort-in-shared-heartbreak-in-seven-oclock-breakfast-club-for-the-brokenhearted-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894488wpp/watch-suzy-and-lee-jin-uk-find-comfort-in-shared-heartbreak-in-seven-oclock-breakfast-club-for-the-brokenhearted-teaser",
+          "chars": 1668,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001308736",
+          "chars": 660,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Based on a 2012 novel, the film follows flight attendant Sa Gang"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T06:01:47.076Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ccc992f2b274.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07121334/seven-oclock-breakfast-club-for-the-brokenhearted.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Suzy and Lee Jin Uk Face Different Kinds of Heartbreak in New Film Teaser",
+      "dek": "The stars meet at a breakfast gathering for the heartbroken in the upcoming film “Seven O’Clock Breakfast Club for the Brokenhearted.”",
+      "body": [
+        "Suzy and Lee Jin Uk are finding their own ways through heartbreak in a new teaser for “Seven O’Clock Breakfast Club for the Brokenhearted,” which opens in theaters on December 30.",
+        "Based on a 2012 novel, the film follows flight attendant Sa Gang, played by Suzy, and consultant Ji Hoon, played by Lee Jin Uk. They meet at a breakfast gathering where people share stories and mementos from past relationships.",
+        "As Soompi reports, the teaser introduces the pair in the aftermath of their respective breakups. Sa Gang has trouble sleeping as she wrestles with unresolved feelings, while Ji Hoon looks back on his relationship and gradually puts away objects connected to his former partner.",
+        "Their paths cross at the gathering, and the two later travel together in Japan. After their heartbreak mementos are accidentally swapped, they set out to find them, listening to each other’s stories and facing feelings they have yet to resolve along the way.",
+        "Lim Sun Ae directs the film, which also stars Yoo Ji Tae and Geum Sae Rok."
+      ],
+      "socialCaption": "Suzy and Lee Jin Uk navigate lost love in a new film teaser. Read more about their characters and the story on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Suzy",
+        "#LeeJinUk",
+        "#SevenOClockBreakfastClub",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "Suzy and Lee Jin Uk confront lost love in a new teaser for Seven O’Clock Breakfast Club for the Brokenhearted, opening in theaters on December 30.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "f3cb9bbed89f",
+      "createdAt": "2026-12-07T06:02:00.484Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T06:02:00.484Z",
+      "sourcePublishedAt": "2026-12-07T05:11:59.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "crash-2-stills-preview-a-bus-threat-and-police-station-outage",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki And Kwak Sun Young Race To Save Jisung In “Crash 2”",
+        "url": "https://www.soompi.com/article/1894543wpp/lee-min-ki-and-kwak-sun-young-race-to-save-jisung-in-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894543wpp/lee-min-ki-and-kwak-sun-young-race-to-save-jisung-in-crash-2",
+          "chars": 1894,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "After enduring years of violence and abuse from his father, a former soldier",
+          "holds her phone with a tense expression"
+        ],
+        "missingKeyFacts": [
+          "“Crash” was the first Korean drama to focus on traffic crime investigations."
+        ],
+        "checkedAt": "2026-12-07T06:02:00.484Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f3cb9bbed89f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07131432/crash.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Crash 2 Stills Preview a Bus Threat and Police Station Outage",
+      "dek": "Lee Min Ki and Kwak Sun Young's characters face a tense rescue as Jisung watches a suspect from inside a bus.",
+      "body": [
+        "The Traffic Crime Investigation team faces a dangerous rescue in new stills from “Crash 2,” with Ji Dae Se, played by Jisung, caught inside a bus targeted by a bombing suspect.",
+        "As Soompi reports, the images show Cha Yeon Ho, played by Lee Min Ki, hurrying around the scene as he tries to respond to the threat. Kwak Sun Young's Min So Hee holds her phone with a tense expression, while Ji Dae Se carefully watches the suspect from inside the vehicle.",
+        "The drama previously revealed the identity and motive of the person behind the bomb threats. After enduring years of violence and abuse from his father, a former soldier, the suspect sought revenge. His next target was revealed to be the bus his father drives.",
+        "The team also has a separate problem at Namgang Police Station, where a sudden power outage sends officers looking for the cause. The production team said episode 7 will feature both the effort to stop the suspect and a report of a suspected drug-impaired driving accident.",
+        "“Crash 2” follows the 2024 drama “Crash.” In the second installment, the Namgang Police Station team becomes a regional unit under the National Office of Investigation, handling traffic crime cases across the country. Episode 7 airs December 7 at 10 p.m. KST."
+      ],
+      "socialCaption": "A bus threat puts Jisung's character in danger in Crash 2. Read on HallyuScope for what the new stills reveal.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#Jisung"
+      ],
+      "seoDescription": "Crash 2 stills show Lee Min Ki and Kwak Sun Young responding to a bus threat as Jisung's character faces danger inside the vehicle.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "b167a54451f0",
       "createdAt": "2026-12-07T05:01:37.895Z",
