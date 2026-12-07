@@ -1,8 +1,142 @@
 {
-  "updatedAt": "2026-12-07T09:01:38.288Z",
+  "updatedAt": "2026-12-07T10:01:20.956Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "396288994367",
+      "createdAt": "2026-12-07T10:01:06.739Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T10:01:06.739Z",
+      "sourcePublishedAt": "2026-12-07T09:46:25.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-ji-hun-and-park-ju-hyun-face-off-in-sigor-amour-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Ji Hun And Park Ju Hyun Clash At Every Turn In New Drama Teaser",
+        "url": "https://www.soompi.com/article/1894635wpp/watch-kim-ji-hun-and-park-ju-hyun-clash-at-every-turn-in-new-drama-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894635wpp/watch-kim-ji-hun-and-park-ju-hyun-clash-at-every-turn-in-new-drama-teaser",
+          "chars": 2871,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/312/0000787839",
+          "chars": 1324,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Ho Tae chases someone through the streets."
+        ],
+        "copiedPhrases": [
+          "unexpectedly becomes chairman of the local merchants' association",
+          "acting owner of Jinmi Butcher Shop at Myeongsan Market"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T10:01:06.738Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/396288994367.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07183817/sigor-amor-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Ji Hun and Park Ju Hyun Face Off in 'Sigor Amour' Teaser",
+      "dek": "The TV CHOSUN drama follows a debt collection attorney whose life changes after he inherits a building in the countryside.",
+      "body": [
+        "Kim Ji Hun and Park Ju Hyun are headed for a rocky introduction in the new teaser for TV CHOSUN's “Sigor Amour,” a rural romance set to premiere on January 4, 2027.",
+        "Kim plays Ki Ho Tae, a debt collection attorney who has built his life around money. After inheriting an old building in the countryside, he unexpectedly becomes chairman of the local merchants' association and begins helping residents with their everyday problems.",
+        "Park stars as Hong Mi Jin, the resourceful acting owner of Jinmi Butcher Shop at Myeongsan Market. As Soompi reports, the teaser suggests that she and Ho Tae have very different approaches to the people around them.",
+        "The preview shows Ho Tae fighting to protect a bag of money and chasing someone through the streets. Bae Ju Mi, played by Kim Ye Won, challenges his professional title, calling him a loan shark rather than a lawyer.",
+        "Mi Jin, meanwhile, stands up for the market's residents and fixes Ho Tae with a fierce stare. When the pair meet at a police station, she compares their differences to opposite magnetic poles. Ho Tae counters that opposites can also attract.",
+        "Later scenes hint at a shift in their relationship, with Mi Jin treating Ho Tae's wounds and the two hiding together while watching someone. The teaser ends with Ho Tae offering to help Mi Jin protect the place she cares about.",
+        "“Sigor Amour,” a literal title, premieres at 10 p.m. KST."
+      ],
+      "socialCaption": "Kim Ji Hun and Park Ju Hyun clash in the new “Sigor Amour” teaser. Read on HallyuScope for a closer look at their characters and the premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SigorAmour",
+        "#KimJiHun",
+        "#ParkJuHyun",
+        "#TVCHOSUN"
+      ],
+      "seoDescription": "Kim Ji Hun and Park Ju Hyun clash in the new teaser for TV CHOSUN's rural romance drama 'Sigor Amour,' premiering January 4, 2027, at 10 p.m. KST.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "f0abe1413cfe",
+      "createdAt": "2026-12-07T10:01:20.048Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T10:01:20.048Z",
+      "sourcePublishedAt": "2026-12-07T09:32:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "sm-entertainment-pursues-criminal-action-over-stalking-and-privacy-violations",
+      "source": {
+        "publisher": "Soompi",
+        "title": "SM Entertainment Takes Legal Action Against Stalking And Severe Privacy Invasions",
+        "url": "https://www.soompi.com/article/1894734wpp/sm-entertainment-takes-legal-action-against-stalking-and-severe-privacy-invasions"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894734wpp/sm-entertainment-takes-legal-action-against-stalking-and-severe-privacy-invasions",
+          "chars": 2292,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "searched their living spaces without permission and stole personal belongings",
+          "spreading false information or distorting facts about the matter could amount to participation in criminal activity",
+          "the posting, sharing, circulation, editing or reproduction of illegally obtained images and personal information, regardless of their authenticity"
+        ],
+        "missingKeyFacts": [
+          "SM said the illegally circulated images themselves, as well as related content, were entirely false."
+        ],
+        "checkedAt": "2026-12-07T10:01:20.047Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f0abe1413cfe.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/01/19232218/sm-entertainment.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "SM Entertainment pursues criminal action over stalking and privacy violations",
+      "dek": "The agency says it has filed police complaints over alleged intrusions into artists' homes and warned against sharing illegally obtained material.",
+      "body": [
+        "SM Entertainment says it is pursuing criminal action over alleged stalking and privacy violations involving its artists, including intrusions into their homes and the circulation of images online.",
+        "In a statement released December 7, the agency said images shared through social media accounts originated from criminal acts by stalker fans. It alleged that the individuals repeatedly entered artists' private residences, searched their living spaces without permission and stole personal belongings. SM said it had reported the incidents to police and filed criminal complaints.",
+        "The company said it had identified two foreign individuals as the primary suspects. According to SM, both continued stalking after restraining orders were issued and were arrested while committing further offenses.",
+        "SM also said claims attached to the circulated images were false. It warned that spreading false information or distorting facts about the matter could amount to participation in criminal activity.",
+        "The agency said it would take legal action over the posting, sharing, circulation, editing or reproduction of illegally obtained images and personal information, regardless of their authenticity. It added that it would pursue cases without leniency or settlement.",
+        "SM also asked news outlets not to cite or use material derived from the alleged illegal acts, saying it wanted to prevent further harm."
+      ],
+      "socialCaption": "SM Entertainment says it has filed criminal complaints over alleged stalking and privacy violations. Read more about the agency's statement on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SMEntertainment",
+        "#Kpop",
+        "#ArtistPrivacy",
+        "#Stalking"
+      ],
+      "seoDescription": "SM Entertainment says it has filed criminal complaints over alleged stalking and home intrusions, and warns against sharing illegally obtained images.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "07ce31905a58",
       "createdAt": "2026-12-07T08:01:52.403Z",
