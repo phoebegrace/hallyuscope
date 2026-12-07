@@ -1,8 +1,84 @@
 {
-  "updatedAt": "2026-12-07T04:01:40.857Z",
+  "updatedAt": "2026-12-07T05:01:39.593Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "b167a54451f0",
+      "createdAt": "2026-12-07T05:01:37.895Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T05:01:37.895Z",
+      "sourcePublishedAt": "2026-12-07T04:58:16.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ahn-jae-hong-finds-a-mysterious-radio-in-new-signal-part-2-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Ahn Jae Hong Tells His Partner About Finding A Mysterious Walkie-Talkie In “Signal: Part 2” Preview",
+        "url": "https://www.soompi.com/article/1894468wpp/watch-ahn-jae-hong-tells-his-partner-about-finding-a-mysterious-walkie-talkie-in-signal-part-2-preview"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894468wpp/watch-ahn-jae-hong-tells-his-partner-about-finding-a-mysterious-walkie-talkie-in-signal-part-2-preview",
+          "chars": 2126,
+          "depth": 1
+        },
+        {
+          "publisher": "T",
+          "url": "https://t.co/1wWa3OQmlS",
+          "chars": 855,
+          "depth": 2
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/465/0000021560",
+          "chars": 1167,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "with Cha Soo Hyeon and Park Hae Young heading toward Lee Jae Han",
+          "The story then moves 15 years into the past"
+        ],
+        "missingKeyFacts": [
+          "The premiere was delayed amid controversy surrounding Cho Jin Woong, who was omitted from promotional materials but remains in the drama.",
+          "tvN tested replacing Cho Jin Woong using AI but decided it could not preserve the natural flow of the acting and story."
+        ],
+        "checkedAt": "2026-12-07T05:01:37.893Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b167a54451f0.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07113711/signal_5c718b.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Ahn Jae Hong Finds a Mysterious Radio in New Signal: Part 2 Preview",
+      "dek": "A new teaser and poster introduce fresh clues as the thriller prepares to return with Kim Hye Soo and Lee Je Hoon.",
+      "body": [
+        "Ahn Jae Hong's character makes a discovery that could connect him to the central mystery of “Signal: Part 2” in a new preview released ahead of the drama's premiere.",
+        "The tvN series is the second season of the 2016 thriller “Signal,” in which police officers communicate across time through a mysterious walkie-talkie. Kim Hye Soo and Lee Je Hoon return as Cha Soo Hyeon and Park Hae Young, respectively.",
+        "In the preview, Ahn's Bae Geum Ju is hiding from police with another character when he mentions finding a walkie-talkie in a car. He asks whether it belonged to a deceased police officer, but the other person quickly warns him not to raise the subject again.",
+        "As Soompi reported, the opening episode picks up from the original series' ending, with Cha Soo Hyeon and Park Hae Young heading toward Lee Jae Han, played by Cho Jin Woong. The story then moves 15 years into the past, where Bae Geum Ju finds the radio.",
+        "A newly released poster places Bae Geum Ju alongside Cha Soo Hyeon, Park Hae Young and Lee Gyo Shin, a new character played by Jo Woo Jin. Objects scattered around them include a checkered bag, teddy bear, scissors, pager and cassette, each linked to a case or character.",
+        "“Signal: Part 2” premieres on December 7 at 10 p.m. KST, with its first two episodes airing consecutively."
+      ],
+      "socialCaption": "A mysterious radio puts Ahn Jae Hong's character at the center of a new Signal: Part 2 preview. Read on HallyuScope for the teaser and poster details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#AhnJaeHong",
+        "#KimHyeSoo",
+        "#LeeJeHoon"
+      ],
+      "seoDescription": "Ahn Jae Hong finds a mysterious walkie-talkie in a Signal: Part 2 preview, as Kim Hye Soo and Lee Je Hoon return for the tvN thriller's second season.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "6b5a3958b1d0",
       "createdAt": "2026-12-07T04:01:38.755Z",
