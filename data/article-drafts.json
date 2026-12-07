@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-07T00:01:32.610Z",
+  "updatedAt": "2026-12-07T01:01:39.491Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "323c8a941a4c",
+      "createdAt": "2026-12-07T01:01:37.608Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T01:01:37.608Z",
+      "sourcePublishedAt": "2026-12-07T00:29:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "hwang-minhyun-joins-ace-factory-and-reveals-new-profile-photos",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Hwang Minhyun Signs With New Agency + Unveils Profile Photos",
+        "url": "https://www.soompi.com/article/1894407wpp/hwang-minhyun-unveils-profile-photos-after-signing-with-new-agency"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894407wpp/hwang-minhyun-unveils-profile-photos-after-signing-with-new-agency",
+          "chars": 1582,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/109/0005650263",
+          "chars": 1011,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "He made his drama acting debut in the 2020 series “Live On”"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T01:01:37.606Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/323c8a941a4c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07092726/Hwang-Minhyun.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Hwang Minhyun Joins ACE FACTORY and Reveals New Profile Photos",
+      "dek": "The singer and actor is moving to ACE FACTORY after nearly 15 years with PLEDIS Entertainment.",
+      "body": [
+        "Hwang Minhyun has signed an exclusive contract with ACE FACTORY, the agency confirmed on December 7. The announcement comes ahead of the December 14 expiration of his contract with PLEDIS Entertainment, where he spent nearly 15 years.",
+        "ACE FACTORY also unveiled new profile photos of the singer and actor. In a statement, the company said it would support Hwang as he continues to develop his range across performances and acting projects.",
+        "The move places Hwang on a roster that includes actors Lee Jong Suk, Lee Jun Hyuk, Yoo Jae Myung and Yeom Hye Ran. ACE FACTORY works in both artist management and drama production.",
+        "Hwang debuted with NU’EST in March 2012 and later competed on Mnet’s “Produce 101 Season 2” in 2017. He went on to promote with the project group Wanna One before returning to NU’EST.",
+        "He made his drama acting debut in the 2020 series “Live On” and has since appeared in shows including “Alchemy of Souls,” “My Lovely Liar” and “Study Group.” In the latter, he plays Yoon Ga Min, a student whose talent for fighting contrasts with his dedication to studying.",
+        "Hwang is set to reprise that role in “Study Group 2,” scheduled for release in 2027. He has also been confirmed to play Tae Yi Seop in the upcoming tvN office romance “Lee Seop’s Romance.”"
+      ],
+      "socialCaption": "Hwang Minhyun has a new agency and new profile photos. Read on HallyuScope for his career highlights and upcoming roles.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HwangMinhyun",
+        "#ACEFACTORY",
+        "#NUEST",
+        "#StudyGroup"
+      ],
+      "seoDescription": "Hwang Minhyun signs with ACE FACTORY after nearly 15 years at PLEDIS Entertainment. See what is next for the singer and Study Group actor.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "868374c02134",
       "createdAt": "2026-12-06T19:01:01.929Z",
