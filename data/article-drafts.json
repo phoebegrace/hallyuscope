@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-07T02:36:36.726Z",
+  "updatedAt": "2026-12-07T04:01:40.857Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "6b5a3958b1d0",
+      "createdAt": "2026-12-07T04:01:38.755Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T04:01:38.755Z",
+      "sourcePublishedAt": "2026-12-07T03:55:28.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-substitute-puts-its-exam-swap-into-motion-in-episodes-3-and-4",
+      "source": {
+        "publisher": "Soompi",
+        "title": "3 Times Episodes 3-4 Of &#8220;The Substitute&#8221; Kept Us On The Edge Of Our Seats",
+        "url": "https://www.soompi.com/article/1894048wpp/3-times-episodes-3-4-of-the-substitute-kept-us-on-the-edge-of-our-seats"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894048wpp/3-times-episodes-3-4-of-the-substitute-kept-us-on-the-edge-of-our-seats",
+          "chars": 6115,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Geon Tae writes an answer key on a small piece of paper, hides it in a mechanical pencil"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T04:01:38.753Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6b5a3958b1d0.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/06003120/The_Substitute_45.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "The Substitute puts its exam swap into motion in episodes 3 and 4",
+      "dek": "A risky arrangement between two rivals draws a third student into the scheme as the drama's exam-day tension escalates.",
+      "body": [
+        "The proxy exam plan in “The Substitute” takes shape in episodes 3 and 4, as Nam Jae Yeop and Kang Geon Tae move from preparation to a tense switch on test day.",
+        "The two rivals, played by Bae Hyeon Seong and Cha Kang Yoon, first need to learn where they will be sitting. According to Soompi, they break into their school at night to check their admission tickets and record details about classmates assigned to the same exam centers. A patrolling guard adds to the risk, while Jae Yeop's noisy entrance and untidy search threaten to give them away.",
+        "Their exam-day arrangement is more limited than a full substitution. Geon Tae plans to take Jae Yeop's second and fourth period exams, switching seats with him during periods when admission tickets are not checked. Before the first switch, Geon Tae hesitates over sacrificing part of his own CSAT, while Jae Yeop waits in a bathroom stall. He eventually joins him, and they exchange clothes before taking their places.",
+        "Ju Hee Dong, played by Park Yoon Ho, also becomes involved after discovering the arrangement. Rather than confront Geon Tae about it, he asks his friend for help with an English exam. Geon Tae writes an answer key on a small piece of paper, hides it in a mechanical pencil and tosses it toward Hee Dong.",
+        "The scheme leaves more than two students implicated. With police stopping Hee Dong and Jae Yeop, the episodes also raise questions about what comes next for the three classmates."
+      ],
+      "socialCaption": "The exam swap is underway in The Substitute, and a third student is drawn in. Read HallyuScope for the key moments from episodes 3 and 4.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheSubstitute",
+        "#BaeHyeonSeong",
+        "#ChaKangYoon",
+        "#ParkYoonHo"
+      ],
+      "seoDescription": "The Substitute episodes 3 and 4 bring a risky exam swap to life, as Nam Jae Yeop and Kang Geon Tae's scheme draws in classmate Ju Hee Dong.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "e172fd77585e",
       "createdAt": "2026-12-07T02:01:46.079Z",
