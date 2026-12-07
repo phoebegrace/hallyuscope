@@ -1,8 +1,140 @@
 {
-  "updatedAt": "2026-12-07T01:01:39.491Z",
+  "updatedAt": "2026-12-07T02:01:59.303Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "e172fd77585e",
+      "createdAt": "2026-12-07T02:01:46.079Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T02:01:46.079Z",
+      "sourcePublishedAt": "2026-12-07T01:39:24.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "red-velvet-s-yeri-joins-woo-do-hwan-and-chae-soo-bin-in-flowers-are-bait",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Red Velvet&#8217;s Kim Ye Rim Confirmed To Join Woo Do Hwan And Chae Soo Bin In New Drama",
+        "url": "https://www.soompi.com/article/1894419wpp/red-velvets-kim-ye-rim-confirmed-to-join-woo-do-hwan-and-chae-soo-bin-in-new-drama"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894419wpp/red-velvets-kim-ye-rim-confirmed-to-join-woo-do-hwan-and-chae-soo-bin-in-new-drama",
+          "chars": 1780,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/312/0000787807",
+          "chars": 947,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Based on a popular web novel, the romance follows the uneasy cohabitation of Kwon Chae Woo, a man born unable to feel love, and So Yi Yeon, a tree doctor who nearly died because of him."
+        ],
+        "missingKeyFacts": [
+          "Kwon Chae Woo is a congenital psychopath."
+        ],
+        "checkedAt": "2026-12-07T02:01:46.077Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e172fd77585e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07102211/yeri-woo-do-hwan-chae-soo-bin.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Red Velvet's Yeri Joins Woo Do Hwan and Chae Soo Bin in 'Flowers Are Bait'",
+      "dek": "Kim Ye Rim will play a wealthy politician's daughter searching for her missing fiancé in the 2027 SBS drama.",
+      "body": [
+        "Red Velvet member and actor Kim Ye Rim, also known as Yeri, has joined Woo Do Hwan and Chae Soo Bin in the upcoming SBS drama \"Flowers Are Bait,\" which is scheduled to premiere in 2027.",
+        "Based on a popular web novel, the romance follows the uneasy cohabitation of Kwon Chae Woo, a man born unable to feel love, and So Yi Yeon, a tree doctor who nearly died because of him. Woo plays Chae Woo, an elite executive, while Chae takes on the role of Yi Yeon, who does not believe in love.",
+        "Kim will play Seo Ha Yoon, the only daughter of a wealthy, multi-term National Assembly member. Ha Yoon has grown up wanting for nothing and shows little interest in the world around her until she meets Chae Woo. Her fixation on him leads to an engagement, but when he suddenly disappears, she sets out to find him.",
+        "Ha Yoon is described as cold and aloof, though her feelings for Chae Woo are sincere. Her connection to him brings another source of tension to his relationship with Yi Yeon.",
+        "Kim's previous acting credits include both seasons of \"BITCH X RICH,\" as well as \"Azure Spring\" and \"Blue Birthday.\""
+      ],
+      "socialCaption": "Yeri is joining Woo Do Hwan and Chae Soo Bin in a new SBS romance. Read on HallyuScope to find out who she'll play.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Yeri",
+        "#RedVelvet",
+        "#WooDoHwan",
+        "#ChaeSooBin"
+      ],
+      "seoDescription": "Red Velvet's Yeri joins Woo Do Hwan and Chae Soo Bin in the 2027 SBS drama Flowers Are Bait, playing a wealthy woman searching for her missing fiancé.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "76d0c3880d41",
+      "createdAt": "2026-12-07T02:01:57.325Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T02:01:57.325Z",
+      "sourcePublishedAt": "2026-12-07T01:07:55.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "karina-minho-and-dohoon-named-hosts-of-2026-mbc-music-festival",
+      "source": {
+        "publisher": "Soompi",
+        "title": "aespa&#8217;s Karina, SHINee&#8217;s Minho, And TWS&#8217;s Dohoon To Host 2026 MBC Music Festival",
+        "url": "https://www.soompi.com/article/1894421wpp/aespas-karina-shinees-minho-and-twss-dohoon-to-host-2026-mbc-music-festival"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894421wpp/aespas-karina-shinees-minho-and-twss-dohoon-to-host-2026-mbc-music-festival",
+          "chars": 863,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/117/0004131049",
+          "chars": 953,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the first male idol in the festival’s history to serve as a main MC for four consecutive years",
+          "with artists set to pay tribute to songs they love and artists they have long admired"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T02:01:57.324Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/76d0c3880d41.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07100524/Minho-Karina-Dohoon.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Karina, Minho and Dohoon named hosts of 2026 MBC Music Festival",
+      "dek": "The year-end broadcast will bring the three K-pop artists together under the theme “SHOUT OUT.”",
+      "body": [
+        "SHINee’s Minho, aespa’s Karina and TWS’s Dohoon will host the 2026 MBC Music Festival, MBC announced on December 7. The year-end show is scheduled to air on December 31 at 8:50 p.m. KST.",
+        "Minho will become the first male idol in the festival’s history to serve as a main MC for four consecutive years. He previously hosted the 2024 edition alongside Dohoon, while this year’s show will mark Karina’s first time as an MC for the festival.",
+        "Dohoon has also served as an MC on MBC’s “Show! Music Core.” At the music festival, he and Minho will reunite as hosts with Karina joining them for the broadcast.",
+        "The 2026 festival’s theme is “SHOUT OUT,” with artists set to pay tribute to songs they love and artists they have long admired. The concept will bring together K-pop artists to celebrate the music and performers who have inspired them."
+      ],
+      "socialCaption": "Karina, Minho and Dohoon will host MBC’s year-end music festival. Read more about the show’s theme and broadcast time on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Karina",
+        "#Minho",
+        "#Dohoon",
+        "#MBCMusicFestival"
+      ],
+      "seoDescription": "aespa’s Karina, SHINee’s Minho and TWS’s Dohoon will host the 2026 MBC Music Festival on December 31 under the theme SHOUT OUT.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "323c8a941a4c",
       "createdAt": "2026-12-07T01:01:37.608Z",
