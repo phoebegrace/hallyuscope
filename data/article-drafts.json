@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-07T07:01:35.457Z",
+  "updatedAt": "2026-12-07T08:01:53.559Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "07ce31905a58",
+      "createdAt": "2026-12-07T08:01:52.403Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T08:01:52.403Z",
+      "sourcePublishedAt": "2026-12-07T07:31:18.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-joon-gi-and-carrie-wong-face-off-after-a-betrayal-in-kidnap-game",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Joon Gi Finds Himself In A Tight Spot After Carrie Wong Betrays Him In “kiDnap GAME”",
+        "url": "https://www.soompi.com/article/1894648wpp/lee-joon-gi-finds-himself-in-a-tight-spot-after-carrie-wong-betrays-him-in-kidnap-game"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894648wpp/lee-joon-gi-finds-himself-in-a-tight-spot-after-carrie-wong-betrays-him-in-kidnap-game",
+          "chars": 1593,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001308866",
+          "chars": 778,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T08:01:52.402Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/07ce31905a58.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07163111/kidnap-game-01.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Joon Gi and Carrie Wong Face Off After a Betrayal in kiDnap GAME",
+      "dek": "A preview of Episode 10 shows Han Ki Joo racing to stop Janice Lau after their partnership takes a dangerous turn.",
+      "body": [
+        "Lee Joon Gi's Han Ki Joo is facing a former ally in the next episode of kiDnap GAME, after Carrie Wong's Janice Lau makes a move to win the survival game alone.",
+        "New stills and an Episode 10 preview set up a confrontation between the pair, who had worked together through the final stage of the competition. According to Soompi, Han helped Janice complete her mission in Singapore, but she had her own plan for the endgame.",
+        "Hoping to save her lover, Janice invited Han to her home and gave him tea containing sleeping pills. In the preview, he wakes up and pursues her in an attempt to stop her final mission. Janice tells him she has already sent it and claims victory.",
+        "When Han accuses her of deceiving him, Janice says both she and a police officer had been using him. Their exchange leaves Han struggling to regain control as the two former partners become rivals.",
+        "The thriller follows seven people assigned different missions in a kidnapping case spanning Seoul, Tokyo, Taipei, Singapore, Bangkok, Naha and Manila. Each must finish ahead of the others to survive and save their loved ones.",
+        "Episode 10 of kiDnap GAME airs December 8 at 10 p.m. KST on Channel A."
+      ],
+      "socialCaption": "Han Ki Joo and Janice Lau are no longer on the same side. Read on HallyuScope for what the kiDnap GAME preview reveals.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#kiDnapGAME",
+        "#LeeJoonGi",
+        "#CarrieWong",
+        "#KDrama"
+      ],
+      "seoDescription": "Lee Joon Gi and Carrie Wong's characters become rivals in the kiDnap GAME Episode 10 preview after Janice betrays Han Ki Joo in Singapore.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "ccc992f2b274",
       "createdAt": "2026-12-07T06:01:47.078Z",
