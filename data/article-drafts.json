@@ -1,8 +1,198 @@
 {
-  "updatedAt": "2026-12-07T10:01:20.956Z",
+  "updatedAt": "2026-12-07T11:02:21.986Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "bc47730c4a56",
+      "createdAt": "2026-12-07T11:01:51.480Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T11:01:51.480Z",
+      "sourcePublishedAt": "2026-12-07T10:49:01.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "a2o-lite-earns-12th-win-for-debut-track-neon-on-show-k-pop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: A2O LITE Takes 12th Win For &#8220;NEON&#8221; On &#8220;SHOW K-POP&#8221;",
+        "url": "https://www.soompi.com/article/1894802wpp/watch-a2o-lite-takes-12th-win-for-neon-on-show-k-pop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894802wpp/watch-a2o-lite-takes-12th-win-for-neon-on-show-k-pop",
+          "chars": 649,
+          "depth": 1
+        },
+        {
+          "publisher": "T",
+          "url": "https://t.co/aXuxITNfNu",
+          "chars": 727,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T11:01:51.479Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/bc47730c4a56.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07194836/a2o-lite-show-kpop.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "A2O LITE Earns 12th Win for Debut Track 'NEON' on SHOW K-POP",
+      "dek": "The group secured a triple crown on Arirang TV's music show after winning against BIGBANG's 'GiiiRIP.'",
+      "body": [
+        "A2O LITE has added another trophy to its debut run, taking a 12th music show win for “NEON” on Arirang TV's “SHOW K-POP.”",
+        "On the December 7 episode, “NEON” competed for first place against BIGBANG's “GiiiRIP.” A2O LITE won with a total of 8,277 points, Soompi reported.",
+        "The result also marked the third time “NEON” has placed first on “SHOW K-POP,” giving the group a triple crown on the program. The win extends the debut track's music show tally to 12 across all shows.",
+        "A clip of the winner announcement was shared by the A2O LITE International fan account and featured in Soompi's report."
+      ],
+      "socialCaption": "A2O LITE's “NEON” has picked up its 12th music show win. Read on HallyuScope for the score and the group's latest milestone.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#A2OLITE",
+        "#NEON",
+        "#SHOWKPOP",
+        "#BIGBANG"
+      ],
+      "seoDescription": "A2O LITE's debut track “NEON” earns its 12th music show win and a SHOW K-POP triple crown after competing against BIGBANG's “GiiiRIP.”",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "8e83cd55e4ae",
+      "createdAt": "2026-12-07T11:02:04.803Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T11:02:04.803Z",
+      "sourcePublishedAt": "2026-12-07T10:31:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jyp-entertainment-announces-legal-action-over-malicious-posts-about-kickflip",
+      "source": {
+        "publisher": "Soompi",
+        "title": "KickFlip’s Agency Announces Legal Action Against Malicious Posts",
+        "url": "https://www.soompi.com/article/1894788wpp/kickflips-agency-announces-legal-action-against-malicious-posts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894788wpp/kickflips-agency-announces-legal-action-against-malicious-posts",
+          "chars": 2044,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "posts are deleted, accounts are made private or deleted, or usernames are changed",
+          "zero-tolerance policy toward acts that infringe on the group's rights and interests"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T11:02:04.803Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8e83cd55e4ae.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07193132/kickflip-2026-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "JYP Entertainment Announces Legal Action Over Malicious Posts About KickFlip",
+      "dek": "The agency says it is collecting evidence and will pursue criminal complaints and civil claims without settlements or leniency.",
+      "body": [
+        "JYP Entertainment has announced legal action against people responsible for malicious content targeting KickFlip, including false information, defamatory posts and insults.",
+        "In a statement released December 7, the agency said it would continue to pursue criminal complaints and civil claims to protect the group. JYP said it would not offer leniency or reach settlements with offenders, according to Soompi.",
+        "The company said it is monitoring social media and online communities and collecting evidence of posts about KickFlip. It plans to submit the material to investigative authorities and courts in Korea and abroad.",
+        "JYP said the action would apply even if posts are deleted, accounts are made private or deleted, or usernames are changed. The agency reiterated that it would maintain a zero-tolerance policy toward acts that infringe on the group's rights and interests.",
+        "The agency also asked people who become aware of unlawful activity targeting KickFlip to report it through the Fan JYP email address, fan@jype.com."
+      ],
+      "socialCaption": "JYP Entertainment says it is taking legal action over malicious posts targeting KickFlip. Read HallyuScope for the agency's statement and how to report unlawful activity.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KickFlip",
+        "#JYPEntertainment",
+        "#KickFlipNews",
+        "#JYP"
+      ],
+      "seoDescription": "JYP Entertainment announces legal action over malicious posts targeting KickFlip and asks fans to report unlawful activity to the agency.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "1742e659776e",
+      "createdAt": "2026-12-07T11:02:20.875Z",
+      "status": "published",
+      "publishedAt": "2026-12-07T11:02:20.875Z",
+      "sourcePublishedAt": "2026-12-07T10:05:04.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-shin-rock-introduces-her-sports-agent-character-in-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Shin Rock Talks About Her Character In “On Your Ground,” Why She Chose To Star In The Drama, And More",
+        "url": "https://www.soompi.com/article/1894577wpp/kim-shin-rock-talks-about-her-character-in-on-your-ground-why-she-chose-to-star-in-the-drama-and-more"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894577wpp/kim-shin-rock-talks-about-her-character-in-on-your-ground-why-she-chose-to-star-in-the-drama-and-more",
+          "chars": 3830,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/445/0000496556",
+          "chars": 1483,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "professional composure, decisiveness and quick judgment"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-07T11:02:20.874Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1742e659776e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07134756/kim-shin-rok.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Shin Rock introduces her sports agent character in 'On Your Ground'",
+      "dek": "The actor plays an agency CEO and mentor in the upcoming baseball romance, which premieres December 25 on MBC.",
+      "body": [
+        "Kim Shin Rock is stepping into the world of baseball as a sports agency CEO in MBC's upcoming romance 'On Your Ground.'",
+        "The drama follows Kang Hae Hwan, played by Gong Myoung, as he works toward a return to baseball after a setback stalls his career. Han Hyo Joo plays Seo Hee Seung, a former lawyer who becomes an agent and meets Hae Hwan along the way.",
+        "Kim plays Dong Chi Young, the head of sports agency Donghaeng and an established baseball agent known for her judgment and negotiating skills. Chi Young also mentors Hee Seung as she grows into her new profession.",
+        "Speaking about her decision to join the drama, Kim said she was drawn to its encouragement of dreams and comebacks, as well as to Chi Young as an admirable adult. She also expressed gratitude for the chance to work with director Lee Sang Yeob, Soompi reported.",
+        "Kim described her character through three qualities: experience, balance and trust. She sees Chi Young as someone who weighs ideals against reality, recognizes other people's achievements and can apologize sincerely for her own mistakes.",
+        "To prepare for the role, Kim studied interviews and photos of real sports agents. She noticed their energetic presence and considered how to bring that vitality to a character who is more reserved in the script. Her approach focused on Chi Young's professional composure, decisiveness and quick judgment.",
+        "The actor also highlighted trust as central to Chi Young's relationships with players. In Kim's view, the agent is slow to open up, but commits fully to people once that trust is established. She hopes viewers find comfort in a mentor who supports others' talent wholeheartedly.",
+        "'On Your Ground' premieres December 25 at 9:50 p.m. KST on MBC."
+      ],
+      "socialCaption": "Kim Shin Rock is taking on the role of a baseball agent and mentor. Read more about her character and preparation on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimShinRock",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung"
+      ],
+      "seoDescription": "Kim Shin Rock discusses her sports agent role in 'On Your Ground,' her preparation and why she joined the MBC baseball romance premiering December 25.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "396288994367",
       "createdAt": "2026-12-07T10:01:06.739Z",
