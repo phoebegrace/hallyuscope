@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-07T17:01:27.704Z",
+  "updatedAt": "2026-12-07T18:01:36.362Z",
   "note": "Additive social review queue. Existing live site data files are unchanged.",
   "items": [
+    {
+      "id": "e18a2089f1e8",
+      "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMURMRVhGbF9QcnlyanRCeUtrYjloa0VTb2lYTUhER0FRUzViRkxLcXR0OGZ4NzhySTB2RVo2M2d4cDZoZnBhTGZTcGFJUWdvZGFKcXZPVllsOUNWN2ExTjRRRUg3a1VfdVM2S000R3h2LWk2VnA2NHZBYzV4SnFkX1NXRGVTb201ODRQQmhMdTY2c09ObmhoTzZHRE94R0RrOG9oT2MtUQ?oc=5",
+      "publishedAt": "2026-12-07T16:45:27.000Z",
+      "source": "The Economist",
+      "description": "K-Pop diplomacy: how Japan and South Korea are becoming friends &nbsp;&nbsp; The Economist",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "K-Pop diplomacy: how Japan and South Korea are becoming friends &nbsp;&nbsp; The Economist",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMURMRVhGbF9QcnlyanRCeUtrYjloa0VTb2lYTUhER0FRUzViRkxLcXR0OGZ4NzhySTB2RVo2M2d4cDZoZnBhTGZTcGFJUWdvZGFKcXZPVllsOUNWN2ExTjRRRUg3a1VfdVM2S000R3h2LWk2VnA2NHZBYzV4SnFkX1NXRGVTb201ODRQQmhMdTY2c09ObmhoTzZHRE94R0RrOG9oT2MtUQ",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "76f74a9bc27f",
+      "title": "Grading the K-Pop Agencies 2026: The Muze / Mystic Story / RBW",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUt1X29yeFdfYUxXMHdfU3hrTE1GR2FRZTZDdkFhLUtnd256SlJxekFpUkhVN2ZQbVVrdXpEbFI4UFlnTzZSSXczbUkxR1BlV1dBSmR3WnJJY1RwTDF5eFFucnpnNGQ5RXJFY2QzNXFoY0lVRHhWNG11SHFLQ0l5OXM3bC00STFGSUJEUEJPRkFKRGRNOEJmVg?oc=5",
+      "publishedAt": "2026-12-07T15:29:46.000Z",
+      "source": "https://thebiaslist.com/",
+      "description": "Grading the K-Pop Agencies 2026: The Muze / Mystic Story / RBW &nbsp;&nbsp; https://thebiaslist.com/",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "Grading the K-Pop Agencies 2026: The Muze / Mystic Story / RBW &nbsp;&nbsp; https://thebiaslist.com/",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUt1X29yeFdfYUxXMHdfU3hrTE1GR2FRZTZDdkFhLUtnd256SlJxekFpUkhVN2ZQbVVrdXpEbFI4UFlnTzZSSXczbUkxR1BlV1dBSmR3WnJJY1RwTDF5eFFucnpnNGQ5RXJFY2QzNXFoY0lVRHhWNG11SHFLQ0l5OXM3bC00STFGSUJEUEJPRkFKRGRNOEJmVg",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
     {
       "id": "e4b0490068f7",
       "title": "Japan Falls to No. 3 in K-Pop Album Exports at 17.7% as U.S., China Take Top Spots - K-EnterTech Hub",
@@ -27,6 +75,30 @@
       }
     },
     {
+      "id": "b0b9043bc35c",
+      "title": "Korea's IDOLS, A K-pop Thriller: Short of the Week",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BMGpMdzlELXpObDJyUU41Vk9DZjdJb0xNZkRmblZ1LTcwalF3T00zTVZoME9ta2JSLTNieGcyYXRlOHdtZ0lHNzlMd0NiTFZTNmxJOXBCMWkwaktlcElDLVlJV2JIQ2lIYzBuWEN6M2pPMElaQ1hLMFpiQ3FYZ9IBfkFVX3lxTE5BMGpMdzlELXpObDJyUU41Vk9DZjdJb0xNZkRmblZ1LTcwalF3T00zTVZoME9ta2JSLTNieGcyYXRlOHdtZ0lHNzlMd0NiTFZTNmxJOXBCMWkwaktlcElDLVlJV2JIQ2lIYzBuWEN6M2pPMElaQ1hLMFpiQ3FYZw?oc=5",
+      "publishedAt": "2026-12-07T15:18:06.000Z",
+      "source": "ScreenAnarchy",
+      "description": "Korea's IDOLS, A K-pop Thriller: Short of the Week &nbsp;&nbsp; ScreenAnarchy",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "Korea's IDOLS, A K-pop Thriller: Short of the Week &nbsp;&nbsp; ScreenAnarchy",
+      "articleUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BMGpMdzlELXpObDJyUU41Vk9DZjdJb0xNZkRmblZ1LTcwalF3T00zTVZoME9ta2JSLTNieGcyYXRlOHdtZ0lHNzlMd0NiTFZTNmxJOXBCMWkwaktlcElDLVlJV2JIQ2lIYzBuWEN6M2pPMElaQ1hLMFpiQ3FYZ9IBfkFVX3lxTE5BMGpMdzlELXpObDJyUU41Vk9DZjdJb0xNZkRmblZ1LTcwalF3T00zTVZoME9ta2JSLTNieGcyYXRlOHdtZ0lHNzlMd0NiTFZTNmxJOXBCMWkwaktlcElDLVlJV2JIQ2lIYzBuWEN6M2pPMElaQ1hLMFpiQ3FYZw",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
       "id": "b75752930cb0",
       "title": "GINGER JIMIN IS SO BACK! 🍊 LOOK: Jimin of South Korean supergroup BTS shared a mirror selfie showing off his new hairdo. (📸: Jimin/Instagram)",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaURHYmpHSWV2eUsyVl81X2VITmh0cmYwMmQ3MF90X1M3OG5WS2d4S1F3Mnpwb3hYaVJ3LVp5RjZHdFF2N0kyY2JIVHdkakRkelZQZTVSTzRtREVDODJUZkdGZkFmZGp0MHhKVEFjbDhMVEl2Q2p5OGNyQWMyX0RrdVJKYklXS2JjM241S01GWjl6TEFHYWFLQW4zT2VOX0JDUW1kUUN1UDYwSzYyZTFUUk9UYWVYbThKNnUtS2loQmRZQWVvaDhmd25qUWh1ZVhPTXZrSU5ISQ?oc=5",
@@ -44,30 +116,6 @@
         "status": "needs_image",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "76f74a9bc27f",
-      "title": "Grading the K-Pop Agencies 2026: The Muze / Mystic Story / RBW",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUt1X29yeFdfYUxXMHdfU3hrTE1GR2FRZTZDdkFhLUtnd256SlJxekFpUkhVN2ZQbVVrdXpEbFI4UFlnTzZSSXczbUkxR1BlV1dBSmR3WnJJY1RwTDF5eFFucnpnNGQ5RXJFY2QzNXFoY0lVRHhWNG11SHFLQ0l5OXM3bC00STFGSUJEUEJPRkFKRGRNOEJmVg?oc=5",
-      "publishedAt": "2026-12-07T14:45:23.000Z",
-      "source": "https://thebiaslist.com/",
-      "description": "Grading the K-Pop Agencies 2026: The Muze / Mystic Story / RBW &nbsp;&nbsp; https://thebiaslist.com/",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Grading the K-Pop Agencies 2026: The Muze / Mystic Story / RBW &nbsp;&nbsp; https://thebiaslist.com/",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUt1X29yeFdfYUxXMHdfU3hrTE1GR2FRZTZDdkFhLUtnd256SlJxekFpUkhVN2ZQbVVrdXpEbFI4UFlnTzZSSXczbUkxR1BlV1dBSmR3WnJJY1RwTDF5eFFucnpnNGQ5RXJFY2QzNXFoY0lVRHhWNG11SHFLQ0l5OXM3bC00STFGSUJEUEJPRkFKRGRNOEJmVg",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "needs_image",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
@@ -483,6 +531,30 @@
       }
     },
     {
+      "id": "f8c12161b2f3",
+      "title": "BTS Take ARIRANG to Bangkok: ARMY Turn Jin’s 34th Birthday Into a Celebration to Remember!",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUlMWWxEM084MHhteVhTOVhST0RSdDNaaDdQamFZdWoyQklFUkRlbzNYa3phOHNtLXRkWldJUjdDRkliSGdUZVRKbUFDOXRhSGI5UlN6T2VjUFlBN2NZajhHQ1Y1Y2xNMjJQdVQ1VHd2b0hTTlhva0tNXzlXV210bmszVnM0SGt0UVFvb3dnOGpoWWFXbmxHZmVDQnFYamVGUkFTNFpVVW1MNXhmQTNCT0ppNVE2azVLb2hrTTZB?oc=5",
+      "publishedAt": "2026-12-07T05:03:57.000Z",
+      "source": "Dojeon Media",
+      "description": "BTS Take ARIRANG to Bangkok: ARMY Turn Jin’s 34th Birthday Into a Celebration to Remember! &nbsp;&nbsp; Dojeon Media",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "BTS Take ARIRANG to Bangkok: ARMY Turn Jin’s 34th Birthday Into a Celebration to Remember! &nbsp;&nbsp; Dojeon Media",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUlMWWxEM084MHhteVhTOVhST0RSdDNaaDdQamFZdWoyQklFUkRlbzNYa3phOHNtLXRkWldJUjdDRkliSGdUZVRKbUFDOXRhSGI5UlN6T2VjUFlBN2NZajhHQ1Y1Y2xNMjJQdVQ1VHd2b0hTTlhva0tNXzlXV210bmszVnM0SGt0UVFvb3dnOGpoWWFXbmxHZmVDQnFYamVGUkFTNFpVVW1MNXhmQTNCT0ppNVE2azVLb2hrTTZB",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
       "id": "b167a54451f0",
       "title": "Watch: Ahn Jae Hong Tells His Partner About Finding A Mysterious Walkie-Talkie In “Signal: Part 2” Preview",
       "url": "https://www.soompi.com/article/1894468wpp/watch-ahn-jae-hong-tells-his-partner-about-finding-a-mysterious-walkie-talkie-in-signal-part-2-preview",
@@ -502,30 +574,6 @@
           "Category": "HALLYU NEWS",
           "Headline": "WATCH: AHN JAE HONG TELLS HIS PARTNER ABOUT FINDING A MYSTERIOUS WALKIE-TALKIE IN “SIGNAL: PART 2”…",
           "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/07113711/signal_5c718b.jpg"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "baf6badaab22",
-      "title": "Seventeen's S.Coups and Mingyu bring alien pop-up to Seongsu",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0xWOUd2Y05BQVdOcUMyRHlLYTB0Q3B2d1VVQkFNQjRtRkxVTGxyTnMyUGs5TjlweUpCUVRvamdiZ2JXVHBVdmMyTmtRdVRocm5yYmN6ZVFMdUNxVHhEbVJ0MEFuUkktSUc3X3FvNUhQdXptSFBmc2N3emNRS0t0dmE4d09mSmdSeXlEclJGb2xZVWJGLWMxUGRoNzY3UjJ0a2NzNWVVTjVFTTFRNlBacHdOMTdYUQ?oc=5",
-      "publishedAt": "2026-12-07T04:12:08.000Z",
-      "source": "Korea JoongAng Daily",
-      "description": "Seventeen's S.Coups and Mingyu bring alien pop-up to Seongsu &nbsp;&nbsp; Korea JoongAng Daily",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Seventeen's S.Coups and Mingyu bring alien pop-up to Seongsu &nbsp;&nbsp; Korea JoongAng Daily",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0xWOUd2Y05BQVdOcUMyRHlLYTB0Q3B2d1VVQkFNQjRtRkxVTGxyTnMyUGs5TjlweUpCUVRvamdiZ2JXVHBVdmMyTmtRdVRocm5yYmN6ZVFMdUNxVHhEbVJ0MEFuUkktSUc3X3FvNUhQdXptSFBmc2N3emNRS0t0dmE4d09mSmdSeXlEclJGb2xZVWJGLWMxUGRoNzY3UjJ0a2NzNWVVTjVFTTFRNlBacHdOMTdYUQ",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "needs_image",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1567,30 +1615,6 @@
       }
     },
     {
-      "id": "ee6cc909dd7d",
-      "title": "\"2026 Rain Concert The Smoke\" Proceeds Despite Rain’s Hospital IV Treatment",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkt5aGxIRkZCbTl2Sm1SQmlMall0ZkRxNEsxd2N5enBaS21qUDFDMVNxZG5EUEJFSS1WbzF5bERUVXR4bjNrMlRENjExS2pOdkFCOUNMWGxjTGN5azNYNDNhLWp4b1NqbHRJT1hQdHY4WXdTUG55WHpUYTE0Q2ZSTTFtdmk4YjlFbW8xRkRFV2xPUW1qQUc0NndNZHVucnh2dmEydnozZw?oc=5",
-      "publishedAt": "2026-12-05T09:30:25.000Z",
-      "source": "hellokpop",
-      "description": "\"2026 Rain Concert The Smoke\" Proceeds Despite Rain’s Hospital IV Treatment &nbsp;&nbsp; hellokpop",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "\"2026 Rain Concert The Smoke\" Proceeds Despite Rain’s Hospital IV Treatment &nbsp;&nbsp; hellokpop",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkt5aGxIRkZCbTl2Sm1SQmlMall0ZkRxNEsxd2N5enBaS21qUDFDMVNxZG5EUEJFSS1WbzF5bERUVXR4bjNrMlRENjExS2pOdkFCOUNMWGxjTGN5azNYNDNhLWp4b1NqbHRJT1hQdHY4WXdTUG55WHpUYTE0Q2ZSTTFtdmk4YjlFbW8xRkRFV2xPUW1qQUc0NndNZHVucnh2dmEydnozZw",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
       "id": "eadfbc4c7ad4",
       "title": "THE GALAXY IS CALLING, AND A PINAY K-POP DOLL SAID 'HELLO' Eda Mame, a drag artist originally from Lucena City, Philippines, has joined the growing list of Filipino and Filipino-descended queens competing on the global stage as she joins \"RuPaul's Drag Race\" season 19. Based in San Diego, California, Eda Mame is known for performing to K-pop music and, in her cast announcement, describes herself as the K-pop queen of San Diego. The upcoming season premieres on MTV on January 8, 2027. (📷: RuPaul's Drag Race/YouTube)",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTWUzaVh6d2ZqSFg0ZF93LVp5VXJ4cVh2Wjd0cDRWVXZTcUdLOFRsblZkekZVSjc0MVFUTThHZEVhcE9GbkdKY3czZFIxWXBsMGNqbTRjMEJGX29pZlZxNnZXbmhsek0tSkxGNDRtVVVSbkdHdlk2RXdtT2N4SEYzWi1pOGVIb0dqR1I5eFZlWWdxY0JnVTh4b2hPTWJmRS0tRGFXdnNMT2Y0VGtnUW5VMmRFeFdiMmdsNnhVbDFWUURtZVRiZ2w0S1paa2xLN21zLUpmeERZUVE?oc=5",
@@ -1903,30 +1927,6 @@
       }
     },
     {
-      "id": "3fad8b47c329",
-      "title": "Korean Indie Scene Faces Challenges as \"Top 10 Korean Indie Albums of 2026\" Reveal Diverse Sounds",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeWVrdzFQRl9tZkotLVhrbG5XSG0xdWxDWFM2U3QxNlBMV01RRzFKR1F2d1MxZVJBVTFOMUdEWVQwY2RNSDZWZENVLWhQbTlqUzZiTkJUTXJJM3VWU3RSS3FTQS04VzZSd1Z3UmJKZU8wUHMzMU1NdmRhbTRBMG1Cc2laRFRTZl9rMVpqdGFIS3ZfLWduV2QzOTdUMWZ0WGVtaFRPRVpvVWZGNE5mSEZnLUlNbzRMZFA3cTQyZlVoLXpzdGhlcHc?oc=5",
-      "publishedAt": "2026-12-04T23:30:29.000Z",
-      "source": "hellokpop",
-      "description": "Korean Indie Scene Faces Challenges as \"Top 10 Korean Indie Albums of 2026\" Reveal Diverse Sounds &nbsp;&nbsp; hellokpop",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Korean Indie Scene Faces Challenges as \"Top 10 Korean Indie Albums of 2026\" Reveal Diverse Sounds &nbsp;&nbsp; hellokpop",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeWVrdzFQRl9tZkotLVhrbG5XSG0xdWxDWFM2U3QxNlBMV01RRzFKR1F2d1MxZVJBVTFOMUdEWVQwY2RNSDZWZENVLWhQbTlqUzZiTkJUTXJJM3VWU3RSS3FTQS04VzZSd1Z3UmJKZU8wUHMzMU1NdmRhbTRBMG1Cc2laRFRTZl9rMVpqdGFIS3ZfLWduV2QzOTdUMWZ0WGVtaFRPRVpvVWZGNE5mSEZnLUlNbzRMZFA3cTQyZlVoLXpzdGhlcHc",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
       "id": "cd8ab5696271",
       "title": "Wonhee at ILLIT’s 'BREAK EVEN' Comeback Showcase. : illit",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DMDZmOEVOQ3B0M3ZlRFcyaHpNTGtnZzZscUlEM2gzNHJEMm1DOWdMYjNoV0NyeUZxVnl0ZW93SUhyMDgwSG0tc3JGWDYwTG12M3lxMUZYMmhuWmZPbVRNcl93TmJkc2JiQXc?oc=5",
@@ -2138,30 +2138,6 @@
           "Category": "HALLYU NEWS",
           "Headline": "ENHYPEN MEMBERS LAUNCH INDIVIDUAL INSTAGRAM ACCOUNTS: SOOMPI",
           "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/05001834/enhypen.jpeg"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "7aca50f2065d",
-      "title": "From K-pop fandoms to fitness clubs, new partnerships aim to make blood donation a lifestyle",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LNmNFQ1pwU1RpYkdUUGl2ay02Y3E2c0xIWDg0YllDNW5XeG5ZTU9MZ0hKSldKZHlOaTFpRTN1TVZ4ckNNQ1NzMm9tb3BITmx4RU5BNl93VTI5R0hzaHh0N1pQSmtIVWZkdjBFYmN5d3h6UllWOWpZ?oc=5",
-      "publishedAt": "2026-12-04T12:50:00.000Z",
-      "source": "Yahoo News Singapore",
-      "description": "From K-pop fandoms to fitness clubs, new partnerships aim to make blood donation a lifestyle &nbsp;&nbsp; Yahoo News Singapore",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "From K-pop fandoms to fitness clubs, new partnerships aim to make blood donation a lifestyle &nbsp;&nbsp; Yahoo News Singapore",
-      "articleUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LNmNFQ1pwU1RpYkdUUGl2ay02Y3E2c0xIWDg0YllDNW5XeG5ZTU9MZ0hKSldKZHlOaTFpRTN1TVZ4ckNNQ1NzMm9tb3BITmx4RU5BNl93VTI5R0hzaHh0N1pQSmtIVWZkdjBFYmN5d3h6UllWOWpZ",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -2403,6 +2379,30 @@
           "Category": "HALLYU NEWS",
           "Headline": "LE SSERAFIM (르세라핌) 'MADE MY NIGHT (HOLIDAY REMIX)' OFFICIAL VISUALIZER",
           "FeatureImage": null
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "453b932b8f36",
+      "title": "BTS tops Billboard Japan′s year-end ′Hot Albums′ chart - K-VIBE",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11Nk9rSTNJOUFTU1pCcDRNbVlOSzVYYzBWSXRQbS02SURtMGdaYmcyeUJQWnhuNDQ2OGdocTMzenY4MGhTWTFwN3JzWHlkWXJ0T0RmSnVKUHRnV3Jr0gFXQVVfeXFMT0RnSVJqdTNSXzJON3cwYmFnV3FsdlEtazVIZGZPMndVYlA1Y0NEX01wRExmN0tCanpIeUZWUV9oVzU4c1BLZE9qM2hTYzVtdTZmeXhjTDQw?oc=5",
+      "publishedAt": "2026-12-04T04:44:09.000Z",
+      "source": "K-VIBE",
+      "description": "BTS tops Billboard Japan′s year-end ′Hot Albums′ chart &nbsp;&nbsp; K-VIBE",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "BTS tops Billboard Japan′s year-end ′Hot Albums′ chart &nbsp;&nbsp; K-VIBE",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11Nk9rSTNJOUFTU1pCcDRNbVlOSzVYYzBWSXRQbS02SURtMGdaYmcyeUJQWnhuNDQ2OGdocTMzenY4MGhTWTFwN3JzWHlkWXJ0T0RmSnVKUHRnV3Jr0gFXQVVfeXFMT0RnSVJqdTNSXzJON3cwYmFnV3FsdlEtazVIZGZPMndVYlA1Y0NEX01wRExmN0tCanpIeUZWUV9oVzU4c1BLZE9qM2hTYzVtdTZmeXhjTDQw",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "COMEBACK NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "COMEBACK NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
