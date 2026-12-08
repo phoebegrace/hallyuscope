@@ -1,8 +1,140 @@
 {
-  "updatedAt": "2026-12-08T09:31:55.131Z",
+  "updatedAt": "2026-12-08T10:32:18.252Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "181fc8891fe9",
+      "createdAt": "2026-12-08T10:32:02.811Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T10:32:02.811Z",
+      "sourcePublishedAt": "2026-12-08T10:15:59.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-joon-gi-and-sakaguchi-kentaro-s-alliance-frays-in-kidnap-game-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Joon Gi Gives Sakaguchi Kentaro A Chilling Warning As Their Alliance Crumbles In “kiDnap GAME”",
+        "url": "https://www.soompi.com/article/1895298wpp/lee-joon-gi-gives-sakaguchi-kentaro-a-chilling-warning-as-their-alliance-crumbles-in-kidnap-game"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895298wpp/lee-joon-gi-gives-sakaguchi-kentaro-a-chilling-warning-as-their-alliance-crumbles-in-kidnap-game",
+          "chars": 1978,
+          "depth": 1
+        },
+        {
+          "publisher": "Gpkorea",
+          "url": "https://www.gpkorea.com/news/articleView.html?idxno=149416",
+          "chars": 860,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "to save their loved ones and survive"
+        ],
+        "missingKeyFacts": [
+          "In the CCTV footage, Andy asks whether Niide will let Han and his daughter die, and Niide appears to agree."
+        ],
+        "checkedAt": "2026-12-08T10:32:02.809Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/181fc8891fe9.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08191506/kidnap-game-10-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Joon Gi and Sakaguchi Kentaro's Alliance Frays in 'kiDnap GAME' Preview",
+      "dek": "A preview for Episode 10 puts Han Ki Joo and Niide Toshiro at odds as the kidnapping thriller approaches its final stages.",
+      "body": [
+        "Lee Joon Gi and Sakaguchi Kentaro's characters face a growing crisis of trust in the next episode of Channel A thriller “kiDnap GAME.”",
+        "The series follows seven people forced to carry out separate missions in a deadly game to save their loved ones and survive. Its kidnapping case unfolds across seven Asian cities: Seoul, Tokyo, Taipei, Singapore, Bangkok, Naha and Manila.",
+        "Lee plays Han Ki Joo, a doctor based in Seoul, while Sakaguchi plays Japanese detective Niide Toshiro. The two joined forces to rescue their kidnapped family members and other hostages, but suspicions are mounting as the game nears its end.",
+        "In the Episode 10 preview, Janice Lau, played by Carrie Wong, puts Han to sleep before leaving to tackle the final mission alone. She also claims that she and Niide have both been using Han, prompting an angry confrontation between the former allies.",
+        "The preview reveals CCTV footage of a conversation between Niide and Andy Wong, played by Stanley Yau. After seeing the exchange, Han is shocked and feels betrayed. He later warns Niide that he will kill him if he lies or betrays him.",
+        "Episode 10 of “kiDnap GAME” airs December 8 at 10 p.m. KST."
+      ],
+      "socialCaption": "Han Ki Joo and Niide Toshiro's alliance is under strain in the next episode of “kiDnap GAME.” Read on HallyuScope for what the preview reveals.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#kiDnapGAME",
+        "#LeeJoonGi",
+        "#SakaguchiKentaro",
+        "#CarrieWong"
+      ],
+      "seoDescription": "Lee Joon Gi and Sakaguchi Kentaro's characters face a breakdown in trust in the Episode 10 preview for the thriller “kiDnap GAME.”",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "225cded7b679",
+      "createdAt": "2026-12-08T10:32:17.890Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T10:32:17.890Z",
+      "sourcePublishedAt": "2026-12-08T09:52:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "sm-entertainment-warns-of-legal-action-over-threats-to-riize-s-safety",
+      "source": {
+        "publisher": "Soompi",
+        "title": "SM Entertainment Warns Of Legal Action Against Those Who Threaten RIIZE’s Safety",
+        "url": "https://www.soompi.com/article/1895292wpp/sm-entertainment-warns-of-legal-action-against-those-who-threaten-riizes-safety"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895292wpp/sm-entertainment-warns-of-legal-action-against-those-who-threaten-riizes-safety",
+          "chars": 2284,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the crowd became too large to ensure everyone's safety",
+          "approached the front windshields of vehicles carrying RIIZE and used camera flashes, obstructing drivers' vision",
+          "filmed in restricted areas, interfering with security screenings and access control"
+        ],
+        "missingKeyFacts": [
+          "SM said the conduct had caused serious physical and emotional harm to the artists, employees and on-site staff."
+        ],
+        "checkedAt": "2026-12-08T10:32:17.889Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/225cded7b679.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08185217/riize-2026.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "SM Entertainment Warns of Legal Action Over Threats to RIIZE's Safety",
+      "dek": "The agency says crowding, vehicle chases and disruptions at airports have put RIIZE and others at risk.",
+      "body": [
+        "SM Entertainment has warned that it will pursue civil and criminal legal action against people whose conduct threatens RIIZE's safety or disrupts the group's activities.",
+        "In a statement released December 8, the agency said repeated crowds at the group's unofficial schedules in Korea and overseas had made it difficult to maintain order. It also pointed to incidents involving vehicles carrying the members and filming in restricted airport security areas.",
+        "SM said RIIZE had planned to film special content for fans in New York the previous month, but the shoot was canceled after the crowd became too large to ensure everyone's safety. The agency said the situation also raised concerns for local residents.",
+        "According to the statement, people have approached the front windshields of vehicles carrying RIIZE and used camera flashes, obstructing drivers' vision. SM also reported reckless vehicle chases and deliberate attempts to block the vehicles' paths.",
+        "At airports, the agency said some people had ignored crowd-control measures and filmed in restricted areas, interfering with security screenings and access control.",
+        "SM said it was documenting incidents and collecting evidence. It added that it would pursue legal measures under a zero-tolerance policy, without leniency or settlements."
+      ],
+      "socialCaption": "SM Entertainment has warned of legal action over threats to RIIZE's safety. Read the details of the agency's statement on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RIIZE",
+        "#SMEntertainment",
+        "#BRIIZE",
+        "#RIIZENews"
+      ],
+      "seoDescription": "SM Entertainment warns of legal action over threats to RIIZE's safety, citing crowding, vehicle chases and airport security disruptions.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "cf1b5393206f",
       "createdAt": "2026-12-08T09:31:54.547Z",
