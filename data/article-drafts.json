@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-08T06:32:11.913Z",
+  "updatedAt": "2026-12-08T07:31:58.071Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "382bcea8aa97",
+      "createdAt": "2026-12-08T07:31:57.083Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T07:31:57.083Z",
+      "sourcePublishedAt": "2026-12-08T06:34:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-min-ki-tracks-a-suspect-as-drug-case-connections-grow-in-crash-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki Closes In On Oh Eui Sik Over His Suspicious Handling Of Drug Case In “Crash 2”",
+        "url": "https://www.soompi.com/article/1895081wpp/lee-min-ki-closes-in-on-oh-eui-sik-over-his-suspicious-handling-of-drug-case-in-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895081wpp/lee-min-ki-closes-in-on-oh-eui-sik-over-his-suspicious-handling-of-drug-case-in-crash-2",
+          "chars": 1654,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001309077",
+          "chars": 691,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-08T07:31:57.081Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/382bcea8aa97.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08153357/Crash-2-8-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Min Ki Tracks a Suspect as Drug Case Connections Grow in 'Crash 2'",
+      "dek": "New stills from episode 8 show Cha Yeon Ho closing in on Lee Tae Joo as the traffic crime team investigates a lawyer's death.",
+      "body": [
+        "A lawyer's mysterious death is drawing the Traffic Crime Investigation team into an increasingly tangled case in “Crash 2.” New stills released ahead of episode 8 show Cha Yeon Ho, played by Lee Min Ki, apparently following Lee Tae Joo, played by Oh Eui Sik.",
+        "As Soompi reports, Yeon Ho has grown suspicious of Tae Joo over his questionable handling of a drug case in Gangnam three years earlier. The images suggest he may be looking into Tae Joo himself.",
+        "Yeon Ho and Min So Hee, played by Kwak Sun Young, are investigating the lawyer's death after suspicions emerged that the lawyer had taken drugs and may have been murdered. The case has also been linked to the earlier Gangnam drug-related death and a hit-and-run involving the wife of Jung Chae Man, played by Heo Sung Tae.",
+        "Another still shows So Hee looking startled, while a confrontation between Tae Joo and Myung Heon Jo, played by Jung Moon Sung, points to tension between the two men.",
+        "“Crash 2” follows the 2024 drama “Crash,” which centered on traffic crime investigations. In the new installment, the team moves from Namgang Police Station to a regional unit under the National Office of Investigation, taking on cases across the country.",
+        "Episode 8 airs December 8 at 9:55 p.m. KST."
+      ],
+      "socialCaption": "A lawyer's death leads Lee Min Ki's investigator toward a suspicious old drug case in Crash 2. Read on HallyuScope for the episode 8 preview.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#OhEuiSik"
+      ],
+      "seoDescription": "Lee Min Ki's Cha Yeon Ho follows a suspect in new Crash 2 stills as a lawyer's death connects to an old drug case and a hit-and-run.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "70678bb02c06",
       "createdAt": "2026-12-08T06:31:57.176Z",
