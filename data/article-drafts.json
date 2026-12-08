@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-08T08:32:34.680Z",
+  "updatedAt": "2026-12-08T09:31:55.131Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "cf1b5393206f",
+      "createdAt": "2026-12-08T09:31:54.547Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T09:31:54.547Z",
+      "sourcePublishedAt": "2026-12-08T09:07:20.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "signal-part-2-sets-up-a-1995-mystery-for-kim-hye-soo-lee-je-hoon-and-ahn-jae-hong",
+      "source": {
+        "publisher": "Soompi",
+        "title": "“Signal: Part 2” Teases New Connections Between Kim Hye Soo, Lee Je Hoon, And Ahn Jae Hong In 1995",
+        "url": "https://www.soompi.com/article/1895242wpp/signal-part-2-teases-new-connections-between-kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-in-1995"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895242wpp/signal-part-2-teases-new-connections-between-kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-in-1995",
+          "chars": 2771,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/465/0000021583",
+          "chars": 777,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The drama is the long-awaited second season of the 2016 hit “Signal.”"
+        ],
+        "checkedAt": "2026-12-08T09:31:54.546Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/cf1b5393206f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08180011/signal-2-3.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Signal: Part 2 Sets Up a 1995 Mystery for Kim Hye Soo, Lee Je Hoon and Ahn Jae Hong",
+      "dek": "New stills preview a missing-person investigation and a radio call for help in the third episode of the tvN drama.",
+      "body": [
+        "The walkie-talkie at the heart of “Signal: Part 2” has found a new user, and the drama's third episode will bring him into a dangerous situation tied to 1995.",
+        "New stills show Cha Soo Hyun, played by Kim Hye Soo, standing near an ambulance with a stern expression. Park Hae Young, played by Lee Je Hoon, examines a crime scene, while Ahn Jae Hong's Bae Geum Joo holds a walkie-talkie and looks behind him in a worn-down space, Soompi reports.",
+        "The upcoming episode continues the conflict over the Bu Hyeon Apartment case. Park is seeking the truth, while Cha is trying to conceal it. Park will also investigate a missing-person case connected to the Seyang Wig Factory in 1995. Elsewhere, Bae is surrounded by members of a religious group and calls for help over the radio.",
+        "The first two episodes established a changed present after radio communication resumed following a 10-year gap. Cha, formerly a detective, appeared as a prosecutor facing suspicions of manipulating and covering up the apartment case. In the past, she met Bae for the first time, while Bae connected with Park through the walkie-talkie during a crisis.",
+        "A newly released character poster shows Bae in a leather jacket and colorful shirt, holding the radio as he looks at himself in a mirror. Episode 3 airs December 8 at 10 p.m. KST on tvN."
+      ],
+      "socialCaption": "A new radio connection leads into a 1995 mystery in Signal: Part 2. Read the episode 3 preview on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Signal: Part 2 previews a 1995 missing-person case as Kim Hye Soo, Lee Je Hoon and Ahn Jae Hong's characters face new dangers in episode 3.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "111bfdcbdfff",
       "createdAt": "2026-12-08T08:32:16.459Z",
