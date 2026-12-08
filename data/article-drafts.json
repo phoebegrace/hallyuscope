@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-12-08T22:31:11.749Z",
+  "updatedAt": "2026-12-08T23:31:45.228Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "bcaf4f5aca5b",
+      "createdAt": "2026-12-08T23:31:44.402Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T23:31:44.402Z",
+      "sourcePublishedAt": "2026-12-08T20:55:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-sets-billboard-year-end-touring-record-with-arirang",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS&#8217;s 2026 Tour Breaks All-Time Record For Highest Year-End Gross In Billboard Boxscore History",
+        "url": "https://www.soompi.com/article/1895391wpp/btss-2026-tour-breaks-all-time-record-for-highest-year-end-gross-in-billboard-boxscore-history"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895391wpp/btss-2026-tour-breaks-all-time-record-for-highest-year-end-gross-in-billboard-boxscore-history",
+          "chars": 1967,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/pro/bts-year-end-boxscore-charts-record-breaking-tour/",
+          "chars": 3859,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "BTS played 48 shows in less than five months of that window, averaging $12.2 million and 61,800 tickets per show.",
+          "The dates included seven concerts in Asia, 10 in Europe and 31 in North America."
+        ],
+        "missingKeyFacts": [
+          "ARIRANG is already among the 10 highest-grossing tours of all time, and Billboard projects it will likely finish in the top five."
+        ],
+        "checkedAt": "2026-12-08T23:31:44.401Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/bcaf4f5aca5b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09073428/BTS_68d3f4.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "BTS Sets Billboard Year-End Touring Record With ARIRANG",
+      "dek": "The group's ARIRANG World Tour grossed $586.3 million from 48 shows in Billboard's 2026 tracking period, surpassing the previous reported record.",
+      "body": [
+        "BTS has claimed the biggest reported year-end gross in Billboard Boxscore history, with its ARIRANG World Tour earning $586.3 million during the 2026 chart tracking period.",
+        "The total puts the group at No. 1 on Billboard's year-end Top Tours chart for the first time. It also surpasses the previous reported year-end record of $570.5 million, set by Beyoncé in 2023, Soompi reported.",
+        "Billboard's tracking period ran from October 1, 2025, through September 30, 2026. BTS played 48 shows in less than five months of that window, averaging $12.2 million and 61,800 tickets per show. The dates included seven concerts in Asia, 10 in Europe and 31 in North America.",
+        "The Boxscore record covers figures reported to Billboard. Taylor Swift's The Eras Tour, which The New York Times reported grossed $2 billion over two years, was not submitted to Billboard and is not included in its Boxscore charts.",
+        "The ARIRANG tour continued to add to its total after the chart cutoff. Billboard reported that it grossed another $169.5 million and sold 852,000 tickets in October, across 14 shows in South America. By the end of November, the tour had reached $777.4 million in grosses and nearly 4 million tickets sold across its first 65 shows.",
+        "The tour supports BTS's album ARIRANG, which topped the Billboard 200 as its song \"SWIM\" reached No. 1 on the Hot 100. The group is scheduled to play 12 more shows in December and 11 in the first quarter of 2027."
+      ],
+      "socialCaption": "BTS has set a Billboard touring record with ARIRANG. Read on HallyuScope for the numbers behind the milestone.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#ARIRANG",
+        "#ARIRANGWorldTour",
+        "#BillboardBoxscore"
+      ],
+      "seoDescription": "BTS's ARIRANG World Tour earned $586.3 million in Billboard's 2026 tracking period, setting a new record for the biggest reported year-end gross.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "6eb4ed8728ba",
       "createdAt": "2026-12-08T22:31:10.978Z",
