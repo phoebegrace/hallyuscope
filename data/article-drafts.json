@@ -1,8 +1,136 @@
 {
-  "updatedAt": "2026-12-08T07:31:58.071Z",
+  "updatedAt": "2026-12-08T08:32:34.680Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "111bfdcbdfff",
+      "createdAt": "2026-12-08T08:32:16.459Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T08:32:16.459Z",
+      "sourcePublishedAt": "2026-12-08T08:13:11.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-s-occult-drama-excitatio-sets-january-2027-premiere",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Jun Hyuk’s New Occult Drama “EXCITATIO” Confirms Premiere Date With First Glimpse Of Script Reading",
+        "url": "https://www.soompi.com/article/1895140wpp/watch-lee-jun-hyuks-new-occult-drama-excitatio-confirms-premiere-date-with-first-glimpse-of-script-reading"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895140wpp/watch-lee-jun-hyuks-new-occult-drama-excitatio-confirms-premiere-date-with-first-glimpse-of-script-reading",
+          "chars": 3364,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/076/0004473324",
+          "chars": 2285,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "As their classmates begin to die"
+        ],
+        "missingKeyFacts": [
+          "This is Lee Jun Hyuk's first role as an exorcist priest.",
+          "Kim Chang Wan makes a special appearance as Cardinal Philippo, an ally of Father Antonio."
+        ],
+        "checkedAt": "2026-12-08T08:32:16.458Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/111bfdcbdfff.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08171301/EXCITATIO-0.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Lee Jun Hyuk's Occult Drama EXCITATIO Sets January 2027 Premiere",
+      "dek": "The SBS series pairs the pressures of college entrance exams with a supernatural threat at a competitive high school.",
+      "body": [
+        "Lee Jun Hyuk will face evil spirits as an exorcist priest in the SBS drama EXCITATIO, which premieres January 15, 2027, at 9:50 p.m. KST. Soompi reported the date alongside a first look at the cast's script reading.",
+        "Set against South Korea's competitive college entrance exam system, the Friday-Saturday series follows students drawn to a mysterious stimulant that promises better grades and awakens supernatural abilities. As their classmates begin to die, a priest puts his own soul at risk to save them.",
+        "Lee plays Father Antonio, also known as Han Yoo Seok, an exorcist dispatched by the Roman Curia who becomes the new spiritual director at Seongryeong High School. At the reading, he delivered Latin prayers and performed scenes involving exorcism.",
+        "Oh Ye Ju plays Gong Ha Rang, a transfer student aiming for Seoul National University's medical school. Yoon Sea plays her aunt Kang Hee Kyung, who is determined to help her niece get into medical school. Ryu Da In also joins the cast as Kim Ye Jin.",
+        "Director Oh Jun Hyuk and screenwriter Jang Yoon Mi attended the reading with the cast. Lee said afterward that the series blends realistic school life with the occult, adding that the reading had made him even more excited for the drama."
+      ],
+      "socialCaption": "Lee Jun Hyuk's EXCITATIO has a premiere date. Read on HallyuScope for a look at the cast and the story.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXCITATIO",
+        "#LeeJunHyuk",
+        "#OhYeJu",
+        "#SBSDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk stars as an exorcist priest in SBS drama EXCITATIO, premiering January 15, 2027. Meet the cast and explore the occult story.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "3e86d4623b93",
+      "createdAt": "2026-12-08T08:32:34.022Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T08:32:34.022Z",
+      "sourcePublishedAt": "2026-12-08T07:31:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "six-c-drama-actors-who-stood-out-to-soompi-in-2026",
+      "source": {
+        "publisher": "Soompi",
+        "title": "6 C-Drama Actors Who Topped The Popularity Charts In 2026",
+        "url": "https://www.soompi.com/article/1890708wpp/6-c-drama-actors-who-topped-the-popularity-charts-in-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1890708wpp/6-c-drama-actors-who-topped-the-popularity-charts-in-2026",
+          "chars": 7805,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Xu Kai rounded out the list for \"The Best Thing,\" in which his traditional Chinese medicine doctor He Su Ye treats hotel manager Shen Xi Fan, played by Tian Xi Wei."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-08T08:32:34.022Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3e86d4623b93.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/11/07074843/Cheng-Lei-Jing-Bo-Ran-Zhang-Ling-He.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Six C-Drama Actors Who Stood Out to Soompi in 2026",
+      "dek": "From historical commanders to a sharp-tongued advertising boss, Soompi highlighted six performances that caught viewers' attention.",
+      "body": [
+        "Soompi has picked six actors whose C-drama performances made an impression in 2026, highlighting roles that range from powerful generals to a guarded architect and an advertising executive.",
+        "Zhang Ling He made the list for playing Xie Zheng, the Marquis of Wu'an, who hides his identity after butcher Fan Chang Yu, played by Tian Xi Wei, saves his life. Their marriage begins as an arrangement to protect her and her younger sister, but grows into a romance.",
+        "Jing Bo Ran was recognized for his role as Luan \"Luke\" Nian, the boss of Lime Advertising. His secret relationship with new employee Shang \"Flora\" Zhi Tao, played by Sun Qian, becomes increasingly complicated as the pair struggle to communicate.",
+        "In \"The Lament of Autumn,\" Cheng Lei plays Chang Xuan, a military commander whose obsession with Ye Ping Jun, played by Xu Ruo Han, drives a painful relationship. Soompi praised the actor's portrayal of the character's contradictions.",
+        "Chen Xing Xu earned a place for \"Love Between Lines,\" playing architect Xiao Zhi Yu. His character meets Hu Xiu, played by Lu Yu Xiao, through a murder mystery role-playing game before the two encounter each other in real life.",
+        "The selection also included Liu Xue Yi as general Lin Jin Qi, who falls for Lan Xiang, played by Tan Song Yun, without realizing their families once arranged their marriage. Xu Kai rounded out the list for \"The Best Thing,\" in which his traditional Chinese medicine doctor He Su Ye treats hotel manager Shen Xi Fan, played by Tian Xi Wei."
+      ],
+      "socialCaption": "Soompi picked six C-drama actors whose 2026 performances stood out. Read on HallyuScope for the roles behind the selection.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CDrama",
+        "#ZhangLingHe",
+        "#ChengLei",
+        "#XuKai"
+      ],
+      "seoDescription": "Soompi highlights six C-drama actors who stood out in 2026, including Zhang Ling He, Cheng Lei and Xu Kai. See the performances behind its picks.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "382bcea8aa97",
       "createdAt": "2026-12-08T07:31:57.083Z",
