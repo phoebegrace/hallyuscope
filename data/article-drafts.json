@@ -1,8 +1,142 @@
 {
-  "updatedAt": "2026-12-08T05:31:49.135Z",
+  "updatedAt": "2026-12-08T06:32:11.913Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "70678bb02c06",
+      "createdAt": "2026-12-08T06:31:57.176Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T06:31:57.176Z",
+      "sourcePublishedAt": "2026-12-08T06:29:35.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-yoon-goes-undercover-with-an-unlikely-ally-in-film-teen-cop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Yoon, Yoo Su Bin, And Lee Seo Hwan Form An Unlikely Team With Yoon Kyung Ho In New Film “Teen Cop”",
+        "url": "https://www.soompi.com/article/1894911wpp/kim-hye-yoon-yoo-su-bin-and-lee-seo-hwan-form-an-unlikely-team-with-yoon-kyung-ho-in-new-film-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894911wpp/kim-hye-yoon-yoo-su-bin-and-lee-seo-hwan-form-an-unlikely-team-with-yoon-kyung-ho-in-new-film-teen-cop",
+          "chars": 2763,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/629/0000559362",
+          "chars": 1141,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a 30-year-old detective who graduated at the top of her class from the Korean National Police University but is frequently underestimated because of how young she looks"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-08T06:31:57.175Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/70678bb02c06.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08113945/teen-cop-5.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Hye Yoon Goes Undercover With an Unlikely Ally in Film 'Teen Cop'",
+      "dek": "New stills from the comedy-action film show a struggling detective team joining forces with a teenager who is mistaken for a fellow investigator.",
+      "body": [
+        "Kim Hye Yoon trades her detective's role for a school uniform in new stills from the upcoming film \"Teen Cop,\" which is set to reach theaters in January 2027.",
+        "Directed by Yang Jun Ho, the comedy-action film follows a youthful-looking detective and a high school student with a mature appearance who become caught up in an unexpected incident. The newly released images introduce the pair alongside the detective's colleagues in Violent Crimes Unit 2.",
+        "Kim plays Hui Yeon, a 30-year-old detective who graduated at the top of her class from the Korean National Police University but is frequently underestimated because of how young she looks. When the team's search for clues leads to a high school, she goes undercover as a student.",
+        "Lee Seo Hwan plays Team Leader Kang, while Yoo Su Bin plays Detective Park, the unit's youngest member. Both pose as family members to help Hui Yeon during the operation. One still shows the three facing a reprimand from their superior, with the unit at risk of disbandment if it fails to produce results.",
+        "Another image brings the team together at its hideout with Gyu Jin, a 19-year-old student played by Yoon Kyung Ho. Mistaken for a detective, he becomes an unexpected participant in the investigation."
+      ],
+      "socialCaption": "Kim Hye Yoon's detective goes back to school in 'Teen Cop.' Read on HallyuScope for a closer look at her unlikely investigation team.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#KimHyeYoon",
+        "#YooSuBin",
+        "#YoonKyungHo"
+      ],
+      "seoDescription": "Kim Hye Yoon goes undercover at a high school in new 'Teen Cop' stills, joining Yoo Su Bin, Lee Seo Hwan and Yoon Kyung Ho in the comedy-action film.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "776b28cf98b7",
+      "createdAt": "2026-12-08T06:32:10.901Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T06:32:10.901Z",
+      "sourcePublishedAt": "2026-12-08T05:46:58.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-and-gong-myoung-reunite-at-the-ballpark-in-on-your-ground-poster",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Han Hyo Joo And Gong Myoung Show Their Growing Bond In Poster For “On Your Ground”",
+        "url": "https://www.soompi.com/article/1895041wpp/han-hyo-joo-and-gong-myoung-show-their-growing-bond-in-poster-for-on-your-ground"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895041wpp/han-hyo-joo-and-gong-myoung-show-their-growing-bond-in-poster-for-on-your-ground",
+          "chars": 2511,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/408/0000330505",
+          "chars": 1419,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a baseball player whose career comes to a halt after a setback",
+          "holding hands across a railing",
+          "supporting one another and moving forward together"
+        ],
+        "missingKeyFacts": [
+          "The poster's tagline reads, “I’ll be with you on every field you play on,” symbolizing the characters' relationship."
+        ],
+        "checkedAt": "2026-12-08T06:32:10.900Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/776b28cf98b7.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08134212/on-your-ground-1_a8ebe6.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "Han Hyo Joo and Gong Myoung Reunite at the Ballpark in 'On Your Ground' Poster",
+      "dek": "MBC's upcoming romance follows a baseball player seeking a return to the field with help from a former lawyer turned agent.",
+      "body": [
+        "Han Hyo Joo and Gong Myoung share a quiet moment amid a packed baseball stadium in the main poster for MBC's upcoming drama 'On Your Ground.' The romance premieres December 25 at 9:50 p.m. KST.",
+        "Gong Myoung plays Kang Hae Hwan, a baseball player whose career comes to a halt after a setback. Han Hyo Joo stars as Seo Hee Seung, a former lawyer who becomes an agent and helps him pursue a return to the field.",
+        "As Soompi reported, the poster shows the pair smiling at each other and holding hands across a railing while spectators watch the game. Kang Hae Hwan wears his Miracles uniform, while Seo Hee Seung looks back at him from the stands.",
+        "The image follows an earlier teaser poster in which Seo Hee Seung handed Kang Hae Hwan a baseball. The new poster points to their closer relationship after they reunite as adults, having first met during their school days.",
+        "Their connection begins professionally, with Kang Hae Hwan as a player and Seo Hee Seung as his agent, before growing beyond baseball. The production team said it wanted the main poster to show the characters supporting one another and moving forward together."
+      ],
+      "socialCaption": "Han Hyo Joo and Gong Myoung share a ballpark moment in the new 'On Your Ground' poster. Read on HallyuScope for the story behind their characters' reunion.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#KDrama"
+      ],
+      "seoDescription": "Han Hyo Joo and Gong Myoung star in the main poster for MBC romance 'On Your Ground,' premiering December 25 at 9:50 p.m. KST.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "bf92413bbd82",
       "createdAt": "2026-12-08T05:31:48.068Z",
