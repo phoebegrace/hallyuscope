@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-08T04:31:29.353Z",
+  "updatedAt": "2026-12-08T05:31:49.135Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "bf92413bbd82",
+      "createdAt": "2026-12-08T05:31:48.068Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T05:31:48.068Z",
+      "sourcePublishedAt": "2026-12-08T05:02:08.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "newjeans-haerin-and-hyein-to-release-album-as-minji-and-hanni-pursue-solo-paths",
+      "source": {
+        "publisher": "Soompi",
+        "title": "NewJeans Announces Plans For 2-Member Album And Upcoming Solo Activities",
+        "url": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities",
+          "chars": 3055,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Haerin and Hyein have been involved in the project since its early stages and have continued working on music, including at overseas songwriting camps."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-08T05:31:48.067Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/bf92413bbd82.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/07/21083950/NewJeans-5.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "NewJeans' Haerin and Hyein to Release Album as Minji and Hanni Pursue Solo Paths",
+      "dek": "ADOR says Haerin and Hyein are preparing a NewJeans album, while Minji explores acting and Hanni develops music as a solo artist.",
+      "body": [
+        "NewJeans members Haerin and Hyein are preparing a new album together, while Minji and Hanni pursue individual activities, ADOR announced on December 8.",
+        "According to the agency, the two-member NewJeans album is planned for the first half of next year. Haerin and Hyein have been involved in the project since its early stages and have continued working on music, including at overseas songwriting camps.",
+        "Minji is preparing to venture into acting and is reviewing opportunities with ADOR. Hanni, meanwhile, will continue making music as a solo artist. The agency said she is working on material that reflects her own tastes and artistic identity.",
+        "ADOR said the plans followed extensive discussions with the members about their individual goals and future activities. The agency added that Minji, Hanni, Haerin and Hyein remain open to opportunities to reunite for NewJeans activities.",
+        "The agency also said it would share updates, new messages and official content beginning in the new year."
+      ],
+      "socialCaption": "Haerin and Hyein are preparing a NewJeans album as Minji and Hanni explore individual projects. Read the full update on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NewJeans",
+        "#Haerin",
+        "#Hyein",
+        "#ADOR"
+      ],
+      "seoDescription": "ADOR announces a NewJeans album featuring Haerin and Hyein, plus acting plans for Minji and solo music activities for Hanni.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "eb8f216aacc3",
       "createdAt": "2026-12-08T03:01:54.154Z",
