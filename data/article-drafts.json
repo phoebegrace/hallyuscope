@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-08T21:31:27.051Z",
+  "updatedAt": "2026-12-08T22:31:11.749Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "6eb4ed8728ba",
+      "createdAt": "2026-12-08T22:31:10.978Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T22:31:10.978Z",
+      "sourcePublishedAt": "2026-12-08T19:32:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-jennie-and-nmixx-land-on-billboard-s-best-songs-of-2026-list",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS, Jennie, And NMIXX Make Billboard&#8217;s &#8220;The 100 Best Songs Of 2026&#8221; List",
+        "url": "https://www.soompi.com/article/1895371wpp/bts-jennie-and-nmixx-make-billboards-the-100-best-songs-of-2026-list"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895371wpp/bts-jennie-and-nmixx-make-billboards-the-100-best-songs-of-2026-list",
+          "chars": 2339,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/lists/best-songs-2026/",
+          "chars": 16000,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "BTS decided to boycott the 2027 Grammys in protest of the new Asian pop category, which the group viewed as an attempt to pigeonhole its music."
+        ],
+        "checkedAt": "2026-12-08T22:31:10.977Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6eb4ed8728ba.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09063203/BTS-Jennie-NMIXX.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BTS, Jennie and NMIXX land on Billboard's best songs of 2026 list",
+      "dek": "Billboard's staff picks include BTS's comeback single, Jennie's collaboration with Tame Impala and a NMIXX track co-written by Lily.",
+      "body": [
+        "BTS, BLACKPINK's Jennie and NMIXX have made Billboard's staff-selected list of the 100 best songs of 2026, with BTS's comeback single “SWIM” leading the three entries at No. 40.",
+        "Published on December 8, the year-end list spans genres and includes both major hits and lesser-known tracks. Soompi reported the three K-pop artists' placements following the list's release.",
+        "Writing about “SWIM,” Billboard's Paul Grein praised its rhythmic groove and called it a fitting single for BTS's return after a four-year hiatus. He contrasted its sound with the brighter pop of the group's earlier hits “Dynamite” and “Butter.”",
+        "Jennie appeared at No. 52 for “Dracula,” her collaboration with Tame Impala. Billboard's Andrew Unterberger highlighted the BLACKPINK member's guest verse and its contribution to the electro-pop track's appeal.",
+        "NMIXX rounded out the three entries at No. 87 with “Crescendo,” which member Lily co-wrote. Billboard's Abby Webster drew attention to the song's music box-like synths, softer verses and powerful chorus.",
+        "Billboard said its list considered songs that broke out or were first released in 2026. Some hits that peaked during the year were ineligible because they had already appeared on the publication's previous annual list."
+      ],
+      "socialCaption": "BTS, Jennie and NMIXX made Billboard's best songs of 2026 list. Read on HallyuScope to see where each track placed.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#Jennie",
+        "#NMIXX",
+        "#TameImpala"
+      ],
+      "seoDescription": "BTS, Jennie and NMIXX appear on Billboard's best songs of 2026 list. See where SWIM, Dracula and Crescendo placed in the staff's year-end picks.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "e85c3a1f560f",
       "createdAt": "2026-12-08T18:31:48.813Z",
