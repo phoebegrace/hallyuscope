@@ -1,8 +1,70 @@
 {
-  "updatedAt": "2026-12-08T17:31:27.215Z",
+  "updatedAt": "2026-12-08T18:31:49.462Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "e85c3a1f560f",
+      "createdAt": "2026-12-08T18:31:48.813Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T18:31:48.813Z",
+      "sourcePublishedAt": "2026-12-08T17:34:01.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "katseye-s-animal-reaches-new-highs-on-two-billboard-radio-charts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "KATSEYE Enters Top 5 Of Billboard Pop Airplay + Top 10 Of Radio Songs Chart For 1st Time With &#8220;Animal&#8221;",
+        "url": "https://www.soompi.com/article/1895355wpp/katseye-enters-top-5-of-billboard-pop-airplay-top-10-of-radio-songs-chart-for-1st-time-with-animal"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895355wpp/katseye-enters-top-5-of-billboard-pop-airplay-top-10-of-radio-songs-chart-for-1st-time-with-animal",
+          "chars": 667,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/pop-songs/",
+          "chars": 9804,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-08T18:31:48.812Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e85c3a1f560f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09023708/KATSEYE.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "KATSEYE's 'Animal' Reaches New Highs on Two Billboard Radio Charts",
+      "dek": "The single gave KATSEYE its first top five on Pop Airplay and first top 10 on Radio Songs.",
+      "body": [
+        "KATSEYE's “Animal” has reached new peaks on two Billboard radio charts, marking a pair of firsts for the group.",
+        "Billboard revealed on December 8 local time that the single had climbed to No. 5 on Pop Airplay, according to Soompi. It is KATSEYE's first song to enter the chart's top five.",
+        "“Animal” also rose to No. 10 on Radio Songs, giving the group its first top 10 entry on that chart.",
+        "The two charts track different segments of U.S. radio. Pop Airplay measures weekly plays on mainstream Top 40 stations, while Radio Songs covers stations across genres."
+      ],
+      "socialCaption": "KATSEYE's “Animal” has hit two new Billboard radio milestones. Read on HallyuScope for a closer look at the chart results.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KATSEYE",
+        "#Animal",
+        "#BillboardPopAirplay",
+        "#BillboardRadioSongs"
+      ],
+      "seoDescription": "KATSEYE's “Animal” reaches No. 5 on Billboard Pop Airplay and No. 10 on Radio Songs, earning the group two firsts on U.S. radio charts.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "181fc8891fe9",
       "createdAt": "2026-12-08T10:32:02.811Z",
