@@ -1,8 +1,139 @@
 {
-  "updatedAt": "2026-12-08T02:01:35.326Z",
+  "updatedAt": "2026-12-08T03:02:05.503Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "eb8f216aacc3",
+      "createdAt": "2026-12-08T03:01:54.154Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T03:01:54.154Z",
+      "sourcePublishedAt": "2026-12-08T02:53:29.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "shin-dong-yup-p-o-and-jeon-so-young-to-host-2026-sbs-drama-awards",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Shin Dong Yup, P.O, And Jeon So Young Confirmed To Host 2026 SBS Drama Awards",
+        "url": "https://www.soompi.com/article/1894857wpp/shin-dong-yup-p-o-and-jeon-so-young-confirmed-to-host-2026-sbs-drama-awards"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894857wpp/shin-dong-yup-p-o-and-jeon-so-young-confirmed-to-host-2026-sbs-drama-awards",
+          "chars": 1326,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/311/0002087955",
+          "chars": 927,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "characters from dramas set in different fictional worlds"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-08T03:01:54.152Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/eb8f216aacc3.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08102457/shin-dong-yup-p.o-jeon-so-young-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Shin Dong Yup, P.O and Jeon So Young to Host 2026 SBS Drama Awards",
+      "dek": "The December 31 ceremony will bring together stars from different SBS dramas under the theme “SBS Drama Universe.”",
+      "body": [
+        "Shin Dong Yup, P.O and Jeon So Young will host the 2026 SBS Drama Awards, which will air live on December 31.",
+        "SBS confirmed the three MCs on December 8. Shin Dong Yup returns to the ceremony after previously serving as its host, while P.O and Jeon So Young join him for this year’s broadcast.",
+        "P.O, also known as Pyo Ji Hoon, won an Excellence Award in the human or fantasy miniseries category at the 2024 SBS Drama Awards for “Good Partner.” He returned to the series with “Good Partner 2” this year. Jeon So Young is associated with the drama “Fullcount.”",
+        "The ceremony’s “SBS Drama Universe” theme will bring together lead characters from dramas set in different fictional worlds. Alongside a look back at SBS dramas from the past year, the show is expected to preview new dramas scheduled for release in 2027."
+      ],
+      "socialCaption": "Shin Dong Yup, P.O and Jeon So Young are set to host the 2026 SBS Drama Awards. Read on HallyuScope for the ceremony’s theme and broadcast date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SBSDramaAwards",
+        "#ShinDongYup",
+        "#PO",
+        "#JeonSoYoung"
+      ],
+      "seoDescription": "Shin Dong Yup, P.O and Jeon So Young will host the 2026 SBS Drama Awards live on December 31, with a theme bringing drama worlds together.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "81d8fb6a93ca",
+      "createdAt": "2026-12-08T03:02:04.718Z",
+      "status": "published",
+      "publishedAt": "2026-12-08T03:02:04.718Z",
+      "sourcePublishedAt": "2026-12-08T02:22:52.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "culinary-class-wars-season-3-sets-january-premiere-with-restaurant-team-battles",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: &#8220;Culinary Class Wars 3&#8221; Announces Premiere Date With First Teasers",
+        "url": "https://www.soompi.com/article/1894870wpp/watch-culinary-class-wars-3-announces-premiere-date-with-first-teasers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894870wpp/watch-culinary-class-wars-3-announces-premiere-date-with-first-teasers",
+          "chars": 2146,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/477/0000642872",
+          "chars": 1075,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "which has held two Michelin stars for four consecutive years"
+        ],
+        "missingKeyFacts": [
+          "The previous seasons ranked first on Netflix's global non-English TV top 10 for two consecutive years."
+        ],
+        "checkedAt": "2026-12-08T03:02:04.718Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/81d8fb6a93ca.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/08110648/culinary-class-wars-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Culinary Class Wars Season 3 Sets January Premiere With Restaurant Team Battles",
+      "dek": "Netflix has unveiled the first poster and teaser for the cooking competition's third season, which will pit restaurant teams against one another.",
+      "body": [
+        "Culinary Class Wars will return to Netflix on January 5 with a new restaurant-versus-restaurant format. Netflix announced the premiere date on December 8 alongside the first poster and teaser, Soompi reported.",
+        "The Korean cooking competition has previously matched lesser-known Black Spoon chefs against established White Spoon chefs. For season 3, each competing restaurant will be represented by a team of four chefs, bringing teamwork into the contest as they cook under one restaurant name.",
+        "The first poster introduces that shift with four hands working on a single dish against a background divided into black and white. The teaser also gives a glimpse of the competing restaurants and the techniques their chefs will bring to the kitchen.",
+        "Among the White Spoon restaurants featured are Mokran, led by Chinese cuisine chef Lee Yeon Bok, and Gagen, a kaiseki restaurant with one Michelin star. The lineup also includes Soigné, led by Lee Jun, which has held two Michelin stars for four consecutive years.",
+        "The teaser introduces Black Spoon restaurants whose chefs speak about their pride in their establishments. One points to a fourth generation joining the business, while another says the restaurant has never had a day without a full booking."
+      ],
+      "socialCaption": "Culinary Class Wars is returning with restaurant teams at the center of the competition. Read on HallyuScope for the premiere date and first teaser details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CulinaryClassWars",
+        "#CulinaryClassWars3",
+        "#LeeYeonBok",
+        "#KoreanNetflix"
+      ],
+      "seoDescription": "Culinary Class Wars season 3 premieres January 5 on Netflix, with teams of four chefs representing restaurants in a new competition format.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "bc47730c4a56",
       "createdAt": "2026-12-07T11:01:51.480Z",
