@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-09T21:01:49.268Z",
+  "updatedAt": "2026-12-09T22:01:40.190Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8313b814f87c",
+      "createdAt": "2026-12-09T22:01:39.371Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T22:01:39.371Z",
+      "sourcePublishedAt": "2026-12-09T18:55:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-jennie-and-lisa-land-in-rolling-stone-s-top-40-songs-of-2026",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS, Jennie, And Lisa Make Rolling Stone&#8217;s &#8220;The 100 Best Songs Of 2026&#8221; List",
+        "url": "https://www.soompi.com/article/1895789wpp/bts-jennie-and-lisa-make-rolling-stones-the-100-best-songs-of-2026-list"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895789wpp/bts-jennie-and-lisa-make-rolling-stones-the-100-best-songs-of-2026-list",
+          "chars": 2295,
+          "depth": 1
+        },
+        {
+          "publisher": "Rollingstone",
+          "url": "https://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/",
+          "chars": 16000,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T22:01:39.370Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8313b814f87c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10065433/BTS-Jennie-Lisa.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "BTS, Jennie and Lisa land in Rolling Stone's top 40 songs of 2026",
+      "dek": "BTS's “Hooligan” led the K-pop entries, followed by Jennie's Tame Impala collaboration “Dracula” and Lisa's “SaWaDiKa.”",
+      "body": [
+        "BTS, Jennie and Lisa have made Rolling Stone's list of the 100 best songs of 2026, with all three placing in the top 40, Soompi reported.",
+        "BTS's “Hooligan” ranked highest among the three at No. 19. The B-side appears on “ARIRANG,” the group's first album in nearly six years, following a hiatus during which members completed military service and pursued solo projects.",
+        "Writing for Rolling Stone, Rob Sheffield highlighted the track's celebratory approach to the group's comeback and its collaboration with producer El Guincho, who has also worked with Rosalía and Charli XCX.",
+        "BLACKPINK member Jennie came in at No. 23 with “Dracula,” her collaboration with Tame Impala. The original song appeared on Tame Impala's 2025 album “Deadbeat” before Jennie joined a remix in 2026. Rolling Stone's Jon Dolan praised the pair's dance-floor duet.",
+        "Fellow BLACKPINK member Lisa placed No. 36 with her solo single “SaWaDiKa.” Rolling Stone's Simon Vozick-Levinson singled out the song's use of a Thai greeting and its pop-rap sound.",
+        "The annual Rolling Stone selection spans genres and artists from around the world, with the magazine featuring established acts alongside newer names."
+      ],
+      "socialCaption": "BTS, Jennie and Lisa made Rolling Stone's top 40 songs of 2026. Read HallyuScope for their rankings and the stories behind the picks.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#JENNIE",
+        "#LISA",
+        "#RollingStone"
+      ],
+      "seoDescription": "BTS, Jennie and Lisa appear in Rolling Stone's best songs of 2026 list. See where “Hooligan,” “Dracula” and “SaWaDiKa” ranked this year.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "861f2f011aa2",
       "createdAt": "2026-12-09T20:01:50.874Z",
