@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-09T14:58:10.367Z",
+  "updatedAt": "2026-12-09T16:01:56.299Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9b582377d754",
+      "createdAt": "2026-12-09T16:01:55.617Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T16:01:55.617Z",
+      "sourcePublishedAt": "2026-12-09T15:42:09.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-tops-billboard-s-2026-year-end-touring-chart-with-twice-and-seventeen-also-ranking",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS, TWICE, And SEVENTEEN Make Billboard&#8217;s Year-End List Of Highest-Grossing Tours",
+        "url": "https://www.soompi.com/article/1895794wpp/bts-twice-and-seventeen-make-billboards-year-end-list-of-highest-grossing-tours"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895794wpp/bts-twice-and-seventeen-make-billboards-year-end-list-of-highest-grossing-tours",
+          "chars": 1098,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the highest reported year-end gross for any tour in Billboard Boxscore history"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T16:01:55.615Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9b582377d754.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10003908/BTS-TWICE-SEVENTEEN.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "BTS Tops Billboard's 2026 Year-End Touring Chart, With TWICE and SEVENTEEN Also Ranking",
+      "dek": "BTS led the Boxscore Top Tours chart with ARIRANG, while TWICE placed 11th and SEVENTEEN came in at No. 30.",
+      "body": [
+        "BTS, TWICE and SEVENTEEN have landed on Billboard's 2026 year-end Top Tours chart, with BTS taking the top spot and setting a Boxscore record.",
+        "As reported by Soompi, BTS earned $586.3 million from 48 ARIRANG world tour shows during the chart's tracking period, selling more than 3 million tickets. The total marked the highest reported year-end gross for any tour in Billboard Boxscore history.",
+        "TWICE ranked No. 11, with $183.9 million in reported grosses and 1.2 million tickets sold across 66 shows. SEVENTEEN followed at No. 30, earning $92.4 million and selling 620,000 tickets over 27 shows.",
+        "Together, the three acts accounted for more than $862 million in reported grosses across 141 shows included in the chart. BTS had the highest total of the three, while TWICE played the most shows during the tracking period.",
+        "Billboard's 2026 year-end Boxscore chart covers figures reported for eligible concerts held from October 1, 2025 through September 30, 2026. Concerts after the September cutoff were not reflected in the rankings."
+      ],
+      "socialCaption": "BTS topped Billboard's 2026 touring chart, with TWICE and SEVENTEEN also making the list. Read HallyuScope for the numbers behind their rankings.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#TWICE",
+        "#SEVENTEEN",
+        "#BillboardBoxscore"
+      ],
+      "seoDescription": "BTS tops Billboard's 2026 year-end touring chart with ARIRANG, while TWICE and SEVENTEEN rank in the top 30. See their grosses and ticket sales.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "4fcd750d1ea3",
       "createdAt": "2026-12-09T11:01:45.720Z",
