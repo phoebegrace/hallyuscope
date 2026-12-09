@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-09T07:02:12.800Z",
+  "updatedAt": "2026-12-09T08:01:49.462Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c9dfea5a242b",
+      "createdAt": "2026-12-09T08:01:48.602Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T08:01:48.602Z",
+      "sourcePublishedAt": "2026-12-09T07:21:01.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-s-occult-drama-excitatio-reveals-first-poster",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Jun Hyuk’s New Occult Drama “EXCITATIO” Unveils Intriguing First Poster",
+        "url": "https://www.soompi.com/article/1895563wpp/lee-jun-hyuks-new-occult-drama-excitatio-unveils-intriguing-first-poster"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895563wpp/lee-jun-hyuks-new-occult-drama-excitatio-unveils-intriguing-first-poster",
+          "chars": 1248,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/445/0000497227",
+          "chars": 729,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "students who become obsessed with raising their grades and are drawn to a mysterious stimulant that awakens supernatural abilities",
+          "As their classmates begin dying one by one, an exorcist priest puts his own soul at risk to save them",
+          "an enlarged image of Father Antonio’s hand gripping a rosary"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T08:01:48.600Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c9dfea5a242b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09153826/excitatio-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Lee Jun Hyuk’s Occult Drama EXCITATIO Reveals First Poster",
+      "dek": "The SBS series casts Lee Jun Hyuk as an exorcist priest confronting supernatural danger at a high school.",
+      "body": [
+        "Lee Jun Hyuk’s upcoming SBS drama “EXCITATIO” has unveiled its first teaser poster, offering a glimpse of the supernatural threats facing students caught up in South Korea’s competitive college entrance exam system.",
+        "The Friday-Saturday series follows students who become obsessed with raising their grades and are drawn to a mysterious stimulant that awakens supernatural abilities. As their classmates begin dying one by one, an exorcist priest puts his own soul at risk to save them.",
+        "Lee plays Father Antonio, an exorcist dispatched by the Vatican who becomes the new spiritual adviser at Seongryeong High School. He battles evil spirits while trying to protect the students from the forces targeting them.",
+        "The poster places an upside-down school above a student falling into darkness, with pink powder scattered through the air. At the bottom, an enlarged image of Father Antonio’s hand gripping a rosary brings his role in the students’ fight for survival into focus.",
+        "Directed by Oh Jun Hyuk and written by Jang Yoon Mi, “EXCITATIO” is produced by Studio S and TME Group. The drama premieres January 15, 2027, at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "Lee Jun Hyuk faces supernatural danger in the first poster for EXCITATIO. Read on HallyuScope for the story and premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeJunHyuk",
+        "#EXCITATIO",
+        "#SBSDrama",
+        "#KDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk stars as an exorcist priest in SBS drama EXCITATIO. See what the first teaser poster reveals ahead of its January 2027 premiere.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "378d5e44f23a",
       "createdAt": "2026-12-09T07:02:00.669Z",
