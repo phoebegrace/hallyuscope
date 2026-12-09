@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-09T03:01:42.024Z",
+  "updatedAt": "2026-12-09T04:01:32.570Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "ef38a72569fa",
+      "createdAt": "2026-12-09T04:01:31.799Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T04:01:31.799Z",
+      "sourcePublishedAt": "2026-12-09T03:14:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-considering-lead-role-in-new-drama-from-our-unwritten-seoul-writer",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Suzy In Talks To Star In New Drama By &#8220;Our Unwritten Seoul&#8221;",
+        "url": "https://www.soompi.com/article/1895518wpp/suzy-in-talks-to-star-in-new-drama-by-our-unwritten-seoul"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895518wpp/suzy-in-talks-to-star-in-new-drama-by-our-unwritten-seoul",
+          "chars": 1095,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/477/0000643153",
+          "chars": 595,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T04:01:31.798Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ef38a72569fa.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09121010/suzy-1.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Suzy Considering Lead Role in New Drama From Our Unwritten Seoul Writer",
+      "dek": "Management SOOP says Suzy is positively reviewing an offer to star in Nana and I, a new drama written by Lee Kang.",
+      "body": [
+        "Suzy is considering a return to the small screen in Nana and I, a new drama from Our Unwritten Seoul writer Lee Kang.",
+        "On December 9, Management SOOP confirmed that the singer and actress had received a casting offer and was reviewing it positively, Soompi reported. The agency's response followed a media report that Suzy would play the lead. Her appearance has not been confirmed.",
+        "Nana and I, a literal translation of the title, will be written by Lee Kang, whose previous dramas include Youth of May and Our Unwritten Seoul. Jo Young Min is set to direct. His credits include The Interest of Love, You and Everything Else, and The Perfect Lie.",
+        "Suzy also has several other projects on the way. Her film Seven O’Clock Breakfast Club For The Brokenhearted is scheduled to open on December 30, while the Disney+ series Portraits of Delusion is set for release on January 6.",
+        "Another upcoming project is Netflix's Men of the Harem, in which Suzy will play the empress Latil."
+      ],
+      "socialCaption": "Suzy is reviewing an offer for a new drama by the writer of Our Unwritten Seoul. Read more on HallyuScope for the casting update and creative team.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Suzy",
+        "#NanaAndI",
+        "#OurUnwrittenSeoul",
+        "#LeeKang"
+      ],
+      "seoDescription": "Suzy is positively reviewing an offer to star in Nana and I, a new drama from Our Unwritten Seoul writer Lee Kang and director Jo Young Min.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1103fb0183ca",
       "createdAt": "2026-12-09T00:31:42.978Z",
