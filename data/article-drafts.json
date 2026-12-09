@@ -1,8 +1,143 @@
 {
-  "updatedAt": "2026-12-09T06:01:26.191Z",
+  "updatedAt": "2026-12-09T07:02:12.800Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "378d5e44f23a",
+      "createdAt": "2026-12-09T07:02:00.669Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T07:02:00.669Z",
+      "sourcePublishedAt": "2026-12-09T06:53:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-and-kim-yun-seok-s-my-ghostly-running-mate-sets-january-2027-premiere",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Seon Ho And Kim Yun Seok’s New Drama “My Ghostly Running Mate” Confirms Premiere Date With 1st Behind-The-Scenes Video",
+        "url": "https://www.soompi.com/article/1895498wpp/watch-kim-seon-ho-and-kim-yun-seoks-new-drama-my-ghostly-running-mate-confirms-premiere-date-with-1st-behind-the-scenes-video"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895498wpp/watch-kim-seon-ho-and-kim-yun-seoks-new-drama-my-ghostly-running-mate-confirms-premiere-date-with-1st-behind-the-scenes-video",
+          "chars": 2266,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/241/0003545942",
+          "chars": 929,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a behind-the-scenes video capturing the actors' first meeting",
+          "dies at the height of his power",
+          "studying extensively to portray the character and his story accurately"
+        ],
+        "missingKeyFacts": [
+          "The drama marks Kim Yun Seok's return to television drama after 20 years."
+        ],
+        "checkedAt": "2026-12-09T07:02:00.668Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/378d5e44f23a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09120930/my-ghostly-running-mate.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Seon Ho and Kim Yun Seok's My Ghostly Running Mate Sets January 2027 Premiere",
+      "dek": "The tvN drama has shared its first behind-the-scenes video, introducing a rookie civil servant and the ghostly politician who changes his life.",
+      "body": [
+        "Kim Seon Ho and Kim Yun Seok will bring an unlikely political partnership to tvN when My Ghostly Running Mate premieres on January 16, 2027.",
+        "As Soompi reported, tvN announced the premiere date on December 9 alongside a behind-the-scenes video capturing the actors' first meeting. The weekend drama follows a powerful lawmaker who returns to the past as a ghost and a civil servant who knows little about politics.",
+        "Kim Yun Seok plays Goo Young Jin, a veteran politician who dies at the height of his power. In the video, the actor describes him as a capable and influential kingmaker. His character's return also creates a curious clash: the ghost Goo Young Jin calls his living counterpart a fake.",
+        "Kim Seon Ho plays Cha Jae Rim, a Grade 9 civil servant content with an ordinary daily life until his encounter with Goo Young Jin leads him into politics. The actor said he has been studying extensively to portray the character and his story accurately.",
+        "The drama is directed by Park Shin Woo, who won a Baeksang Arts Award for directing Our Unwritten Seoul, and written by Kwon Jong Kwan, who wrote The Price of Confession."
+      ],
+      "socialCaption": "Kim Seon Ho and Kim Yun Seok are teaming up for a political drama with a ghostly twist. Read more about their roles on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimSeonHo",
+        "#KimYunSeok",
+        "#MyGhostlyRunningMate",
+        "#tvNDrama"
+      ],
+      "seoDescription": "My Ghostly Running Mate, starring Kim Seon Ho and Kim Yun Seok, premieres January 16, 2027. See what the actors shared about their roles.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "ed62eb40111e",
+      "createdAt": "2026-12-09T07:02:12.122Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T07:02:12.122Z",
+      "sourcePublishedAt": "2026-12-09T06:38:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-chae-min-considering-lead-role-in-body-swap-romantic-comedy",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Chae Min In Talks To Star In New Romantic Comedy",
+        "url": "https://www.soompi.com/article/1895657wpp/lee-chae-min-in-talks-to-star-in-new-romantic-comedy"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895657wpp/lee-chae-min-in-talks-to-star-in-new-romantic-comedy",
+          "chars": 1629,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/117/0004131838",
+          "chars": 562,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a rookie screenwriter who inhabits the body of a highly sensitive superstar and signs a contract to appear in her own drama"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T07:02:12.121Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ed62eb40111e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09153806/lee-chae-min-02.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Chae Min Considering Lead Role in Body-Swap Romantic Comedy",
+      "dek": "The actor is reviewing an offer to play a superstar whose life is upended by a rookie screenwriter in “Drama Change.”",
+      "body": [
+        "Lee Chae Min is considering a lead role in the upcoming romantic comedy “Drama Change,” his agency VARO Entertainment confirmed following a casting report.",
+        "On December 9, MyDaily reported that the actor had been cast as the drama’s lead. VARO Entertainment said Lee had received an offer and was positively reviewing it, leaving his participation unconfirmed.",
+        "The series follows a rookie screenwriter who inhabits the body of a highly sensitive superstar and signs a contract to appear in her own drama. With the agreement impossible to reverse, the pair must learn to stand in for each other.",
+        "Lee has been offered the role of Seo Hae Kang, a former child actor who became a star soon after his debut. As an adult, he built a reputation as a leading romance actor through a series of hit dramas, despite a sensitive and eccentric personality.",
+        "The story begins as Hae Kang finds himself unable to face a camera, while the aspiring writer loses her last chance to debut. An accident after a night of drinking sends their lives in a new direction. The series will also feature a drama within the drama.",
+        "Jung Ji In, whose directing credits include “The Red Sleeve” and “Jeongnyeon: The Star Is Born,” will direct the series. Yoo Ri Young is writing the script."
+      ],
+      "socialCaption": "Lee Chae Min is considering a romantic comedy role with a body-swap twist. Read on HallyuScope for the story and his agency’s response.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeChaeMin",
+        "#DramaChange",
+        "#KDrama",
+        "#JungJiIn"
+      ],
+      "seoDescription": "Lee Chae Min is reviewing an offer to star in “Drama Change,” a romantic comedy directed by Jung Ji In about a superstar and a rookie screenwriter.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "ef38a72569fa",
       "createdAt": "2026-12-09T04:01:31.799Z",
