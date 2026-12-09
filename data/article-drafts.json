@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-08T23:31:45.228Z",
+  "updatedAt": "2026-12-09T00:31:44.070Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1103fb0183ca",
+      "createdAt": "2026-12-09T00:31:42.978Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T00:31:42.978Z",
+      "sourcePublishedAt": "2026-12-09T00:24:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ador-responds-to-reports-of-newjeans-minji-joining-new-drama",
+      "source": {
+        "publisher": "Soompi",
+        "title": "NewJeans&#8217; Minji Reported To Star In New Drama + ADOR Responds",
+        "url": "https://www.soompi.com/article/1895432wpp/newjeans-minji-reported-to-star-in-new-drama-ador-responds"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895432wpp/newjeans-minji-reported-to-star-in-new-drama-ador-responds",
+          "chars": 1116,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/009/0005775239",
+          "chars": 619,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Minji is said to have been offered the role of Kim Bu Kyung, a theater major and former child actress with a bold personality and unpredictable charm."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T00:31:42.976Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1103fb0183ca.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09092401/Minji.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "ADOR Responds to Reports of NewJeans’ Minji Joining New Drama",
+      "dek": "The agency says no acting project has been confirmed for Minji following a report linking her to the drama “Seoul Institute of the Arts.”",
+      "body": [
+        "ADOR has responded to a report that NewJeans member Minji is set to star in an upcoming drama, saying her appearance in a project has not yet been decided.",
+        "On December 9, MyDaily reported that Minji had been cast in a leading role in “Seoul Institute of the Arts,” a working title. ADOR later clarified that no project had been confirmed for her, Soompi reported.",
+        "The drama is written by Kim Ran Ju, who co-wrote “Reply 1997” and “Reply 1994.” Set at the titular arts school in 1991, it follows the dreams and love lives of young students.",
+        "Minji is said to have been offered the role of Kim Bu Kyung, a theater major and former child actress with a bold personality and unpredictable charm. ADOR’s response means her participation remains unconfirmed.",
+        "The casting report followed an update from ADOR on December 8 about the members’ future activities. The agency said Minji was preparing to make her acting debut and was reviewing various offers with the company.",
+        "ADOR also announced that Haerin and Hyein would continue as a two-member NewJeans lineup, with an album planned for the first half of 2027. Hanni, meanwhile, will continue her career as a solo artist."
+      ],
+      "socialCaption": "ADOR has addressed reports linking NewJeans’ Minji to a new drama. Read on HallyuScope for the agency’s response and the latest on the members’ plans.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Minji",
+        "#NewJeans",
+        "#ADOR",
+        "#SeoulInstituteOfTheArts"
+      ],
+      "seoDescription": "ADOR responds to reports that NewJeans’ Minji will star in Seoul Institute of the Arts, following its announcement of her acting plans.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "bcaf4f5aca5b",
       "createdAt": "2026-12-08T23:31:44.402Z",
