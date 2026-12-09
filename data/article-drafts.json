@@ -1,8 +1,135 @@
 {
-  "updatedAt": "2026-12-09T08:01:49.462Z",
+  "updatedAt": "2026-12-09T09:02:44.641Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "576dede449c2",
+      "createdAt": "2026-12-09T09:02:21.356Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T09:02:21.356Z",
+      "sourcePublishedAt": "2026-12-09T08:56:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-and-gong-myoung-s-first-love-gets-a-second-chance-in-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Han Hyo Joo And Gong Myoung Reunite 13 Years After Their High School First Love In “On Your Ground”",
+        "url": "https://www.soompi.com/article/1895721wpp/han-hyo-joo-and-gong-myoung-reunite-13-years-after-their-high-school-first-love-in-on-your-ground"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895721wpp/han-hyo-joo-and-gong-myoung-reunite-13-years-after-their-high-school-first-love-in-on-your-ground",
+          "chars": 3227,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/408/0000330632",
+          "chars": 2061,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T09:02:21.355Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/576dede449c2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09175605/on-your-ground-01.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Hyo Joo and Gong Myoung's First Love Gets a Second Chance in 'On Your Ground'",
+      "dek": "The upcoming MBC romance follows a former lawyer and a struggling baseball player who reunite 13 years after their school days.",
+      "body": [
+        "Han Hyo Joo and Gong Myoung will play former first loves brought together by baseball in MBC's upcoming drama “On Your Ground.” The series premieres on December 25 at 9:50 p.m. KST, Soompi reports.",
+        "Gong Myoung stars as Kang Hae Hwan, a professional baseball player whose career has stalled after a setback. Han Hyo Joo plays Seo Hee Seung, a former lawyer who becomes his sports agent and helps him work toward a return to the field.",
+        "Their history goes back 13 years to Ilseong High School, where Hee Seung was a top student and Hae Hwan, a year younger, was the baseball team's ace. Jeon So Young and Yoo Ji Hoon play their younger counterparts.",
+        "The pair's relationship begins with an early-morning dispute. Hee Seung values the quiet before classes, while Hae Hwan's baseball practice interrupts it. She leaves him warning notes, but he begins to look forward to finding them, and the two gradually grow close.",
+        "Their budding romance ends when Hee Seung suddenly disappears from his life. By the time they meet again as adults, she has built a successful legal career and he has reached Major League Baseball, though a severe slump has left his future as a player uncertain.",
+        "As Hae Hwan tries to return to the mound, Hee Seung takes on an unfamiliar challenge of her own as his personal agent. Their reunion gives them a chance to support each other's ambitions while navigating a relationship shaped by their shared past."
+      ],
+      "socialCaption": "Han Hyo Joo and Gong Myoung reunite as former first loves in “On Your Ground.” Read more about their characters on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#KDrama"
+      ],
+      "seoDescription": "Han Hyo Joo and Gong Myoung play former first loves reunited through baseball in MBC's upcoming romance drama “On Your Ground,” premiering December 25.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "9895b8339c07",
+      "createdAt": "2026-12-09T09:02:43.826Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T09:02:43.826Z",
+      "sourcePublishedAt": "2026-12-09T08:52:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "five-nam-ji-hyun-k-dramas-to-watch-from-fantasy-to-romantic-comedy",
+      "source": {
+        "publisher": "Soompi",
+        "title": "5 Must-Watch K-Dramas Starring Nam Ji Hyun",
+        "url": "https://www.soompi.com/article/1892842wpp/5-must-watch-k-dramas-starring-nam-ji-hyun"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1892842wpp/5-must-watch-k-dramas-starring-nam-ji-hyun",
+          "chars": 4661,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The drama featuring Hong Shim and crown prince Lee Yool is titled \"100 Days My Prince\"; the source does not give its title."
+        ],
+        "copiedPhrases": [
+          "a wealthy man who loses his memory and ends up living on the streets"
+        ],
+        "missingKeyFacts": [
+          "Song Ji Hyo plays the witch Jo Hee Ra."
+        ],
+        "checkedAt": "2026-12-09T09:02:43.826Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9895b8339c07.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04083901/100-days-my-prince-shopaholic-louis.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Five Nam Ji Hyun K-Dramas to Watch, From Fantasy to Romantic Comedy",
+      "dek": "Nam Ji Hyun plays a trainee prosecutor, a resourceful commoner and more in Soompi's selection of dramas starring the actress.",
+      "body": [
+        "From a murder mystery to a restaurant serving magical meals, Nam Ji Hyun's drama roles offer plenty of variety for viewers choosing their next watch. Soompi highlighted five series starring the actress, including romantic comedies alongside Ji Chang Wook, Doh Kyung Soo and Seo In Guk.",
+        "In \"Suspicious Partner,\" Nam plays trainee prosecutor Eun Bong Hee, who becomes the prime suspect in a murder case. Prosecutor No Ji Wook, played by Ji Chang Wook, helps her clear her name, and the pair become entangled in a wider mystery involving a serial killer. Their uneasy introduction eventually gives way to romance.",
+        "\"100 Days My Prince\" pairs Nam with Doh Kyung Soo, also known as D.O. Nam's Hong Shim is a commoner supporting her father, while Doh plays crown prince Lee Yool, who loses his memory after an injury. The two are forced to marry under a law the prince himself had passed before his amnesia.",
+        "For a lighter romance, \"Shopaholic Louis\" stars Seo In Guk as a wealthy man who loses his memory and ends up living on the streets. Nam's Bok Shil helps him rebuild his life, with her practical approach contrasting with his unfamiliarity with everyday tasks.",
+        "Soompi's picks also include a fantasy about Jung Jin, a woman who joins a mysterious witch in running a restaurant where magical dishes grant wishes at a personal cost. In another romance, Nam plays Gong Yeon Su, who takes a job at an adult products company and meets its free-spirited CEO, Dokgo Dal, played by Kim Jae Young."
+      ],
+      "socialCaption": "Looking for your next Nam Ji Hyun drama? Read HallyuScope's guide to five roles across romance, mystery and fantasy.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NamJiHyun",
+        "#SuspiciousPartner",
+        "#100DaysMyPrince",
+        "#ShopaholicLouis"
+      ],
+      "seoDescription": "Explore five Nam Ji Hyun K-dramas, from Suspicious Partner and 100 Days My Prince to a fantasy about a restaurant serving magical dishes.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c9dfea5a242b",
       "createdAt": "2026-12-09T08:01:48.602Z",
