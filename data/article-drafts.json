@@ -1,8 +1,139 @@
 {
-  "updatedAt": "2026-12-09T10:01:26.184Z",
+  "updatedAt": "2026-12-09T11:02:01.637Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "4fcd750d1ea3",
+      "createdAt": "2026-12-09T11:01:45.720Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T11:01:45.720Z",
+      "sourcePublishedAt": "2026-12-09T11:00:04.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "song-hye-kyo-and-gong-yoo-s-tantara-reveals-sets-spanning-three-decades",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Song Hye Kyo And Gong Yoo&#8217;s “Tantara” Reveals Impressive Sets Behind Its 1960s To 1980s Story",
+        "url": "https://www.soompi.com/article/1895602wpp/song-hye-kyo-and-gong-yoos-tantara-reveals-impressive-sets-behind-its-1960s-to-1980s-story"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895602wpp/song-hye-kyo-and-gong-yoos-tantara-reveals-impressive-sets-behind-its-1960s-to-1980s-story",
+          "chars": 2887,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/009/0005775272",
+          "chars": 1508,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Chae Kyung Sun is a woman; neither source specifies her gender."
+        ],
+        "copiedPhrases": [
+          "where Min Ja and Dong Gu reunite as adults and begin working together"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T11:01:45.718Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4fcd750d1ea3.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09145411/tantara.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Song Hye Kyo and Gong Yoo's 'Tantara' Reveals Sets Spanning Three Decades",
+      "dek": "New production stills show the contrasting worlds of a childhood village, Myeongdong streets and performance stages in the Netflix series.",
+      "body": [
+        "Netflix's upcoming series “Tantara” has released production stills showing how its team recreated settings from Korea's entertainment industry in the 1960s through the 1980s.",
+        "Starring Song Hye Kyo and Gong Yoo, the drama follows people with little to their names who pursue success in an industry marked by violence as well as glamour. The images move from the poverty of the 1960s to the elaborate stages and streets of later decades, Soompi reported.",
+        "One setting is Haju Village, where Min Ja, played by Song, and Dong Gu, played by Gong, spent their childhoods alongside Jae Gwan, played by Kim Jeong Woo. The village helps explain Min Ja and Dong Gu's desire for money and success.",
+        "To build its market and shantytown, the production used dirt, stones and cement alongside tin cans and lids that had been supplied to military bases after the war. Production designer Chae Kyung Sun said she wanted to portray characters making unconventional lives amid the difficult conditions of the 1960s.",
+        "The team also recreated Myeongdong, home to the Joker Club, where Min Ja and Dong Gu reunite as adults and begin working together. The set covers approximately 3,000 pyeong, or 106,749 square feet, and features around 400 signs designed by the production team. Chae said the mix of materials was intended to reflect changing styles in the 1970s and 1980s.",
+        "The stills also feature performance stages from those decades. Written by Noh Hee Kyung and directed by Lee Yoon Jung, “Tantara” will release its first part on December 11, followed by subsequent parts on December 18 and 25."
+      ],
+      "socialCaption": "From a childhood village to Myeongdong's Joker Club, see how the worlds of Song Hye Kyo and Gong Yoo's “Tantara” were built on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Tantara",
+        "#SongHyeKyo",
+        "#GongYoo",
+        "#KimJeongWoo"
+      ],
+      "seoDescription": "Song Hye Kyo and Gong Yoo's Netflix series Tantara reveals its period sets, from Haju Village to Myeongdong and the stages of Korean entertainment.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "9d93c33d7b8a",
+      "createdAt": "2026-12-09T11:02:00.779Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T11:02:00.779Z",
+      "sourcePublishedAt": "2026-12-09T10:54:58.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "illit-earns-seventh-win-for-you-re-under-arrest-on-show-champion",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: ILLIT Snags 7th Win For &#8220;You&#8217;re Under Arrest&#8221; On &#8220;Show Champion&#8221;",
+        "url": "https://www.soompi.com/article/1895772wpp/watch-txt-takes-1st-win-for-angel-bite-on-show-champion-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895772wpp/watch-txt-takes-1st-win-for-angel-bite-on-show-champion-2",
+          "chars": 1047,
+          "depth": 1
+        },
+        {
+          "publisher": "T",
+          "url": "https://t.co/Bjvsycs2fv",
+          "chars": 345,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "ILLIT has picked up a seventh music show trophy for “You’re Under Arrest”"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T11:02:00.778Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9d93c33d7b8a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09195453/illit-2026.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "ILLIT earns seventh win for 'You’re Under Arrest' on Show Champion",
+      "dek": "The group took the December 9 Champion Song award during a special episode featuring past performances.",
+      "body": [
+        "ILLIT has picked up a seventh music show trophy for “You’re Under Arrest,” winning first place on the December 9 episode of “Show Champion.”",
+        "The episode was a special broadcast that replayed past performances in place of the usual live show. The winner was announced at the end of the program, with “Show Champion” also confirming ILLIT’s award in a post on its official social media account.",
+        "The other first-place candidates included BIGBANG’s “GiiiRIP,” EXO-KASE’s “Waking Up The City,” Mark Lee, and PLAVE X RIIZE’s “Lowkey.” ILLIT ultimately took the Champion Song award."
+      ],
+      "socialCaption": "ILLIT has collected another trophy for “You’re Under Arrest.” Read on HallyuScope for the Show Champion results.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ILLIT",
+        "#YoureUnderArrest",
+        "#ShowChampion",
+        "#ILLITWin"
+      ],
+      "seoDescription": "ILLIT earns its seventh music show win for “You’re Under Arrest” on Show Champion, following a special episode featuring past performances.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "576dede449c2",
       "createdAt": "2026-12-09T09:02:21.356Z",
