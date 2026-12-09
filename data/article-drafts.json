@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-09T19:01:46.663Z",
+  "updatedAt": "2026-12-09T20:01:51.737Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "861f2f011aa2",
+      "createdAt": "2026-12-09T20:01:50.874Z",
+      "status": "published",
+      "publishedAt": "2026-12-09T20:01:50.874Z",
+      "sourcePublishedAt": "2026-12-09T17:32:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "enhypen-ateez-and-meomuru-lead-circle-s-weekly-charts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BESTie, ENHYPEN, ATEEZ, ILLIT, And MEOMURU Top Circle Weekly Charts",
+        "url": "https://www.soompi.com/article/1895800wpp/bestie-enhypen-ateez-illit-and-meomuru-top-circle-weekly-charts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895800wpp/bestie-enhypen-ateez-illit-and-meomuru-top-circle-weekly-charts",
+          "chars": 2571,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-09T20:01:50.873Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/861f2f011aa2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10042333/BESTie-ENHYPEN-ATEEZ-ILLIT.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "ENHYPEN, ATEEZ and MEOMURU Lead Circle's Weekly Charts",
+      "dek": "BESTie's viral hit and ILLIT also held on to No. 1 spots in the rankings for November 22 to 28.",
+      "body": [
+        "ENHYPEN, ATEEZ and AI project MEOMURU each claimed No. 1 positions on Circle's latest weekly charts, while BESTie and ILLIT continued their runs at the top of their respective rankings.",
+        "According to Soompi, ENHYPEN's spinoff single album \"THE SIN : PARALLEL WORLD\" debuted at No. 1 on the physical album chart, with its Weverse version entering separately at No. 3. CORTIS's \"GREENGREEN_playextended\" returned to No. 2, followed by the POCA version of Jang Min Ho's \"Essay ep.4\" at No. 4 and TXT's \"PERFECT STORM\" at No. 5.",
+        "ATEEZ's pre-release single \"Drip\" jumped 39 places to top the digital download chart. BIGBANG's \"GiiiRIP\" rose to No. 2, while ENHYPEN's \"I Want You\" climbed 28 places to No. 3. RESCENE's \"With\" and TXT's \"Angel Bite\" completed the top five.",
+        "MEOMURU's \"The Adult I Dreamed Of\" led both the overall digital and streaming charts for a second consecutive week. A2O LITE's \"NEON\" ranked second on both charts, while ILLIT's \"You're Under Arrest\" placed third in streaming and fourth on the overall digital chart.",
+        "On the global K-pop chart, BESTie's 2013 song \"Love Options\" remained at No. 1 for a second week following its viral resurgence. ILLIT's \"You're Under Arrest\" climbed to No. 2. ILLIT also retained the top spot on the social chart, ahead of BTS and PSY."
+      ],
+      "socialCaption": "ENHYPEN, ATEEZ and MEOMURU lead Circle's latest charts. Read HallyuScope for the week's biggest chart moves.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ENHYPEN",
+        "#ATEEZ",
+        "#ILLIT",
+        "#CircleChart"
+      ],
+      "seoDescription": "ENHYPEN, ATEEZ and MEOMURU lead Circle's weekly charts, while BESTie and ILLIT retain No. 1 spots for the week of November 22 to 28.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9b582377d754",
       "createdAt": "2026-12-09T16:01:55.617Z",
