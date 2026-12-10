@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-10T10:01:37.903Z",
+  "updatedAt": "2026-12-10T11:01:09.609Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c78d0a0f07fc",
+      "createdAt": "2026-12-10T11:01:07.683Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T11:01:07.683Z",
+      "sourcePublishedAt": "2026-12-10T10:01:30.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "oh-yoon-ah-s-hidden-past-comes-into-focus-in-the-uninvited-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Oh Yoon Ah Changes Her Name And Marries Into A Wealthy Family To Build A New Life In “The Uninvited”",
+        "url": "https://www.soompi.com/article/1896152wpp/oh-yoon-ah-changes-her-name-and-marries-into-a-wealthy-family-to-build-a-new-life-in-the-uninvited"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896152wpp/oh-yoon-ah-changes-her-name-and-marries-into-a-wealthy-family-to-build-a-new-life-in-the-uninvited",
+          "chars": 1827,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/109/0005651203",
+          "chars": 1093,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a secret she has kept for 30 years",
+          "entering the Hye Sung family home for the first time"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-10T11:01:07.682Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c78d0a0f07fc.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10190043/The-Uninvited-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Oh Yoon Ah's Hidden Past Comes Into Focus in 'The Uninvited' Stills",
+      "dek": "The upcoming KBS2 drama follows a mother who builds a new life under a false identity and the daughter seeking revenge against her.",
+      "body": [
+        "Oh Yoon Ah takes on a woman with a carefully guarded past in KBS2's upcoming weekday drama \"The Uninvited.\" Newly released stills introduce her character Joo Hye Ran across two stages of a life reshaped by a new identity.",
+        "Joo Hye Ran, who now goes by Cha Yoo Kyung, is the biological mother of Hong Eun Pa, played by Solbin. She also raises Jung Mo Geon, played by Shin Yong Seok, as her own son.",
+        "Once an aspiring designer in the United States, Hye Ran changes her name after an unexpected incident and marries into the wealthy Hye Sung family. She eventually becomes president of Hye Sung Fashion, but her success is tied to a secret she has kept for 30 years.",
+        "The drama centers on the mother and daughter as Eun Pa seeks revenge by bringing down the world Hye Ran has built. The first stills contrast Hye Ran's difficult time in the United States, when she was pregnant with Eun Pa, with her life as Mo Geon's mother.",
+        "One image shows Hye Ran entering the Hye Sung family home for the first time, holding a young Mo Geon in her arms. Her desire to succeed and her determination to protect him are both central to the character.",
+        "\"The Uninvited\" premieres on January 18, 2027, at 7:50 p.m. KST."
+      ],
+      "socialCaption": "Oh Yoon Ah plays a mother living under a new identity in 'The Uninvited.' Read on HallyuScope for the story behind the first stills.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OhYoonAh",
+        "#TheUninvited",
+        "#Solbin",
+        "#KDrama"
+      ],
+      "seoDescription": "Oh Yoon Ah stars as a woman with a hidden past in KBS2's 'The Uninvited.' See what the first stills reveal about her character and the drama.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "fdec2214229c",
       "createdAt": "2026-12-10T09:01:55.536Z",
