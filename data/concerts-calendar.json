@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:00:38.012Z",
+  "updatedAt": "2026-12-10T02:39:43.000Z",
   "note": "Upcoming Philippine K-pop events seeded only from currently verified official ticketing or venue sources. ticketUrl must remain an official promoter, venue, or ticketing destination.",
   "items": [
     {
@@ -97,6 +97,24 @@
       "sourceClass": "official",
       "poster": "https://images1.smtickets.com/images/portrait_25082026140214.jpg",
       "lastCheckedAt": "2026-12-05T13:30:34.795Z"
+    },
+    {
+      "id": "nct-127-fansign-manila-2026",
+      "artist": "NCT 127",
+      "tour": "Fansign Event in Manila",
+      "date": "2026-12-11",
+      "venue": "SM Mall of Asia Music Hall",
+      "city": "Pasay",
+      "type": "Fan Sign",
+      "status": "Free Event",
+      "ticketRange": "Free public viewing",
+      "promoter": "NY Music",
+      "ticketProvider": "No ticket needed for public viewing",
+      "ticketUrl": null,
+      "description": "NCT 127 holds an official fansign event at the SM Mall of Asia Music Hall on December 11, 2026 from 6:30 PM, a day before the Manila concert. It is a free event: fans can watch from the designated public viewing areas. Johnny, Taeyong, Yuta, Jaehyun and Haechan are attending.",
+      "relatedArticles": [],
+      "poster": null,
+      "seatPlan": null
     },
     {
       "id": "nct-127-neo-city-redline-manila-2026",
@@ -223,9 +241,9 @@
       "status": "Announced",
       "ticketRange": null,
       "promoter": "PULP Live World",
-      "ticketProvider": null,
-      "ticketUrl": null,
-      "description": "IU brings the 2027 IU World Tour Concert to the Philippine Sports Stadium in Bulacan on January 30 and 31, 2027. This is night 1. Ticket prices, the seat plan and the on-sale date have not been announced yet; promoter PULP Live World will post them.",
+      "ticketProvider": "PULP Tickets",
+      "ticketUrl": "https://pulptickets.com/",
+      "description": "IU brings the 2027 IU World Tour Concert to the Philippine Sports Stadium in Bulacan on January 30 and 31, 2027. This is night 1. The UAENA fan club presale is on December 19, 2026 (10:00 AM to 10:00 PM) and general sale opens December 20 at 12:00 PM, online only via PULP Tickets, with a limit of 2 tickets per show day. Ticket prices and the seat plan have not been announced yet.",
       "relatedArticles": [],
       "poster": null,
       "seatPlan": null
@@ -261,9 +279,9 @@
       "status": "Announced",
       "ticketRange": null,
       "promoter": "PULP Live World",
-      "ticketProvider": null,
-      "ticketUrl": null,
-      "description": "IU brings the 2027 IU World Tour Concert to the Philippine Sports Stadium in Bulacan on January 30 and 31, 2027. This is night 2. Ticket prices, the seat plan and the on-sale date have not been announced yet; promoter PULP Live World will post them.",
+      "ticketProvider": "PULP Tickets",
+      "ticketUrl": "https://pulptickets.com/",
+      "description": "IU brings the 2027 IU World Tour Concert to the Philippine Sports Stadium in Bulacan on January 30 and 31, 2027. This is night 2. The UAENA fan club presale is on December 19, 2026 (10:00 AM to 10:00 PM) and general sale opens December 20 at 12:00 PM, online only via PULP Tickets, with a limit of 2 tickets per show day. Ticket prices and the seat plan have not been announced yet.",
       "relatedArticles": [],
       "poster": null,
       "seatPlan": null
