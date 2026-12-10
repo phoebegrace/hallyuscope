@@ -1,8 +1,138 @@
 {
-  "updatedAt": "2026-12-10T11:01:09.609Z",
+  "updatedAt": "2026-12-10T12:02:19.048Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1cba985041b1",
+      "createdAt": "2026-12-10T12:02:01.728Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T12:02:01.728Z",
+      "sourcePublishedAt": "2026-12-10T11:34:10.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "solbin-faces-family-turmoil-and-revenge-in-first-kbs-daily-drama-the-uninvited",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Solbin Is Warm And Resilient Until An Ordeal Drives Her To Seek Revenge In “The Uninvited”",
+        "url": "https://www.soompi.com/article/1896175wpp/solbin-is-warm-and-resilient-until-an-ordeal-drives-her-to-seek-revenge-in-the-uninvited"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896175wpp/solbin-is-warm-and-resilient-until-an-ordeal-drives-her-to-seek-revenge-in-the-uninvited",
+          "chars": 1931,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/109/0005651776",
+          "chars": 969,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-10T12:02:01.727Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1cba985041b1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10203358/the-uninvited-solbin.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Solbin Faces Family Turmoil and Revenge in First KBS Daily Drama ‘The Uninvited’",
+      "dek": "The actress plays a woman whose life takes a dramatic turn after imprisonment in the upcoming KBS 2TV series.",
+      "body": [
+        "Solbin is set to make her first appearance in a KBS daily drama as Hong Eun Pa in “The Uninvited,” premiering January 18, 2027, at 7:50 p.m. KST.",
+        "The KBS 2TV series follows a woman who enters a chaebol family under a false identity and the daughter who sets out to dismantle the world her mother has created. Oh Yoon Ah plays Joo Hye Ran, the mother and Eun Pa’s long-lost parent.",
+        "Eun Pa grew up close to Han Soo Yeon, played by Jung So Young, whom she considers a mother figure. The two survived a bus accident together 30 years earlier. Eun Pa also lives with her adoptive father, fabric factory owner Hong Min Cheol, played by Kim Jung Hak.",
+        "Her family changes when she welcomes stepmother Heo Nan Jung, played by Jung Sun Kyung, and stepsister Hong Se Mi, played by Lee Hwa Kyum. Both treat Eun Pa harshly, particularly when her adoptive father is away, but she continues with her daily life.",
+        "Newly released stills show Solbin as Eun Pa at different points in her life, including her time in prison. After an unexpected ordeal leads to her imprisonment, Eun Pa resolves to seek revenge while holding on to her adoptive father’s advice to be soft and resilient like fabric.",
+        "Following her release, Eun Pa begins another chapter as a contract merchandising manager at Hye Sung Fashion."
+      ],
+      "socialCaption": "Solbin takes on a woman transformed by hardship in her first KBS daily drama. Read more about her role and the premiere on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Solbin",
+        "#TheUninvited",
+        "#OhYoonAh",
+        "#KBSDrama"
+      ],
+      "seoDescription": "Solbin stars as Hong Eun Pa in KBS daily drama The Uninvited, a family revenge story premiering January 18, 2027. Meet her character and the cast.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "f8b2f47b8978",
+      "createdAt": "2026-12-10T12:02:18.889Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T12:02:18.889Z",
+      "sourcePublishedAt": "2026-12-10T05:55:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-jennie-and-nmixx-land-on-billboard-s-best-songs-of-2026-list-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS, Jennie, NMIXX make Billboard′s ′100 best songs of 2026′ list - K-VIBE",
+        "url": "https://www.soompi.com/article/1895371wpp/bts-jennie-and-nmixx-make-billboards-the-100-best-songs-of-2026-list"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895371wpp/bts-jennie-and-nmixx-make-billboards-the-100-best-songs-of-2026-list",
+          "chars": 2339,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/lists/best-songs-2026/",
+          "chars": 16000,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Paul Grein said “SWIM” could have been a record of the year contender if BTS had not decided to boycott the 2027 Grammys over the new Asian pop category."
+        ],
+        "checkedAt": "2026-12-10T12:02:18.888Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f8b2f47b8978.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": null,
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BTS, Jennie and NMIXX land on Billboard's best songs of 2026 list",
+      "dek": "BTS's comeback single “SWIM” leads the three K-pop entries on the staff-selected year-end ranking.",
+      "body": [
+        "BTS, BLACKPINK's Jennie and NMIXX have made Billboard's staff list of the 100 best songs of 2026, with BTS placing highest among the three at No. 40.",
+        "Published on December 8 local time, the ranking spans genres and includes both major hits and lesser-known tracks. As Soompi reported, BTS earned its spot with comeback single “SWIM,” while Jennie's collaboration with Tame Impala, “Dracula,” came in at No. 52. NMIXX's “Crescendo” ranked No. 87.",
+        "Billboard's Paul Grein praised “SWIM” as a fitting single to introduce BTS's return after a four-year hiatus. He noted its rhythmic groove and contrasted its sound with the brighter pop of the group's earlier hits “Dynamite” and “Butter.”",
+        "For “Dracula,” Andrew Unterberger highlighted Jennie's guest verse on the Tame Impala track, describing how it added energy to the electro-pop song. He also pointed to its popularity on TikTok and its status as one of the year's biggest hits.",
+        "Abby Webster's write-up of “Crescendo” focused on the contrast between its music box-like synths, softer verses and powerful chorus. She also noted that NMIXX member Lily co-wrote the song.",
+        "Billboard's staff list is separate from its chart-based year-end Hot 100. Songs already included on the publication's previous year's list were ineligible for the 2026 selection."
+      ],
+      "socialCaption": "BTS, Jennie and NMIXX made Billboard's year-end song picks. Read HallyuScope for their rankings and what Billboard said about each track.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#Jennie",
+        "#NMIXX",
+        "#Billboard"
+      ],
+      "seoDescription": "BTS, Jennie and NMIXX feature on Billboard's best songs of 2026 list. See where “SWIM,” “Dracula” and “Crescendo” ranked in the year-end staff picks.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c78d0a0f07fc",
       "createdAt": "2026-12-10T11:01:07.683Z",
