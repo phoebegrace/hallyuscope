@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-10T08:01:58.003Z",
+  "updatedAt": "2026-12-10T09:01:55.943Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "fdec2214229c",
+      "createdAt": "2026-12-10T09:01:55.536Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T09:01:55.536Z",
+      "sourcePublishedAt": "2026-12-10T08:31:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cha-seung-won-and-kim-do-hoon-form-an-uneasy-alliance-in-new-drama-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Cha Seung Won And Kim Do Hoon Go From Clashing Agents To An Unlikely Duo In “Retired Personnel Management”",
+        "url": "https://www.soompi.com/article/1896107wpp/watch-cha-seung-won-and-kim-do-hoon-go-from-clashing-agents-to-an-unlikely-duo-in-retired-personnel-management"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896107wpp/watch-cha-seung-won-and-kim-do-hoon-go-from-clashing-agents-to-an-unlikely-duo-in-retired-personnel-management",
+          "chars": 1724,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001309594",
+          "chars": 750,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a former National Intelligence Service black agent who now runs a neighborhood car wash",
+          "transferred from the International Crime Information Center to the Retired Personnel Management Team"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-10T09:01:55.534Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/fdec2214229c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10173020/Retired-Personnel-Management-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Cha Seung Won and Kim Do Hoon Form an Uneasy Alliance in New Drama Teaser",
+      "dek": "The teaser for tvN's “Retired Personnel Management” brings two former intelligence agents together after a rocky start.",
+      "body": [
+        "Cha Seung Won and Kim Do Hoon are heading into a secret operation together in the new teaser for tvN drama “Retired Personnel Management.” The series premieres January 4, 2027, at 8:45 p.m. KST.",
+        "Cha plays Kim Chul Soo, a former National Intelligence Service black agent who now runs a neighborhood car wash. Kim Do Hoon stars as Go Yo Han, a former field agent transferred from the International Crime Information Center to the Retired Personnel Management Team.",
+        "As Soompi reported, the teaser finds Go Yo Han arriving at his new underground office, where water is leaking from the ceiling. His assignment is to manage Kim Chul Soo, a legendary agent with whom he already has a difficult history. Go Yo Han says Kim Chul Soo once headbutted him, ruining his chance to return to field work.",
+        "Their relationship begins to shift when Go Yo Han notices Kim Chul Soo react to the word “Hyde” during a new case. He suggests they work together, and Kim Chul Soo eventually agrees despite his initial reluctance.",
+        "The footage also offers a look at their partnership in action, with Kim Chul Soo directing an operation and Go Yo Han following his lead against their enemies."
+      ],
+      "socialCaption": "Cha Seung Won and Kim Do Hoon go from a strained assignment to a secret partnership. Read more about the new teaser on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RetiredPersonnelManagement",
+        "#ChaSeungWon",
+        "#KimDoHoon",
+        "#KDrama"
+      ],
+      "seoDescription": "Cha Seung Won and Kim Do Hoon team up in a new teaser for tvN drama Retired Personnel Management, premiering January 4, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "0f97f058d5da",
       "createdAt": "2026-12-10T08:01:57.815Z",
