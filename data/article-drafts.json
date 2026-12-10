@@ -1,8 +1,194 @@
 {
-  "updatedAt": "2026-12-10T05:45:15.179Z",
+  "updatedAt": "2026-12-10T07:02:03.919Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c261eae0105f",
+      "createdAt": "2026-12-10T07:01:43.194Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T07:01:43.194Z",
+      "sourcePublishedAt": "2026-12-10T06:57:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "red-velvet-s-joy-and-p1harmony-s-intak-to-lead-teen-romance-drama",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Red Velvet’s Joy And P1Harmony’s Intak Confirmed To Star In New Romantic Comedy",
+        "url": "https://www.soompi.com/article/1896047wpp/red-velvets-joy-and-p1harmonys-intak-confirmed-to-star-in-new-romantic-comedy"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896047wpp/red-velvets-joy-and-p1harmonys-intak-confirmed-to-star-in-new-romantic-comedy",
+          "chars": 1634,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/437/0000524861",
+          "chars": 1139,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-10T07:01:43.193Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c261eae0105f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10155605/joy-intak.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Red Velvet's Joy and P1Harmony's Intak to lead teen romance drama",
+      "dek": "The singers will star in “Chal Na's Stalker,” a romantic comedy that marks Intak's first drama role.",
+      "body": [
+        "Red Velvet's Joy and P1Harmony's Intak have been confirmed as the leads of the upcoming drama “Chal Na's Stalker,” Soompi reports. The teen romantic comedy, also translated as “A Moment's Stalker,” combines romance with mystery and fantasy.",
+        "Joy will play Lee Chal Na, a cheerful and playful character who has spent seven years in love with high jumper Woo Seo Joon. Her life changes when she comes into possession of his mirror phone.",
+        "Intak will make his drama debut as Seo Joon, a rising track and field star and national-level high jumper. Though he initially seems cold and indifferent, his feelings begin to change as Chal Na continues to show her affection.",
+        "SM Entertainment confirmed Joy's casting, while Intak's agency, FNC Entertainment, confirmed his role and asked viewers to support his first drama. MyDaily previously reported that Joy had begun filming on December 7.",
+        "Moon Hyun Sung, whose directing credits include “Seoul Vibe” and “The King's Case Note,” will direct the series.",
+        "The role comes as Intak continues his activities with P1Harmony. His cover of Rain's “Hip Song,” performed at a fan meeting in July, drew attention online, and he later joined Rain for a dance challenge."
+      ],
+      "socialCaption": "Joy and Intak are teaming up for a teen romantic comedy. Read on HallyuScope for their character details and Intak's drama debut.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Joy",
+        "#RedVelvet",
+        "#Intak",
+        "#P1Harmony"
+      ],
+      "seoDescription": "Red Velvet's Joy and P1Harmony's Intak will star in teen romantic comedy Chal Na's Stalker, marking Intak's first drama appearance.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "06b8a13238ce",
+      "createdAt": "2026-12-10T07:01:52.800Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T07:01:52.800Z",
+      "sourcePublishedAt": "2026-12-10T05:59:56.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "hwang-jung-min-and-yum-jung-ah-reunite-for-a-high-stakes-mission-in-mission-cross-2-traile",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Hwang Jung Min And Yum Jung Ah Return Stronger Than Ever In &#8220;Mission: Cross 2&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1895956wpp/watch-hwang-jung-min-and-yum-jung-ah-return-stronger-than-ever-in-mission-cross-2-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895956wpp/watch-hwang-jung-min-and-yum-jung-ah-return-stronger-than-ever-in-mission-cross-2-teaser",
+          "chars": 2270,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/468/0001286827",
+          "chars": 1145,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "error": "fetch failed",
+        "checkedAt": "2026-12-10T07:01:52.799Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/06b8a13238ce.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10122935/mission-cross-2-1.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Hwang Jung Min and Yum Jung Ah reunite for a high-stakes mission in Mission: Cross 2 trailer",
+      "dek": "The Netflix sequel sends the on-screen couple after stolen cultural treasures with help from familiar and new allies.",
+      "body": [
+        "Hwang Jung Min and Yum Jung Ah are back in action as a married couple with an unusual assignment in the main trailer for Netflix film “Mission: Cross 2.” The sequel arrives on December 25.",
+        "The pair return as Park Kang Mu and Mi Seon, who set out to stop a mysterious organization from smuggling Korean cultural artifacts out of the country. In the first film, Kang Mu was a former secret agent living as a househusband and keeping his past hidden from Mi Seon, a violent crimes detective.",
+        "The trailer opens with an operation going spectacularly wrong. A shot fired by Mi Seon sends a car overturning into a power plant, leaving Kang Mu and the Major Crimes Unit team staring at the aftermath.",
+        "Joining the couple is Doo Chil, a stolen-goods dealer played by Lim Sung Jae. After Kang Mu and Mi Seon catch him by chance, he receives a call from the President, played by Cha In Pyo, and joins a secret mission to find the missing Royal Seal and the Joseon treasury.",
+        "The footage also shows the couple pursuing a large airplane by car and Mi Seon facing off against Chun In Hak, the head of the secret organization, played by Yoon Kyung Ho.",
+        "The main poster brings the couple together with Doo Chil and returning Major Crimes Unit team leader Sang Woong, played by Jung Man Sik. The four stand at the scene of an explosion, with an airplane, control tower and shipping containers behind them."
+      ],
+      "socialCaption": "Hwang Jung Min and Yum Jung Ah are back on the case. Read on HallyuScope for the new trailer and mission details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MissionCross2",
+        "#HwangJungMin",
+        "#YumJungAh",
+        "#LimSungJae"
+      ],
+      "seoDescription": "Hwang Jung Min and Yum Jung Ah return in the Mission: Cross 2 trailer, joining a hunt for stolen Korean cultural treasures ahead of its December 25 release.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "8e63fb3ab71e",
+      "createdAt": "2026-12-10T07:02:03.510Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T07:02:03.510Z",
+      "sourcePublishedAt": "2026-12-10T05:54:08.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "six-k-pop-idol-looks-to-inspire-your-holiday-wardrobe",
+      "source": {
+        "publisher": "Soompi",
+        "title": "6 K-Pop Fashion Trends To Follow So You Can Enter The Holiday Season Looking Festive",
+        "url": "https://www.soompi.com/article/1893761wpp/6-k-pop-fashion-trends-to-follow-so-you-can-enter-the-holiday-season-looking-festive"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893761wpp/6-k-pop-fashion-trends-to-follow-so-you-can-enter-the-holiday-season-looking-festive",
+          "chars": 2572,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-10T07:02:03.509Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8e63fb3ab71e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10145320/christmas-styles.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Six K-pop Idol Looks to Inspire Your Holiday Wardrobe",
+      "dek": "From Yuqi's velvet jacket to Momo's embellished glasses, these idol outfits offer ideas for dressing up in cold weather.",
+      "body": [
+        "Holiday dressing does not have to mean putting away your winter layers. In a seasonal fashion roundup, Soompi highlighted six K-pop idol looks that add festive touches through texture, accessories and unexpected pairings.",
+        "For a relaxed take on partywear, i-dle's Yuqi shows how velvet can make a track jacket feel a little dressier. TXT's Soobin offers another texture-focused option with a mohair sweater. A mohair blend can give knitwear a soft, fuzzy finish while adding a warm layer.",
+        "Accessories can also transform a winter outfit. IVE's Leeseo wears elbow-length satin gloves finished with oversized bows, bringing a formal touch to the practical cold-weather staple. TWICE's Momo takes a different approach with embellished glasses, a small addition that can stand out even when the rest of an outfit is layered up.",
+        "LE SSERAFIM's Sakura demonstrates a way to refresh a simple black look: a mock turtleneck adds interest at the neckline and offers more coverage than a tank top. Meanwhile, ILLIT's Wonhee pairs a fleece with a skirt whose ruffled edge peeks out underneath, mixing a cozy layer with a ballet-inspired detail.",
+        "Whether the occasion calls for satin gloves or a casual jacket, each look offers a way to bring a little personality to a winter wardrobe."
+      ],
+      "socialCaption": "Velvet, satin gloves and sparkling glasses make the holiday style list. Read on HallyuScope for six K-pop idol outfit ideas.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KpopFashion",
+        "#Yuqi",
+        "#Soobin",
+        "#Momo"
+      ],
+      "seoDescription": "Explore six K-pop idol holiday outfit ideas, from Yuqi's velvet jacket and Soobin's mohair sweater to Momo's embellished glasses.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8313b814f87c",
       "createdAt": "2026-12-09T22:01:39.371Z",
