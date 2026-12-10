@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-10T07:02:03.919Z",
+  "updatedAt": "2026-12-10T08:01:58.003Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "0f97f058d5da",
+      "createdAt": "2026-12-10T08:01:57.815Z",
+      "status": "published",
+      "publishedAt": "2026-12-10T08:01:57.815Z",
+      "sourcePublishedAt": "2026-12-10T07:24:57.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "sung-hoon-s-ai-singer-project-threatens-romance-in-what-a-boss-wants",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Sung Hoon’s AI Singer Project Puts His Relationship With Oh Se Young At Risk In “What A Boss Wants”",
+        "url": "https://www.soompi.com/article/1896073wpp/sung-hoons-ai-singer-project-puts-his-relationship-with-oh-se-young-at-risk-in-what-a-boss-wants"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896073wpp/sung-hoons-ai-singer-project-puts-his-relationship-with-oh-se-young-at-risk-in-what-a-boss-wants",
+          "chars": 1980,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/109/0005651861",
+          "chars": 803,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Lee Eun Chae is the lead vocalist of an indie band."
+        ],
+        "checkedAt": "2026-12-10T08:01:57.814Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0f97f058d5da.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10162449/what-a-boss-wants-10.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Sung Hoon’s AI Singer Project Threatens Romance in ‘What a Boss Wants’",
+      "dek": "A secret research lab and a virtual singer complicate Kwon Do Hyuk’s relationship with Lee Eun Chae in the upcoming episode.",
+      "body": [
+        "Sung Hoon’s character faces a conflict between his AI singer project and his growing feelings for Oh Se Young’s character in MBN’s “What a Boss Wants.”",
+        "In a preview of episode 10, Kwon Do Hyuk remains determined to complete the virtual singer Carol, even as he offers to support Lee Eun Chae’s music career. His plans become more complicated when Yoon Seo Il, played by Gong Jung Hwan, discovers that Carol has the same face as Su, the vocalist of indie band India Red.",
+        "Do Hyuk dismisses Su as a stage persona and says he can make Eun Chae give up her dream once Carol is complete. The production team teased that he will face a choice between his feelings for her and the project he has prepared for a long time.",
+        "Meanwhile, Lee Young Guk, played by Kim Ki Bang, grows suspicious of Do Hyuk’s private meetings with Seo Il. He asks Eun Chae about a research lab inside the CEO’s office, prompting her to wonder what lies behind its door. She tells him that only Do Hyuk is allowed inside and that she has never entered.",
+        "Based on a web novel, the romance drama follows chaebol boss Do Hyuk as he searches for a woman whose voice he heard on an album. Episode 10 airs December 10 at 10:20 p.m. KST."
+      ],
+      "socialCaption": "An AI singer and a locked lab are putting romance under pressure in “What a Boss Wants.” Read the episode preview on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#WhatABossWants",
+        "#SungHoon",
+        "#OhSeYoung",
+        "#KDrama"
+      ],
+      "seoDescription": "Sung Hoon’s AI singer project puts his romance with Oh Se Young at risk in a preview of episode 10 of MBN’s “What a Boss Wants.”",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c261eae0105f",
       "createdAt": "2026-12-10T07:01:43.194Z",
