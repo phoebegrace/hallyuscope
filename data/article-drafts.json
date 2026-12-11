@@ -1,8 +1,270 @@
 {
-  "updatedAt": "2026-12-11T01:01:35.672Z",
+  "updatedAt": "2026-12-11T02:02:27.030Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "459ec44585a2",
+      "createdAt": "2026-12-11T02:01:53.699Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T02:01:53.699Z",
+      "sourcePublishedAt": "2026-12-11T01:32:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-nara-and-kim-hye-yoon-face-a-client-s-outburst-in-good-partner-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Jang Nara, Kim Hye Yoon, And Park Hae Jin Handle A Sudden Commotion In Their Respective Ways In &#8220;Good Partner 2&#8221;",
+        "url": "https://www.soompi.com/article/1896223wpp/jang-nara-kim-hye-yoon-and-park-hae-jin-handle-a-sudden-commotion-in-their-respective-ways-in-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896223wpp/jang-nara-kim-hye-yoon-and-park-hae-jin-handle-a-sudden-commotion-in-their-respective-ways-in-good-partner-2",
+          "chars": 1520,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/144/0001154460",
+          "chars": 830,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T02:01:53.698Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/459ec44585a2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11101020/good-partner-2-e7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Nara and Kim Hye Yoon Face a Client's Outburst in Good Partner 2",
+      "dek": "New stills preview a confrontation involving a divorce client in episode 7 of the SBS drama.",
+      "body": [
+        "A new divorce case brings an unexpected confrontation to the lobby in Good Partner 2. Stills from the SBS drama show lawyers Cha Eun Kyung, Kang Hye Seong and Park Tae Su responding as a client loses his temper.",
+        "According to Soompi, the images feature Ji Young Jun, played by Han Jun Woo, grabbing another person by the collar during a visit to the law firm. Kang Hye Seong, played by Kim Hye Yoon, tries to break up the fight, while Park Tae Su, played by Park Hae Jin, restrains the agitated client.",
+        "Jang Nara's Cha Eun Kyung watches the situation calmly before stepping in. Kang Hye Seong also checks something with the people nearby, raising questions about what she may have noticed during the commotion.",
+        "The production team said episode 7 will explore Ji Young Jun's pain after a betrayal by someone he loved. The team also pointed to Kang Hye Seong's approach to comforting the client and finding a solution.",
+        "Good Partner 2 follows star divorce lawyer Cha Eun Kyung and experienced lawyer Kang Hye Seong as they become partners. In the previous episode, the pair worked together after Cha Eun Kyung took on Kim Ji Sang's divorce case for Kim Jae Hee.",
+        "Episode 7 airs December 11 at 9:50 p.m. KST and will be available on Viki."
+      ],
+      "socialCaption": "A new client sparks a confrontation in Good Partner 2. Read HallyuScope for a look at how the lawyers respond.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#ParkHaeJin"
+      ],
+      "seoDescription": "Good Partner 2 stills show Jang Nara, Kim Hye Yoon and Park Hae Jin responding to an angry client's confrontation ahead of episode 7.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "0a2e61382c9f",
+      "createdAt": "2026-12-11T02:02:03.983Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T02:02:03.983Z",
+      "sourcePublishedAt": "2026-12-11T01:30:48.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ryu-seung-ryong-and-park-hae-joon-face-a-family-rift-in-new-cattle-run-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Ryu Seung Ryong And Park Hae Joon’s Lives Take An Unexpected Turn After A Calf Is Born In New Film “Cattle Run”",
+        "url": "https://www.soompi.com/article/1895963wpp/ryu-seung-ryong-and-park-hae-joons-lives-take-an-unexpected-turn-after-a-calf-is-born-in-new-film-cattle-run"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895963wpp/ryu-seung-ryong-and-park-hae-joons-lives-take-an-unexpected-turn-after-a-calf-is-born-in-new-film-cattle-run",
+          "chars": 2940,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/076/0004473993",
+          "chars": 1603,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T02:02:03.983Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0a2e61382c9f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10133024/cattle-run-14.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Ryu Seung Ryong and Park Hae Joon Face a Family Rift in New 'Cattle Run' Stills",
+      "dek": "The upcoming film follows two estranged brothers who come together to protect a calf amid a village crisis.",
+      "body": [
+        "Ryu Seung Ryong and Park Hae Joon play brothers with a long history of keeping their distance in the upcoming film “Cattle Run.” Newly released stills introduce their characters, the people around them and the calf that brings them together.",
+        "As Soompi reports, the film follows Man Soo, played by Ryu, and Byung Soo, played by Park, who have not spoken to each other for 30 years. When a crisis hits their village, they join forces to protect a newborn calf named Jang Soo.",
+        "The images highlight the brothers’ different personalities. Man Soo tends to cows in a barn, while Byung Soo rides an ATV through the village. At a competition to choose the village’s top cow, the pair stand apart. Other stills show Byung Soo discovering Jang Soo inside a wardrobe and getting into a fight with Man Soo in the barn.",
+        "Ong Seong Wu appears as Jung Hoon, a veterinarian seen examining cattle, while Lee Sang Hee plays Kyung Eun, who looks after her older brother Man Soo and is not afraid to speak bluntly to him.",
+        "One image captures a gentler moment between Man Soo and Jang Soo, with the farmer resting his forehead against the calf’s. Another shows the brothers facing each other in a snowy mountain setting, with Jang Soo in Man Soo’s arms.",
+        "Directed by Kim Ji Hyun, “Cattle Run” is a remake of Grímur Hákonarson’s “Rams.” It opens in theaters on January 13, 2027."
+      ],
+      "socialCaption": "Ryu Seung Ryong and Park Hae Joon play estranged brothers brought together by a calf in “Cattle Run.” Read on HallyuScope for a look at the new stills and cast.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CattleRun",
+        "#RyuSeungRyong",
+        "#ParkHaeJoon",
+        "#OngSeongWu"
+      ],
+      "seoDescription": "Ryu Seung Ryong and Park Hae Joon play estranged brothers protecting a calf in new stills from the upcoming Korean film Cattle Run.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "936e88f8d90a",
+      "createdAt": "2026-12-11T02:02:14.080Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T02:02:14.080Z",
+      "sourcePublishedAt": "2026-12-11T01:16:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-and-kim-seon-ho-face-a-vampire-mystery-in-new-portraits-of-delusion-poster",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Seon Ho Falls Under Suzy&#8217;s Spell In New Drama For &#8220;Portraits Of Delusion&#8221;",
+        "url": "https://www.soompi.com/article/1896250wpp/kim-seon-ho-falls-under-suzys-spell-in-new-drama-for-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896250wpp/kim-seon-ho-falls-under-suzys-spell-in-new-drama-for-portraits-of-delusion",
+          "chars": 1127,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/076/0004474340",
+          "chars": 754,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Has he fallen in love, or has he fallen under her spell?"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T02:02:14.079Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/936e88f8d90a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11101418/Kim-Seon-Ho-Suzy.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Suzy and Kim Seon Ho Face a Vampire Mystery in New Portraits of Delusion Poster",
+      "dek": "The Disney+ series, set in 1935 Gyeongseong, will premiere on January 6, 2027.",
+      "body": [
+        "Disney+ has unveiled a new poster for “Portraits of Delusion,” bringing Suzy and Kim Seon Ho together for a vampire mystery set in 1935 Gyeongseong.",
+        "Based on Hongjacga’s webtoon of the same name, the series follows painter Yun Iho, played by Kim Seon Ho, after he is commissioned to create a portrait of Song Jeong Hwa. Suzy plays the enigmatic woman, whose absence from public view for more than half a century has fueled rumors about her.",
+        "As Iho draws closer to Jeong Hwa, he begins to uncover her secrets. The poster places their encounter at the center, with Iho looking up at her as she appears with red-rimmed eyes, red lips and pale skin.",
+        "The image also raises a question about the painter’s feelings. Its tagline asks, “Has he fallen in love, or has he fallen under her spell?” Soompi reported.",
+        "Han Jae Rim, who directed “The 8 Show,” wrote and directed the Disney+ original series. “Portraits of Delusion” premieres on January 6, 2027."
+      ],
+      "socialCaption": "Suzy and Kim Seon Ho meet in a new poster for Portraits of Delusion. Read on HallyuScope for the story behind their mysterious characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#PortraitsOfDelusion",
+        "#Suzy",
+        "#KimSeonHo",
+        "#HanJaeRim"
+      ],
+      "seoDescription": "Suzy and Kim Seon Ho star in the new poster for Disney+ vampire mystery Portraits of Delusion, premiering January 6, 2027 and set in 1935 Gyeongseong.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "608199df12e6",
+      "createdAt": "2026-12-11T02:02:26.589Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T02:02:26.589Z",
+      "sourcePublishedAt": "2026-12-11T01:10:04.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-sung-min-and-kang-ha-neul-face-a-family-divide-in-new-ode-to-my-father-2-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Sung Min And Kang Ha Neul Struggle To Understand Each Other As Father And Son In “Ode To My Father 2” Teaser",
+        "url": "https://www.soompi.com/article/1895943wpp/watch-lee-sung-min-and-kang-ha-neul-struggle-to-understand-each-other-as-father-and-son-in-ode-to-my-father-2-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895943wpp/watch-lee-sung-min-and-kang-ha-neul-struggle-to-understand-each-other-as-father-and-son-in-ode-to-my-father-2-teaser",
+          "chars": 2131,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/609/0001195904",
+          "chars": 1027,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a father who has spent his life working at Gukje Market",
+          "as they gradually come to understand each other"
+        ],
+        "missingKeyFacts": [
+          "The original film drew approximately 14.27 million moviegoers in South Korea."
+        ],
+        "checkedAt": "2026-12-11T02:02:26.589Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/608199df12e6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/10121258/ode-to-my-father-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Lee Sung Min and Kang Ha Neul Face a Family Divide in New Ode to My Father 2 Teaser",
+      "dek": "The sequel's teaser follows a father and son as they look back on shared memories from different perspectives.",
+      "body": [
+        "Lee Sung Min and Kang Ha Neul are navigating a strained father-son relationship in a new teaser for “Ode to My Father 2,” which is set to open in theaters in January 2027.",
+        "As reported by Soompi, Lee plays Jin Man, a father who has spent his life working at Gukje Market. He clashes with his youngest son, Se Joo, played by Kang, after Se Joo chooses a life different from the one his father envisioned. The film follows the pair as they gradually come to understand each other.",
+        "The teaser first looks at their relationship through Jin Man's eyes, revisiting moments from Se Joo's childhood and college acceptance, as well as the worry he felt when he did not hear from his son. Jin Man reflects on the role he believed he had to play as a father.",
+        "The perspective then shifts to Se Joo, whose memories carry pride in making his father happy alongside guilt and regret over disappointing or hurting him. He also questions whether he has spent his life following his father's wishes.",
+        "A newly released poster centers on Jin Man's hopes for his son, pairing a question about the father's dream with his wish for his child to grow up kind.",
+        "Yoon Je Kyun, who directed the 2014 original, returns to direct the sequel. The film also reunites Lee and Kang after the drama “Misaeng.” The first “Ode to My Father” starred Hwang Jung Min, Kim Yunjin, Oh Dal Su and Jung Jin Young."
+      ],
+      "socialCaption": "A father and son remember their shared past differently in the new Ode to My Father 2 teaser. Read on HallyuScope for more about the film.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OdeToMyFather2",
+        "#LeeSungMin",
+        "#KangHaNeul",
+        "#YoonJeKyun"
+      ],
+      "seoDescription": "Lee Sung Min and Kang Ha Neul play a father and son at odds in a new Ode to My Father 2 teaser. The sequel is set to open in theaters in January 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "88386304c58a",
       "createdAt": "2026-12-11T01:01:35.295Z",
