@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-11T00:01:40.096Z",
+  "updatedAt": "2026-12-11T01:01:35.672Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "88386304c58a",
+      "createdAt": "2026-12-11T01:01:35.295Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T01:01:35.295Z",
+      "sourcePublishedAt": "2026-12-11T00:53:43.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "g-dragon-s-agency-denies-contract-rumors-warns-of-legal-action",
+      "source": {
+        "publisher": "Soompi",
+        "title": "G-Dragon&#8217;s Agency Threatens Legal Action Against False Rumors About His Contract",
+        "url": "https://www.soompi.com/article/1896200wpp/g-dragons-agency-threatens-legal-action-against-false-rumors-about-his-contract"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896200wpp/g-dragons-agency-threatens-legal-action-against-false-rumors-about-his-contract",
+          "chars": 2092,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/117/0004132398",
+          "chars": 1479,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "based on mutual trust and respect",
+          "G-Dragon signed with Galaxy Corporation in December 2023 after leaving his longtime agency, YG Entertainment."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T01:01:35.294Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/88386304c58a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11095155/G-Dragon.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "G-Dragon's Agency Denies Contract Rumors, Warns of Legal Action",
+      "dek": "Galaxy Corporation says its exclusive contract with the BIGBANG leader remains active and that they are preparing new music activities and global projects together.",
+      "body": [
+        "Galaxy Corporation has again denied rumors that G-Dragon's contract has ended, warning that it will take legal action over false claims that harm the artist or the company.",
+        "In its latest statement, the agency said its exclusive agreement with the BIGBANG leader remains in effect. It also rejected claims that he was discussing a contract with another agency, according to Soompi.",
+        "Galaxy said it and G-Dragon are working together on new music promotions and global projects, describing their relationship as one based on mutual trust and respect. The company did not disclose the terms of their agreement, citing confidentiality obligations on both sides.",
+        "The statement follows an earlier denial from the agency after rumors circulated that G-Dragon's contract had expired. Galaxy had previously said it could not reveal the remaining contract period but planned to continue working with him.",
+        "The company also asked outlets and others to avoid spreading speculation based on unconfirmed information. It said it would protect G-Dragon's rights and support an environment in which he can focus on music and creative work.",
+        "G-Dragon signed with Galaxy Corporation in December 2023 after leaving his longtime agency, YG Entertainment."
+      ],
+      "socialCaption": "Galaxy Corporation says G-Dragon's contract remains active and warns of legal action over false claims. Read the agency's response on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GDragon",
+        "#BIGBANG",
+        "#GalaxyCorporation",
+        "#GDragonNews"
+      ],
+      "seoDescription": "Galaxy Corporation denies G-Dragon contract rumors, warns of legal action and says it is preparing new music and global projects with the BIGBANG leader.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1cba985041b1",
       "createdAt": "2026-12-10T12:02:01.728Z",
