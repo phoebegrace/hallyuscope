@@ -1,8 +1,125 @@
 {
-  "updatedAt": "2026-12-11T03:01:32.126Z",
+  "updatedAt": "2026-12-11T04:01:52.189Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "118bc220ff57",
+      "createdAt": "2026-12-11T04:01:41.003Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T04:01:41.003Z",
+      "sourcePublishedAt": "2026-12-11T03:38:49.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "k-pop-claims-record-share-of-top-100-tour-grosses-in-billboard-s-2026-data",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Billboard Reveals Top 10 Highest-Grossing K-Pop Tours Of 2026",
+        "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+          "chars": 1021,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "figures reported to Billboard for eligible concerts held between October 1, 2025 and September 30, 2026"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T04:01:41.002Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/118bc220ff57.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11123524/BTS-TWICE-SEVENTEEN-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "K-pop Claims Record Share of Top 100 Tour Grosses in Billboard's 2026 Data",
+      "dek": "K-pop tours accounted for 11.9 percent of the top 100 tours' grosses across all genres, up from 2.8 percent in 2024.",
+      "body": [
+        "K-pop's share of the world's biggest touring grosses reached a record high in 2026, according to Billboard Boxscore data cited by Soompi.",
+        "The genre accounted for 11.9 percent of the combined grosses of the top 100 tours across all genres, compared with 2.8 percent in 2024. That marks an increase of 9.1 percentage points in two years.",
+        "Billboard published its year-end ranking of the 10 highest-grossing K-pop tours on December 10. The list ranks tours by cumulative global gross, using figures reported to Billboard for eligible concerts held between October 1, 2025 and September 30, 2026.",
+        "Concerts held after September 30 were not reflected in the chart. International grosses were converted to U.S. dollars for the ranking."
+      ],
+      "socialCaption": "K-pop's share of the top 100 tours' grosses reached a new high in 2026. Read more about Billboard's figures on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Kpop",
+        "#KpopTours",
+        "#BillboardBoxscore",
+        "#KpopConcerts"
+      ],
+      "seoDescription": "Billboard Boxscore data shows K-pop accounted for a record 11.9 percent of the top 100 tours' grosses in 2026, up from 2.8 percent in 2024.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "a547d6eca9b4",
+      "createdAt": "2026-12-11T04:01:51.854Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T04:01:51.854Z",
+      "sourcePublishedAt": "2026-12-11T03:13:23.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "four-k-dramas-featuring-jin-young-from-historical-romance-to-family-mystery",
+      "source": {
+        "publisher": "Soompi",
+        "title": "4 K-Dramas To Watch If You Can’t Get Enough Of Jin Young",
+        "url": "https://www.soompi.com/article/1894532wpp/4-k-dramas-to-watch-if-you-cant-get-enough-of-jin-young"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894532wpp/4-k-dramas-to-watch-if-you-cant-get-enough-of-jin-young",
+          "chars": 5506,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "“Who Is She!” is a drama adaptation of the film “Miss Granny.”"
+        ],
+        "checkedAt": "2026-12-11T04:01:51.854Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a547d6eca9b4.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09083441/Jin-Young.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Four K-dramas featuring Jin Young, from historical romance to family mystery",
+      "dek": "A Soompi watchlist highlights four Jin Young performances, including his roles in “Who Is She!” and “Summer Vacation.”",
+      "body": [
+        "Jin Young has taken on roles ranging from a sharp-eyed scholar to a single father caught up in a dangerous scheme. A new Soompi watchlist highlights four dramas that show different sides of the idol and actor.",
+        "In a 2016 historical romance, Jin Young plays Kim Yoon Sung, a scholar who discovers that Hong Ra On, played by Kim You Jung, is disguising herself as a eunuch. Yoon Sung helps Ra On and falls for her, although her heart belongs to Crown Prince Lee Yeong, played by Park Bo Gum.",
+        "The 2024 drama “Who Is She!” casts Jin Young as Daniel Han, a former idol turned music producer. He meets aspiring singer Oh Doo Ri, played by Jung Zi So, who is actually 70-year-old Oh Mal Soon, played by Kim Hae Sook, with another chance at youth. As Doo Ri trains for an idol debut, Daniel faces troubles from his past and a family secret connected to Mal Soon.",
+        "In “Ms. Incognito,” Jin Young plays Jeon Dong Min, a hardworking single father who becomes an ally to Kim Yeong Ran, a bodyguard played by Jeon Yeo Been. Yeong Ran goes undercover as a kindergarten teacher while carrying out a plan involving a wealthy chairman and his family.",
+        "Jin Young also stars in “Summer Vacation” as Jo Yu Gyeom, a young man constrained by strict family rules and secrets. His meeting with Kim Ha Yeon, played by Cho Yi Hyun, changes how he sees himself and his future."
+      ],
+      "socialCaption": "From a historical romance to “Summer Vacation,” explore four Jin Young dramas on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#JinYoung",
+        "#WhoIsShe",
+        "#MsIncognito",
+        "#SummerVacation"
+      ],
+      "seoDescription": "Explore four K-dramas featuring Jin Young, including Who Is She!, Ms. Incognito and Summer Vacation, in a watchlist spanning romance and family secrets.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "2b5d78ef0a54",
       "createdAt": "2026-12-11T03:01:31.584Z",
