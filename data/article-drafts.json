@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-11T10:01:27.801Z",
+  "updatedAt": "2026-12-11T11:01:10.466Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "fa97ca8dd162",
+      "createdAt": "2026-12-11T11:01:09.320Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T11:01:09.320Z",
+      "sourcePublishedAt": "2026-12-11T10:28:37.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-offers-gong-myoung-a-way-back-to-baseball-in-on-your-ground-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Han Hyo Joo Steps In To Help Gong Myoung Get His Baseball Career Back On Track In “On Your Ground”",
+        "url": "https://www.soompi.com/article/1896452wpp/watch-han-hyo-joo-steps-in-to-help-gong-myoung-get-his-baseball-career-back-on-track-in-on-your-ground"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896452wpp/watch-han-hyo-joo-steps-in-to-help-gong-myoung-get-his-baseball-career-back-on-track-in-on-your-ground",
+          "chars": 2023,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "his longtime friend and rival Yoon Yi Seok, played by Sung Joon, celebrates a victory"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T11:01:09.318Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/fa97ca8dd162.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11192831/on-your-ground-teaser-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Hyo Joo Offers Gong Myoung a Way Back to Baseball in 'On Your Ground' Teaser",
+      "dek": "The upcoming MBC romance follows a struggling pitcher and his former first love as they work toward his return to the field.",
+      "body": [
+        "Han Hyo Joo is ready to take on a new challenge for Gong Myoung in the latest teaser for MBC's upcoming drama “On Your Ground.”",
+        "Gong Myoung plays Kang Hae Hwan, a baseball player whose career stalls after a setback. Han stars as Seo Hee Seung, a former lawyer who becomes his agent and helps him pursue a return to the field.",
+        "The teaser opens with Dong Chi Young, played by Kim Shin Rock, questioning whether Hae Hwan can still pitch. Scenes from his career peak give way to his current struggles, including late-night pitching practice on his own.",
+        "As Hae Hwan fights to keep his place on the team, his longtime friend and rival Yoon Yi Seok, played by Sung Joon, celebrates a victory with a trophy. Hae Hwan's frustration also surfaces as he accuses others of discarding him behind comforting words.",
+        "Hee Seung, who was Hae Hwan's first love 13 years earlier, reenters his life and offers to represent him. Though she has no experience in baseball, she promises to help him play again. When she asks whether he still wants to play, his answer is yes.",
+        "“On Your Ground” premieres December 25 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Han Hyo Joo offers to help Gong Myoung return to baseball in the new “On Your Ground” teaser. Read on HallyuScope for the drama's premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#SungJoon"
+      ],
+      "seoDescription": "Han Hyo Joo becomes Gong Myoung's agent in a new teaser for MBC romance 'On Your Ground,' premiering December 25 at 9:50 p.m. KST.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "4020d2aeae31",
       "createdAt": "2026-12-11T06:01:53.660Z",
