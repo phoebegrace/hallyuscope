@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-11T02:02:27.030Z",
+  "updatedAt": "2026-12-11T03:01:32.126Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "2b5d78ef0a54",
+      "createdAt": "2026-12-11T03:01:31.584Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T03:01:31.584Z",
+      "sourcePublishedAt": "2026-12-11T01:16:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-and-kim-seon-ho-face-off-in-new-portraits-of-delusion-poster",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Seon Ho Falls Under Suzy&#8217;s Spell In New Drama &#8220;Portraits Of Delusion&#8221;",
+        "url": "https://www.soompi.com/article/1896250wpp/kim-seon-ho-falls-under-suzys-spell-in-new-drama-for-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896250wpp/kim-seon-ho-falls-under-suzys-spell-in-new-drama-for-portraits-of-delusion",
+          "chars": 1127,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/076/0004474340",
+          "chars": 754,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Has he fallen in love, or has he fallen under her spell?"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T03:01:31.582Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2b5d78ef0a54.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11101418/Kim-Seon-Ho-Suzy.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Suzy and Kim Seon Ho Face Off in New 'Portraits of Delusion' Poster",
+      "dek": "The Disney+ vampire mystery pairs Suzy with Kim Seon Ho as a reclusive woman and the artist hired to paint her portrait.",
+      "body": [
+        "Disney+ has released a new poster for “Portraits of Delusion,” offering a closer look at the mysterious connection between Suzy and Kim Seon Ho's characters ahead of the drama's January 6, 2027 premiere.",
+        "Set in 1935 Gyeongseong, the vampire mystery thriller follows painter Yun Iho, played by Kim Seon Ho, after he receives a commission to paint Song Jeong Hwa, portrayed by Suzy. Jeong Hwa has not appeared in public for more than half a century, fueling rumors about her. As Iho works on the portrait, he begins to uncover her secrets.",
+        "The poster shows Iho looking up at Jeong Hwa, whose pale skin, visible veins, red-rimmed eyes and red lips add to her vampire appearance. His intense gaze suggests the hold she has over him, while the accompanying question leaves the nature of his feelings open: “Has he fallen in love, or has he fallen under her spell?”",
+        "The Disney+ original is an adaptation of the webtoon of the same name by Hongjacga. Han Jae Rim, whose credits include “The 8 Show,” wrote and directed the series, according to Sports Chosun."
+      ],
+      "socialCaption": "Suzy and Kim Seon Ho meet in a new poster for Portraits of Delusion. Read on HallyuScope for the story behind their characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#PortraitsOfDelusion",
+        "#Suzy",
+        "#KimSeonHo",
+        "#DisneyPlusKorea"
+      ],
+      "seoDescription": "Suzy and Kim Seon Ho star in a new poster for Disney+ vampire mystery Portraits of Delusion, premiering January 6, 2027. See their characters' story.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "459ec44585a2",
       "createdAt": "2026-12-11T02:01:53.699Z",
