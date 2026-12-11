@@ -1,8 +1,185 @@
 {
-  "updatedAt": "2026-12-11T05:01:22.237Z",
+  "updatedAt": "2026-12-11T06:02:14.995Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "4020d2aeae31",
+      "createdAt": "2026-12-11T06:01:53.660Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T06:01:53.660Z",
+      "sourcePublishedAt": "2026-12-11T05:53:49.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-enters-a-school-haunted-by-strange-events-in-excitatio-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Jun Hyuk Walks Into A High School Full Of Ominous Phenomena In New Occult Drama “EXCITATIO” Teaser",
+        "url": "https://www.soompi.com/article/1896360wpp/watch-lee-jun-hyuk-walks-into-a-high-school-full-of-ominous-phenomena-in-new-occult-drama-excitatio-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896360wpp/watch-lee-jun-hyuk-walks-into-a-high-school-full-of-ominous-phenomena-in-new-occult-drama-excitatio-teaser",
+          "chars": 2060,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T06:01:53.659Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4020d2aeae31.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11132145/excitatio.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Lee Jun Hyuk Enters a School Haunted by Strange Events in 'EXCITATIO' Teaser",
+      "dek": "The SBS occult drama follows an exorcist priest trying to save students caught up in a deadly mystery at a competitive high school.",
+      "body": [
+        "SBS has released an opening title teaser for “EXCITATIO,” its upcoming drama starring Lee Jun Hyuk as an exorcist priest sent to a high school where students face a supernatural threat.",
+        "Set against Korea's competitive college entrance exam system, the Friday-Saturday series follows students who turn to a mysterious stimulant in pursuit of better grades. The substance awakens unusual supernatural abilities, and classmates begin dying one by one.",
+        "Lee plays Father Antonio, a Vatican-dispatched exorcist who becomes the new spiritual adviser at Seongryeong High School. As he fights evil spirits, he risks his own soul to protect the students.",
+        "The teaser turns familiar school spaces into unsettling images. Flickering lights give way to hallways and classrooms that are mirrored, flipped and layered on screen, creating a distorted view of the setting.",
+        "Objects associated with academic pressure and religion appear throughout the video, including a red pen, a rosary, a statue of the Virgin Mary, an inverted cross and a torn Bible.",
+        "“EXCITATIO” is scheduled to premiere on January 15, 2027, at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Lee Jun Hyuk faces a supernatural mystery at a competitive high school in the new “EXCITATIO” teaser. Read on HallyuScope for the story and premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeJunHyuk",
+        "#EXCITATIO",
+        "#SBSDrama",
+        "#KDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk plays an exorcist priest in SBS drama EXCITATIO. See what its opening teaser reveals and when the occult series is set to premiere.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "939bf335f26f",
+      "createdAt": "2026-12-11T06:02:04.127Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T06:02:04.127Z",
+      "sourcePublishedAt": "2026-12-11T00:37:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "k-pop-tours-claim-record-share-of-billboard-s-top-100-grosses-in-2026",
+      "source": {
+        "publisher": "Soompi",
+        "title": "[Official Billboard Announcement] Top 10 Highest-Grossing K-Pop Tours of 2026 · netizenspill",
+        "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+          "chars": 1021,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "K-pop accounted for 11.9 percent of the top 100 tours' grosses across all genres"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T06:02:04.126Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/939bf335f26f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "K-Pop Tours Claim Record Share of Billboard's Top 100 Grosses in 2026",
+      "dek": "Billboard Boxscore data shows K-pop accounted for 11.9 percent of the top 100 tours' grosses across all genres, up from 2.8 percent in 2024.",
+      "body": [
+        "K-pop tours accounted for a record 11.9 percent of the grosses generated by the world's top 100 tours across all genres in 2026, according to Billboard Boxscore data reported by Soompi.",
+        "The figure marks a 9.1 percentage point increase from 2024, when K-pop represented 2.8 percent of the top 100 total. That means the genre's share was more than four times its level two years earlier.",
+        "Billboard published its year-end ranking of the 10 highest-grossing K-pop tours on December 10 local time. The list ranks tours by their cumulative global grosses, using figures reported to Billboard for eligible concerts held between October 1, 2025 and September 30, 2026.",
+        "International grosses were converted to U.S. dollars for the ranking. Concerts held after September 30 were not reflected in the chart."
+      ],
+      "socialCaption": "K-pop's share of the world's top touring grosses reached a new high in 2026. Read HallyuScope for the numbers and how Billboard calculated its ranking.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Kpop",
+        "#KpopTours",
+        "#BillboardBoxscore",
+        "#KpopConcerts"
+      ],
+      "seoDescription": "K-pop accounted for 11.9 percent of the top 100 tours' grosses in 2026, according to Billboard Boxscore data, up from 2.8 percent in 2024.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "ae0df62bd288",
+      "createdAt": "2026-12-11T06:02:14.647Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T06:02:14.647Z",
+      "sourcePublishedAt": "2026-12-10T15:48:07.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "k-pop-claims-record-share-of-top-tour-revenue-in-billboard-s-2026-chart",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Top 10 Highest Grossing K-Pop Tours of the Year",
+        "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+          "chars": 1021,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The ranking covers eligible concerts reported to Billboard between October 1, 2025 and September 30, 2026. The source specifies those dates as the concert eligibility period, not the reporting period."
+        ],
+        "copiedPhrases": [
+          "K-pop accounted for 11.9 percent of the top 100 tours' grosses across all genres",
+          "cumulative global gross, with international figures converted to U.S. dollars"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-11T06:02:14.646Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ae0df62bd288.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": null,
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "K-pop Claims Record Share of Top Tour Revenue in Billboard's 2026 Chart",
+      "dek": "K-pop accounted for 11.9 percent of the top 100 tours' grosses across all genres, according to Billboard Boxscore data.",
+      "body": [
+        "K-pop's share of revenue from the world's top-grossing tours reached a record high in 2026, according to Billboard Boxscore data reported by Soompi.",
+        "The genre accounted for 11.9 percent of grosses from the top 100 tours across all genres, up from 2.8 percent in 2024.",
+        "Billboard published its year-end ranking of the 10 highest-grossing K-pop tours on December 10. The chart ranks tours by cumulative global gross, with international figures converted to U.S. dollars.",
+        "The ranking covers eligible concerts reported to Billboard between October 1, 2025 and September 30, 2026. Concerts held after September 30 were not counted."
+      ],
+      "socialCaption": "K-pop's share of top touring revenue hit a record in 2026. Read HallyuScope for the figures and Billboard's chart window.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Kpop",
+        "#KpopTours",
+        "#BillboardBoxscore",
+        "#KpopConcerts"
+      ],
+      "seoDescription": "K-pop accounted for 11.9 percent of top tour grosses in 2026, Billboard Boxscore data shows. See the figures and eligibility window for the chart.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "118bc220ff57",
       "createdAt": "2026-12-11T04:01:41.003Z",
