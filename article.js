@@ -201,8 +201,9 @@
 
     if(xBtn){
       xBtn.addEventListener('click',()=>{
-        const copy=title+' — '+shareUrl;
-        openPopup('https://twitter.com/intent/tweet?text='+encodeURIComponent(copy));
+        // A normal new tab (not a small popup): on phones this hands off to the X
+        // app, and on desktop it opens X's composer with the link card attached.
+        window.open('https://x.com/intent/post?text='+encodeURIComponent(title)+'&url='+encodeURIComponent(shareUrl),'_blank','noopener');
       });
     }
 
