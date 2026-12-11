@@ -33,7 +33,7 @@ export default async function handler(req, res) {
     const buf = Buffer.from(data, 'base64');
     if (!buf.length || buf.length > MAX_BYTES) return reply(res, 400, {error:'Image must be under 3 MB'});
     const safeId = String(id).replace(/[^a-z0-9-]/gi, '').slice(0, 32) || 'upload';
-    const safeKind = kind === 'social' ? 'social' : 'article';
+    const safeKind = kind === 'social' ? 'social' : kind === 'x' ? 'x' : 'article';
     const path = 'assets/editorial/' + safeId + '-' + safeKind + '-' + Date.now().toString(36) + '.' + ext;
 
     const r = await fetch(API + '/repos/' + OWNER + '/' + REPO + '/contents/' + path, {

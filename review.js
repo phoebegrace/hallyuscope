@@ -340,7 +340,46 @@
         if(preview&&res.imageUrl){ preview.href=res.imageUrl; preview.hidden=false; }
       }
       if(msg) msg.textContent='Uploaded. Save the draft to keep it.';
+      // X crops link-card images to 1.91:1, so make a 1200x630 version of the
+      // article photo that shows the whole picture, and store it as xImageUrl.
+      if(kind==='article'&&current?.id){
+        try{
+          const xUrl=await uploadXCard(file);
+          if(msg&&xUrl) msg.textContent='Uploaded, with an X-sized (1200×630) share image. Save the draft to keep it.';
+        }catch(err){ if(msg) msg.textContent='Uploaded. The X share image could not be made: '+err.message; }
+      }
     }catch(err){ if(msg) msg.textContent=err.message; }
+  }
+
+  async function uploadXCard(file){
+    const W=1200,H=630;
+    const img=await new Promise((resolve,reject)=>{
+      const el=new Image(); const u=URL.createObjectURL(file);
+      el.onload=()=>{URL.revokeObjectURL(u);resolve(el);};
+      el.onerror=()=>{URL.revokeObjectURL(u);reject(new Error('could not read the image'));};
+      el.src=u;
+    });
+    const canvas=document.createElement('canvas'); canvas.width=W; canvas.height=H;
+    const ctx=canvas.getContext('2d');
+    const ratio=img.naturalWidth/img.naturalHeight;
+    const cover=()=>{const s=Math.max(W/img.naturalWidth,H/img.naturalHeight);const w=img.naturalWidth*s,h=img.naturalHeight*s;ctx.drawImage(img,(W-w)/2,(H-h)/2,w,h);};
+    if(ratio>=1.7){ cover(); }
+    else{
+      // Blurred, darkened copy fills the frame; the full photo sits on top.
+      ctx.filter='blur(28px) brightness(0.55)'; cover(); ctx.filter='none';
+      const w=H*ratio; ctx.drawImage(img,(W-w)/2,0,w,H);
+    }
+    const data=canvas.toDataURL('image/jpeg',0.86).split(',')[1]||'';
+    const r=await fetch('/api/upload-image',{
+      method:'POST',headers:{'Content-Type':'application/json','x-review-password':password},
+      body:JSON.stringify({id:current.id,kind:'x',mime:'image/jpeg',data})
+    });
+    const res=await r.json().catch(()=>({}));
+    if(!r.ok) throw new Error(res.error||'upload failed');
+    const saved=await api('update',{id:current.id,operation:'save',patch:{xImageUrl:res.imageUrl}});
+    items=saved.items||items;
+    current=items.find(x=>x.id===current.id)||current;
+    return res.imageUrl;
   }
 
   editor.addEventListener('change',e=>{

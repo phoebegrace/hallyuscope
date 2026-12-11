@@ -38,7 +38,15 @@ function shareImage(item) {
   return DEFAULT_IMAGE;
 }
 
-function shell({ title, description, canonical, image }) {
+// X crops link-card images to 1.91:1, so articles with a photo carry a
+// ready-made 1200x630 card in xImageUrl. Everything else already uses a
+// 1200x630 image (the default card) or falls back to the share image.
+function xImage(item, fallback) {
+  const x = item?.xImageUrl || '';
+  return /^https?:\/\//.test(x) && !/\.svg(\?|$)/i.test(x) ? x : fallback;
+}
+
+function shell({ title, description, canonical, image, xCard }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -58,7 +66,7 @@ function shell({ title, description, canonical, image }) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
-<meta name="twitter:image" content="${esc(image)}">
+<meta name="twitter:image" content="${esc(xCard || image)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
 <link rel="stylesheet" href="/styles.css?v=20261120">
@@ -111,7 +119,7 @@ function shell({ title, description, canonical, image }) {
     <div class="foot-bottom"><span>© 2026 HallyuScope · <a href="/about">About</a> · <a href="/privacy">Privacy policy</a></span><span>Independent fan publication. Not affiliated with any entertainment agency.</span></div>
   </div>
 </footer>
-<script src="/article.js?v=20261121b" defer></script>
+<script src="/article.js?v=20261211" defer></script>
 </body>
 </html>`;
 }
@@ -169,5 +177,6 @@ export default async function handler(req, res) {
     description: item.seoDescription || item.dek || generic.description,
     canonical: SITE + '/article/' + encodeURIComponent(item.slug || item.id),
     image: shareImage(item),
+    xCard: xImage(item, shareImage(item)),
   }));
 }
