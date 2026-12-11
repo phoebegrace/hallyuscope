@@ -1,8 +1,79 @@
 {
-  "updatedAt": "2026-12-11T12:04:38.086Z",
+  "updatedAt": "2026-12-11T13:01:11.113Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "eea7171c62e6",
+      "createdAt": "2026-12-11T13:01:09.884Z",
+      "status": "published",
+      "publishedAt": "2026-12-11T13:01:09.884Z",
+      "sourcePublishedAt": "2026-12-11T12:20:24.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "crash-2-cast-shares-lighter-moments-in-new-behind-the-scenes-photos",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki, Kwak Sun Young, Jisung, And More Share Snacks And Laughs Behind The Scenes Of “Crash 2”",
+        "url": "https://www.soompi.com/article/1896458wpp/lee-min-ki-kwak-sun-young-jisung-and-more-share-snacks-and-laughs-behind-the-scenes-of-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896458wpp/lee-min-ki-kwak-sun-young-jisung-and-more-share-snacks-and-laughs-behind-the-scenes-of-crash-2",
+          "chars": 2443,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001309854",
+          "chars": 871,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Lee Tae Joo's DNA matched that of the suspect in the hit-and-run involving Jung Chae Man's wife",
+          "a hospital where illegal drugs are being administered",
+          "signs that CCTV footage from an unmanned parking lot was deleted",
+          "cast members sharing snacks and joking while filming surveillance scenes"
+        ],
+        "missingKeyFacts": [
+          "Crash 2 is the sequel to the 2024 drama Crash, and the T.C.I. team has become a nationwide investigative unit.",
+          "Cha Yeon Ho uncovers a cartel involving Nam In Jung, a lawyer, and Lee Tae Joo."
+        ],
+        "checkedAt": "2026-12-11T13:01:09.883Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/eea7171c62e6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11211959/crash-2-bts.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Crash 2 Cast Shares Lighter Moments in New Behind-the-Scenes Photos",
+      "dek": "New photos from the crime drama contrast the T.C.I. team's drug investigation with playful moments on set.",
+      "body": [
+        "The cast of “Crash 2” is giving fans a look at both sides of filming, from tense interrogation scenes to snacks and jokes between takes.",
+        "Released on December 11, the new stills and behind-the-scenes photos follow the Traffic Crime Investigation team as it investigates an illegal drug case. The images show Lee Min Ki and Kwak Sun Young in character as Cha Yeon Ho and Min So Hee, facing Lee Tae Joo, played by Oh Eui Sik, in an interrogation room.",
+        "The case has ties to a drug-related death in Gangnam three years earlier and the mysterious death of a lawyer. Investigators also discovered that Lee Tae Joo's DNA matched that of the suspect in the hit-and-run involving Jung Chae Man's wife. Lee Tae Joo was later found dead, complicating the investigation.",
+        "As the team pursues its leads, Min So Hee goes undercover at a hospital where illegal drugs are being administered. Woo Dong Ki, played by Lee Ho Chul, finds signs that CCTV footage from an unmanned parking lot was deleted, while Moon Hee's Eo Hyun Kyung and Jisung's rookie detective Ji Dae Se take part in a raid at the hospital.",
+        "Away from the drama's tense casework, the behind-the-scenes images show cast members sharing snacks and joking while filming surveillance scenes. “Crash 2: Road of Fury” airs Mondays and Tuesdays at 9:55 p.m. KST."
+      ],
+      "socialCaption": "The Crash 2 cast switches from a tense investigation to snacks and laughs on set. Read more about the new photos on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#Jisung"
+      ],
+      "seoDescription": "New Crash 2 photos show Lee Min Ki, Kwak Sun Young and the cast on set as the T.C.I. team investigates a drug case and a hit-and-run.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "fa97ca8dd162",
       "createdAt": "2026-12-11T11:01:09.320Z",
