@@ -137,7 +137,7 @@ function cleanDashes(value = '') {
 
 function cleanPatch(patch={}){
   const out={};
-  for(const key of ['headline','dek','category','seoDescription','socialCaption','socialHashtags','socialImageUrl','imageUrl','imageType']){
+  for(const key of ['headline','dek','category','seoDescription','socialCaption','socialHashtags','socialImageUrl','xImageUrl','imageUrl','imageType']){
     if(typeof patch[key]==='string') out[key]=cleanDashes(patch[key]);
   }
   if(Array.isArray(patch.body)) out.body=patch.body.map(x=>cleanDashes(x)).filter(Boolean);
