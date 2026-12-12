@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:19:52.902Z",
+  "updatedAt": "2026-12-12T23:31:31.645Z",
   "note": "Additive social review queue. Existing live site data files are unchanged.",
   "items": [
     {
@@ -20,30 +20,6 @@
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "962ab6f4d4c3",
-      "title": "BTS leads Billboard’s top K-pop tours of 2026 with $586.3M",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvNlplQXBSYXJQOEtDYnNXOGxFQzBSaEt2NFBqMmFFNFVsZ2NJQkdzbzJPTm5Tdm01MXZGa0ZlY0lQM3hkTGhvU1M1YVVfcW96UjRsOXAxTkJ3aFl0LTZlSW9xZC02dDg?oc=5",
-      "publishedAt": "2026-12-12T16:16:07.000Z",
-      "source": "IMDb",
-      "description": "BTS leads Billboard’s top K-pop tours of 2026 with $586.3M &nbsp;&nbsp; IMDb",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "BTS leads Billboard’s top K-pop tours of 2026 with $586.3M &nbsp;&nbsp; IMDb",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvNlplQXBSYXJQOEtDYnNXOGxFQzBSaEt2NFBqMmFFNFVsZ2NJQkdzbzJPTm5Tdm01MXZGa0ZlY0lQM3hkTGhvU1M1YVVfcW96UjRsOXAxTkJ3aFl0LTZlSW9xZC02dDg",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "CONCERT NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
@@ -324,16 +300,40 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Forever K-Pop: A Celebration Concert &nbsp;&nbsp; Michigan Public",
-      "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONk1tQWJ6Sk45WTFUVmhlVnpyb3UyNU01cmRQZjd5SkRLUENUdWxWOWNlRnNEdzlFUXgyVWJJUG0ybGVDblBsamFScC12RXhwa0xGelBJM2xYeG1SR0E1blJZRW9oS2VpYnREOFhlYzdscGdsR29ER0JrS3FwdVJEaGpUV0VvdnFVVXJrV01JdzlQS21FV0U1RzMxYTBpVDFueldCTlF4eFJabmdhNENBRQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONk1tQWJ6Sk45WTFUVmhlVnpyb3UyNU01cmRQZjd5SkRLUENUdWxWOWNlRnNEdzlFUXgyVWJJUG0ybGVDblBsamFScC12RXhwa0xGelBJM2xYeG1SR0E1blJZRW9oS2VpYnREOFhlYzdscGdsR29ER0JrS3FwdVJEaGpUV0VvdnFVVXJrV01JdzlQS21FV0U1RzMxYTBpVDFueldCTlF4eFJabmdhNENBRQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "FOREVER K-POP: A CELEBRATION CONCERT",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "FOREVER K-POP: A CELEBRATION CONCERT",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "3e35840d5065",
+      "title": "NouerA Announces Comeback With “TOAST” Mini Album and First Teaser",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NamhXN2FWTm1HSTZETGJXamZWdlB0ZHJIQXNOU1RMeWhtWkVPSXNSX1JIUWFUM3p3bXFoN280YXZLb0NCYURiLWdhT3E4VWJmREc0VXp4NGNiUVVvR0E?oc=5",
+      "publishedAt": "2026-12-12T03:59:58.000Z",
+      "source": "TechnoSports Media Group",
+      "description": "NouerA Announces Comeback With “TOAST” Mini Album and First Teaser &nbsp;&nbsp; TechnoSports Media Group",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "NouerA Announces Comeback With “TOAST” Mini Album and First Teaser &nbsp;&nbsp; TechnoSports Media Group",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NamhXN2FWTm1HSTZETGJXamZWdlB0ZHJIQXNOU1RMeWhtWkVPSXNSX1JIUWFUM3p3bXFoN280YXZLb0NCYURiLWdhT3E4VWJmREc0VXp4NGNiUVVvR0E?oc=5",
+      "imageUrl": null,
+      "social": {
+        "category": "COMEBACK NEWS",
+        "headline": "NOUERA ANNOUNCES COMEBACK WITH “TOAST” MINI ALBUM AND FIRST TEASER",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "COMEBACK NEWS",
+          "Headline": "NOUERA ANNOUNCES COMEBACK WITH “TOAST” MINI ALBUM AND FIRST TEASER",
+          "FeatureImage": null
         },
         "canvaDesignId": null
       }
@@ -1039,6 +1039,30 @@
       }
     },
     {
+      "id": "67db5df4c466",
+      "title": "Billboard Announces Top 10 K-pop Tour Revenue…BTS > TWICE > SEVENTEEN > BIGBANG",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRLVp3T3NOTWpGcEFfUHYtOHI3SzhuQ2tUM0Q5d0Frc2dBbU5FMkZwOFQzR2wzSWtXOUtYaFRGSkg0bU1D?oc=5",
+      "publishedAt": "2026-12-11T00:59:00.000Z",
+      "source": "DIPE.CO.KR",
+      "description": "Billboard Announces Top 10 K-pop Tour Revenue…BTS > TWICE > SEVENTEEN > BIGBANG &nbsp;&nbsp; DIPE.CO.KR",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "Billboard Announces Top 10 K-pop Tour Revenue…BTS > TWICE > SEVENTEEN > BIGBANG &nbsp;&nbsp; DIPE.CO.KR",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRLVp3T3NOTWpGcEFfUHYtOHI3SzhuQ2tUM0Q5d0Frc2dBbU5FMkZwOFQzR2wzSWtXOUtYaFRGSkg0bU1D",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "CONCERT NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "CONCERT NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
       "id": "88386304c58a",
       "title": "G-Dragon&#8217;s Agency Threatens Legal Action Against False Rumors About His Contract",
       "url": "https://www.soompi.com/article/1896200wpp/g-dragons-agency-threatens-legal-action-against-false-rumors-about-his-contract",
@@ -1144,39 +1168,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Chinese K-pop Idols Skip Asia Artist Awards 2026 in Taiwan : K-WAVE &nbsp;&nbsp; Korea Portal (English Edition)",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnV1MU5xRXhFN3V4SzlIcEtzNEFnVzlkc1pxQ21GNTFaaG9xMlViSEFVVFBuZDJ0emRSZGV6Y0tsb2tDQmhkaFZhb0duX2Vka0VabVV0ckNiQXJZZWZLS3lLXzRYNjFHbzUyRzBldjZnNGR5NWtId0h4TFhIMlVmYzRWNzI3M1p0WmhDZk9tcnBtaHNKTzJYcmFMX1lUdGZSUXhQNXJjN01qcWI1TDJZ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnV1MU5xRXhFN3V4SzlIcEtzNEFnVzlkc1pxQ21GNTFaaG9xMlViSEFVVFBuZDJ0emRSZGV6Y0tsb2tDQmhkaFZhb0duX2Vka0VabVV0ckNiQXJZZWZLS3lLXzRYNjFHbzUyRzBldjZnNGR5NWtId0h4TFhIMlVmYzRWNzI3M1p0WmhDZk9tcnBtaHNKTzJYcmFMX1lUdGZSUXhQNXJjN01qcWI1TDJZ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "TRENDING",
-        "headline": "GOOGLE NEWS",
+        "headline": "CHINESE K-POP IDOLS SKIP ASIA ARTIST AWARDS 2026 IN TAIWAN: K-WAVE",
         "status": "needs_image",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "55c363f590d5",
-      "title": "‘K-Pop: The Debut’ trailer sees Ji-young Yoo chase her dreams in global girl group competition",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRWtfUXZRR0VDSUhERFdRQ0VSd0NwVng2VklseWEyRHdSMHU4aTBOZUhqbTRpX2xtd2RaM0ljMERjTzcxM3B2TTk3SlJWajV2RXc?oc=5",
-      "publishedAt": "2026-12-10T16:22:24.000Z",
-      "source": "IMDb",
-      "description": "‘K-Pop: The Debut’ trailer sees Ji-young Yoo chase her dreams in global girl group competition &nbsp;&nbsp; IMDb",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "‘K-Pop: The Debut’ trailer sees Ji-young Yoo chase her dreams in global girl group competition &nbsp;&nbsp; IMDb",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRWtfUXZRR0VDSUhERFdRQ0VSd0NwVng2VklseWEyRHdSMHU4aTBOZUhqbTRpX2xtd2RaM0ljMERjTzcxM3B2TTk3SlJWajV2RXc",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "CHINESE K-POP IDOLS SKIP ASIA ARTIST AWARDS 2026 IN TAIWAN: K-WAVE",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1240,15 +1240,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "#PTVNewsTonight | NewJeans set to make 2027 comeback &nbsp;&nbsp; Facebook",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc3VXMFRfNjhiSUNaQnJmMXQ0Sm43bV9DWE1meGJZejlhei1JQnEyMlZyMjB0cGYydGI2Z1BRdkU0TnRqN0dtejk4QWhmM01GTHJJNDY4UExONC1IQVJhM1hIUmlRcmdzbWQ5SXlkTjNlMktiYWstTHZZT1BYdUl5aXpNaUVTbzlldXYyT1VjTlJJN1BQSzc1aHloUWVVd0xqMWpJRzhuQQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc3VXMFRfNjhiSUNaQnJmMXQ0Sm43bV9DWE1meGJZejlhei1JQnEyMlZyMjB0cGYydGI2Z1BRdkU0TnRqN0dtejk4QWhmM01GTHJJNDY4UExONC1IQVJhM1hIUmlRcmdzbWQ5SXlkTjNlMktiYWstTHZZT1BYdUl5aXpNaUVTbzlldXYyT1VjTlJJN1BQSzc1aHloUWVVd0xqMWpJRzhuQQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "#PTVNEWSTONIGHT: NEWJEANS SET TO MAKE 2027 COMEBACK",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "#PTVNEWSTONIGHT: NEWJEANS SET TO MAKE 2027 COMEBACK",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1274,6 +1274,30 @@
           "Category": "COMEBACK NEWS",
           "Headline": "STRAY KIDS UNVEILS TRACKLIST FOR DIGITAL ALBUM \"SKZ-REPLAY 2026 PT.2\": SOOMPI",
           "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/10232244/skz_4417b5.jpeg"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "199fef960f75",
+      "title": "Meet MW:MEU: Five Virtual K-Pop Idols on a Dreamlike Musical Journey",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FYjdiUV9NLW9kREdCUk5vdjFaTGp1MVdnZ3Z2aTdkU1RiXzE0VG1YTVBYM0NNZTRpNHpnVUtTZEtzVGtrUFBIU296UDVVRndjbzhCWlpxdmVJS2tSTHpOQXBkYlVTbXRsd3JrZU5yWDVWeC1NMUd2Tw?oc=5",
+      "publishedAt": "2026-12-10T14:01:00.000Z",
+      "source": "kpoppost",
+      "description": "Meet MW:MEU: Five Virtual K-Pop Idols on a Dreamlike Musical Journey &nbsp;&nbsp; kpoppost",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "Meet MW:MEU: Five Virtual K-Pop Idols on a Dreamlike Musical Journey &nbsp;&nbsp; kpoppost",
+      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FYjdiUV9NLW9kREdCUk5vdjFaTGp1MVdnZ3Z2aTdkU1RiXzE0VG1YTVBYM0NNZTRpNHpnVUtTZEtzVGtrUFBIU296UDVVRndjbzhCWlpxdmVJS2tSTHpOQXBkYlVTbXRsd3JrZU5yWDVWeC1NMUd2Tw",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1312,15 +1336,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-drama, K-pop filming spots unlock ten heritage stops in “Hello, K-Heritage” &nbsp;&nbsp; marketech apac",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTFvN3pFdmlQQ2pBeDU4TGhnOVpMUlBJT3dDblR3UXNxcXpRRDIyRWtnUHdidnd6RmVCYW43VnZxc3dTQVJ5RndYdTA3VF8wVG1BLUdlbXNKallVT0JmYnZXQ00zVEp0cTZvcEVXN2twNm9aNTN6RkVHekxtYnV2U3JaX2xZNWozWFZLbXNPeWVET1JoaWhBWFNWaW9yZ2lwTTYw",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTFvN3pFdmlQQ2pBeDU4TGhnOVpMUlBJT3dDblR3UXNxcXpRRDIyRWtnUHdidnd6RmVCYW43VnZxc3dTQVJ5RndYdTA3VF8wVG1BLUdlbXNKallVT0JmYnZXQ00zVEp0cTZvcEVXN2twNm9aNTN6RkVHekxtYnV2U3JaX2xZNWozWFZLbXNPeWVET1JoaWhBWFNWaW9yZ2lwTTYw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "K-DRAMA NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-DRAMA, K-POP FILMING SPOTS UNLOCK TEN HERITAGE STOPS IN “HELLO, K-HERITAGE”",
         "status": "pending_review",
         "canvaFields": {
           "Category": "K-DRAMA NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-DRAMA, K-POP FILMING SPOTS UNLOCK TEN HERITAGE STOPS IN “HELLO, K-HERITAGE”",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1360,15 +1384,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The 15 Best K-Pop Songs of 2026 &nbsp;&nbsp; PopMatters",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oOFpLU25EcVVhTUhkYThGdUVlSGtiZ1c1OXZOQkJqZTU3bXRwa2pVQXcxdFRaam9lNzJKcG01MEFuUzN1V2prY3JPZU0zZk5ySFVNQ2l1Zmp5NkE5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oOFpLU25EcVVhTUhkYThGdUVlSGtiZ1c1OXZOQkJqZTU3bXRwa2pVQXcxdFRaam9lNzJKcG01MEFuUzN1V2prY3JPZU0zZk5ySFVNQ2l1Zmp5NkE5?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "THE 15 BEST K-POP SONGS OF 2026",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "THE 15 BEST K-POP SONGS OF 2026",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1394,6 +1418,30 @@
           "Category": "HALLYU NEWS",
           "Headline": "SOLBIN IS WARM AND RESILIENT UNTIL AN ORDEAL DRIVES HER TO SEEK REVENGE IN “THE UNINVITED”: SOOMPI",
           "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/10203358/the-uninvited-solbin.jpg"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "a35fedd1d817",
+      "title": "SUGA, SO GOOD! 😍 BTS member Suga shared snaps of the Korean boy band’s Thailand leg of their Arirang World Tour. The group will also have a Philippine leg of their much-anticipated tour from March 13 to 14 and on Mar. 16. (📷: Suga/Instagram)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdEg2VWd0SEQ0Z1I1emkwV29sbHNfbVljNkdSWWJjUFRxS0NQazBsQnh2eENBS1VzS016NGFpd1d3NF9PUkdtLWpFMjhuVDk5UmpGbDQyRXdGTkZIMGprVEFqbTVQNWZzY0JOdHB2TGh3V2tnQVBtVmFaWVNNZlBlUF9EbVl4eHdsTV9LaldoUUR0LTlYakg2Qnh4N0Z6RkQ3d0x5a1dSam1jNU5VSUNlSzU4X3VsLUt3LVZWQ0thaUhJLUprWFZSMWFCUWZhWVo1MFpmelpiV0k?oc=5",
+      "publishedAt": "2026-12-10T10:30:03.000Z",
+      "source": "Facebook",
+      "description": "SUGA, SO GOOD! 😍 BTS member Suga shared snaps of the Korean boy band’s Thailand leg of their Arirang World Tour. The group will also have a Philippine leg of their much-anticipated tour from March 13 to 14 and on Mar. 16. (📷: Suga/Instagram) &nbsp;&nbsp; Facebook",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "SUGA, SO GOOD! 😍 BTS member Suga shared snaps of the Korean boy band’s Thailand leg of their Arirang World Tour. The group will also have a Philippine leg of their much-anticipated tour from March 13 to 14 and on Mar. 16. (📷: Suga/Instagram) &nbsp;&nbsp; Facebook",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdEg2VWd0SEQ0Z1I1emkwV29sbHNfbVljNkdSWWJjUFRxS0NQazBsQnh2eENBS1VzS016NGFpd1d3NF9PUkdtLWpFMjhuVDk5UmpGbDQyRXdGTkZIMGprVEFqbTVQNWZzY0JOdHB2TGh3V2tnQVBtVmFaWVNNZlBlUF9EbVl4eHdsTV9LaldoUUR0LTlYakg2Qnh4N0Z6RkQ3d0x5a1dSam1jNU5VSUNlSzU4X3VsLUt3LVZWQ0thaUhJLUprWFZSMWFCUWZhWVo1MFpmelpiV0k?oc=5",
+      "imageUrl": null,
+      "social": {
+        "category": "CONCERT NEWS",
+        "headline": "SUGA, SO GOOD! 😍 BTS MEMBER SUGA SHARED SNAPS OF THE KOREAN BOY BAND’S THAILAND LEG OF THEIR ARIRANG…",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "CONCERT NEWS",
+          "Headline": "SUGA, SO GOOD! 😍 BTS MEMBER SUGA SHARED SNAPS OF THE KOREAN BOY BAND’S THAILAND LEG OF THEIR ARIRANG…",
+          "FeatureImage": null
         },
         "canvaDesignId": null
       }
@@ -1482,15 +1530,15 @@
       "sourceSummary": "NCT 127 announces fan signing event in Manila ahead of concert &nbsp;&nbsp; GMA Network",
       "artist": "NCT 127",
       "upcoming": true,
-      "articleUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JHcEdtVFFrb2t6VWxDUFpOb2FwMWNWQnQ0cE1PcUVHVGdrQzF2a3p5Tk9fMkhuMVk1SjBxeVhyU3YxTnFPWFk0YWZEN1VuQUkyRTF6SHhTc216dFluT0lnaWE5bzlvZlZiUnFCdnpYZV85alh6bXpmdk04SERfX0J2MmRBcGFrNGJvRlJvaS05RnlFQ05Gc1FVM2tBYWQxWWxoblN3Q0xKLVUzd1JaT0lDQmc3VjgzSXRudXkzZEk",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JHcEdtVFFrb2t6VWxDUFpOb2FwMWNWQnQ0cE1PcUVHVGdrQzF2a3p5Tk9fMkhuMVk1SjBxeVhyU3YxTnFPWFk0YWZEN1VuQUkyRTF6SHhTc216dFluT0lnaWE5bzlvZlZiUnFCdnpYZV85alh6bXpmdk04SERfX0J2MmRBcGFrNGJvRlJvaS05RnlFQ05Gc1FVM2tBYWQxWWxoblN3Q0xKLVUzd1JaT0lDQmc3VjgzSXRudXkzZEk?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "NCT 127 ANNOUNCES FAN SIGNING EVENT IN MANILA AHEAD OF CONCERT",
         "status": "needs_image",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "NCT 127 ANNOUNCES FAN SIGNING EVENT IN MANILA AHEAD OF CONCERT",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1531,15 +1579,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "After Unis, Filipina K-pop idol Gehlee finds new fame back home &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GalI3cjZORkw5SWtNeDdFVEV6VHdLZVc1Z3ZTQzJlZmxvRkx6WnNsLUtJMmw4dE9hUDBVTU1nTy1MLUVyNEFrLVJOamNDOWtrWHdraXdaTQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GalI3cjZORkw5SWtNeDdFVEV6VHdLZVc1Z3ZTQzJlZmxvRkx6WnNsLUtJMmw4dE9hUDBVTU1nTy1MLUVyNEFrLVJOamNDOWtrWHdraXdaTQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "AFTER UNIS, FILIPINA K-POP IDOL GEHLEE FINDS NEW FAME BACK HOME",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "AFTER UNIS, FILIPINA K-POP IDOL GEHLEE FINDS NEW FAME BACK HOME",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1675,15 +1723,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "‘Ensure justice is served’: K-pop stars denounce Jacky Liang’s killing &nbsp;&nbsp; South China Morning Post",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDNOd2kyQWV1dnF6NVlCd3NhMVVpU0RDTXo4dHZtYmxFNlpkRGprZVhjT19QdnFZanJWd0g4Ql9jTFItOFo3V3ZFWHRpaDB3X3JsRU9aS2w2eFJrcFpIcWU2WmpjamFzVlY4MG0yNjBkeGVWVzRBZTM3V2pVSXNnRy0xdUpaZTZSWnJLZk5kcjd1dGVQWlFOemdKWUpYQzdnWE15d0RMMVY5bTg4anV2VS00b0M5R001RXg0YjVhUUTSAcABQVVfeXFMTS1VOXlScFJGTm90VnFySVhqUldtZXlhMHhpRkZqcXA2NFpNZy00eVpMUFdxUWc1Nm92bzhqb1IyZHoxLVh3VVA0eDBEbm1yczdZcE11RkxRT3FCUEFvZU5GYm5Ja3lGamMzcjloOGtmN2pjNmJRNHBxTUIyRFdxSlotaVIxa3hEVExRRVhXX0VfemdIQ2k2dmwwZ293U3pfUF9zNkIxSUdZNkJnUlFzTkhNcDRudjNSRFhvUnN6OFlN",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDNOd2kyQWV1dnF6NVlCd3NhMVVpU0RDTXo4dHZtYmxFNlpkRGprZVhjT19QdnFZanJWd0g4Ql9jTFItOFo3V3ZFWHRpaDB3X3JsRU9aS2w2eFJrcFpIcWU2WmpjamFzVlY4MG0yNjBkeGVWVzRBZTM3V2pVSXNnRy0xdUpaZTZSWnJLZk5kcjd1dGVQWlFOemdKWUpYQzdnWE15d0RMMVY5bTg4anV2VS00b0M5R001RXg0YjVhUUTSAcABQVVfeXFMTS1VOXlScFJGTm90VnFySVhqUldtZXlhMHhpRkZqcXA2NFpNZy00eVpMUFdxUWc1Nm92bzhqb1IyZHoxLVh3VVA0eDBEbm1yczdZcE11RkxRT3FCUEFvZU5GYm5Ja3lGamMzcjloOGtmN2pjNmJRNHBxTUIyRFdxSlotaVIxa3hEVExRRVhXX0VfemdIQ2k2dmwwZ293U3pfUF9zNkIxSUdZNkJnUlFzTkhNcDRudjNSRFhvUnN6OFlN?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "‘ENSURE JUSTICE IS SERVED’: K-POP STARS DENOUNCE JACKY LIANG’S KILLING",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "‘ENSURE JUSTICE IS SERVED’: K-POP STARS DENOUNCE JACKY LIANG’S KILLING",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1837,7 +1885,7 @@
       "id": "5aa8f40db368",
       "title": "K-Pop’s Biggest Surprises of 2026: ATEEZ, AKMU & the Moments Nobody Saw Coming",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTdNcUsyblBiNlBMX3JKUzNjcW9ra0hOU1k3eC13ZnM4UjV5MnJZTTRtRFRfX25oTkx0WXFvYUpsMjdHeFAzT2ZNeVZ1OHloN0RScDNjZG92OURVMS0zdUw3aGhJdXdaNTJqVGs1Mk1XNUR6ZTBraDViZllYaFgyRTRjaTNzQVc3cWVnWlUxTHlnVlpZLUI3dS1nekdHUzdyUFNOYzlJRnVKQ0U?oc=5",
-      "publishedAt": "2026-12-10T05:17:24.000Z",
+      "publishedAt": "2026-12-10T05:04:45.000Z",
       "source": "Dojeon Media",
       "description": "K-Pop’s Biggest Surprises of 2026: ATEEZ, AKMU & the Moments Nobody Saw Coming &nbsp;&nbsp; Dojeon Media",
       "sourceClass": "publisher",
@@ -1963,15 +2011,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "TWICE breaks new ground with No. 11 spot on Billboard year-end tour chart &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkg4eE1YLVd5YjA2ZEl2TFhDOGhEaUM0TnU5S0NOZHl6RURtaHFKN1paYVkyRm1WS19XeWRBWFN3Rm5ycDF5LXJobFRDeTc1azdzdC1UaEp2ZVZ1Y1BhOFVqQ0JubUpadkdwSUdJMXNHQTNUR283MzZfdVFWR05uZHJfTmhtaHJ0YjBKdnZfU1pkMktoOS0zSllsdVV1QlFpR3BRMU9pM1Izbnh3UENNNm9JbE5jZ1pWcTRXWUd2OFFUQndZTWJkN1BB0gHPAUFVX3lxTFA4QlJLYmM3dXRuSHhaNTFidjRlSlNxSC1UOUJXTExxNEdHN0FsWWg0dXh1amJKdEVhX2xNWjdjR1VucDFIYTZNcTZUaVFNcWdGSWNPTkxUYTFqUXpjSmVFTE9lb2c4OV84VmpBdGNLQXd1VmhlS2liMENoX1NKcVRZNl85TDlVeUdfZC1mUFM0Z1l1bml2TTdUb1F5RllZbHRIUUN2Z2VxZU5kSlFfekkyR2tmd0NUQU1Pa1lnd0tZd1RFWTZZT0htTzZGTE42VQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkg4eE1YLVd5YjA2ZEl2TFhDOGhEaUM0TnU5S0NOZHl6RURtaHFKN1paYVkyRm1WS19XeWRBWFN3Rm5ycDF5LXJobFRDeTc1azdzdC1UaEp2ZVZ1Y1BhOFVqQ0JubUpadkdwSUdJMXNHQTNUR283MzZfdVFWR05uZHJfTmhtaHJ0YjBKdnZfU1pkMktoOS0zSllsdVV1QlFpR3BRMU9pM1Izbnh3UENNNm9JbE5jZ1pWcTRXWUd2OFFUQndZTWJkN1BB0gHPAUFVX3lxTFA4QlJLYmM3dXRuSHhaNTFidjRlSlNxSC1UOUJXTExxNEdHN0FsWWg0dXh1amJKdEVhX2xNWjdjR1VucDFIYTZNcTZUaVFNcWdGSWNPTkxUYTFqUXpjSmVFTE9lb2c4OV84VmpBdGNLQXd1VmhlS2liMENoX1NKcVRZNl85TDlVeUdfZC1mUFM0Z1l1bml2TTdUb1F5RllZbHRIUUN2Z2VxZU5kSlFfekkyR2tmd0NUQU1Pa1lnd0tZd1RFWTZZT0htTzZGTE42VQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "TWICE BREAKS NEW GROUND WITH NO. 11 SPOT ON BILLBOARD YEAR-END TOUR CHART",
         "status": "needs_image",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "TWICE BREAKS NEW GROUND WITH NO. 11 SPOT ON BILLBOARD YEAR-END TOUR CHART",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2299,7 +2347,31 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Lee Soo-man-backed Neutune signs AI remix licensing deal with K-pop company RBW, launches pilots with Beyond Music &nbsp;&nbsp; Music Business Worldwide",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLWFaRkg2THhpaGgzRTBsejZhOGpXVHhJelNvT3FBVE90WmQ2M3hTZ1I1bTBGbV90RU54dkRiU2t6c3kxd1Nvb1VtNVEyVURVVF9oN21YNm1YRGZ0bVo5aDFLdHVVTlp5ZVo0VlNZR1hldTY0UDd1TVlseDBXSm1hbEdDSENvRUVmdWhHdUoxOUxkbEJpazNtaXl5bVowWWFlUEVXOEIzclgzMWxoVVNvY0lKVV9NOFQ4RzZ1c2dfcFpTRE9GOXdZZ3VKell2UXVCazdzVnlpc19JamJFNGhLa3RHNkNrWHNE",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLWFaRkg2THhpaGgzRTBsejZhOGpXVHhJelNvT3FBVE90WmQ2M3hTZ1I1bTBGbV90RU54dkRiU2t6c3kxd1Nvb1VtNVEyVURVVF9oN21YNm1YRGZ0bVo5aDFLdHVVTlp5ZVo0VlNZR1hldTY0UDd1TVlseDBXSm1hbEdDSENvRUVmdWhHdUoxOUxkbEJpazNtaXl5bVowWWFlUEVXOEIzclgzMWxoVVNvY0lKVV9NOFQ4RzZ1c2dfcFpTRE9GOXdZZ3VKell2UXVCazdzVnlpc19JamJFNGhLa3RHNkNrWHNE?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "LEE SOO-MAN-BACKED NEUTUNE SIGNS AI REMIX LICENSING DEAL WITH K-POP COMPANY RBW, LAUNCHES PILOTS WITH…",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "LEE SOO-MAN-BACKED NEUTUNE SIGNS AI REMIX LICENSING DEAL WITH K-POP COMPANY RBW, LAUNCHES PILOTS WITH…",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "a318acc64e4e",
+      "title": "K-pop star Jang Hyun-seung loses all savings in stocks, considers part-time work",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODZvcWFRd1RzQlBQcG5QbEl5c2I5aG80MnFLUjdHSWRGVGo2dm80c242dWlZYWFyMFlVc3BXTS12bUxodXNZYlZqRTR1bTdwSzBmUWlYZlMzakhIZG45U3hicklVcWs3d3JGQUpvVEdpM2lQZUJTby01M0hUSWJ4X1RvZ0RiUmpyczY4RDFzQ1laa2dMYzhTTGwxSlFRWW5WREZ2Yzd1QTNzSVVBdXlSMHhXS1ZCai1PR0IxRHhWVHJ3UUhtaVlhT1RSa1E3LWhZWG5Ra1FuZDg?oc=5",
+      "publishedAt": "2026-12-09T13:00:00.000Z",
+      "source": "The Star",
+      "description": "K-pop star Jang Hyun-seung loses all savings in stocks, considers part-time work &nbsp;&nbsp; The Star",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "K-pop star Jang Hyun-seung loses all savings in stocks, considers part-time work &nbsp;&nbsp; The Star",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODZvcWFRd1RzQlBQcG5QbEl5c2I5aG80MnFLUjdHSWRGVGo2dm80c242dWlZYWFyMFlVc3BXTS12bUxodXNZYlZqRTR1bTdwSzBmUWlYZlMzakhIZG45U3hicklVcWs3d3JGQUpvVEdpM2lQZUJTby01M0hUSWJ4X1RvZ0RiUmpyczY4RDFzQ1laa2dMYzhTTGwxSlFRWW5WREZ2Yzd1QTNzSVVBdXlSMHhXS1ZCai1PR0IxRHhWVHJ3UUhtaVlhT1RSa1E3LWhZWG5Ra1FuZDg",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
@@ -2333,78 +2405,6 @@
           "Category": "HALLYU NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "794411fca017",
-      "title": "Blackpink Lisa’s backstage photo with BTS members sparks debate",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSjJBd1JLc28wYV8wb05TYVdSR3o0QVhYMXZqb3JKRkEzTE9mc05zc2RLeVkwLXNBajZWeU1pc0dRYVFGZm9NVm1WTzRsbHBQbFpLMXg4TFBDOHpnWlV4VlZBeWJUQllhTENDVk1fOFA3Q2h3VzNlaFJ4RWlZMU5VX0Q5dTA0allnakNiaVFBdFdmNGpsWWx3MDhn?oc=5",
-      "publishedAt": "2026-12-09T11:26:00.000Z",
-      "source": "INQUIRER.net USA",
-      "description": "Blackpink Lisa’s backstage photo with BTS members sparks debate &nbsp;&nbsp; INQUIRER.net USA",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Blackpink Lisa’s backstage photo with BTS members sparks debate &nbsp;&nbsp; INQUIRER.net USA",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSjJBd1JLc28wYV8wb05TYVdSR3o0QVhYMXZqb3JKRkEzTE9mc05zc2RLeVkwLXNBajZWeU1pc0dRYVFGZm9NVm1WTzRsbHBQbFpLMXg4TFBDOHpnWlV4VlZBeWJUQllhTENDVk1fOFA3Q2h3VzNlaFJ4RWlZMU5VX0Q5dTA0allnakNiaVFBdFdmNGpsWWx3MDhn",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "4fcd750d1ea3",
-      "title": "Song Hye Kyo And Gong Yoo&#8217;s “Tantara” Reveals Impressive Sets Behind Its 1960s To 1980s Story",
-      "url": "https://www.soompi.com/article/1895602wpp/song-hye-kyo-and-gong-yoos-tantara-reveals-impressive-sets-behind-its-1960s-to-1980s-story",
-      "publishedAt": "2026-12-09T11:00:04.000Z",
-      "source": "Soompi",
-      "description": "Upcoming series “Tantara” has unveiled new stills offering a glimpse of the drama’s elaborate sets! Set in the reckless and merciless Korean entertainment industry of the 1960s through the 1980s, “Tantara” chronicles the rise of those who had almost nothing, yet bet everything on a dream of dazzling success. The newly released stills capture the&#8230; Continue reading Song Hye Kyo And Gong Yoo&#8217;s “Tantara” Reveals Impressive Sets Behind Its 1960s To 1980s Story The post Song Hye Kyo And Gong Yoo&#8217;s “Tantara” Reveals Impressive Sets Behind Its 1960s To 1980s Story appeared first on Soompi .",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Upcoming series “Tantara” has unveiled new stills offering a glimpse of the drama’s elaborate sets! Set in the reckless and merciless Korean entertainment industry of the 1960s through the 1980s, “Tantara” chronicles the rise of those who had almost nothing, yet bet everything on a dream of dazzling success. The newly released stills capture the&#8230; Continue reading Song Hye Kyo And Gong Yoo&#8217;s “Tantara” Reveals Impressive Sets Behind Its 1960s To 1980s Story The post Song Hye Kyo And Gong Yoo&#8217;s “Tantara” Reveals Impressive Sets Behind Its 1960s To 1980s Story appeared first on Soompi .",
-      "articleUrl": "https://www.soompi.com/article/1895602wpp/song-hye-kyo-and-gong-yoos-tantara-reveals-impressive-sets-behind-its-1960s-to-1980s-story",
-      "imageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09200222/tantara-bts.jpg",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "SONG HYE KYO AND GONG YOO&#039;S “TANTARA” REVEALS IMPRESSIVE SETS BEHIND ITS 1960S TO 1980S STORY:…",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "SONG HYE KYO AND GONG YOO&#039;S “TANTARA” REVEALS IMPRESSIVE SETS BEHIND ITS 1960S TO 1980S STORY:…",
-          "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/09200222/tantara-bts.jpg"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "9d93c33d7b8a",
-      "title": "Watch: ILLIT Snags 7th Win For &#8220;You&#8217;re Under Arrest&#8221; On &#8220;Show Champion&#8221;",
-      "url": "https://www.soompi.com/article/1895772wpp/watch-txt-takes-1st-win-for-angel-bite-on-show-champion-2",
-      "publishedAt": "2026-12-09T10:54:58.000Z",
-      "source": "Soompi",
-      "description": "ILLIT has claimed their seventh music show trophy for “You’re Under Arrest”! The December 9 episode of “Show Champion” was a special episode with replays of past performances instead of the usual live broadcast. At the end of the show, it was announced that the candidates for first place were BIGBANG&#8217;s “GiiiRIP,” EXO-KASE&#8217;s “Waking Up&#8230; Continue reading Watch: ILLIT Snags 7th Win For &#8220;You&#8217;re Under Arrest&#8221; On &#8220;Show Champion&#8221; The post Watch: ILLIT Snags 7th Win For &#8220;You&#8217;re Under Arrest&#8221; On &#8220;Show Champion&#8221; appeared first on Soompi .",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "ILLIT has claimed their seventh music show trophy for “You’re Under Arrest”! The December 9 episode of “Show Champion” was a special episode with replays of past performances instead of the usual live broadcast. At the end of the show, it was announced that the candidates for first place were BIGBANG&#8217;s “GiiiRIP,” EXO-KASE&#8217;s “Waking Up&#8230; Continue reading Watch: ILLIT Snags 7th Win For &#8220;You&#8217;re Under Arrest&#8221; On &#8220;Show Champion&#8221; The post Watch: ILLIT Snags 7th Win For &#8220;You&#8217;re Under Arrest&#8221; On &#8220;Show Champion&#8221; appeared first on Soompi .",
-      "articleUrl": "https://www.soompi.com/article/1895772wpp/watch-txt-takes-1st-win-for-angel-bite-on-show-champion-2",
-      "imageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09195453/illit-2026.jpg",
-      "social": {
-        "category": "TRENDING",
-        "headline": "WATCH: ILLIT SNAGS 7TH WIN FOR \"YOU&#039;RE UNDER ARREST\" ON \"SHOW CHAMPION\": SOOMPI",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "TRENDING",
-          "Headline": "WATCH: ILLIT SNAGS 7TH WIN FOR \"YOU&#039;RE UNDER ARREST\" ON \"SHOW CHAMPION\": SOOMPI",
-          "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/09195453/illit-2026.jpg"
         },
         "canvaDesignId": null
       }
