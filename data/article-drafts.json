@@ -1,8 +1,66 @@
 {
-  "updatedAt": "2026-12-12T02:01:40.163Z",
+  "updatedAt": "2026-12-12T03:01:49.423Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a58f39ec807c",
+      "createdAt": "2026-12-12T03:01:48.349Z",
+      "status": "published",
+      "publishedAt": "2026-12-12T03:01:48.349Z",
+      "sourcePublishedAt": "2026-12-12T02:34:13.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "3-kim-jae-yeong-k-dramas-to-add-to-your-watchlist",
+      "source": {
+        "publisher": "Soompi",
+        "title": "5 K-Dramas To Watch If You&#8217;re A Fan Of Kim Jae Yeong",
+        "url": "https://www.soompi.com/article/1893876wpp/5-k-dramas-to-watch-if-youre-a-fan-of-kim-jae-yeong"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1893876wpp/5-k-dramas-to-watch-if-youre-a-fan-of-kim-jae-yeong",
+          "chars": 8970,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The two embark on journeys on behalf of others"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-12T03:01:48.347Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a58f39ec807c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/04233738/make-me-tingle-my-lovely-journey-idol-i-love-in-contract.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "3 Kim Jae Yeong K-Dramas to Add to Your Watchlist",
+      "dek": "From a murder mystery set in the idol world to a travel drama about new beginnings, Kim Jae Yeong takes on varied roles in these series.",
+      "body": [
+        "Kim Jae Yeong plays an idol under suspicion, an aspiring filmmaker and a startup CEO in three dramas highlighted by Soompi. Here is where to see the actor switch between mystery, romance and a gentler story of finding a new direction.",
+        "In \"IDOL I,\" Kim stars as Do Ra Ik, a member of the boy band Gold Boys who is accused of murdering a fellow member. Choi Soo Young plays Maeng Se Na, a criminal defense lawyer who has secretly been his fan for more than a decade. When she takes his case, her search for the truth reveals secrets that test what she thought she knew about him.",
+        "\"My Lovely Journey\" pairs Kim with Gong Seung Yeon, who plays former girl group member Kang Yeo Reum. Now a travel reporter, Yeo Reum meets Kim's Lee Yeon Seok, a former corporate employee pursuing a career as a film director. The two embark on journeys on behalf of others as they navigate uncertain points in their lives.",
+        "For a romantic comedy with an unconventional workplace, there is \"Make Me Tingle.\" Nam Ji Hyun plays Gong Yeon Su, a woman raised with conservative views on relationships. After an arranged blind date with Kim's Dokgo Dal, the outspoken CEO of an adult products startup, she joins his company as a marketer. Their different outlooks lead to clashes at work and increasingly personal conversations."
+      ],
+      "socialCaption": "From idol mystery to workplace romance, Kim Jae Yeong's roles offer plenty of variety. Read on HallyuScope for three dramas to watch.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimJaeYeong",
+        "#IDOLI",
+        "#MyLovelyJourney",
+        "#MakeMeTingle"
+      ],
+      "seoDescription": "Explore three Kim Jae Yeong dramas, from the idol murder mystery IDOL I to the travel story My Lovely Journey and romance Make Me Tingle.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "eea7171c62e6",
       "createdAt": "2026-12-11T13:01:09.884Z",
