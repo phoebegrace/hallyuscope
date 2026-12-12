@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:01:04.919Z",
+  "updatedAt": "2026-12-12T05:01:15.351Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,16 +8,17 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 206
+      "ms": 105
     },
     {
       "source": "JYP Entertainment",
       "sourceId": "jyp-entertainment-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
-      "ok": true,
-      "count": 15,
-      "ms": 141
+      "ok": false,
+      "count": 0,
+      "ms": 110,
+      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg"
     },
     {
       "source": "Soompi",
@@ -25,7 +26,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 394
+      "ms": 309
     },
     {
       "source": "Kpopmap",
@@ -33,7 +34,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 193
+      "ms": 122
     },
     {
       "source": "Google News · K-pop",
@@ -41,7 +42,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 646
+      "ms": 704
     },
     {
       "source": "Google News · PH concerts",
@@ -49,7 +50,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 66,
-      "ms": 527
+      "ms": 476
     },
     {
       "source": "Google News · PH shows",
@@ -57,7 +58,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 585
+      "ms": 535
     },
     {
       "source": "Google News · PH announcements",
@@ -65,7 +66,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 65,
-      "ms": 636
+      "ms": 571
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +74,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 591
+      "ms": 590
     }
   ]
 }
