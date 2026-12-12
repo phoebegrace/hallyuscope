@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T06:30:35.815Z",
+  "checkedAt": "2026-12-12T07:00:39.741Z",
   "refreshMinutes": 30,
   "sources": [
     {
@@ -11,7 +11,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T06:30:35.815Z"
+      "checkedAt": "2026-12-12T07:00:39.741Z"
     },
     {
       "id": "live-nation-ph",
@@ -22,7 +22,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "No usable schedule records returned; keeping the last known dates."
     },
     {
@@ -34,7 +34,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 403"
     },
     {
@@ -46,7 +46,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 35,
-      "checkedAt": "2026-12-12T06:30:35.815Z"
+      "checkedAt": "2026-12-12T07:00:39.741Z"
     },
     {
       "id": "yt-ucef_bc-kvd7onseifs3py9g",
@@ -57,7 +57,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -69,7 +69,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -81,7 +81,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -91,10 +91,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T07:00:39.741Z"
     },
     {
       "id": "yt-ucomhun--16b90ow2l6frr3a",
@@ -105,7 +104,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -115,10 +114,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T07:00:39.741Z"
     },
     {
       "id": "yt-ucx9hxyocvuywrpreqe4zqha",
@@ -129,7 +127,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -141,7 +139,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -151,10 +149,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
-      "error": "HTTP 503"
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-12T07:00:39.741Z"
     },
     {
       "id": "yt-uc-fnix71vrp64wxeo0ikd0q",
@@ -165,7 +162,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -177,7 +174,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -189,7 +186,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -201,7 +198,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -213,7 +210,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -225,7 +222,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -235,9 +232,10 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z"
+      "checkedAt": "2026-12-12T07:00:39.741Z",
+      "error": "HTTP 503"
     },
     {
       "id": "yt-ucfkxdy7vwkcj8ddfgz8kusa",
@@ -246,10 +244,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-12T07:00:39.741Z"
     },
     {
       "id": "yt-uc8c6qopdvywmuasbzksefdg",
@@ -260,7 +257,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -272,7 +269,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     },
     {
@@ -282,9 +279,10 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z"
+      "checkedAt": "2026-12-12T07:00:39.741Z",
+      "error": "HTTP 503"
     },
     {
       "id": "yt-uc2e4ukj5pfr7cb3kpjafbdq",
@@ -295,7 +293,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-12T06:30:35.815Z",
+      "checkedAt": "2026-12-12T07:00:39.741Z",
       "error": "HTTP 503"
     }
   ],
@@ -309,6 +307,6 @@
     "records": 252,
     "added": 0,
     "changed": 0,
-    "successfulSources": 3
+    "successfulSources": 5
   }
 }
