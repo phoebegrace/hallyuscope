@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-12T17:01:42.471Z",
+  "updatedAt": "2026-12-12T18:01:55.894Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "962ab6f4d4c3",
+      "createdAt": "2026-12-12T18:01:54.058Z",
+      "status": "published",
+      "publishedAt": "2026-12-12T18:01:54.058Z",
+      "sourcePublishedAt": "2026-12-12T16:16:07.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "k-pop-tours-accounted-for-nearly-12-of-top-100-grosses-in-2026-billboard-says",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS leads Billboard’s top K-pop tours of 2026 with $586.3M",
+        "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+          "chars": 1021,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-12T18:01:54.057Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/962ab6f4d4c3.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": null,
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "K-pop Tours Accounted for Nearly 12% of Top 100 Grosses in 2026, Billboard Says",
+      "dek": "Billboard's year-end Boxscore data shows K-pop's share of grosses from the top 100 tours across all genres rose from 2.8% in 2024 to 11.9% in 2026.",
+      "body": [
+        "K-pop tours made up 11.9% of the combined grosses from the world's top 100 tours across all genres in 2026, according to Billboard Boxscore data cited by Soompi. That marked a record high for the genre.",
+        "The figure was a substantial jump from 2024, when K-pop accounted for 2.8% of grosses among the top 100 tours. Billboard published the data alongside its year-end ranking of the 10 highest-grossing K-pop tours on December 10 local time.",
+        "The ranking covers eligible concerts held from October 1, 2025, through September 30, 2026, using figures reported to Billboard. Concerts after September 30 were not counted.",
+        "Tours were ordered by their cumulative global grosses, with figures reported in other currencies converted to U.S. dollars. The 11.9% figure reflects K-pop's share of grosses across the top 100 tours in all genres, rather than its share of the number of tours."
+      ],
+      "socialCaption": "K-pop's share of top tour grosses reached a new high in 2026. Read HallyuScope for the numbers behind Billboard's year-end data.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Kpop",
+        "#KpopTours",
+        "#BillboardBoxscore",
+        "#KpopConcerts"
+      ],
+      "seoDescription": "K-pop accounted for 11.9% of grosses from the top 100 tours in 2026, up from 2.8% in 2024, according to Billboard Boxscore data cited by Soompi.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "5a94bd209a79",
       "createdAt": "2026-12-12T07:01:50.478Z",
