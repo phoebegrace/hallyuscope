@@ -1,8 +1,127 @@
 {
-  "updatedAt": "2026-12-12T05:55:23.940Z",
+  "updatedAt": "2026-12-12T07:02:05.740Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "5a94bd209a79",
+      "createdAt": "2026-12-12T07:01:50.478Z",
+      "status": "published",
+      "publishedAt": "2026-12-12T07:01:50.478Z",
+      "sourcePublishedAt": "2026-12-12T06:53:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-leads-december-boy-group-brand-rankings-followed-by-ateez-and-bigbang",
+      "source": {
+        "publisher": "Soompi",
+        "title": "December Boy Group Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1896527wpp/december-boy-group-brand-reputation-rankings-announced-9"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896527wpp/december-boy-group-brand-reputation-rankings-announced-9",
+          "chars": 1491,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "consumer participation, media coverage, interaction and community",
+          "positivity-negativity analysis registered 92.37 percent positive reactions"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-12T07:01:50.477Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/5a94bd209a79.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/12155117/BTS-ATEEZ-BIGBANG.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BTS Leads December Boy Group Brand Rankings, Followed by ATEEZ and BIGBANG",
+      "dek": "BTS retained first place in the Korean Business Research Institute's December rankings, while ATEEZ held second and BIGBANG rose to third.",
+      "body": [
+        "BTS remained at No. 1 in the Korean Business Research Institute's December boy group brand reputation rankings, with ATEEZ holding onto second place and BIGBANG climbing to third, Soompi reported.",
+        "The institute analyzed data collected from November 12 to December 12, measuring consumer participation, media coverage, interaction and community activity related to boy groups.",
+        "BTS recorded a brand reputation index of 7,472,190. The group's keyword analysis included “ARMY,” “ARIRANG” and “artist” among its leading phrases. Related terms included “chosen,” “record” and “swept,” while its positivity-negativity analysis registered 92.37 percent positive reactions.",
+        "ATEEZ followed with an index of 5,959,349, an increase of 41.20 percent from November. BIGBANG's score rose 48.56 percent to 3,703,576, placing the group third.",
+        "CORTIS came in fourth with 3,621,332, up 16.95 percent from the previous month. SEVENTEEN rounded out the top five with 3,558,974 after an 85.67 percent increase.",
+        "The monthly ranking is based on the institute's combined analysis of the four indexes, with each group's overall score used to determine its position."
+      ],
+      "socialCaption": "BTS and ATEEZ held the top two spots in December's boy group brand rankings. Read on HallyuScope to see who else made the top five.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#ATEEZ",
+        "#BIGBANG",
+        "#SEVENTEEN"
+      ],
+      "seoDescription": "BTS tops December's boy group brand reputation rankings, followed by ATEEZ and BIGBANG. See the top five and how each group's index changed.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "9a41b9ac94aa",
+      "createdAt": "2026-12-12T07:02:04.107Z",
+      "status": "published",
+      "publishedAt": "2026-12-12T07:02:04.107Z",
+      "sourcePublishedAt": "2026-12-12T06:47:16.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "k-pop-tours-made-up-nearly-12-of-top-100-grosses-billboard-data-shows",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Billboard unveils top 10 highest grossing K-pop tours of 2026",
+        "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+          "chars": 1021,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "K-pop's share of the top 100 tours' grosses reached a record high in 2026."
+        ],
+        "checkedAt": "2026-12-12T07:02:04.106Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9a41b9ac94aa.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": null,
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "K-pop Tours Made Up Nearly 12% of Top 100 Grosses, Billboard Data Shows",
+      "dek": "Billboard's 2026 year-end Boxscore data shows K-pop's share of the top 100 tours' grosses rose sharply from 2024.",
+      "body": [
+        "K-pop accounted for 11.9% of the combined grosses from the world's top 100 tours across all genres in 2026, according to Billboard Boxscore data reported by Soompi.",
+        "The figure marks a substantial increase from 2024, when K-pop represented 2.8% of the top 100 tours' grosses. Billboard shared the data alongside its year-end ranking of the 10 highest-grossing K-pop tours, published on December 10 local time.",
+        "The K-pop ranking is based on concert figures reported to Billboard for shows held between October 1, 2025, and September 30, 2026. Concerts after that cutoff were not reflected in the chart.",
+        "Billboard ranked the tours by their cumulative worldwide grosses, converting international figures into U.S. dollars. The 11.9% figure refers to K-pop's portion of the top 100 tours' combined grosses across all genres, rather than its share of the number of tours."
+      ],
+      "socialCaption": "K-pop's share of top tour grosses climbed in Billboard's year-end data. Read HallyuScope for the numbers and chart period.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Kpop",
+        "#KpopTours",
+        "#BillboardBoxscore",
+        "#KpopConcerts"
+      ],
+      "seoDescription": "Billboard data shows K-pop accounted for 11.9% of the top 100 tours' grosses in 2026, up from 2.8% in 2024. See the chart's eligibility period.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a58f39ec807c",
       "createdAt": "2026-12-12T03:01:48.349Z",
