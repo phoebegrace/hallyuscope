@@ -1,8 +1,70 @@
 {
-  "updatedAt": "2026-12-12T23:31:33.434Z",
+  "updatedAt": "2026-12-13T00:31:47.619Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "db3f3ff0a588",
+      "createdAt": "2026-12-13T00:31:46.089Z",
+      "status": "published",
+      "publishedAt": "2026-12-13T00:31:46.090Z",
+      "sourcePublishedAt": "2026-12-13T00:15:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-substitute-episodes-5-and-6-uncover-a-long-history-of-proxy-exams",
+      "source": {
+        "publisher": "Soompi",
+        "title": "4 Plot Twists We Did Not See Coming From Episodes 5-6 Of &#8220;The Substitute&#8221;",
+        "url": "https://www.soompi.com/article/1896564wpp/4-plot-twists-we-did-not-see-coming-from-episodes-5-6-of-the-substitute"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896564wpp/4-plot-twists-we-did-not-see-coming-from-episodes-5-6-of-the-substitute",
+          "chars": 5820,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Jae Yeop's mother had an affair with Han Jeong Do and knew from the beginning that Geon Tae was a proxy exam taker.",
+          "At the end of episode 6, Jae Yeop pushes Hee Dong to the brink of life and death."
+        ],
+        "checkedAt": "2026-12-13T00:31:46.088Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/db3f3ff0a588.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/13072241/The-Substitute-6_074d34.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "The Substitute Episodes 5 and 6 Uncover a Long History of Proxy Exams",
+      "dek": "The latest episodes connect Kang Geon Tae's exam scheme to his school rival, his sister and a betrayal of Ju Hee Dong.",
+      "body": [
+        "Spoilers for episodes 5 and 6 of The Substitute follow.",
+        "Kang Geon Tae's proxy exam work is catching up with him in The Substitute, with the latest episodes revealing that its consequences reach much closer to home than he realized.",
+        "As Soompi reports, Geon Tae, played by Cha Kang Yoon, faces pressure from Ju Hee Dong (Park Yoon Ho) after Hee Dong discovers his arrangement with Nam Jae Yeop (Bae Hyeon Seong). Rather than report them, Hee Dong asks Geon Tae for help with his English exam.",
+        "Geon Tae warns him that he will regret it. In episode 6, police bring Hee Dong and Jae Yeop in to compare their exam sheets. Hee Dong then sees that his English answers do not match those Geon Tae wrote on Jae Yeop's behalf.",
+        "A flashback also changes what viewers know about Geon Tae and Jae Yeop's rivalry. After a fight with his father, Geon Tae went to Han Jeong Do (Woo Ji Hyun) and offered to work as a proxy test taker. His first client was Jae Yeop, and the exam helped Jae Yeop enter the high school they now attend together.",
+        "Jae Yeop's mother, played by Baek Ji Won, has her own connection to the scheme. She knew Geon Tae was a proxy test taker because she had met him through Han Jeong Do, with whom she had previously been involved.",
+        "The revelations extend to Geon Tae's sister, Lee Yeon (Lee Da Yeon), who narrowly missed a place at the police academy on a previous attempt. The candidate ranked just above her had a higher English score, and Geon Tae had taken that exam for him without realizing it could affect his sister."
+      ],
+      "socialCaption": "The Substitute's latest twists tie Geon Tae's exam scheme to the people closest to him. Read the breakdown on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheSubstitute",
+        "#ChaKangYoon",
+        "#BaeHyeonSeong",
+        "#ParkYoonHo"
+      ],
+      "seoDescription": "The Substitute episodes 5 and 6 reveal how Kang Geon Tae's proxy exams connect to Nam Jae Yeop, Ju Hee Dong and his sister Lee Yeon.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "962ab6f4d4c3",
       "createdAt": "2026-12-12T18:01:54.058Z",
