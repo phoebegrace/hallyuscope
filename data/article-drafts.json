@@ -1,8 +1,128 @@
 {
-  "updatedAt": "2026-12-13T11:01:46.619Z",
+  "updatedAt": "2026-12-13T12:02:16.826Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "cf7a8633936f",
+      "createdAt": "2026-12-13T12:02:01.800Z",
+      "status": "published",
+      "publishedAt": "2026-12-13T12:02:01.800Z",
+      "sourcePublishedAt": "2026-12-13T11:29:59.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ena-reveals-2027-drama-lineup-with-first-look-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: ENA Reveals 2027 K-Drama Lineup With First Look Teaser",
+        "url": "https://www.soompi.com/article/1896742wpp/watch-ena-reveals-2027-k-drama-lineup-with-first-look-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896742wpp/watch-ena-reveals-2027-k-drama-lineup-with-first-look-teaser",
+          "chars": 5239,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a contract veterinarian at a zoo he acquires",
+          "enters law school in pursuit of his first love"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-13T12:02:01.798Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/cf7a8633936f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/13185610/ena-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "ENA reveals 2027 drama lineup with first look teaser",
+      "dek": "Jung Kyung Ho, Hyeri, Kim Nam Gil and Hwang In Youp are among the stars featured in ENA's upcoming slate.",
+      "body": [
+        "ENA has unveiled its 2027 drama lineup, accompanied by a teaser offering first looks at the upcoming series. The slate spans workplace romance, action comedy, family law and a time-slip love story, Soompi reported on December 12.",
+        "The year begins in January with “Unshakable Forties’ Romance,” a literal title starring Jung Kyung Ho as a star anchor and Jeon Yeo Been as a writer who was once his sworn enemy. The pair work together to rescue a struggling program and find romance along the way.",
+        "In March, Lee Bo Young plays a divorced mother of three who becomes a family court investigator in “Divorce Investigator Hong Mal Geum,” another literal title. Kang Tae Oh plays a lawyer with a perfect win record who represented her ex-husband.",
+        "April brings “The Queen of Taming,” a romantic comedy starring Kim Young Kwang as a hedge fund manager and Lee Ju Myoung as a contract veterinarian at a zoo he acquires. In May, Hyeri and Na In Woo are set to lead the action romance “Handle Her With Care,” a working title about a spy and a former intelligence agent posing as a married couple.",
+        "Set in 1997 and expected in July, “Green Light” follows a high school baseball pitcher, played by Choi Hyun Wook, who enters law school in pursuit of his first love, played by Jung Chaeyeon. August's “My Troika,” a literal title, pairs Yoo Yeon Seok's guarded bodyguard with Cha Joo Young's actress from the 1970s, who travels 50 years into the future.",
+        "Kim Nam Gil and Lee Joo Bin lead October's “The Sham Lawyer,” a literal title, as a lawyer impersonator and a victory-hungry attorney who join a team tackling difficult trials. The announced slate concludes in November with “A Hearty Confession: 183Hz,” starring Hwang In Youp and Nam Ji Hyun as former mentor and trainee who reunite as team leaders at a fashion platform."
+      ],
+      "socialCaption": "ENA's 2027 slate brings together spies, lawyers and plenty of romance. Read on HallyuScope for the full lineup and premiere timeline.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ENADrama",
+        "#KDrama",
+        "#Hyeri",
+        "#KimNamGil"
+      ],
+      "seoDescription": "ENA has revealed its 2027 drama lineup and teaser, with new series starring Hyeri, Jung Kyung Ho, Kim Nam Gil and Hwang In Youp throughout the year.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "e30620554c66",
+      "createdAt": "2026-12-13T12:02:15.094Z",
+      "status": "published",
+      "publishedAt": "2026-12-13T12:02:15.094Z",
+      "sourcePublishedAt": "2026-12-13T10:58:42.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "stray-kids-topline-video-featuring-tiger-jk-hits-100-million-views",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Stray Kids&#8217; &#8220;TOPLINE&#8221; (Feat. Tiger JK) Becomes Their 23rd Full-Group MV To Surpass 100 Million Views",
+        "url": "https://www.soompi.com/article/1896758wpp/stray-kids-topline-feat-tiger-jk-becomes-their-23rd-full-group-mv-to-surpass-100-million-views"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896758wpp/stray-kids-topline-feat-tiger-jk-becomes-their-23rd-full-group-mv-to-surpass-100-million-views",
+          "chars": 865,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "“TOPLINE” is the group's 23rd full-group music video to pass 100 million views."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-13T12:02:15.094Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e30620554c66.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/13195837/topline-1-1-1.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Stray Kids' 'TOPLINE' Video Featuring Tiger JK Hits 100 Million Views",
+      "dek": "The collaboration is the group's 23rd full-group music video to reach the YouTube milestone.",
+      "body": [
+        "Stray Kids' music video for “TOPLINE,” featuring Tiger JK, has surpassed 100 million views on YouTube, adding another entry to the group's growing list of videos to reach the mark.",
+        "The video crossed the threshold on December 13 at approximately 7:20 p.m. KST, according to Soompi. It was released on June 22, 2023, at midnight KST.",
+        "“TOPLINE” is the group's 23rd full-group music video to pass 100 million views. It joins a list that includes “God's Menu,” “Back Door,” “Thunderous,” “MANIAC,” “S-Class,” “LALALALA” and “Chk Chk Boom.”",
+        "Other Stray Kids videos in the 100 million club include “MIROH,” “My Pace,” “Hellevator,” “Christmas EveL,” “CASE 143,” “CIRCUS,” “VENOM,” “MEGAVERSE” and “CHEESE.”",
+        "The remaining full-group videos to have reached the milestone are “CEREMONY,” “DO IT,” “Walkin On Water,” “Easy,” “This & That” and “DIVINE.”"
+      ],
+      "socialCaption": "Stray Kids' “TOPLINE” featuring Tiger JK has crossed 100 million YouTube views. Read more on HallyuScope about the group's latest milestone.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#StrayKids",
+        "#TOPLINE",
+        "#TigerJK",
+        "#스키즈"
+      ],
+      "seoDescription": "Stray Kids' “TOPLINE” featuring Tiger JK has surpassed 100 million YouTube views, becoming the group's 23rd full-group video to reach the milestone.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "b3e3cb3f829d",
       "createdAt": "2026-12-13T08:31:59.363Z",
