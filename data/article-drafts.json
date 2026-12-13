@@ -1,8 +1,131 @@
 {
-  "updatedAt": "2026-12-13T07:31:42.756Z",
+  "updatedAt": "2026-12-13T08:32:11.998Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "b3e3cb3f829d",
+      "createdAt": "2026-12-13T08:31:59.363Z",
+      "status": "published",
+      "publishedAt": "2026-12-13T08:31:59.363Z",
+      "sourcePublishedAt": "2026-12-13T08:07:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "stray-kids-this-that-returns-to-billboard-200-top-50",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Stray Kids&#8217; &#8220;THIS &#038; THAT&#8221; Re-Enters Top 50 Of Billboard 200 + Becomes Their 2nd Longest-Charting Album",
+        "url": "https://www.soompi.com/article/1896701wpp/stray-kids-this-that-re-enters-top-50-of-billboard-200-becomes-their-2nd-longest-charting-album"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896701wpp/stray-kids-this-that-re-enters-top-50-of-billboard-200-becomes-their-2nd-longest-charting-album",
+          "chars": 964,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 8584,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-13T08:31:59.362Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b3e3cb3f829d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/13170633/Stray-Kids.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Stray Kids' 'THIS & THAT' Returns to Billboard 200 Top 50",
+      "dek": "The mini album climbed 40 places in its 17th consecutive week on the chart, becoming the group's second longest-charting release.",
+      "body": [
+        "Stray Kids' 10th mini album, “THIS & THAT,” is back in the top 50 of the Billboard 200. For the chart week ending December 12, the release rose 40 spots to No. 50, according to Soompi.",
+        "The climb marks the album's 17th consecutive week on Billboard's main albums chart. It has now surpassed “★★★★★ (5-STAR)” to become Stray Kids' second longest-charting album on the ranking.",
+        "Only “KARMA” has spent more time on the Billboard 200 among the group's releases, with 19 weeks following its August 2025 release. “THIS & THAT” also debuted at No. 1 when it arrived in August.",
+        "The mini album remained at No. 3 on Billboard's World Albums chart for the latest week. It also returned to No. 7 on Top Album Sales, placing it among the week's 10 best-selling albums in the United States.",
+        "Stray Kids made gains on the Artist 100 as well, rising to No. 52 in their 159th overall week on that chart."
+      ],
+      "socialCaption": "Stray Kids' “THIS & THAT” is back in the Billboard 200 top 50. Read on HallyuScope to see how it compares with the group's other charting albums.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#StrayKids",
+        "#THISANDTHAT",
+        "#KARMA",
+        "#Billboard200"
+      ],
+      "seoDescription": "Stray Kids' THIS & THAT climbs to No. 50 on the Billboard 200, marking its 17th week and becoming their second longest-charting album.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "0c3a1c57fceb",
+      "createdAt": "2026-12-13T08:32:10.194Z",
+      "status": "published",
+      "publishedAt": "2026-12-13T08:32:10.194Z",
+      "sourcePublishedAt": "2026-12-13T07:42:56.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ateez-s-seonghwa-san-and-wooyoung-bring-team-chemistry-to-amazing-saturday-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: ATEEZ&#8217;s San, Wooyoung, And Seonghwa Show Off Their Chemistry In &#8220;Amazing Saturday&#8221; Preview",
+        "url": "https://www.soompi.com/article/1896713wpp/watch-ateezs-san-wooyoung-and-seonghwa-show-off-their-chemistry-in-amazing-saturday-preview"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896713wpp/watch-ateezs-san-wooyoung-and-seonghwa-show-off-their-chemistry-in-amazing-saturday-preview",
+          "chars": 1590,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Seonghwa says he will work hard while thinking about his mother watching"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-13T08:32:10.194Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0c3a1c57fceb.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/13164104/San-Wooyoung-Seonghwa.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "ATEEZ's Seonghwa, San and Wooyoung Bring Team Chemistry to 'Amazing Saturday' Preview",
+      "dek": "The three ATEEZ members cheer each other on, tackle games and dance to “BAD” in a preview of the tvN variety show.",
+      "body": [
+        "ATEEZ's Seonghwa, San and Wooyoung are heading to “Amazing Saturday,” and a new preview suggests the three members will have plenty to say during their visit.",
+        "The tvN variety show shared a look at its upcoming episode on December 12, ahead of the trio's appearance on December 19 at 7:30 p.m. KST, Soompi reported.",
+        "In the preview, San announces that his goal for the day is to get Seonghwa talking. Seonghwa says he will work hard while thinking about his mother watching, prompting San to ask him to repeat himself more loudly.",
+        "San and Wooyoung later cheer for Seonghwa during a game, drawing a comment from host Boom about how much they love their fellow member. Wooyoung also declares that he wants to join cast member Shin Dong Yup's inner circle.",
+        "The games bring out some playful disagreements, too. San calls out “Spelling!” to Wooyoung in Korean and English, while Boom teases Wooyoung for quickly rejecting one of Seonghwa's answers after saying he had come to help him.",
+        "San also dances in the preview before admitting that he cannot remember the lyrics he has just heard. The clip closes with the three guests and the show's cast dancing to ATEEZ's “BAD” choreography."
+      ],
+      "socialCaption": "Seonghwa, San and Wooyoung are bringing their chemistry to “Amazing Saturday.” Read on HallyuScope for the preview's highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ATEEZ",
+        "#Seonghwa",
+        "#San",
+        "#Wooyoung"
+      ],
+      "seoDescription": "ATEEZ's Seonghwa, San and Wooyoung cheer each other on and dance to “BAD” in a new preview of their upcoming “Amazing Saturday” appearance.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "70994c29efcd",
       "createdAt": "2026-12-13T04:31:38.667Z",
