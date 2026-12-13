@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-13T16:01:33.311Z",
+  "updatedAt": "2026-12-13T17:01:58.461Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "745f73451527",
+      "createdAt": "2026-12-13T17:01:56.767Z",
+      "status": "published",
+      "publishedAt": "2026-12-13T17:01:56.767Z",
+      "sourcePublishedAt": "2026-12-13T16:09:55.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-holds-no-1-on-billboard-world-albums-chart-as-stray-kids-lands-six-entries",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT, ATEEZ, Stray Kids, CORTIS, ILLIT, ENHYPEN, P1Harmony, BTS, LNGSHOT, And More Claim Top Spots On Billboard World Albums Chart",
+        "url": "https://www.soompi.com/article/1896805wpp/txt-ateez-stray-kids-cortis-illit-enhypen-p1harmony-bts-lngshot-and-more-claim-top-spots-on-billboard-world-albums-chart"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896805wpp/txt-ateez-stray-kids-cortis-illit-enhypen-p1harmony-bts-lngshot-and-more-claim-top-spots-on-billboard-world-albums-chart",
+          "chars": 2340,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 8584,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the longest-charting K-pop girl group album of 2026 on the Billboard 200"
+        ],
+        "missingKeyFacts": [
+          "“THIS & THAT” became Stray Kids’ second-longest-charting album on the Billboard 200."
+        ],
+        "checkedAt": "2026-12-13T17:01:56.765Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/745f73451527.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14010107/TXT-ATEEZ-Stray-Kids-CORTIS.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "TXT Holds No. 1 on Billboard World Albums Chart as Stray Kids Lands Six Entries",
+      "dek": "“PERFECT STORM” leads the chart for a second consecutive week, followed by releases from ATEEZ and Stray Kids.",
+      "body": [
+        "TXT’s “PERFECT STORM” has held the top spot on Billboard’s World Albums chart for a second consecutive week, while Stray Kids placed six albums on the ranking.",
+        "For the chart dated December 12, “PERFECT STORM” also ranked No. 19 in its second week on the Billboard 200, according to Soompi. ATEEZ’s “GOLDEN HOUR : Part.6” remained at No. 2 on World Albums and took No. 32 on the Billboard 200 in its third week on both charts.",
+        "Stray Kids’ “THIS & THAT” held at No. 3 on World Albums. The group also appeared with “KARMA” at No. 8, “DO IT” at No. 9, “ATE” at No. 19, “SUIATSU” at No. 23 and “ROCK-STAR” at No. 24.",
+        "CORTIS followed at No. 4 with “GREENGREEN,” which reached its 31st week on World Albums and climbed to No. 70 on the Billboard 200. The group’s debut EP, “COLOR OUTSIDE THE LINES,” rose to No. 15 on World Albums in its 65th week.",
+        "ILLIT’s “BREAK EVEN” rounded out the top five and became the longest-charting K-pop girl group album of 2026 on the Billboard 200. ENHYPEN’s “THE SIN : BLISS” and P1Harmony’s “BLOW UP” held at No. 6 and No. 7, respectively.",
+        "Elsewhere, BTS placed “Proof” at No. 11 and “Map of the Soul: 7 ~The Journey~” at No. 12. LNGSHOT’s “S.W.I.S.H.” held at No. 14, while LE SSERAFIM’s “PUREFLOW” re-entered at No. 17 and NewJeans’ “Get Up” rose to No. 18."
+      ],
+      "socialCaption": "TXT leads Billboard’s World Albums chart for a second week, and Stray Kids has six albums on the list. Read the full chart roundup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#StrayKids",
+        "#ATEEZ",
+        "#WorldAlbums"
+      ],
+      "seoDescription": "TXT tops Billboard’s World Albums chart for a second week, while Stray Kids lands six entries. See where ATEEZ, CORTIS and ILLIT rank.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "cf7a8633936f",
       "createdAt": "2026-12-13T12:02:01.800Z",
