@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-13T03:30:51.349Z",
+  "updatedAt": "2026-12-13T04:31:40.482Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "70994c29efcd",
+      "createdAt": "2026-12-13T04:31:38.667Z",
+      "status": "published",
+      "publishedAt": "2026-12-13T04:31:38.667Z",
+      "sourcePublishedAt": "2026-12-13T04:23:36.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "illit-s-break-even-hits-fifth-week-on-billboard-200",
+      "source": {
+        "publisher": "Soompi",
+        "title": "ILLIT&#8217;s &#8220;BREAK EVEN&#8221; Becomes Longest-Charting K-Pop Girl Group Album Of 2026 On Billboard 200",
+        "url": "https://www.soompi.com/article/1896658wpp/illits-break-even-becomes-longest-charting-k-pop-girl-group-album-of-2026-on-billboard-200"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896658wpp/illits-break-even-becomes-longest-charting-k-pop-girl-group-album-of-2026-on-billboard-200",
+          "chars": 874,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 8584,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the longest-charting K-pop girl group album of 2026"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-13T04:31:38.666Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/70994c29efcd.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/13132141/ILLIT_b684bb.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "ILLIT's 'BREAK EVEN' Hits Fifth Week on Billboard 200",
+      "dek": "The mini album has become ILLIT's first to spend five weeks on the chart, after debuting at No. 6 in November.",
+      "body": [
+        "ILLIT's “BREAK EVEN” has reached a new milestone on the Billboard 200, climbing to No. 139 in its fifth consecutive week on the albums chart.",
+        "For the chart dated December 12, the mini album became the group's first release to spend five weeks on the Billboard 200, Soompi reported. It also became the longest-charting K-pop girl group album of 2026 on the ranking.",
+        "“BREAK EVEN” entered the Billboard 200 at No. 6 in November. Its latest placement brings it back up the chart as it extends its run.",
+        "The mini album also appeared on two other Billboard album rankings for the week. It held the No. 5 spot on World Albums and placed No. 25 on Top Album Sales.",
+        "ILLIT's songs featured on Billboard's global charts, too. “You're Under Arrest,” the title track from “BREAK EVEN,” ranked No. 53 on the Global Excl. U.S. chart and No. 78 on the Global 200.",
+        "The group's previous title track, “It's Me,” also climbed on the Global Excl. U.S. chart, reaching No. 157."
+      ],
+      "socialCaption": "ILLIT's “BREAK EVEN” has reached five weeks on the Billboard 200. Read HallyuScope for the group's latest chart results.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ILLIT",
+        "#BREAKEVEN",
+        "#YoureUnderArrest",
+        "#Billboard200"
+      ],
+      "seoDescription": "ILLIT's BREAK EVEN reaches a fifth week on the Billboard 200, while You're Under Arrest and It's Me appear on Billboard's global charts.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "db3f3ff0a588",
       "createdAt": "2026-12-13T00:31:46.089Z",
