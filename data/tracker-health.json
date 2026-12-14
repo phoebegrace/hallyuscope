@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T07:30:40.650Z",
+  "checkedAt": "2026-12-14T08:00:38.922Z",
   "refreshMinutes": 30,
   "sources": [
     {
@@ -11,7 +11,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
+      "checkedAt": "2026-12-14T08:00:38.922Z",
       "error": "No usable schedule records returned; keeping the last known dates."
     },
     {
@@ -23,7 +23,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
+      "checkedAt": "2026-12-14T08:00:38.922Z",
       "error": "No usable schedule records returned; keeping the last known dates."
     },
     {
@@ -35,7 +35,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
+      "checkedAt": "2026-12-14T08:00:38.922Z",
       "error": "HTTP 403"
     },
     {
@@ -46,8 +46,8 @@
       "parser": "kpop-official",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 40,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "count": 34,
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucef_bc-kvd7onseifs3py9g",
@@ -58,7 +58,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 8,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-uc3izksevpdzpsbawxbxunda",
@@ -69,7 +69,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucao6tytlc8u5ttz62htrzgg",
@@ -80,7 +80,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucqi67q4kgdmnjarzx81uk5g",
@@ -91,7 +91,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucomhun--16b90ow2l6frr3a",
@@ -102,7 +102,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucqwunggbbct-ay2ladi88jq",
@@ -113,7 +113,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucx9hxyocvuywrpreqe4zqha",
@@ -122,10 +122,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucweokpb1wvvh0q0tlj4a5pw",
@@ -134,10 +133,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
-      "error": "HTTP 503"
+      "ok": true,
+      "count": 9,
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucbeu7q6ardr7gdfnwbl2auw",
@@ -148,7 +146,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-uc-fnix71vrp64wxeo0ikd0q",
@@ -159,7 +157,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucveeebssb4xxifwwib8ijmw",
@@ -170,7 +168,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucmki_ukhb4qsc0qyecohhjw",
@@ -181,7 +179,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucdvd0msyecqaie5ru-poiqq",
@@ -192,7 +190,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-uc_dbjpoy1g0xcefsj6ga7oq",
@@ -201,10 +199,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucu8momf9frn_60tigvwlqeq",
@@ -213,10 +210,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-uc3syt4_wlhzn7jmhqwkqzww",
@@ -225,10 +221,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucfkxdy7vwkcj8ddfgz8kusa",
@@ -239,7 +234,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-uc8c6qopdvywmuasbzksefdg",
@@ -248,10 +243,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-uc9gtsleksfk4yuj_g1lgqbg",
@@ -262,7 +256,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-ucrlro_okqmjl8enprvrfidg",
@@ -273,7 +267,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     },
     {
       "id": "yt-uc2e4ukj5pfr7cb3kpjafbdq",
@@ -284,7 +278,7 @@
       "sourceClass": "official",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:30:40.650Z"
+      "checkedAt": "2026-12-14T08:00:38.922Z"
     }
   ],
   "concerts": {
@@ -297,6 +291,6 @@
     "records": 260,
     "added": 0,
     "changed": 0,
-    "successfulSources": 16
+    "successfulSources": 22
   }
 }
