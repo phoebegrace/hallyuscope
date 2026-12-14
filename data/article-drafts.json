@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-14T12:02:02.241Z",
+  "updatedAt": "2026-12-14T13:01:10.324Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "0a90266b4e75",
+      "createdAt": "2026-12-14T13:01:08.938Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T13:01:08.938Z",
+      "sourcePublishedAt": "2026-12-14T12:32:33.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lightsum-earns-first-music-show-win-on-arirang-tv-s-show-k-pop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: LIGHTSUM Takes 1st-Ever Music Show Win On &#8220;SHOW K-POP&#8221;; Performances By AHOF, TUNEXX, And More",
+        "url": "https://www.soompi.com/article/1897202wpp/watch-lightsum-takes-1st-ever-music-show-win-on-show-k-pop-performances-by-ahof-tunexx-and-more"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897202wpp/watch-lightsum-takes-1st-ever-music-show-win-on-show-k-pop-performances-by-ahof-tunexx-and-more",
+          "chars": 916,
+          "depth": 1
+        },
+        {
+          "publisher": "T",
+          "url": "https://t.co/oYrVfhuvYq",
+          "chars": 596,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "first music show win since debuting in June 2021"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T13:01:08.937Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0a90266b4e75.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14213223/lightsum-show-kpop.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "LIGHTSUM earns first music show win on Arirang TV's SHOW K-POP",
+      "dek": "The group received the GIFT, a fan-voted special award, on the December 14 episode.",
+      "body": [
+        "LIGHTSUM has picked up its first music show win since debuting in June 2021, taking home a special award on Arirang TV's SHOW K-POP.",
+        "The December 14 episode featured the GIFT, an award decided entirely by fans through advance and live voting. LIGHTSUM won the vote, marking a career milestone for the group, Soompi reported.",
+        "LIGHTSUM also performed on the episode, alongside acts including AHOF, EVNNE, idntt, TUNEXX, VAYONN, OURBIRTHDAY, KEYVITUP, X:IN, dodree and MMZ. THE BOYZ members Kevin and Jacob were also among the performers.",
+        "TUNEXX presented “BLUE MODE” and a cover of EXO's “The First Snow.” Kevin performed “FREECHILD (let artists and angels sing),” while X:IN performed “ZZIRIT,” featuring Luísa Sonza, and “Brain Chemistry.”"
+      ],
+      "socialCaption": "LIGHTSUM has celebrated its first music show win. Read on HallyuScope for how fans helped decide the award and who else performed.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LIGHTSUM",
+        "#LIGHTSUM1stWin",
+        "#SHOWKPOP",
+        "#AHOF"
+      ],
+      "seoDescription": "LIGHTSUM earned its first music show win on Arirang TV's SHOW K-POP, taking the fan-voted GIFT award on the December 14 episode.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "33d3a3789499",
       "createdAt": "2026-12-14T12:02:00.709Z",
