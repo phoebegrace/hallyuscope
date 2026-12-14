@@ -1,8 +1,133 @@
 {
-  "updatedAt": "2026-12-14T05:01:35.491Z",
+  "updatedAt": "2026-12-14T06:02:06.500Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "e88f4208a127",
+      "createdAt": "2026-12-14T06:01:49.436Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T06:01:49.436Z",
+      "sourcePublishedAt": "2026-12-14T05:53:29.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kwak-sun-young-and-lee-min-ki-follow-a-dead-suspect-s-trail-in-crash-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kwak Sun Young And Lee Min Ki Search For Clues Surrounding A Mysterious Death In “Crash 2”",
+        "url": "https://www.soompi.com/article/1896923wpp/kwak-sun-young-and-lee-min-ki-search-for-clues-surrounding-a-mysterious-death-in-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896923wpp/kwak-sun-young-and-lee-min-ki-search-for-clues-surrounding-a-mysterious-death-in-crash-2",
+          "chars": 2277,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001310159",
+          "chars": 919,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "with whom they share a troubled history"
+        ],
+        "missingKeyFacts": [
+          "The hit-and-run, the lawyer's death and Nam In Jung's death were connected to a massive cartel."
+        ],
+        "checkedAt": "2026-12-14T06:01:49.434Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e88f4208a127.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14113623/crash_cd2b1d.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kwak Sun Young and Lee Min Ki Follow a Dead Suspect's Trail in Crash 2",
+      "dek": "New stills preview a prison encounter and a tense moment for the traffic crime team ahead of episode 9.",
+      "body": [
+        "Crash 2 is sending its investigators back over a dead suspect's final movements as a decade-old hit-and-run case takes another turn.",
+        "New stills from the ENA drama show Min So Hee, played by Kwak Sun Young, and Cha Yeon Ho, played by Lee Min Ki, tracing Lee Tae Joo's movements on the day he died. Their search takes them to a prison, where they meet Pyo Myeong Hak, played by Heo Jung Do, a figure with whom they share a troubled history.",
+        "The investigation stalled after Lee Tae Joo, played by Oh Eui Sik, was found dead. He had left a message saying he had identified the real culprit in the hit-and-run involving Jung Chae Man's wife 10 years earlier. Lee Tae Joo had himself been identified as a suspect in that case.",
+        "The previous episode revealed connections between the hit-and-run, the death of a lawyer and Nam In Jung's drug-related death three years ago. National Forensic Service testing also matched DNA found under Nam In Jung's fingernails to Lee Tae Joo.",
+        "Another still shows Jung Chae Man, played by Heo Sung Tae, struggling with anger and grief after Lee Tae Joo's death. A separate image shows Cha Yeon Ho pointing a gun at someone whose identity remains unclear.",
+        "According to Soompi, the production team said episode 9 will follow the Traffic Crime Investigation team's search through Lee Tae Joo's final movements. The episode airs December 14 at 9:55 p.m. KST on ENA."
+      ],
+      "socialCaption": "A suspect's death sends the Crash 2 team looking for answers. Read on HallyuScope for what the new episode 9 stills reveal.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#KwakSunYoung",
+        "#LeeMinKi",
+        "#HeoSungTae"
+      ],
+      "seoDescription": "Crash 2 stills show Kwak Sun Young and Lee Min Ki tracing a dead suspect's final movements ahead of episode 9, as a hit-and-run case takes a turn.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "aeaddde3ba63",
+      "createdAt": "2026-12-14T06:02:03.961Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T06:02:03.961Z",
+      "sourcePublishedAt": "2026-12-14T05:31:11.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "song-hye-kyo-and-gong-yoo-enter-the-music-business-in-tantara-part-2-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Song Hye Kyo And Gong Yoo Race Headlong Toward Success In Teasers For &#8220;Tantara&#8221; Part 2",
+        "url": "https://www.soompi.com/article/1897000wpp/watch-song-hye-kyo-and-gong-yoo-race-headlong-toward-success-in-teasers-for-tantara-part-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897000wpp/watch-song-hye-kyo-and-gong-yoo-race-headlong-toward-success-in-teasers-for-tantara-part-2",
+          "chars": 2443,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T06:02:03.960Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/aeaddde3ba63.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14131048/tantara-pt2-01-1.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Song Hye Kyo and Gong Yoo Enter the Music Business in ‘Tantara’ Part 2 Teaser",
+      "dek": "Netflix's new teaser and stills follow Min Ja and Dong Gu as they set their sights on success in Korea's entertainment industry.",
+      "body": [
+        "Netflix has released a teaser and stills for Part 2 of “Tantara,” giving viewers a look at the next chapter for Song Hye Kyo's Min Ja and Gong Yoo's Dong Gu. The new installment arrives December 18.",
+        "Set in the Korean entertainment industry from the 1960s through the 1980s, the series follows characters chasing success despite having little to start with. Part 1 traced the childhoods of Min Ja, Dong Gu and Jae Gwan, played by Kim Jeong Woo, before Min Ja and Dong Gu reunited as adults and began working at a club.",
+        "In the new teaser, the pair get a glimpse of the money to be made in music after becoming managers for singer Jane Kim, played by Kim Gook Hee. Min Ja then decides to develop Min Hee, played by Seolhyun, as a singer. The two have a complicated relationship marked by both love and hate.",
+        "Their ambitions lead them to composer Seok Gil Yeo, played by Cha Seung Won. Meanwhile, Jae Gwan returns as a radio producer, and his words to Min Ja suggest a change in the relationship among the three childhood friends.",
+        "The new stills show the characters pursuing their respective goals, including Seok Gil Yeo at work in a recording studio. “Tantara” brings together writer Noh Hee Kyung of “That Winter, The Wind Blows” and director Lee Yoon Jung of “Coffee Prince.”"
+      ],
+      "socialCaption": "Song Hye Kyo and Gong Yoo are chasing music industry success in the new “Tantara” teaser. Read on HallyuScope for what's ahead in Part 2.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Tantara",
+        "#SongHyeKyo",
+        "#GongYoo",
+        "#Seolhyun"
+      ],
+      "seoDescription": "Song Hye Kyo and Gong Yoo pursue music industry success in Netflix's new Tantara Part 2 teaser. The next installment arrives December 18.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "742517e3c3eb",
       "createdAt": "2026-12-14T03:01:54.276Z",
