@@ -1,8 +1,141 @@
 {
-  "updatedAt": "2026-12-14T01:57:48.566Z",
+  "updatedAt": "2026-12-14T03:02:12.848Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "742517e3c3eb",
+      "createdAt": "2026-12-14T03:01:54.276Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T03:01:54.276Z",
+      "sourcePublishedAt": "2026-12-14T02:44:24.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "tale-of-the-nine-tailed-animation-prequel-sets-december-28-premiere",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;Tale Of The Nine-Tailed&#8221; Announces Animation Prequel Premiere Date",
+        "url": "https://www.soompi.com/article/1896899wpp/tale-of-the-nine-tailed-announces-animation-prequel-premiere-date"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896899wpp/tale-of-the-nine-tailed-announces-animation-prequel-premiere-date",
+          "chars": 1715,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001310179",
+          "chars": 865,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The story goes back roughly 1,000 years to the Goryeo Dynasty",
+          "the young nine-tailed fox Yi Yeon vows revenge",
+          "an institution that trains mountain gods",
+          "the 2020 drama Tale of the Nine-Tailed and its 2023 sequel, Tale of the Nine-Tailed 1938"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T03:01:54.274Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/742517e3c3eb.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14113413/tale-of-the-nine-tailed-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Tale of the Nine-Tailed Animation Prequel Sets December 28 Premiere",
+      "dek": "TVING will release all four episodes of the animated prequel, which follows Yi Yeon, Ryu Hong Joo and Cheon Moo Young before they become mountain gods.",
+      "body": [
+        "The world of Tale of the Nine-Tailed is heading into animation. TVING has set a December 28 premiere for Tale of the Nine-Tailed: The Start of Fate, a four-episode prequel to the fantasy drama series, Soompi reported.",
+        "The story goes back roughly 1,000 years to the Goryeo Dynasty, when humans, spiritual creatures and monsters lived alongside one another. It follows the first meeting and early years of Yi Yeon, Ryu Hong Joo and Cheon Moo Young, the three characters who later become mountain gods.",
+        "After a mysterious attack kills his mother and others of his kind, the young nine-tailed fox Yi Yeon vows revenge. He enters Podosa, an institution that trains mountain gods, where he meets Hong Joo of the great horned owl clan and Moo Young of the Baekdudaegan tiger clan.",
+        "The three grow close through demanding training and dangerous trials. Their paths take different turns following the appearance of Eun Cho, an evil nine-tailed fox.",
+        "TVING also unveiled a poster showing the friends as children on the steps leading to Podosa. Yi Yeon smiles confidently, Moo Young looks on gently and Hong Joo waves.",
+        "The prequel builds on the 2020 drama Tale of the Nine-Tailed and its 2023 sequel, Tale of the Nine-Tailed 1938. It uses 2D animation and draws on Korean folklore and traditional tales. All four episodes will be released together on TVING."
+      ],
+      "socialCaption": "Yi Yeon and his future fellow mountain gods are getting an animated origin story. Read on HallyuScope for the premiere date and plot.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TaleOfTheNineTailed",
+        "#TaleOfTheNineTailed1938",
+        "#TheStartOfFate",
+        "#TVING"
+      ],
+      "seoDescription": "Tale of the Nine-Tailed: The Start of Fate premieres December 28 on TVING, following the early friendship of Yi Yeon and two future mountain gods.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "8ef713afddb7",
+      "createdAt": "2026-12-14T03:02:10.439Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T03:02:10.439Z",
+      "sourcePublishedAt": "2026-12-14T02:14:42.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-do-hoon-s-new-team-has-other-plans-for-him-in-retired-personnel-management",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Gil Hae Yeon And Im Chul Soo Are Desparate To Keep Kim Do Hoon On The &#8220;Retired Personnel Management&#8221; Team",
+        "url": "https://www.soompi.com/article/1896903wpp/gil-hae-yeon-and-im-chul-soo-are-desparate-to-keep-kim-do-hoon-on-the-retired-personnel-management-team"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896903wpp/gil-hae-yeon-and-im-chul-soo-are-desparate-to-keep-kim-do-hoon-on-the-retired-personnel-management-team",
+          "chars": 1872,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001310188",
+          "chars": 770,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T03:02:10.438Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8ef713afddb7.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14110522/retired-personnel-management-1_c5a39f.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Do Hoon's New Team Has Other Plans for Him in 'Retired Personnel Management'",
+      "dek": "New stills introduce a workplace conflict between Kim Do Hoon's demoted agent and the seniors who hope he will stay.",
+      "body": [
+        "Kim Do Hoon is looking for a way back into the field in tvN's upcoming drama “Retired Personnel Management,” but his new colleagues have other ideas.",
+        "New stills spotlight Go Yo Han, played by Kim, and the two seniors who want to keep him on the Retired Personnel Management Team. Once an ace at the National Intelligence Service, Go Yo Han has been demoted to a unit he considers ineffective. He keeps his distance from his colleagues while waiting for a chance to return to fieldwork.",
+        "Gil Hae Yeon plays team leader Cha Soon Tae, a former black ops agent nearing retirement. Though her younger colleagues have risen to prominent positions, Cha has remained with the management team. Im Chul Soo plays Pyo Beom Seok, Go Yo Han's direct senior, who has been with the unit since it was established.",
+        "Pyo enjoys hearing retired agents recount their exploits and eagerly reaches out to Go Yo Han, his first direct junior in six years. Their opposing goals set up a conflict within the team, Soompi reported.",
+        "The drama also stars Cha Seung Won as Kim Chul Soo, a former NIS black agent who now runs a neighborhood car wash. He and Go Yo Han form an unexpected partnership.",
+        "“Retired Personnel Management” premieres January 4, 2027, at 8:45 p.m. KST."
+      ],
+      "socialCaption": "Kim Do Hoon's agent wants out, but his new seniors want him to stay. Read more about the team's dynamic on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RetiredPersonnelManagement",
+        "#KimDoHoon",
+        "#GilHaeYeon",
+        "#ImChulSoo"
+      ],
+      "seoDescription": "Kim Do Hoon faces a clash with his new seniors in tvN's Retired Personnel Management, premiering January 4, 2027, with Cha Seung Won.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9211bc7d37ea",
       "createdAt": "2026-12-14T01:02:01.957Z",
