@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-14T07:01:50.888Z",
+  "updatedAt": "2026-12-14T08:02:02.881Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "520efed6bcbe",
+      "createdAt": "2026-12-14T08:02:01.193Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T08:02:01.193Z",
+      "sourcePublishedAt": "2026-12-14T07:03:09.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-soo-and-lee-je-hoon-face-off-in-new-signal-part-2-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Soo And Lee Je Hoon Confront Each Other Amid Lingering Suspicion In “Signal: Part 2”",
+        "url": "https://www.soompi.com/article/1897092wpp/kim-hye-soo-and-lee-je-hoon-confront-each-other-amid-lingering-suspicion-in-signal-part-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897092wpp/kim-hye-soo-and-lee-je-hoon-confront-each-other-amid-lingering-suspicion-in-signal-part-2",
+          "chars": 1986,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/108/0003495195",
+          "chars": 1240,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The walkie-talkie sits between Cha Soo Hyun and Park Hae Young."
+        ],
+        "copiedPhrases": [
+          "recordings of conversations with Lee Gyo Shin, case files sorted by year and photographs of victims"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T08:02:01.191Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/520efed6bcbe.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14161004/signal-4-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Hye Soo and Lee Je Hoon Face Off in New ‘Signal: Part 2’ Stills",
+      "dek": "A walkie-talkie sits between Cha Soo Hyun and Park Hae Young as the detectives meet amid suspicion in the upcoming fourth episode.",
+      "body": [
+        "Kim Hye Soo and Lee Je Hoon’s characters come face-to-face in newly released stills for episode 4 of tvN’s “Signal: Part 2,” following a revelation that puts Cha Soo Hyun’s actions in a different light.",
+        "The images show Park Hae Young, played by Lee Je Hoon, standing in uniform opposite Kim Hye Soo’s Cha Soo Hyun. A walkie-talkie rests on a table nearby, recalling the device that connects detectives across time in the series.",
+        "As Soompi reported, the meeting comes after communications through the walkie-talkie resumed for the first time in 10 years, bringing new cases linking the past and present. Soo Hyun, formerly a detective, has appeared in the present as a prosecutor at the Central District Prosecutors’ Office and a figure in corruption allegations.",
+        "The end of episode 3 revealed that she had spent years collecting evidence against Lee Gyo Shin and investigating the suspicious death of her younger sister, Cha Soo Min. Her collection includes recordings of conversations with Lee Gyo Shin, case files sorted by year and photographs of victims.",
+        "A preview clip also shows Soo Hyun meeting Min Dong Hee as she begins putting her long-prepared work into action, according to Star News.",
+        "“Signal: Part 2,” the second season of the 2016 drama “Signal,” also stars Ahn Jae Hong and Cho Jin Woong. Episode 4 airs December 14 at 10 p.m. KST."
+      ],
+      "socialCaption": "Cha Soo Hyun and Park Hae Young finally meet in Signal: Part 2. Read on HallyuScope for what the new stills reveal.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#KDrama"
+      ],
+      "seoDescription": "Kim Hye Soo and Lee Je Hoon meet in new Signal: Part 2 episode 4 stills, as Cha Soo Hyun's investigation takes a turn after a major revelation.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "69703d71e1c2",
       "createdAt": "2026-12-14T07:01:48.482Z",
