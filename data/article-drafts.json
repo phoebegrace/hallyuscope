@@ -1,8 +1,141 @@
 {
-  "updatedAt": "2026-12-14T00:01:55.052Z",
+  "updatedAt": "2026-12-14T01:02:21.715Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9211bc7d37ea",
+      "createdAt": "2026-12-14T01:02:01.957Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T01:02:01.957Z",
+      "sourcePublishedAt": "2026-12-14T00:51:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "mbc-music-festival-reveals-2026-lineup-and-new-year-s-eve-broadcast-plans",
+      "source": {
+        "publisher": "Soompi",
+        "title": "2026 MBC Music Festival Announces Star-Studded Lineup",
+        "url": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+          "chars": 1029,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/408/0000331102",
+          "chars": 1254,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a live broadcast of the midnight countdown and fireworks at Lotte World Tower",
+          "with artists paying tribute to songs they love and performers they have long admired"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T01:02:01.955Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9211bc7d37ea.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14095051/2026-MBC-Music-Festival.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "MBC Music Festival Reveals 2026 Lineup and New Year's Eve Broadcast Plans",
+      "dek": "Stray Kids, aespa, IVE and TXT are among 37 acts set to perform, with SHINee's Minho, aespa's Karina and TWS's Dohoon hosting.",
+      "body": [
+        "The 2026 MBC Music Festival has announced 37 performing acts for its December 31 broadcast, including Stray Kids, aespa, ATEEZ, ENHYPEN, IVE and TXT.",
+        "MBC unveiled the lineup on December 14, Soompi reported. The annual year-end show will begin at 8:50 p.m. KST and feature a live broadcast of the midnight countdown and fireworks at Lotte World Tower.",
+        "This year's festival carries the theme “SHOUT OUT,” with artists paying tribute to songs they love and performers they have long admired. The program will also feature tribute and collaboration stages.",
+        "SHINee's Minho, aespa's Karina and TWS's Dohoon were previously confirmed as hosts. It will be Minho's fourth consecutive year hosting the festival.",
+        "The lineup also includes A2O LITE, A2O SOUL, ALLDAY PROJECT, ALPHA DRIVE ONE, AND2BLE, Billlie, BOYNEXTDOOR, Choi Yu Ree, CORTIS, Dynamic Duo, fromis_9, Hearts2Hearts, IDID, ITZY, izna, KickFlip, KiiiKiii, LNGSHOT, MEOVV, NCT WISH, NEXZ, NMIXX, PLAVE, RESCENE, RIIZE, i-dle's Soyeon, tripleS, TUIDE, TWS, xikers and TXT's Yeonjun."
+      ],
+      "socialCaption": "The MBC Music Festival has revealed its 2026 performers and hosts. Read on HallyuScope for the full lineup and broadcast plans.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MBCMusicFestival",
+        "#StrayKids",
+        "#aespa",
+        "#TXT"
+      ],
+      "seoDescription": "The 2026 MBC Music Festival lineup includes Stray Kids, aespa and TXT. See the full list of performers, hosts and New Year's Eve broadcast plans.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "efe70e64b585",
+      "createdAt": "2026-12-14T01:02:19.427Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T01:02:19.427Z",
+      "sourcePublishedAt": "2026-12-14T00:31:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "gift-sacred-jewel-and-love-on-the-menu-set-new-ratings-records",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;GIFT,&#8221; &#8220;Sacred Jewel,&#8221; And &#8220;Love On The Menu&#8221; Hit New All-Time Ratings Highs",
+        "url": "https://www.soompi.com/article/1896863wpp/gift-sacred-jewel-and-love-on-the-menu-hit-new-all-time-ratings-highs"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896863wpp/gift-sacred-jewel-and-love-on-the-menu-hit-new-all-time-ratings-highs",
+          "chars": 920,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/009/0005777314",
+          "chars": 1686,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "It remained the most-watched program of the entire week",
+          "Meanwhile, KBS 2TV's \"Sword & Silence\" held steady at an average nationwide rating of 5.1 percent with its latest episode."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T01:02:19.426Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/efe70e64b585.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14092728/Gift-Love-on-the-Menu-Sacred-Jewel.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "GIFT, Sacred Jewel and Love on the Menu Set New Ratings Records",
+      "dek": "All three Korean dramas reached their highest nationwide ratings yet with their December 13 broadcasts.",
+      "body": [
+        "Three Korean dramas hit new viewership highs on December 13, with KBS 2TV's \"Love on the Menu\" leading the week's overall viewing figures.",
+        "According to Nielsen Korea, the romance drama earned an average nationwide rating of 18.1 percent, its highest yet. It remained the most-watched program of the entire week, Soompi reported.",
+        "On tvN, the fourth episode of \"GIFT\" rose to a series-best nationwide average of 7.0 percent. The baseball drama also ranked first in its time slot across cable channels.",
+        "The episode followed Jung Min Yong, played by Kim Woo Bin, as he continued rebuilding a high school baseball team. His decision to move longtime pitcher Heo Seung Il to center field led to a contest between Seung Il and another pitcher, Cha Tae Hoon, for a starting position.",
+        "\"Sacred Jewel\" also reached a new high with its fourth episode. The JTBC drama recorded an average nationwide rating of 5.7 percent.",
+        "Meanwhile, KBS 2TV's \"Sword & Silence\" held steady at an average nationwide rating of 5.1 percent with its latest episode."
+      ],
+      "socialCaption": "Three Korean dramas have reached new ratings highs. Read on HallyuScope for the latest nationwide figures.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GIFT",
+        "#SacredJewel",
+        "#LoveOnTheMenu",
+        "#KDramaRatings"
+      ],
+      "seoDescription": "GIFT, Sacred Jewel and Love on the Menu reached new nationwide ratings highs on December 13, with the KBS romance leading weekly viewing.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "3c284176674a",
       "createdAt": "2026-12-14T00:01:52.750Z",
