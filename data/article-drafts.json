@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-13T23:01:47.333Z",
+  "updatedAt": "2026-12-14T00:01:55.052Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "3c284176674a",
+      "createdAt": "2026-12-14T00:01:52.750Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T00:01:52.750Z",
+      "sourcePublishedAt": "2026-12-13T23:57:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-reveals-two-sides-of-her-vampire-character-in-portraits-of-delusion-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Suzy Is An Alluring Vampire With A Human Past In &#8220;Portraits Of Delusion&#8221;",
+        "url": "https://www.soompi.com/article/1896851wpp/suzy-is-an-alluring-vampire-with-a-human-past-in-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896851wpp/suzy-is-an-alluring-vampire-with-a-human-past-in-portraits-of-delusion",
+          "chars": 2462,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001310141",
+          "chars": 1309,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Suzy wore special effect contact lenses and underwent a head-to-toe makeover for the role.",
+          "Rather than focus on playing a seductive vampire, Suzy said she wanted to portray a woman who had lived for many years, with viewers able to feel the loneliness and longing she carries."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T00:01:52.748Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3c284176674a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14085648/Suzy.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Suzy Reveals Two Sides of Her Vampire Character in 'Portraits of Delusion' Stills",
+      "dek": "The Disney+ mystery stars Suzy as a reclusive hotel owner whose secrets emerge when an artist played by Kim Seon Ho is commissioned to paint her portrait.",
+      "body": [
+        "Suzy moves between a human past and a mysterious vampire present in new character stills for Disney+'s “Portraits of Delusion,” premiering January 6, 2027.",
+        "Based on a webtoon, the mystery thriller takes place in 1935 Gyeongseong. Kim Seon Ho plays Yun Iho, an artist hired to paint Song Jeong Hwa, a hotel owner who has stayed out of public view for more than 50 years. As he gets closer to her, the secrets behind her long absence begin to surface.",
+        "At Nammun Hotel, a portrait has been the only visible sign of its elusive owner. The new images look beyond that portrait, showing Jeong Hwa as a spirited young woman before she became a vampire and, years later, seated in a flower-filled garden.",
+        "Suzy wore special effect contact lenses and underwent a head-to-toe makeover for the role. She also performed her own action scenes, including wire work, according to Soompi.",
+        "Director Han Jae Rim said he chose Suzy for the depth and detail of her acting. Suzy, meanwhile, said she was drawn to the script and the range the character offered her as a performer.",
+        "Rather than focus on playing a seductive vampire, Suzy said she wanted to portray a woman who had lived for many years, with viewers able to feel the loneliness and longing she carries."
+      ],
+      "socialCaption": "Suzy's new vampire role spans decades in “Portraits of Delusion.” Read on HallyuScope for a closer look at her character and the mystery ahead.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Suzy",
+        "#KimSeonHo",
+        "#PortraitsOfDelusion",
+        "#HanJaeRim"
+      ],
+      "seoDescription": "Suzy plays a reclusive vampire opposite Kim Seon Ho in Disney+'s Portraits of Delusion. See what the new stills reveal ahead of its 2027 premiere.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "745f73451527",
       "createdAt": "2026-12-13T17:01:56.767Z",
