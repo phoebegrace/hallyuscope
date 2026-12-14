@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-14T06:02:06.500Z",
+  "updatedAt": "2026-12-14T07:01:50.888Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "69703d71e1c2",
+      "createdAt": "2026-12-14T07:01:48.482Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T07:01:48.482Z",
+      "sourcePublishedAt": "2026-12-14T06:32:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-sun-bin-s-prison-kitchen-comedy-sets-lunar-new-year-2027-release",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Sun Bin, Park Ji Hwan, And Bae Hyeon Seong’s New Film Unveils Premiere Plans With First Poster",
+        "url": "https://www.soompi.com/article/1896901wpp/lee-sun-bin-park-ji-hwan-and-bae-hyeon-seongs-new-film-unveils-premiere-plans-with-first-poster"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896901wpp/lee-sun-bin-park-ji-hwan-and-bae-hyeon-seongs-new-film-unveils-premiere-plans-with-first-poster",
+          "chars": 1591,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/241/0003546693",
+          "chars": 525,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The group of inmates is led by Park Ji Hwan's character."
+        ],
+        "copiedPhrases": [
+          "a star chef whose career takes a sudden downturn",
+          "secret seasoning powders and unconventional cooking methods"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T07:01:48.481Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/69703d71e1c2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14110219/lee-sun-bin-park-ji-hwan-bae-hyeon-seong-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Sun Bin's Prison Kitchen Comedy Sets Lunar New Year 2027 Release",
+      "dek": "The first poster for The Taste of Prison pits Lee Sun Bin's star chef against a group of inmates led by Park Ji Hwan.",
+      "body": [
+        "Lee Sun Bin is heading to a prison kitchen in the upcoming culinary comedy The Taste of Prison, which has set a theatrical release for the Lunar New Year holiday in February 2027.",
+        "Production company Jupiter Film confirmed the release plans and unveiled the film's first poster on December 14, Soompi reported. The film's English title is a literal translation.",
+        "Lee plays Jessica, a star chef whose career takes a sudden downturn, leading her to work in a prison kitchen. There she meets the inmates of Cell No. 3, including Jung Bae, played by Park Ji Hwan, and Su Hyeon, played by Bae Hyeon Seong. Jung Bae has a reputation for his prison cooking, while Su Hyeon has a natural talent in the kitchen.",
+        "The poster places Jessica and the inmates on opposite sides of the kitchen. She holds up a blender as Jung Bae, Su Hyeon and their fellow inmates brandish utensils, with seasonings and ketchup flying between them. Park Young Gyu, Jo Bok Rae and Jo Dong In play the other inmates pictured, No Ja, Yong Tak and Gi Chul.",
+        "Jessica is a perfectionist who follows strict rules for ingredients and preparation. Jung Bae takes a different approach, relying on secret seasoning powders and unconventional cooking methods."
+      ],
+      "socialCaption": "Lee Sun Bin faces Park Ji Hwan and Bae Hyeon Seong in the first poster for The Taste of Prison. Read on HallyuScope for the release plans and cast details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheTasteOfPrison",
+        "#LeeSunBin",
+        "#ParkJiHwan",
+        "#BaeHyeonSeong"
+      ],
+      "seoDescription": "Lee Sun Bin, Park Ji Hwan and Bae Hyeon Seong star in The Taste of Prison, a culinary comedy set for a Lunar New Year 2027 theatrical release.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "e88f4208a127",
       "createdAt": "2026-12-14T06:01:49.436Z",
