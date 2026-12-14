@@ -1,8 +1,204 @@
 {
-  "updatedAt": "2026-12-14T08:02:02.881Z",
+  "updatedAt": "2026-12-14T09:02:55.551Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "afd95bf1ba06",
+      "createdAt": "2026-12-14T09:02:09.310Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T09:02:09.310Z",
+      "sourcePublishedAt": "2026-12-14T08:48:55.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "joy-and-kim-hyun-jin-s-characters-share-a-home-and-a-romance-in-one-of-a-kind-romance",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Joy And Kim Hyun Jin Settle Into A Sweet Life Together After Going Official In “One-Of-A-Kind Romance”",
+        "url": "https://www.soompi.com/article/1897164wpp/joy-and-kim-hyun-jin-settle-into-a-sweet-life-together-after-going-official-in-one-of-a-kind-romance"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897164wpp/joy-and-kim-hyun-jin-settle-into-a-sweet-life-together-after-going-official-in-one-of-a-kind-romance",
+          "chars": 1638,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/312/0000788874",
+          "chars": 892,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T09:02:09.309Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/afd95bf1ba06.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14174849/One-of-a-Kind-Romance-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Joy and Kim Hyun Jin's Characters Share a Home and a Romance in One-of-a-Kind Romance",
+      "dek": "New stills preview the couple's life together as the webtoon-based drama heads into its final two episodes.",
+      "body": [
+        "Red Velvet's Joy and Kim Hyun Jin are settling into life as a couple in new stills from One-of-a-Kind Romance, ahead of the drama's final episodes.",
+        "Joy plays Gong Yu Il, a job seeker who becomes the manager of top star Tak Mu I, played by Kim Hyun Jin. Their relationship has since grown beyond work, and the upcoming episodes will follow their everyday life after they begin dating.",
+        "The newly released images show the pair embracing and smiling at Tak Mu I's home. In another scene, Gong Yu Il places sticky notes bearing encouraging messages on him. The characters first began living together for safety after a suspicious person appeared at her home, and they continue to share the space as a couple.",
+        "Gong Yu Il also stays beside Tak Mu I as he falls asleep. The actor has faced stalking and learned that he was kidnapped as a child, an experience he could not remember because of the trauma.",
+        "Their connection goes back further than their working relationship. Tak Mu I found strength in a novel Gong Yu Il wrote years earlier, and the two later grew close as manager and actor.",
+        "Episodes 11 and 12 of One-of-a-Kind Romance will be released on November 14 at 6 p.m. KST."
+      ],
+      "socialCaption": "Joy and Kim Hyun Jin's characters begin a new chapter together. Read on HallyuScope for a look at their romance ahead of the finale.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OneOfAKindRomance",
+        "#Joy",
+        "#KimHyunJin",
+        "#RedVelvet"
+      ],
+      "seoDescription": "Joy and Kim Hyun Jin's characters share a home in new One-of-a-Kind Romance stills, ahead of the drama's final two episodes on November 14.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "015592c310b9",
+      "createdAt": "2026-12-14T09:02:37.182Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T09:02:37.182Z",
+      "sourcePublishedAt": "2026-12-14T08:19:35.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "from-kim-bok-joo-to-lee-doona-k-drama-characters-who-give-their-shows-a-name",
+      "source": {
+        "publisher": "Soompi",
+        "title": "11 Iconic K-Drama Titles Where The Main Characters&#8217; Names Take Center Stage",
+        "url": "https://www.soompi.com/article/1894030wpp/11-iconic-k-drama-titles-where-the-main-characters-names-take-center-stage"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894030wpp/11-iconic-k-drama-titles-where-the-main-characters-names-take-center-stage",
+          "chars": 8102,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The companion series is titled “Strong Girl Namsoon.”",
+          "The series starring Suzy as Lee Doona is titled “Doona!”"
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The roundup also describes Woo Young Woo, a rookie lawyer on the autism spectrum who faces prejudice while handling complex cases.",
+          "It includes Agent Kim, a former black ops agent who searches for his missing daughter.",
+          "It includes “Another Miss Oh,” in which two women share a name and become connected through a misunderstanding involving a sound engineer."
+        ],
+        "checkedAt": "2026-12-14T09:02:37.181Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/015592c310b9.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14164114/vincenzo-wooyoungwoo.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "From Kim Bok Joo to Lee Doona, K-drama characters who give their shows a name",
+      "dek": "Soompi spotlights dramas named for their central characters, from a weightlifter chasing gold to a former idol starting a new chapter.",
+      "body": [
+        "A K-drama title can introduce viewers to its central character before the story even begins. In a recent roundup, Soompi highlighted 11 dramas that put those names up front, spanning sports romance, fantasy, historical drama and action.",
+        "In “Weightlifting Fairy Kim Bok Joo,” Lee Sung Kyung plays a university weightlifter hoping to win a gold medal. As Bok Joo pursues her athletic ambitions, she navigates friendship and a crush on a doctor played by Lee Jae Yoon. Nam Joo Hyuk plays her childhood friend and fellow athlete, swimmer Jung Joon Hyung.",
+        "“Strong Woman Do Bong Soon” gives its heroine a different kind of physical power. Park Bo Young stars as Bong Soon, a woman born with superhuman strength who wants to develop a video game. After gaming company CEO Ahn Min Hyuk, played by Park Hyung Sik, sees her abilities, he hires her as his bodyguard.",
+        "The companion series “Strong Girl Namsoon” follows Bong Soon’s distant cousin Gang Nam Soon, played by Lee Yoo Mi. She returns to South Korea after growing up in Mongolia and becomes involved in an undercover investigation into a drug network.",
+        "The list also turns to history with “Warrior Baek Dong Soo,” starring Ji Chang Wook as a swordsman whose childhood friend Yeo Woon, played by Yoo Seung Ho, joins an assassin organization. In “The Great Queen Seondeok,” Lee Yo Won plays Princess Deok Man, who challenges the powerful court figure Mi Shil, portrayed by Go Hyun Jung.",
+        "For viewers drawn to romance, “Doona!” stars Suzy as a former K-pop idol who moves into a shared house after leaving the entertainment industry. There she meets university student Lee Won Jun, played by Yang Se Jong, and the two gradually grow closer."
+      ],
+      "socialCaption": "From a weightlifting hopeful to a former idol, these K-drama characters put their names in the spotlight. Read on HallyuScope for more picks and their stories.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDrama",
+        "#WeightliftingFairyKimBokJoo",
+        "#StrongWomanDoBongSoon",
+        "#Doona"
+      ],
+      "seoDescription": "Explore K-dramas named for their leads, from Weightlifting Fairy Kim Bok Joo and Strong Woman Do Bong Soon to Suzy's Doona! and historical favorites.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "8d3a942ff01f",
+      "createdAt": "2026-12-14T09:02:54.117Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T09:02:54.117Z",
+      "sourcePublishedAt": "2026-12-14T08:01:46.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-sung-kyun-and-park-sung-woong-join-the-investigation-in-teen-cop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Sung Kyun, Jung Man Sik, Jang Young Nam, And Park Sung Woong Add To The Chaos Of Kim Hye Yoon And Yoon Kyung Ho’s Investigation In “Teen Cop”",
+        "url": "https://www.soompi.com/article/1897127wpp/kim-sung-kyun-jung-man-sik-jang-young-nam-and-park-sung-woong-add-to-the-chaos-of-kim-hye-yoon-and-yoon-kyung-hos-investigation-in-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897127wpp/kim-sung-kyun-jung-man-sik-jang-young-nam-and-park-sung-woong-add-to-the-chaos-of-kim-hye-yoon-and-yoon-kyung-hos-investigation-in-teen-cop",
+          "chars": 2207,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001310135",
+          "chars": 1279,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The film follows a youthful-looking detective and a high school student who looks older than his age as they become caught up in an unexpected incident.",
+          "Jung Man Sik plays Chil Sung, the leader of the Bukdu gang, who encounters Gyu Jin and Hee Yeon during their investigation."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-14T09:02:54.116Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8d3a942ff01f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14170119/teen-cop-01.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Sung Kyun and Park Sung Woong Join the Investigation in 'Teen Cop'",
+      "dek": "New stills introduce four supporting characters in the comedy-action film starring Kim Hye Yoon and Yoon Kyung Ho.",
+      "body": [
+        "Upcoming film “Teen Cop” has unveiled new stills featuring Kim Sung Kyun, Jung Man Sik, Jang Young Nam and Park Sung Woong, who join Kim Hye Yoon and Yoon Kyung Ho in a comedy-action investigation built around a case of mistaken appearances.",
+        "The film follows a youthful-looking detective and a high school student who looks older than his age as they become caught up in an unexpected incident. Yoon plays the student, Gyu Jin, while Kim Hye Yoon plays Hee Yeon.",
+        "Kim Sung Kyun takes on the role of Team Leader Pyo, the head of Drug Investigation Unit 1. His team is known for its investigative skills, putting it at odds with Drug Investigation Unit 2, a group treated as a source of trouble and pressured to deliver results.",
+        "Jung Man Sik plays Chil Sung, the leader of the Bukdu gang, who encounters Gyu Jin and Hee Yeon during their investigation. Despite his intimidating presence, Chil Sung makes a crucial mistake: he assumes Gyu Jin is a detective.",
+        "Jang Young Nam plays Gyu Jin's mother, Myeong Ja, whose affection for her son comes with a blunt way of speaking. When Gyu Jin is upset about looking older than he is, she tries to comfort him by saying he only looks about 40.",
+        "Park Sung Woong appears as Manager Kim, an executive at Gangnam Central Police Station who oversees investigations and becomes involved with Drug Investigation Unit 2. “Teen Cop” is scheduled for a theatrical release in January 2027, Soompi reported."
+      ],
+      "socialCaption": "The supporting cast of “Teen Cop” is stepping into the investigation. Read on HallyuScope to meet their characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#KimHyeYoon",
+        "#YoonKyungHo",
+        "#KimSungKyun"
+      ],
+      "seoDescription": "Meet the supporting cast of Teen Cop, the comedy-action film starring Kim Hye Yoon and Yoon Kyung Ho, ahead of its January 2027 theatrical release.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "520efed6bcbe",
       "createdAt": "2026-12-14T08:02:01.193Z",
