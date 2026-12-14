@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-14T11:01:39.721Z",
+  "updatedAt": "2026-12-14T12:02:02.241Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "33d3a3789499",
+      "createdAt": "2026-12-14T12:02:00.709Z",
+      "status": "published",
+      "publishedAt": "2026-12-14T12:02:00.709Z",
+      "sourcePublishedAt": "2026-12-14T11:05:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ma-dong-seok-faces-a-revenge-driven-villain-in-the-roundup-5-trailers",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Ma Dong Seok Faces Off Against A Revenge-Driven Kim Jae Yeong In New “The Roundup 5” Trailers",
+        "url": "https://www.soompi.com/article/1897174wpp/watch-ma-dong-seok-faces-off-against-a-revenge-driven-kim-jae-yeong-in-new-the-roundup-5-trailers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897174wpp/watch-ma-dong-seok-faces-off-against-a-revenge-driven-kim-jae-yeong-in-new-the-roundup-5-trailers",
+          "chars": 1884,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/108/0003495209",
+          "chars": 1535,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The first four films made The Roundup the first Korean film series to have three consecutive installments surpass 10 million admissions.",
+          "The fifth film marks the beginning of the series' second half."
+        ],
+        "checkedAt": "2026-12-14T12:02:00.707Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/33d3a3789499.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/14200537/the-roundup-5-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Ma Dong Seok Faces a Revenge-Driven Villain in The Roundup 5 Trailers",
+      "dek": "Two trailers offer contrasting looks at the 2027 crime action film, with Kim Jae Yeong joining the series as Lee Kang Tae.",
+      "body": [
+        "Ma Dong Seok is back as detective Ma Seok Do in two new trailers for “The Roundup 5,” which is set to reach theaters in 2027, Soompi reports.",
+        "The fifth film finds Ma Seok Do promoted to team leader of the Metropolitan Investigation Unit. He faces Lee Kang Tae, played by Kim Jae Yeong, whose pursuit of revenge has been building for eight years. Ma sets out to protect the people targeted by Lee.",
+        "The launch trailers take their names from boxing weight classes. The Light Version leans into the series' humor and action, showing Ma joking about his fear of armed opponents before knocking one down. The Heavy Version takes a darker approach, opening with a search in the rain and introducing Lee as he emerges from the shadows.",
+        "Seo Hyun Woo also appears in the heavier trailer as detective Go Young Min, alongside other new police officers. Another scene shows an injured Ma in front of a fire, urging others to save one person before they die.",
+        "Director Heo Myeong Haeng returns for the new installment after directing “The Roundup 4.” The series began in 2017, and its first four films drew a combined 41.75 million admissions, according to Star News."
+      ],
+      "socialCaption": "Ma Dong Seok returns to action in two new The Roundup 5 trailers. Read on HallyuScope for a look at his new opponent and the film's contrasting previews.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheRoundup5",
+        "#MaDongSeok",
+        "#KimJaeYeong",
+        "#SeoHyunWoo"
+      ],
+      "seoDescription": "Ma Dong Seok returns as detective Ma Seok Do in two The Roundup 5 trailers, facing Kim Jae Yeong's revenge-driven villain ahead of the film's 2027 release.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "afd95bf1ba06",
       "createdAt": "2026-12-14T09:02:09.310Z",
