@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-15T21:01:48.432Z",
+  "updatedAt": "2026-12-15T22:01:55.372Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "172da2e54df5",
+      "createdAt": "2026-12-15T22:01:54.627Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T22:01:54.627Z",
+      "sourcePublishedAt": "2026-12-15T19:59:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-bestie-and-a2o-lite-lead-circle-s-monthly-charts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT, BESTie, CODE KUNST &#038; BTS&#8217;s Jungkook, Mark Lee, A2O LITE, RESCENE, And ILLIT Top Circle Monthly And Weekly Charts",
+        "url": "https://www.soompi.com/article/1897608wpp/txt-bestie-code-kunst-btss-jungkook-mark-lee-a2o-lite-rescene-and-illit-top-circle-monthly-and-weekly-charts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897608wpp/txt-bestie-code-kunst-btss-jungkook-mark-lee-a2o-lite-rescene-and-illit-top-circle-monthly-and-weekly-charts",
+          "chars": 4261,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T22:01:54.626Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/172da2e54df5.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16064814/TXT-BESTie-CODE-KUNST-Jungkook-Mark-Lee.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "TXT, BESTie and A2O LITE lead Circle's monthly charts",
+      "dek": "Circle's latest rankings also put Mark Lee at No. 1 for weekly album sales and CODE KUNST and Jungkook atop the weekly download chart.",
+      "body": [
+        "TXT, BESTie and A2O LITE claimed top spots across Circle's November charts, while Mark Lee and CODE KUNST's collaboration with BTS's Jungkook led their respective weekly rankings, Soompi reported.",
+        "TXT's mini album \"PERFECT STORM\" debuted at No. 1 on the monthly physical album chart. ATEEZ's \"GOLDEN HOUR : Part.6\" followed at No. 2, with TWS's \"TO US,\" ENHYPEN's \"THE SIN : PARALLEL WORLD\" and NCT DREAM's \"DREAM AFTER DREAM\" completing the top five.",
+        "On the weekly album chart, Mark Lee's \"WINDMILL\" entered at No. 1. Two versions of EXO unit EXO-KASE's debut mini album \"Waking Up The City\" took the next two places, followed by Taeyeon's \"Unspecial\" and ENHYPEN's \"THE SIN : PARALLEL WORLD.\"",
+        "RESCENE's \"With\" opened at No. 1 on November's download chart, ahead of TXT's \"Angel Bite\" and NCT DREAM's \"Boogie Woogie.\" The weekly download chart had a different leader: CODE KUNST's \"Love is Blind,\" featuring Jungkook, debuted at No. 1, with PLAVE and RIIZE's \"Lowkey\" at No. 2.",
+        "A2O LITE's debut single \"NEON\" held No. 1 on both the monthly overall digital and streaming charts. AI project MEOMURU's \"The Adult I Dreamed Of\" led those same two charts for the week.",
+        "BESTie's 2013 song \"Love Options,\" which has recently gone viral, topped the global K-pop chart for November. It also remained No. 1 on the weekly global K-pop chart for a third consecutive week.",
+        "ILLIT led both the monthly and weekly social charts. BTS and PSY followed in second and third place for November, while PSY and BTS reversed those positions in the weekly ranking."
+      ],
+      "socialCaption": "TXT, BESTie and A2O LITE are among Circle's latest chart leaders. Read on HallyuScope for the monthly and weekly highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#BESTie",
+        "#A2OLITE",
+        "#CircleChart"
+      ],
+      "seoDescription": "TXT, BESTie and A2O LITE lead Circle's November charts, while Mark Lee and CODE KUNST's Jungkook collaboration top the latest weekly rankings.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1846201398ff",
       "createdAt": "2026-12-15T21:01:47.315Z",
