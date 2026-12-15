@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-12-15T04:31:28.608Z",
+  "updatedAt": "2026-12-15T05:31:46.190Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "12db84c1d1d8",
+      "createdAt": "2026-12-15T05:31:43.601Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T05:31:43.601Z",
+      "sourcePublishedAt": "2026-12-15T04:56:33.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "signal-part-2-stills-tease-a-renewed-radio-connection-and-a-new-crisis",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Soo And Lee Je Hoon Search For Answers Through Ahn Jae Hong In “Signal: Part 2”",
+        "url": "https://www.soompi.com/article/1897405wpp/kim-hye-soo-and-lee-je-hoon-search-for-answers-through-ahn-jae-hong-in-signal-part-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897405wpp/kim-hye-soo-and-lee-je-hoon-search-for-answers-through-ahn-jae-hong-in-signal-part-2",
+          "chars": 2468,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/465/0000021708",
+          "chars": 1063,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "In 2016, changes to the past left Park Ha Yong’s case unresolved.",
+          "looks straight ahead with his lips pressed together"
+        ],
+        "missingKeyFacts": [
+          "Episode 4 recorded an average nationwide rating of 4.9%, down from 5.9% for the previous episode."
+        ],
+        "checkedAt": "2026-12-15T05:31:43.600Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/12db84c1d1d8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15133159/signal_51430e.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Signal: Part 2 Stills Tease a Renewed Radio Connection and a New Crisis",
+      "dek": "Kim Hye Soo, Lee Je Hoon and Ahn Jae Hong face a changing investigation as the tvN drama heads into episode 5.",
+      "body": [
+        "New stills from “Signal: Part 2” offer a glimpse of the tension ahead as a radio connection between past and present returns. Soompi reported that episode 5 will air on December 15 at 10 p.m. KST on tvN.",
+        "The images show Bae Geum Joo, played by Ahn Jae Hong, looking through a narrow gap in a door. In separate stills, Cha Soo Hyun (Kim Hye Soo) has reddened eyes, while Park Hae Young (Lee Je Hoon) looks straight ahead with his lips pressed together.",
+        "In episode 4, Bae Geum Joo was framed for a 1995 murder and escaped surveillance through his boardinghouse window. He then set out to investigate after remembering a clue that Park Ha Yong had left about Detective Guk Dae Soo.",
+        "In 2016, changes to the past left Park Ha Yong’s case unresolved. Cha Soo Hyun formed a special investigation team with Park Hae Young and Kwak Se Ryeon, played by Joo Min Kyung. The team found links between the cases involving Guk Dae Soo, Park Ha Yong and Choi Soon Ja, whose case was approaching its statute of limitations.",
+        "Cha Soo Hyun also faced the possibility of saving her younger sister, Cha Soo Min, while weighing the uncertain consequences of changing the past. Episode 4 ended when the radio connecting her with Bae Geum Joo rang at 6:29. In the next episode, their connection resumes, records concerning Cha Soo Min change and Bae Geum Joo faces an unexpected crisis.",
+        "“Signal: Part 2,” which also stars Cho Jin Woong, is the second season of the 2016 drama about detectives in different time periods communicating by walkie-talkie to solve cases."
+      ],
+      "socialCaption": "A radio connection returns in Signal: Part 2. Read HallyuScope for the latest stills and what to know before episode 5.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Signal: Part 2 releases new stills of Kim Hye Soo, Lee Je Hoon and Ahn Jae Hong as a radio connection returns ahead of episode 5 on tvN.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "f1df5921dccc",
       "createdAt": "2026-12-15T03:31:42.173Z",
