@@ -1,8 +1,137 @@
 {
-  "updatedAt": "2026-12-15T09:32:06.480Z",
+  "updatedAt": "2026-12-15T10:32:16.203Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1bd98b9a3f77",
+      "createdAt": "2026-12-15T10:31:59.443Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T10:31:59.443Z",
+      "sourcePublishedAt": "2026-12-15T10:12:17.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "s-coups-woni-and-oner-join-heo-sung-tae-for-board-game-showdown-in-new-variety-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: SEVENTEEN’s S.Coups, RESCENE’s Woni, Heo Sung Tae, And More Trade Hilarious Jabs In Preview For “Who Knew A Card Could Do This?”",
+        "url": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
+          "chars": 1517,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/312/0000789040",
+          "chars": 984,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "New episodes will be released every Friday on Disney+."
+        ],
+        "checkedAt": "2026-12-15T10:31:59.442Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1bd98b9a3f77.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15191137/Who-Knew-A-Card-Could-Do-This-teaser-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "S.Coups, Woni and Oner join Heo Sung Tae for board game showdown in new variety preview",
+      "dek": "The first episode of “Who Knew a Card Could Do This?” brings together guests from music, acting and esports for a competitive game night.",
+      "body": [
+        "SEVENTEEN’s S.Coups, RESCENE’s Woni, actor Heo Sung Tae and T1 professional gamer Oner are ready to face off in the first episode of “Who Knew a Card Could Do This?”",
+        "The upcoming variety show has released a preview introducing its first guests, Soompi reports. YouTuber Pani Bottle and science communicator Orbit host the series, inviting a different group of guests to play board games in each episode.",
+        "The preview begins with Pani Bottle asking whether there is a theme connecting the people gathered. A map and place names offer clues before the four guests are introduced, raising the question of what the actor, idols and esports player have in common.",
+        "Their friendly introductions soon give way to spirited arguments once the games begin. A dispute over a die draws a protest from Woni, while S.Coups takes aim at another player. Heo later calls out what he says is theft, and Woni accuses the others of cheating.",
+        "Oner, whose name is Mun Hyeon Jun, joins the other first-episode guests alongside hosts Pani Bottle and Orbit. The show is set to premiere on December 18 at 8:30 p.m. KST on ENA and will also be available on Disney+."
+      ],
+      "socialCaption": "S.Coups, Woni, Heo Sung Tae and Oner are bringing their competitive sides to a new variety show. Read on HallyuScope for the preview and premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SCoups",
+        "#SEVENTEEN",
+        "#RESCENE",
+        "#T1Oner"
+      ],
+      "seoDescription": "SEVENTEEN's S.Coups, RESCENE's Woni, Heo Sung Tae and T1's Oner face off in a preview for the board game variety show premiering December 18.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "34a9f4c73522",
+      "createdAt": "2026-12-15T10:32:15.399Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T10:32:15.399Z",
+      "sourcePublishedAt": "2026-12-15T09:39:33.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-joon-gi-and-sakaguchi-kentaro-face-off-in-kidnap-game-finale-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Joon Gi Points A Gun At Sakaguchi Kentaro In “kiDnap GAME” Finale",
+        "url": "https://www.soompi.com/article/1897553wpp/watch-lee-joon-gi-points-a-gun-at-sakaguchi-kentaro-in-kidnap-game-finale"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897553wpp/watch-lee-joon-gi-points-a-gun-at-sakaguchi-kentaro-in-kidnap-game-finale",
+          "chars": 2146,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/396/0000763684",
+          "chars": 1079,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T10:32:15.398Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/34a9f4c73522.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15183923/kidnap-game-11.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Joon Gi and Sakaguchi Kentaro Face Off in 'kiDnap GAME' Finale Preview",
+      "dek": "New stills and a teaser put the two remaining contestants on a collision course as the thriller approaches its final episode.",
+      "body": [
+        "Lee Joon Gi and Sakaguchi Kentaro are headed for a tense final confrontation in “kiDnap GAME.” New stills show Lee's character, Han Ki Joo, pointing a gun at Sakaguchi's Niide Toshiro, who stands his ground.",
+        "The Channel A thriller follows seven people drawn into a kidnapping case spanning Seoul, Tokyo, Taipei, Singapore, Bangkok, Naha and Manila. Each contestant must carry out a different mission in a deadly game to protect their loved ones.",
+        "In the previous episode, Han and Niide joined forces in an effort to save all the hostages, rather than only their own families. But their trust broke down after they failed to save them. Han's doubts grew when Janice Lau, played by Carrie Wong, warned him not to trust Niide.",
+        "Now Han and Niide are the only contestants left. A preview for Episode 11 brings them face to face with the revealed mastermind on a hill covered in red roses, where they are told that both cannot survive.",
+        "Han is determined to save his daughter and threatens to shoot Niide to end the game. Niide, meanwhile, is haunted by a memory from five years earlier, when he failed to save the mastermind's daughter.",
+        "The final episode of “kiDnap GAME” airs December 15 at 10 p.m. KST."
+      ],
+      "socialCaption": "Lee Joon Gi and Sakaguchi Kentaro's characters face a deadly choice in the “kiDnap GAME” finale. Read HallyuScope for a look at the preview.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#kiDnapGAME",
+        "#LeeJoonGi",
+        "#SakaguchiKentaro",
+        "#CarrieWong"
+      ],
+      "seoDescription": "Lee Joon Gi points a gun at Sakaguchi Kentaro in new kiDnap GAME finale stills as the thriller's two remaining contestants face a deadly choice.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "10816091e418",
       "createdAt": "2026-12-15T09:32:05.843Z",
