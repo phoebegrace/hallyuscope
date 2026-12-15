@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-12-15T08:33:09.455Z",
+  "updatedAt": "2026-12-15T09:32:06.480Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "10816091e418",
+      "createdAt": "2026-12-15T09:32:05.843Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T09:32:05.843Z",
+      "sourcePublishedAt": "2026-12-15T08:51:46.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "happy-anding-prepares-for-final-episodes-as-asura-faces-a-breaking-point",
+      "source": {
+        "publisher": "Soompi",
+        "title": "“Happy Anding” Teases Heartfelt Confessions And Emotional Turning Points Ahead Of Its Finale",
+        "url": "https://www.soompi.com/article/1897386wpp/happy-anding-teases-heartfelt-confessions-and-emotional-turning-points-ahead-of-its-finale"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897386wpp/happy-anding-teases-heartfelt-confessions-and-emotional-turning-points-ahead-of-its-finale",
+          "chars": 2470,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001310388",
+          "chars": 900,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Tae Gu remains estranged from his father; the sources say they are at odds but do not establish that they are estranged.",
+          "Cho Hyun Chul told Soompi about the final episodes; Soompi reports his comments but does not say he made them to the outlet."
+        ],
+        "copiedPhrases": [
+          "turned down an offer to join another comedy program"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T09:32:05.842Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/10816091e418.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15125217/happy-anding-7-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Happy Anding Prepares for Final Episodes as Asura Faces a Breaking Point",
+      "dek": "The comedy team faces an uncertain future while family tensions and romantic relationships come into focus in the tvN drama.",
+      "body": [
+        "As “Happy Anding” heads into its final two episodes, comedy team Asura is facing the possibility of breaking up. Newly released stills preview the challenges ahead for its members, both onstage and in their personal lives.",
+        "The tvN coming-of-age drama follows Kang Tae Gu, Kim Nam Il and Han Jun Seo, played by Kang Hoon, Cho Hyun Chul and Kim Jung Jin, respectively. The three comedians have spent a decade trying to make a name for themselves, then begin looking for new paths after meeting a mysterious woman.",
+        "In episode 11, Asura’s future is in jeopardy despite reaching the semifinals of “Gag Jirak 2.” Hwang Chan Sung’s sabotage and Nam Il’s departure have left the team in crisis. Tae Gu, who turned down an offer to join another comedy program, must decide how to keep Asura together.",
+        "Tae Gu also remains estranged from his father, Kang Min Ki, after the accident that injured his older brother. He fears his father regrets saving him instead, while Min Ki has been carrying guilt of his own and hiding shoulder pain from his sons.",
+        "Elsewhere, Nam Il and Lee Na Yeon’s 10-year relationship is at risk after he promised her mother that they would break up if he failed to succeed in comedy. The finale will also revisit Go Ji Young and Jun Seo’s relationship after Ji Young gave up her unrequited feelings for him.",
+        "Cho Hyun Chul told Soompi that the final episodes move closer to the three comedians’ lives offstage, with feelings they have kept hidden beginning to emerge. Episode 11 airs December 16 at 10:50 p.m. KST."
+      ],
+      "socialCaption": "Asura faces a crisis as Happy Anding nears its finale. Read on HallyuScope for the storylines to watch.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HappyAnding",
+        "#KangHoon",
+        "#ChoHyunChul",
+        "#KimJungJin"
+      ],
+      "seoDescription": "Happy Anding heads into its final episodes with Asura at risk of disbanding and its comedians facing family and relationship challenges.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "99eb5a6e1e1d",
       "createdAt": "2026-12-15T08:32:30.192Z",
