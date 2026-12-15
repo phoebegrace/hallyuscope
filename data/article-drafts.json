@@ -1,8 +1,140 @@
 {
-  "updatedAt": "2026-12-15T06:31:51.380Z",
+  "updatedAt": "2026-12-15T07:32:11.045Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "cb425d797d75",
+      "createdAt": "2026-12-15T07:31:54.114Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T07:31:54.114Z",
+      "sourcePublishedAt": "2026-12-15T07:07:36.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "itzy-s-ryujin-and-kang-han-na-join-the-schoolyard-mix-in-teen-cop-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kang Han Na, ITZY’s Ryujin, And More Add Twist To Kim Hye Yoon And Yoon Kyung Ho’s School Life In “Teen Cop”",
+        "url": "https://www.soompi.com/article/1897330wpp/kang-han-na-itzys-ryujin-and-more-add-twist-to-kim-hye-yoon-and-yoon-kyung-hos-school-life-in-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897330wpp/kang-han-na-itzys-ryujin-and-more-add-twist-to-kim-hye-yoon-and-yoon-kyung-hos-school-life-in-teen-cop",
+          "chars": 1893,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/408/0000331220",
+          "chars": 2146,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "ITZY's Ryujin plays Seol Ah, the school's top-ranked student."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T07:31:54.112Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/cb425d797d75.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15112240/teen-cop-6.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "ITZY's Ryujin and Kang Han Na join the schoolyard mix in 'Teen Cop' stills",
+      "dek": "The comedy-action film pairs Kim Hye Yoon and Yoon Kyung Ho with a cast of teachers and students caught up in a case at Taeyang High School.",
+      "body": [
+        "Upcoming film 'Teen Cop' has unveiled stills of its supporting cast, introducing the teachers and students who cross paths with Kim Hye Yoon and Yoon Kyung Ho at Taeyang High School.",
+        "The comedy-action film follows a youthful-looking detective and a high school student whose mature appearance leads to a case of mistaken identity. Kim plays Hee Yeon, a detective undercover as a student, while Yoon plays Gyu Jin, a real high schooler mistaken for an officer.",
+        "Kang Han Na plays Min Jung, the homeroom teacher for the two transfer students. Believing Gyu Jin is working undercover, she offers to help him and becomes drawn into the case herself. Kim Byung Ok plays principal Yong Soo, who also takes Gyu Jin for a detective and treats him with respect.",
+        "Among their classmates is Ki Tae, a wealthy student and rapper played by Sung Yoo Bin. His path repeatedly crosses with Gyu Jin and Hee Yeon as they pursue clues and focus their attention on him.",
+        "ITZY's Ryujin plays Seol Ah, the school's top-ranked student. Hee Yeon's arrival threatens Seol Ah's academic standing, creating tension between them, though the two also begin to find common ground.",
+        "Directed by Yang Jun Ho, 'Teen Cop' is scheduled for a theatrical release in January 2027."
+      ],
+      "socialCaption": "ITZY's Ryujin and Kang Han Na enter the world of 'Teen Cop'. Read on HallyuScope for a guide to the film's supporting characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#Ryujin",
+        "#ITZY",
+        "#KimHyeYoon"
+      ],
+      "seoDescription": "ITZY's Ryujin, Kang Han Na and more appear in new 'Teen Cop' stills, joining Kim Hye Yoon and Yoon Kyung Ho in the upcoming comedy-action film.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "79f90dc5d414",
+      "createdAt": "2026-12-15T07:32:09.957Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T07:32:09.957Z",
+      "sourcePublishedAt": "2026-12-15T06:46:54.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-min-ki-and-the-t-c-i-team-pursue-an-old-police-case-in-crash-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki And Team Close In On Suspects Behind Decade-Old Police Corruption Case In “Crash 2”",
+        "url": "https://www.soompi.com/article/1897454wpp/lee-min-ki-and-team-close-in-on-suspects-behind-decade-old-police-corruption-case-in-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897454wpp/lee-min-ki-and-team-close-in-on-suspects-behind-decade-old-police-corruption-case-in-crash-2",
+          "chars": 1836,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001310513",
+          "chars": 771,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a handgun was found in the vehicle involved in the hit-and-run that killed his wife",
+          "a driver involved in an illegal private taxi service"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T07:32:09.957Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/79f90dc5d414.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15154408/crash-2-10.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Min Ki and the T.C.I. team pursue an old police case in 'Crash 2'",
+      "dek": "New stills from Episode 10 show interrogations and a coordinated operation as the team investigates a connection to a decade-old killing.",
+      "body": [
+        "The investigators of “Crash 2” are closing in on suspects tied to a police officer’s killing from 10 years ago, with new stills previewing interrogations and a team operation in Episode 10.",
+        "The case took a personal turn for Jung Chae Man, played by Heo Sung Tae, after a handgun was found in the vehicle involved in the hit-and-run that killed his wife. The weapon revealed a connection to the earlier killing of a police officer in Daejeon. While pursuing the truth, Cha Yeon Ho, played by Lee Min Ki, also found himself facing Myung Heon Jo’s gun.",
+        "In the new images, Yeon Ho and Min So Hee, played by Kwak Sun Young, question Myung Heon Jo and a driver involved in an illegal private taxi service. The detectives press them over inconsistencies in their statements as they investigate corruption within the police force. Jung Moon Sung plays Myung Heon Jo.",
+        "Other stills show Chae Man directing a joint operation with Woo Dong Ki, Eo Hyun Kyung and Ji Dae Se. As Dong Ki drives a truck, Hyun Kyung and Dae Se use water cannons on the road to help catch the suspects. Lee Ho Chul, Moon Hee and Jisung play the three investigators, respectively.",
+        "The second installment of the 2024 drama “Crash” follows the Traffic Crime Investigation team as it expands from Namgang Police Station into a regional unit handling cases nationwide. Episode 10 airs December 15 at 9:55 p.m. KST on ENA."
+      ],
+      "socialCaption": "The T.C.I. team is closing in on a decade-old case in “Crash 2.” Read on HallyuScope for a look at the new Episode 10 stills.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#HeoSungTae"
+      ],
+      "seoDescription": "New Crash 2 stills preview Lee Min Ki and the T.C.I. team's investigation into a decade-old police killing ahead of Episode 10 on ENA.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "380740664f95",
       "createdAt": "2026-12-15T06:31:50.116Z",
