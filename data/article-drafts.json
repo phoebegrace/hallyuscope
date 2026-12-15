@@ -1,8 +1,66 @@
 {
-  "updatedAt": "2026-12-15T05:31:46.190Z",
+  "updatedAt": "2026-12-15T06:31:51.380Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "380740664f95",
+      "createdAt": "2026-12-15T06:31:50.116Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T06:31:50.116Z",
+      "sourcePublishedAt": "2026-12-15T06:20:38.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "soompi-highlights-six-k-dramas-about-people-who-step-up-for-others",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Not All Heroes Wear Capes: 6 K-Dramas About Ordinary Heroes",
+        "url": "https://www.soompi.com/article/1895363wpp/not-all-heroes-wear-capes-6-k-dramas-about-ordinary-heroes"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1895363wpp/not-all-heroes-wear-capes-6-k-dramas-about-ordinary-heroes",
+          "chars": 4826,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T06:31:50.115Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/380740664f95.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/09075809/taxi-driver-doctor-x.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Soompi highlights six K-dramas about people who step up for others",
+      "dek": "From a vigilante taxi driver to a mountain ranger, the selections put everyday acts of courage at the center of their stories.",
+      "body": [
+        "K-drama heroes do not always need superpowers. In a new selection, Soompi highlights six series featuring people who use their skills to help others, whether they are solving crimes, challenging powerful institutions or rescuing hikers.",
+        "Among them is SBS's \"Taxi Driver,\" starring Lee Je Hoon as Kim Do Gi, a driver who secretly works as a vigilante. He and his taxi company seek revenge on behalf of people who have been wronged. Many of the team's cases draw on real crimes in South Korea.",
+        "In \"One Dollar Lawyer,\" Namkoong Min plays Cheon Ji Hoon, an attorney who charges just one dollar for his services and takes on cases for clients who cannot afford expensive representation. Kim Ji Eun also stars as Baek Ma Ri.",
+        "\"Crash\" takes the action onto the roads. Lee Min Ki plays Cha Yeon Ho, a mathematician who joins a traffic crime investigation team despite being unable to drive. His analytical skills help the detectives investigate cases involving incidents such as hit-and-runs and insurance scams.",
+        "The selection also features Kim Ji Won as Gye Soo Jung, a surgeon who challenges problems in the medical field, and Kim Moo Yul as Na Hwa Jin, a government supervisor sent to address trouble in schools.",
+        "Rounding out the list is Jun Ji Hyun's Seo Yi Kang, a Mount Jiri National Park ranger who rescues missing and injured hikers. She works alongside rookie ranger Kang Hyun Jo, played by Ju Ji Hoon, before a mysterious accident changes their lives."
+      ],
+      "socialCaption": "From traffic investigators to a mountain ranger, these K-drama characters find different ways to help. Read on HallyuScope for the six picks.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDrama",
+        "#TaxiDriver",
+        "#OneDollarLawyer",
+        "#CrashKDrama"
+      ],
+      "seoDescription": "Soompi highlights six K-dramas about everyday heroes, from Lee Je Hoon's vigilante in Taxi Driver to Jun Ji Hyun's mountain ranger.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "12db84c1d1d8",
       "createdAt": "2026-12-15T05:31:43.601Z",
