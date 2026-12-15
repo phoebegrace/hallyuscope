@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-15T01:31:42.408Z",
+  "updatedAt": "2026-12-15T02:31:42.968Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a532f9292319",
+      "createdAt": "2026-12-15T02:31:39.985Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T02:31:39.985Z",
+      "sourcePublishedAt": "2026-12-15T02:11:26.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-faces-a-deadly-warning-in-suzy-s-portraits-of-delusion-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Seon Ho Is Warned Not To Finish Suzy&#8217;s Portrait In &#8220;Portraits Of Delusion&#8221; Teasers",
+        "url": "https://www.soompi.com/article/1897321wpp/watch-kim-seon-ho-is-warned-not-to-finish-suzys-portrait-in-portraits-of-delusion-teasers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897321wpp/watch-kim-seon-ho-is-warned-not-to-finish-suzys-portrait-in-portraits-of-delusion-teasers",
+          "chars": 2297,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/465/0000021713",
+          "chars": 972,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Based on a webtoon, the vampire mystery thriller is set in 1935 Gyeongseong."
+        ],
+        "missingKeyFacts": [
+          "Han Jae-rim wrote and directed the series."
+        ],
+        "checkedAt": "2026-12-15T02:31:39.983Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a532f9292319.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15111615/portraits-of-delusion-3-2.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Seon Ho Faces a Deadly Warning in Suzy's Portraits of Delusion Teaser",
+      "dek": "The Disney+ vampire mystery follows a painter drawn into the secrets of a reclusive woman in 1935 Gyeongseong.",
+      "body": [
+        "A portrait commission leads Kim Seon Ho's character toward a dangerous secret in the main teaser for Portraits of Delusion, the upcoming Disney+ series starring Suzy.",
+        "Based on a webtoon, the vampire mystery thriller is set in 1935 Gyeongseong. Kim plays artist Yun Iho, who is hired to paint Song Jeong Hwa, a mysterious woman played by Suzy. She has not appeared in public for more than half a century, fueling rumors about her identity.",
+        "In the teaser released on December 15, Yun Iho meets Song Jeong Hwa at the Nammun Hotel after receiving a commission to paint a 70-year-old. When he promises to make her look beautiful, she asks him to portray her as old instead.",
+        "Strange events at the hotel deepen the painter's curiosity. He eventually finds a warning not to finish the portrait, claiming that Song Jeong Hwa is a vampire who will kill him once the work is complete.",
+        "Yun Iho nevertheless asks to hear her story, which takes the series back 50 years and introduces Jinlin, another Kim Seon Ho character who resembles the painter. Heo Joon Ho appears as vampire hunter Bayarma, while Choi Hyun Wook plays hunter Woon Hak and Kim Young Kwang plays the pure-blooded vampire K.",
+        "Soompi reported that a poster accompanied the teaser. Portraits of Delusion premieres January 6, 2027, on Disney+."
+      ],
+      "socialCaption": "A portrait comes with a deadly warning in the new Portraits of Delusion teaser. Read on HallyuScope for the cast and premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#PortraitsOfDelusion",
+        "#KimSeonHo",
+        "#Suzy",
+        "#ChoiHyunWook"
+      ],
+      "seoDescription": "Kim Seon Ho uncovers a warning about Suzy's character in the Portraits of Delusion teaser. The Disney+ vampire mystery premieres January 6, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "0a90266b4e75",
       "createdAt": "2026-12-14T13:01:08.938Z",
