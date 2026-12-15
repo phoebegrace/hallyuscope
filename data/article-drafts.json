@@ -1,8 +1,69 @@
 {
-  "updatedAt": "2026-12-15T20:01:30.915Z",
+  "updatedAt": "2026-12-15T21:01:48.432Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1846201398ff",
+      "createdAt": "2026-12-15T21:01:47.315Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T21:01:47.315Z",
+      "sourcePublishedAt": "2026-12-15T18:56:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "fnc-entertainment-warns-of-renewed-impersonation-of-n-flying-s-kim-jae-hyun",
+      "source": {
+        "publisher": "Soompi",
+        "title": "N.Flying&#8217;s Agency Warns Against Impostors Impersonating Kim Jae Hyun",
+        "url": "https://www.soompi.com/article/1897609wpp/n-flyings-agency-warns-against-impostors-impersonating-kim-jae-hyun"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897609wpp/n-flyings-agency-warns-against-impostors-impersonating-kim-jae-hyun",
+          "chars": 1197,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The company said it would not tolerate people impersonating its artist and causing harm to others.",
+          "report the details to the agency, along with any evidence",
+          "continued interest and for sending reports that help protect its artist"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T21:01:47.313Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1846201398ff.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16055520/Kim-Jae-Hyun.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "FNC Entertainment warns of renewed impersonation of N.Flying's Kim Jae Hyun",
+      "dek": "The agency says it will pursue legal action and has asked anyone who witnessed or experienced impersonation to submit evidence.",
+      "body": [
+        "FNC Entertainment has warned fans about people pretending to be N.Flying member Kim Jae Hyun, saying similar incidents have occurred again after earlier cases involving women.",
+        "In a statement released on December 15, the agency said an impostor had previously approached women while posing as Kim and that it had confirmed a recurrence of similar behavior. FNC said impersonation could seriously harm the artist's reputation and image.",
+        "The company said it would not tolerate people impersonating its artist and causing harm to others. It also pledged to take all possible legal action in response.",
+        "FNC asked anyone who has witnessed the impersonation or been affected by it to report the details to the agency, along with any evidence. The company said it would use those reports to verify the facts and determine its response.",
+        "The agency also urged fans to be cautious about impersonation accounts and the people behind them. It thanked fans for their continued interest and for sending reports that help protect its artist."
+      ],
+      "socialCaption": "FNC Entertainment has warned of renewed impersonation involving N.Flying's Kim Jae Hyun. Read on HallyuScope for the agency's response and reporting request.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NFlying",
+        "#KimJaeHyun",
+        "#FNCEntertainment",
+        "#NFlyingKimJaeHyun"
+      ],
+      "seoDescription": "FNC Entertainment warns of renewed impersonation involving N.Flying's Kim Jae Hyun and asks witnesses and those affected to submit evidence.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "215ad138618d",
       "createdAt": "2026-12-15T18:02:00.695Z",
