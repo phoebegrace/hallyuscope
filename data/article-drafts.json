@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-15T02:31:42.968Z",
+  "updatedAt": "2026-12-15T03:31:44.828Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "f1df5921dccc",
+      "createdAt": "2026-12-15T03:31:42.173Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T03:31:42.173Z",
+      "sourcePublishedAt": "2026-12-15T02:48:08.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-appears-as-a-priest-in-first-stills-for-sbs-drama-excitatio",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Jun Hyuk Transforms Into An Exorcist Priest In New Drama “EXCITATIO”",
+        "url": "https://www.soompi.com/article/1897315wpp/lee-jun-hyuk-transforms-into-an-exorcist-priest-in-new-drama-excitatio"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897315wpp/lee-jun-hyuk-transforms-into-an-exorcist-priest-in-new-drama-excitatio",
+          "chars": 1793,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/241/0003546819",
+          "chars": 956,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Soompi cited a report stating that this is Lee Jun Hyuk’s first role as an exorcist priest."
+        ],
+        "copiedPhrases": [
+          "As their classmates begin to die, a priest puts his own soul at risk to save them."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T03:31:42.171Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f1df5921dccc.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15103501/excitatio_74084f.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Lee Jun Hyuk Appears as a Priest in First Stills for SBS Drama 'EXCITATIO'",
+      "dek": "The actor plays an exorcist trying to save students caught in a deadly supernatural crisis.",
+      "body": [
+        "Lee Jun Hyuk is taking on an exorcist priest role in the upcoming SBS drama “EXCITATIO,” which has released its first stills of the actor in character.",
+        "Set against South Korea’s competitive college entrance exam system, the Friday-Saturday drama follows students drawn to a mysterious stimulant that promises better grades and awakens supernatural abilities. As their classmates begin to die, a priest puts his own soul at risk to save them.",
+        "Lee plays Father Antonio, a secretive exorcist who has newly arrived at Seongryeong High School as a spiritual adviser. The role marks the actor’s first time playing an exorcist priest, according to a report cited by Soompi.",
+        "The new images show contrasting sides of Antonio. In purple liturgical vestments, he wears a gentle smile, while another image shows him in a black cassock. Other stills feature the priest holding a rosary underwater and with bloodied hands.",
+        "The production team praised Lee’s performance from the first day of filming, saying he impressed the cast and crew with his commitment to the role.",
+        "“EXCITATIO” premieres January 15, 2027, at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "Lee Jun Hyuk becomes an exorcist priest in the first look at “EXCITATIO.” Read on HallyuScope for the drama’s story and premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeJunHyuk",
+        "#EXCITATIO",
+        "#SBSDrama",
+        "#KDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk plays an exorcist priest in SBS drama EXCITATIO. See what the first character stills reveal and when the series premieres.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a532f9292319",
       "createdAt": "2026-12-15T02:31:39.985Z",
