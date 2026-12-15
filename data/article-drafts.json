@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-15T10:32:16.203Z",
+  "updatedAt": "2026-12-15T11:32:04.064Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "3348a1212653",
+      "createdAt": "2026-12-15T11:32:03.216Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T11:32:03.216Z",
+      "sourcePublishedAt": "2026-12-15T11:15:19.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-joon-gi-and-sakaguchi-kentaro-reflect-on-kidnap-game-ahead-of-finale",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Joon Gi And Sakaguchi Kentaro Say Goodbye To “kiDnap GAME” Ahead Of Finale",
+        "url": "https://www.soompi.com/article/1897567wpp/lee-joon-gi-and-sakaguchi-kentaro-say-goodbye-to-kidnap-game-ahead-of-finale"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897567wpp/lee-joon-gi-and-sakaguchi-kentaro-say-goodbye-to-kidnap-game-ahead-of-finale",
+          "chars": 1944,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/445/0000498435",
+          "chars": 973,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "to save their loved ones and survive",
+          "an intense six-month journey"
+        ],
+        "missingKeyFacts": [
+          "The drama is a co-production involving South Korea, Japan and Hong Kong."
+        ],
+        "checkedAt": "2026-12-15T11:32:03.214Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3348a1212653.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15201508/kidnap-game-finale.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Joon Gi and Sakaguchi Kentaro Reflect on kiDnap GAME Ahead of Finale",
+      "dek": "The stars looked back on their international thriller as its final episode approaches on December 15.",
+      "body": [
+        "Lee Joon Gi and Sakaguchi Kentaro have shared their thoughts on filming kiDnap GAME ahead of the thriller's finale, set to air on December 15 at 10 p.m. KST on Channel A.",
+        "The series follows seven people drawn into a kidnapping case across Seoul, Tokyo, Taipei, Singapore, Bangkok, Naha and Manila. Each must complete a different mission in a deadly game to save their loved ones and survive.",
+        "Lee plays Seoul doctor Han Ki Joo, who is trying to get his daughter back, while Sakaguchi plays Tokyo detective Niide Toshiro, whose wife has been kidnapped. Both characters face brutal tasks devised by the person behind the game.",
+        "Speaking ahead of the finale, Lee said he was happy to have joined the international project and would cherish the experience of working with actors and staff from different cities. He also thanked the team for taking on a difficult production and expressed hope that they would reunite on another set.",
+        "Sakaguchi described filming as an intense six-month journey with the director, Lee, the cast and crew. He encouraged viewers to watch through the end to see the choices Niide Toshiro and Han Ki Joo make."
+      ],
+      "socialCaption": "Lee Joon Gi and Sakaguchi Kentaro say goodbye to kiDnap GAME. Read on HallyuScope for their reflections and the finale schedule.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeJoonGi",
+        "#SakaguchiKentaro",
+        "#kiDnapGAME",
+        "#KDrama"
+      ],
+      "seoDescription": "Lee Joon Gi and Sakaguchi Kentaro reflect on filming kiDnap GAME as the international thriller heads toward its final episode on December 15.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1bd98b9a3f77",
       "createdAt": "2026-12-15T10:31:59.443Z",
