@@ -1,8 +1,130 @@
 {
-  "updatedAt": "2026-12-15T22:01:55.372Z",
+  "updatedAt": "2026-12-15T23:02:08.794Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "f80a54699949",
+      "createdAt": "2026-12-15T23:01:49.921Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T23:01:49.921Z",
+      "sourcePublishedAt": "2026-12-15T20:39:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cortis-nct-wish-and-plave-receive-circle-album-certifications",
+      "source": {
+        "publisher": "Soompi",
+        "title": "CORTIS, NCT WISH, PLAVE, IVE, SEVENTEEN&#8217;s JxJ, AND2BLE, ILLIT, NMIXX, MONSTA X, And More Earn Circle Million And Platinum Certifications",
+        "url": "https://www.soompi.com/article/1897640wpp/cortis-nct-wish-plave-ive-seventeens-jxj-and2ble-illit-nmixx-monsta-x-and-more-earn-circle-million-and-platinum-certifications"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897640wpp/cortis-nct-wish-plave-ive-seventeens-jxj-and2ble-illit-nmixx-monsta-x-and-more-earn-circle-million-and-platinum-certifications",
+          "chars": 2166,
+          "depth": 1
+        },
+        {
+          "publisher": "Circlechart",
+          "url": "https://circlechart.kr/page_cert/page.circle",
+          "chars": 836,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T23:01:49.920Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f80a54699949.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16072511/CORTIS-NCT-WISH-PLAVE-IVE.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "CORTIS, NCT WISH and PLAVE Receive Circle Album Certifications",
+      "dek": "CORTIS earned a double million certification as Circle Chart recognized releases by IVE, SEVENTEEN's JxJ and more.",
+      "body": [
+        "CORTIS has picked up two Circle Chart album certifications, including a double million award for its debut mini album, \"COLOR OUTSIDE THE LINES,\" Soompi reports.",
+        "The debut release earned the distinction for selling more than 2 million copies. The group's \"GREENGREEN_playextended\" was separately certified double platinum for surpassing 500,000 sales.",
+        "NCT WISH and PLAVE also reached the million mark. The regular version of NCT WISH's \"I SPY\" and PLAVE's \"HYPERDRIVE\" each received a million certification. The SMC version of \"I SPY\" was certified platinum.",
+        "Two versions of IVE's \"Looks Can Kill\" and AND2BLE's \"Sequence 02: Attraction\" were recognized separately. Each release earned double platinum for its regular version and platinum for its Nemo or POCA version, respectively.",
+        "SEVENTEEN unit JxJ's debut mini album \"DREAMSCAPE\" received triple platinum certification for more than 750,000 sales, while ILLIT's \"BREAK EVEN\" was certified double platinum.",
+        "NMIXX's \"Strange Muse,\" MONSTA X's \"The Phase,\" KickFlip's \"KICK OFF THE WALL Pt.1\" and MODYSSEY's \"2.Multitude: How We Bloom\" each received platinum certification. Circle's album certification system awards platinum at 250,000 sales and million certification at 1 million sales."
+      ],
+      "socialCaption": "CORTIS, NCT WISH, PLAVE and more have earned Circle certifications. See the full list on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CORTIS",
+        "#NCTWISH",
+        "#PLAVE",
+        "#CircleChart"
+      ],
+      "seoDescription": "CORTIS, NCT WISH, PLAVE, IVE and more receive Circle Chart album certifications, with CORTIS earning double million for its debut mini album.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "7e0e697b57ff",
+      "createdAt": "2026-12-15T23:02:08.263Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T23:02:08.263Z",
+      "sourcePublishedAt": "2026-12-15T19:59:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-bestie-and-a2o-lite-lead-circle-s-november-charts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT, BESTie, CODE KUNST &#038; BTS&#8217;s Jungkook, Mark Lee, A2O LITE, RESCENE, ILLIT, And MEOMURU Top Circle Monthly And Weekly Charts",
+        "url": "https://www.soompi.com/article/1897608wpp/txt-bestie-code-kunst-btss-jungkook-mark-lee-a2o-lite-rescene-and-illit-top-circle-monthly-and-weekly-charts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897608wpp/txt-bestie-code-kunst-btss-jungkook-mark-lee-a2o-lite-rescene-and-illit-top-circle-monthly-and-weekly-charts",
+          "chars": 4261,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T23:02:08.262Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7e0e697b57ff.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16064814/TXT-BESTie-CODE-KUNST-Jungkook-Mark-Lee.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "TXT, BESTie and A2O LITE Lead Circle's November Charts",
+      "dek": "The latest Circle rankings also put Mark Lee, RESCENE and CODE KUNST's collaboration with BTS's Jungkook at the top of their respective charts.",
+      "body": [
+        "TXT's \"PERFECT STORM\" debuted at No. 1 on Circle's physical album chart for November, while BESTie's \"Love Options\" led the global K-pop chart for both the month and the latest week, Soompi reported.",
+        "ATEEZ's \"GOLDEN HOUR : Part.6\" entered the monthly album chart at No. 2, followed by TWS's \"TO US,\" ENHYPEN's \"THE SIN : PARALLEL WORLD\" and NCT DREAM's \"DREAM AFTER DREAM.\"",
+        "On the weekly album chart, Mark Lee's \"WINDMILL\" opened at No. 1. Two editions of EXO unit EXO-KASE's debut mini album \"Waking Up The City\" took the next two places, with the regular version at No. 2 and the SMC version at No. 3. Taeyeon's \"Unspecial\" followed at No. 4.",
+        "A2O LITE's debut single \"NEON\" held No. 1 on both the overall digital and streaming charts for November. MEOMURU's \"The Adult I Dreamed Of\" took No. 2 on both monthly charts and led the same two rankings for the latest week.",
+        "RESCENE's \"With\" debuted atop the monthly digital download chart, ahead of TXT's \"Angel Bite\" and NCT DREAM's \"Boogie Woogie.\" On the weekly download chart, CODE KUNST's \"Love is Blind,\" featuring Jungkook, opened at No. 1, followed by PLAVE and RIIZE's collaboration \"Lowkey.\"",
+        "BESTie's 2013 track \"Love Options\" reached No. 1 on the monthly global K-pop chart and remained there for a third consecutive week. ILLIT also led both the monthly and weekly social charts."
+      ],
+      "socialCaption": "TXT, BESTie and A2O LITE are among the latest Circle chart leaders. Read on HallyuScope for the monthly and weekly highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#BESTie",
+        "#A2OLITE",
+        "#CircleChart"
+      ],
+      "seoDescription": "TXT, BESTie and A2O LITE lead Circle's November charts, while Mark Lee and CODE KUNST's Jungkook collaboration top the latest weekly rankings.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "172da2e54df5",
       "createdAt": "2026-12-15T22:01:54.627Z",
