@@ -1,8 +1,205 @@
 {
-  "updatedAt": "2026-12-15T07:32:11.045Z",
+  "updatedAt": "2026-12-15T08:33:09.455Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "99eb5a6e1e1d",
+      "createdAt": "2026-12-15T08:32:30.192Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T08:32:30.192Z",
+      "sourcePublishedAt": "2026-12-15T08:13:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bae-doona-s-family-faces-new-threats-in-family-matters-2-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Bae Doona’s Family Faces Mysterious New Threats As Lomon And Lee Su Hyun Start At A New School In “Family Matters 2”",
+        "url": "https://www.soompi.com/article/1897500wpp/watch-bae-doonas-family-faces-mysterious-new-threats-as-lomon-and-lee-su-hyun-start-at-a-new-school-in-family-matters-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897500wpp/watch-bae-doonas-family-faces-mysterious-new-threats-as-lomon-and-lee-su-hyun-start-at-a-new-school-in-family-matters-2",
+          "chars": 2113,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/312/0000788976",
+          "chars": 1134,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "at the family's Ddaengnyangkkung Animal Hospital signals another operation"
+        ],
+        "missingKeyFacts": [
+          "Bae Doona is scheduled to appear on tvN's You Quiz on the Block on December 16 to discuss filming and working with the cast."
+        ],
+        "checkedAt": "2026-12-15T08:32:30.190Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/99eb5a6e1e1d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15171306/family-matters-2-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Bae Doona's Family Faces New Threats in Family Matters 2 Teaser",
+      "dek": "The new preview follows Young Soo's family to Gwangin City, where the twins enter a new school and another operation takes shape.",
+      "body": [
+        "Bae Doona's Young Soo is back in her goggles in a new teaser for the first two episodes of Family Matters 2. The preview finds her family settling into Gwangin City and encountering fresh threats as they pursue revenge.",
+        "The Coupang Play series follows a mother who can alter people's memories and uses that ability alongside her family to take on villains. In the second season, Young Soo confronts the truth about the past as the family adjusts to life in a new city.",
+        "According to Soompi, the teaser introduces an uneasy setting for twins Ji Hoon, played by Lomon, and Ji Woo, played by Lee Su Hyun, as they transfer to Gwangin High School. Kang Ki Young appears as Gwangin Foundation chairman Je Yeol, while Jeon Hye Jin plays Sun Hee, the president of the school's mothers' association.",
+        "Young Soo prepares to use her powers again, and the arrival of Uncle Cheol Yong, played by Park Byung Eun, at the family's Ddaengnyangkkung Animal Hospital signals another operation. Newly released stills also show Young Soo attempting an awkward smile, grandfather Kang Sung, played by Baek Yoon Sik, and a mustached Cheol Yong.",
+        "The first two episodes are titled “Talent Donation” and “The Monster and the Butterfly.” Family Matters 2 premieres December 18 at 8 p.m. KST on Coupang Play."
+      ],
+      "socialCaption": "Young Soo's family faces a new city and new threats in the Family Matters 2 teaser. Read on HallyuScope for a look at the returning cast and new characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#FamilyMatters2",
+        "#BaeDoona",
+        "#Lomon",
+        "#LeeSuHyun"
+      ],
+      "seoDescription": "Bae Doona returns in the Family Matters 2 teaser as Young Soo's family faces new threats and the twins start school in Gwangin City.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "b08fce1e2d00",
+      "createdAt": "2026-12-15T08:32:46.600Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T08:32:46.600Z",
+      "sourcePublishedAt": "2026-12-15T07:56:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-and-gong-myoung-step-onto-the-baseball-field-in-new-on-your-ground-posters",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Han Hyo Joo, Gong Myoung, Sung Joon, And Kim Shin Rock Showcase Their Unique Charms In “On Your Ground” Posters",
+        "url": "https://www.soompi.com/article/1897474wpp/han-hyo-joo-gong-myoung-sung-joon-and-kim-shin-rock-showcase-their-unique-charms-in-on-your-ground-posters"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897474wpp/han-hyo-joo-gong-myoung-sung-joon-and-kim-shin-rock-showcase-their-unique-charms-in-on-your-ground-posters",
+          "chars": 3015,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/408/0000331217",
+          "chars": 2440,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-15T08:32:46.600Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b08fce1e2d00.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15165323/on-your-ground-1.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Hyo Joo and Gong Myoung Step Onto the Baseball Field in New On Your Ground Posters",
+      "dek": "The MBC romance introduces four characters with different ambitions ahead of its December 25 premiere.",
+      "body": [
+        "Han Hyo Joo, Gong Myoung, Sung Joon and Kim Shin Rock bring four distinct perspectives to the baseball field in new character posters for MBC's upcoming romance “On Your Ground.”",
+        "The drama follows Kang Hae Hwan, a player whose baseball career is interrupted by a setback. After he meets Seo Hee Seung, a former lawyer working as an agent, he begins pursuing a return to the field, Soompi reported.",
+        "Han plays the competitive and determined Hee Seung, who appears smiling as she tosses a baseball into the air. Her poster presents an agent confident in her ability to help the people who put their trust in her.",
+        "Gong's Hae Hwan faces the camera in a Miracles cap, holding a glove. His poster centers on his desire to play again, a longing that carries particular weight for a character whose life has revolved around baseball.",
+        "Sung plays Yoon Yi Seok, the Miracles' ace pitcher, who worked his way up after years in the minor leagues. His poster captures his competitive drive, with his eyes visible above his glove. Kim appears separately as Dong Chi Young, the CEO of sports agency Donghaeng, sitting in the stadium stands with an agency folder.",
+        "Kim has described trust as a defining value for Chi Young, who believes in taking responsibility for the people she chooses to support. The four characters' different outlooks will shape their relationships as the drama explores dreams and connection through baseball.",
+        "“On Your Ground” premieres on December 25 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Meet the four characters stepping onto the field in “On Your Ground.” Read HallyuScope for a closer look at their posters and the upcoming romance.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#KimShinRock"
+      ],
+      "seoDescription": "Han Hyo Joo and Gong Myoung lead the new character posters for MBC romance On Your Ground, premiering December 25. Meet the four central characters.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "d6c03223ec30",
+      "createdAt": "2026-12-15T08:33:08.458Z",
+      "status": "published",
+      "publishedAt": "2026-12-15T08:33:08.458Z",
+      "sourcePublishedAt": "2026-12-15T07:34:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ryu-seung-ryong-and-park-hae-joon-protect-a-calf-in-cattle-run-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Ryu Seung Ryong And Park Hae Joon Team Up To Protect A Calf In Teaser For “Cattle Run”",
+        "url": "https://www.soompi.com/article/1897411wpp/watch-ryu-seung-ryong-and-park-hae-joon-team-up-to-protect-a-calf-in-teaser-for-cattle-run"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897411wpp/watch-ryu-seung-ryong-and-park-hae-joon-team-up-to-protect-a-calf-in-teaser-for-cattle-run",
+          "chars": 1338,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/421/0009345090",
+          "chars": 781,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The film received favorable audience reactions after being screened at the 31st Busan International Film Festival."
+        ],
+        "checkedAt": "2026-12-15T08:33:08.457Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d6c03223ec30.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15131343/cattle-run-1_8cb420.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Ryu Seung Ryong and Park Hae Joon Protect a Calf in 'Cattle Run' Teaser",
+      "dek": "The actors play estranged brothers brought together by a village crisis in the upcoming film, which opens in theaters on January 13, 2027.",
+      "body": [
+        "Ryu Seung Ryong and Park Hae Joon are brothers with a shared secret in the new poster and teaser for “Cattle Run.”",
+        "The film follows Man Soo, played by Ryu, and his younger brother Byung Soo, played by Park, who have not spoken to each other in 30 years. When a crisis hits their village, they join forces to protect Jang Soo, a calf born amid the turmoil.",
+        "In the poster, Jang Soo stands between the brothers, with Man Soo wearing a blank expression and Byung Soo looking displeased. The accompanying tagline hints that the secret they share could change their relationship.",
+        "The teaser opens with Byung Soo confronting his older brother. It also shows Man Soo making a shocking discovery at night, while veterinarian Jung Hoon, played by Ong Seong Wu, questions whether there is another way forward. As the village falls into chaos, the brothers set aside their differences to look after the calf.",
+        "“Cattle Run” is a remake of Grímur Hákonarson’s “Rams” and is directed by Kim Ji Hyun. The film is set to open in theaters on January 13, 2027."
+      ],
+      "socialCaption": "Two estranged brothers find a reason to work together in the new “Cattle Run” teaser. Read on HallyuScope for the cast and release details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CattleRun",
+        "#RyuSeungRyong",
+        "#ParkHaeJoon",
+        "#OngSeongWu"
+      ],
+      "seoDescription": "Ryu Seung Ryong and Park Hae Joon play estranged brothers protecting a calf in the new teaser for Korean film Cattle Run, opening January 13, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "cb425d797d75",
       "createdAt": "2026-12-15T07:31:54.114Z",
