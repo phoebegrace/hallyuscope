@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-16T10:02:16.670Z",
+  "updatedAt": "2026-12-16T11:02:01.009Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c870404f5a4a",
+      "createdAt": "2026-12-16T11:02:00.547Z",
+      "status": "published",
+      "publishedAt": "2026-12-16T11:02:00.547Z",
+      "sourcePublishedAt": "2026-12-16T10:49:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-jimin-donates-100-million-won-for-students-in-south-chungcheong",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS’s Jimin Makes Generous Donation To Support Students In Need",
+        "url": "https://www.soompi.com/article/1897939wpp/btss-jimin-makes-generous-donation-to-support-students-in-need"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897939wpp/btss-jimin-makes-generous-donation-to-support-students-in-need",
+          "chars": 1476,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/433/0000133263",
+          "chars": 556,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a letter of appreciation on behalf of Superintendent Lee Byung Do",
+          "Jimin's seventh donation to a provincial or metropolitan education office"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-16T11:02:00.545Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c870404f5a4a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16194856/jimin-2026.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "BTS' Jimin Donates 100 Million Won for Students in South Chungcheong",
+      "dek": "The gift will help the province expand scholarships for students facing financial difficulties.",
+      "body": [
+        "BTS member Jimin has donated 100 million won, approximately $73,700, to support students in South Chungcheong Province, Soompi reports.",
+        "The South Chungcheong Provincial Office of Education announced the donation on December 16. The money will go to the South Chungcheong Education Love Scholarship Foundation, which supports students facing financial difficulties with their studies and living expenses.",
+        "The foundation plans to use the contribution to expand its scholarship program from 334 recipients this year to 433 next year. The increase will support 99 additional students across kindergarten, elementary school, middle school and high school.",
+        "The education office sent Jimin a letter of appreciation on behalf of Superintendent Lee Byung Do. Lee thanked the singer on behalf of the students and said the scholarship program would be managed to help give them hope and courage.",
+        "The contribution is Jimin's seventh donation to a provincial or metropolitan education office. He began in 2019 with a 100 million won gift to the Busan Metropolitan City Office of Education, then gave the same amount to the education offices of South Jeolla, Gangwon, North Chungcheong, South Gyeongsang and North Jeolla provinces."
+      ],
+      "socialCaption": "BTS' Jimin has donated 100 million won to support students in South Chungcheong. Read on HallyuScope to see how the scholarship program will expand.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Jimin",
+        "#BTS",
+        "#SouthChungcheong",
+        "#JiminDonation"
+      ],
+      "seoDescription": "BTS' Jimin donates 100 million won to support South Chungcheong students, helping expand a scholarship program to 433 recipients next year.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "31bb61a4f2ea",
       "createdAt": "2026-12-16T10:02:16.102Z",
