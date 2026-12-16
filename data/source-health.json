@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:00:46.767Z",
+  "updatedAt": "2026-12-16T19:01:24.474Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 71
+      "ms": 115
     },
     {
       "source": "JYP Entertainment",
@@ -17,7 +17,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": true,
       "count": 15,
-      "ms": 483
+      "ms": 1050
     },
     {
       "source": "Soompi",
@@ -25,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 301
+      "ms": 321
     },
     {
       "source": "Kpopmap",
@@ -33,15 +33,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 266
+      "ms": 235
     },
     {
       "source": "Google News · K-pop",
       "url": "https://news.google.com/rss/search?q=K-pop+when%3A7d&hl=en-PH&gl=PH&ceid=PH%3Aen",
-      "sourceClass": "publisher",
-      "ok": true,
-      "count": 100,
-      "ms": 583
+      "ok": false,
+      "count": 0,
+      "ms": 589,
+      "error": "429 Too Many Requests for https://news.google.com/rss/search?q=K-pop+when%3A7d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
       "source": "Google News · PH concerts",
@@ -49,7 +49,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 67,
-      "ms": 692
+      "ms": 516
     },
     {
       "source": "Google News · PH shows",
@@ -57,7 +57,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 427
+      "ms": 591
     },
     {
       "source": "Google News · PH announcements",
@@ -65,7 +65,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 63,
-      "ms": 481
+      "ms": 723
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +73,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 493
+      "ms": 614
     }
   ]
 }
