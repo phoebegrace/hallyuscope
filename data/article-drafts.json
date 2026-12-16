@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-16T11:02:01.009Z",
+  "updatedAt": "2026-12-16T12:01:48.230Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8470648bb8d8",
+      "createdAt": "2026-12-16T12:01:47.765Z",
+      "status": "published",
+      "publishedAt": "2026-12-16T12:01:47.765Z",
+      "sourcePublishedAt": "2026-12-16T11:11:43.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "koo-kyo-hwan-meets-a-giant-robot-in-seeking-the-king-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Koo Kyo Hwan Discovers A Giant Robot Awakening In His Village In Upcoming Film “Seeking The King”",
+        "url": "https://www.soompi.com/article/1897841wpp/watch-koo-kyo-hwan-discovers-a-giant-robot-awakening-in-his-village-in-upcoming-film-seeking-the-king"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897841wpp/watch-koo-kyo-hwan-discovers-a-giant-robot-awakening-in-his-village-in-upcoming-film-seeking-the-king",
+          "chars": 1999,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/629/0000562129",
+          "chars": 1337,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "This is the first teaser for “Seeking the King.”"
+        ],
+        "copiedPhrases": [
+          "the story follows doctor Kim Do Jin and the residents of a village in the demilitarized zone as they encounter a mysterious giant being"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-16T12:01:47.764Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8470648bb8d8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16201136/seeking-the-king-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Koo Kyo Hwan Meets a Giant Robot in 'Seeking the King' Teaser",
+      "dek": "The sci-fi film, set in a Korean village in 1980, will open during the Lunar New Year holiday in February 2027.",
+      "body": [
+        "Koo Kyo Hwan encounters an unexpected visitor in the first teaser for “Seeking the King,” a sci-fi film heading to theaters during the Lunar New Year holiday in February 2027.",
+        "Soompi reported that the film's distributor announced the release plans on December 16 alongside a new poster and teaser. Set in the summer of 1980, the story follows doctor Kim Do Jin and the residents of a village in the demilitarized zone as they encounter a mysterious giant being.",
+        "The teaser begins with a fireball crossing the sky before turning to the quiet landscape of Punchbowl in Yanggu. A villager recalls a story about a huge rock that struck the ground, while other voices suggest that a target is hidden nearby.",
+        "Deep in the mountains behind the village, a giant robotic eye lights up. Do Jin, played by Koo, comes face to face with the being and gives it the name Cheol Yi. Later scenes show the village thrown into commotion as word of the robot spreads. The teaser closes with Do Jin urgently reporting its arrival over the phone.",
+        "The accompanying poster shows Do Jin appearing to examine the mysterious being in a forest. Won Shin Yeon directs the film, whose cast also includes Yoo Jae Myung, Seohyun, Park Ye Rin, Park Myung Hoon, Yoo Sung Joo and Eric Roberts."
+      ],
+      "socialCaption": "Koo Kyo Hwan meets a giant robot in the first teaser for “Seeking the King.” Read on HallyuScope for the release plans and a closer look at the film.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SeekingTheKing",
+        "#KooKyoHwan",
+        "#Seohyun",
+        "#YooJaeMyung"
+      ],
+      "seoDescription": "Koo Kyo Hwan meets a giant robot in the teaser for sci-fi film Seeking the King, set to open during the Lunar New Year holiday in February 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c870404f5a4a",
       "createdAt": "2026-12-16T11:02:00.547Z",
