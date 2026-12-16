@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-15T23:02:08.794Z",
+  "updatedAt": "2026-12-16T00:02:03.937Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "009948cf0f9b",
+      "createdAt": "2026-12-16T00:02:03.232Z",
+      "status": "published",
+      "publishedAt": "2026-12-16T00:02:03.232Z",
+      "sourcePublishedAt": "2026-12-15T23:55:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "rescene-leads-december-idol-group-brand-rankings-for-fourth-straight-month",
+      "source": {
+        "publisher": "Soompi",
+        "title": "December Idol Group Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1897665wpp/december-idol-group-brand-reputation-rankings-announced-6"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897665wpp/december-idol-group-brand-reputation-rankings-announced-6",
+          "chars": 1473,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-16T00:02:03.231Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/009948cf0f9b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16084948/RESCENE-BTS-ATEEZ.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "RESCENE leads December idol group brand rankings for fourth straight month",
+      "dek": "BTS and ATEEZ held second and third place, while aespa rose to fourth in the Korean Business Research Institute's latest rankings.",
+      "body": [
+        "RESCENE topped the Korean Business Research Institute's December brand reputation rankings for idol groups, marking the group's fourth consecutive month at No. 1, Soompi reported.",
+        "The group recorded a brand reputation index of 7,314,194. BTS remained in second place with 6,591,065, followed by ATEEZ in third with 4,530,904. ATEEZ's score rose 0.22 percent from November.",
+        "aespa climbed to fourth with an index of 2,925,950, up 17.94 percent from the previous month. ILLIT rounded out the top five with a score of 2,825,361.",
+        "The institute based the rankings on data collected from November 16 to December 16, examining consumer participation, media coverage, interaction and community awareness across idol groups.",
+        "In RESCENE's keyword analysis, prominent phrases included “concert,” “national tour” and “album.” Leading related terms included “communicate,” “sold out” and “advertise.” The group's positivity analysis registered 93.48 percent positive reactions."
+      ],
+      "socialCaption": "RESCENE holds the top spot for a fourth month, with BTS and ATEEZ close behind. Read on HallyuScope for the top five and their scores.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RESCENE",
+        "#BTS",
+        "#ATEEZ",
+        "#aespa"
+      ],
+      "seoDescription": "RESCENE tops December's idol group brand reputation rankings for a fourth month, followed by BTS, ATEEZ, aespa and ILLIT in the top five.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "f80a54699949",
       "createdAt": "2026-12-15T23:01:49.921Z",
