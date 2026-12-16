@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-12-16T02:01:42.421Z",
+  "updatedAt": "2026-12-16T03:02:08.104Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "be321c9f16a7",
+      "createdAt": "2026-12-16T03:02:07.550Z",
+      "status": "published",
+      "publishedAt": "2026-12-16T03:02:07.550Z",
+      "sourcePublishedAt": "2026-12-16T02:56:34.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "shin-jae-ha-joins-cast-of-sbs-romance-drama-flowers-are-bait",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Shin Jae Ha Confirmed To Join Woo Do Hwan, Chae Soo Bin, And Red Velvet’s Kim Ye Rim In New Drama",
+        "url": "https://www.soompi.com/article/1897683wpp/shin-jae-ha-confirmed-to-join-woo-do-hwan-chae-soo-bin-and-red-velvets-kim-ye-rim-in-new-drama"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897683wpp/shin-jae-ha-confirmed-to-join-woo-do-hwan-chae-soo-bin-and-red-velvets-kim-ye-rim-in-new-drama",
+          "chars": 1711,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001310707",
+          "chars": 575,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a tree doctor who does not believe in love",
+          "Yi Yeon's only male friend and a doctor who runs a hospital for local residents"
+        ],
+        "missingKeyFacts": [
+          "The drama is described as a black romance.",
+          "Kwon Chae Woo is a congenital psychopath."
+        ],
+        "checkedAt": "2026-12-16T03:02:07.549Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/be321c9f16a7.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16102825/shin-jae-ha-chae-soo-bin-woo-do-hwan-yeri.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Shin Jae Ha Joins Cast of SBS Romance Drama Flowers Are Bait",
+      "dek": "The actor will play Chae Soo Bin's longtime friend in the 2027 drama, alongside Woo Do Hwan and Red Velvet's Kim Ye Rim.",
+      "body": [
+        "Shin Jae Ha has joined the cast of the upcoming SBS drama \"Flowers Are Bait,\" a romance based on a web novel. The series is scheduled to premiere in 2027.",
+        "His casting was confirmed on December 16, following the earlier announcements that Woo Do Hwan, Chae Soo Bin and Red Velvet member Kim Ye Rim, also known as Yeri, would star in the drama.",
+        "Woo plays Kwon Chae Woo, an elite executive who was born unable to feel love. Chae plays So Yi Yeon, a tree doctor who does not believe in love and nearly died because of him. The story follows their precarious living arrangement.",
+        "Shin will portray Lee Joo Hyun, Yi Yeon's only male friend and a doctor who runs a hospital for local residents. Intelligent and warm, Joo Hyun has known Yi Yeon since childhood. Her decision to live with Chae Woo draws him into a complicated emotional situation.",
+        "Kim plays Seo Ha Yoon, the only daughter of a wealthy National Assembly member who has served multiple terms. Shin's previous screen credits include \"Taxi Driver 2,\" \"Crash Course in Romance,\" \"Evilive\" and \"Still Shining.\""
+      ],
+      "socialCaption": "Shin Jae Ha is joining Woo Do Hwan, Chae Soo Bin and Kim Ye Rim in a new SBS drama. Read on HallyuScope for the cast and character details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ShinJaeHa",
+        "#WooDoHwan",
+        "#ChaeSooBin",
+        "#KimYeRim"
+      ],
+      "seoDescription": "Shin Jae Ha joins Woo Do Hwan, Chae Soo Bin and Kim Ye Rim in Flowers Are Bait, an SBS romance drama set to premiere in 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "009948cf0f9b",
       "createdAt": "2026-12-16T00:02:03.232Z",
