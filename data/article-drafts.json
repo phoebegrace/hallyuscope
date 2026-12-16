@@ -1,8 +1,69 @@
 {
-  "updatedAt": "2026-12-16T09:01:56.063Z",
+  "updatedAt": "2026-12-16T10:02:16.670Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "31bb61a4f2ea",
+      "createdAt": "2026-12-16T10:02:16.102Z",
+      "status": "published",
+      "publishedAt": "2026-12-16T10:02:16.102Z",
+      "sourcePublishedAt": "2026-12-16T09:55:28.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cube-entertainment-threatens-legal-action-over-fabricated-ai-content-of-i-dle-members",
+      "source": {
+        "publisher": "Soompi",
+        "title": "i-dle’s Agency Warns Of Legal Action Against AI-Generated Fake Content Of Members",
+        "url": "https://www.soompi.com/article/1897930wpp/i-dles-agency-warns-of-legal-action-against-ai-generated-fake-content-of-members"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897930wpp/i-dles-agency-warns-of-legal-action-against-ai-generated-fake-content-of-members",
+          "chars": 1807,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "images and related content created or manipulated with AI to appear as genuine depictions of the members",
+          "infringes on the artists' reputation and personality rights and could harm their public standing and legitimate interests",
+          "the creation, posting and distribution of the content"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-16T10:02:16.100Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/31bb61a4f2ea.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16185521/idle-2026-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "CUBE Entertainment threatens legal action over fabricated AI content of i-dle members",
+      "dek": "The agency says it is collecting evidence and demanding the removal of manipulated content made to look like authentic images of the group.",
+      "body": [
+        "CUBE Entertainment says it will pursue legal action over fabricated AI-generated content depicting members of i-dle, as the agency calls for the material to be removed from the internet.",
+        "In a statement reported by Soompi, CUBE said it had identified images and related content created or manipulated with AI to appear as genuine depictions of the members. The agency said the material was being created and circulated online.",
+        "CUBE said the content infringes on the artists' reputation and personality rights and could harm their public standing and legitimate interests. It warned that creating and distributing false material could constitute defamation or an infringement of personality rights, potentially resulting in civil and criminal liability.",
+        "The agency said it is gathering evidence about the posts and their authors. After consulting with legal counsel, it plans to take necessary measures against those responsible, including civil and criminal legal action.",
+        "CUBE also demanded an immediate end to the creation, posting and distribution of the content and called for existing uploads to be deleted promptly. It said it would consider the severity and circumstances of each case if the activity continues or happens again, while continuing to monitor for content affecting its artists."
+      ],
+      "socialCaption": "CUBE Entertainment is gathering evidence over fabricated AI content depicting i-dle members. Read more about the agency's response on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#idle",
+        "#CUBEEntertainment",
+        "#AIGeneratedContent",
+        "#ArtistProtection"
+      ],
+      "seoDescription": "CUBE Entertainment says it is collecting evidence and plans legal action over fabricated AI-generated content depicting i-dle members online.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a9c3de29e16e",
       "createdAt": "2026-12-16T07:00:04.240Z",
