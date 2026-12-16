@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-16T06:01:44.517Z",
+  "updatedAt": "2026-12-16T07:00:04.715Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a9c3de29e16e",
+      "createdAt": "2026-12-16T07:00:04.240Z",
+      "status": "published",
+      "publishedAt": "2026-12-16T07:00:04.240Z",
+      "sourcePublishedAt": "2026-12-16T06:28:46.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-plays-a-painter-and-a-vampire-hunter-in-portraits-of-delusion",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Seon Ho Takes On Dual Roles As Painter And Vampire Hunter In New Drama “Portraits Of Delusion”",
+        "url": "https://www.soompi.com/article/1897771wpp/kim-seon-ho-takes-on-dual-roles-as-painter-and-vampire-hunter-in-new-drama-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897771wpp/kim-seon-ho-takes-on-dual-roles-as-painter-and-vampire-hunter-in-new-drama-portraits-of-delusion",
+          "chars": 2685,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/117/0004133563",
+          "chars": 1484,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-16T07:00:04.239Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a9c3de29e16e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/16125318/portraits-of-delusion-7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Seon Ho Plays a Painter and a Vampire Hunter in Portraits of Delusion",
+      "dek": "New character stills offer a look at Kim's two roles in the webtoon-based mystery starring Suzy.",
+      "body": [
+        "Kim Seon Ho takes on two contrasting roles in the upcoming Disney+ series “Portraits of Delusion,” playing a painter drawn to a mysterious woman and a vampire hunter who crosses her path.",
+        "Set in 1935 Gyeongseong, the mystery thriller follows artist Yun Iho after he is hired to paint Song Jeong Hwa, played by Suzy. Song has stayed out of public view for more than half a century, and Yun begins to uncover her secrets as he spends time with her.",
+        "Kim also plays Cheng Jinlin, a vampire hunter and leader within a secret organization. Cheng meets Song by chance and eventually joins forces with her, according to Soompi.",
+        "The newly released stills highlight the difference between Kim's characters. One shows Yun with a paintbrush among canvases, while another captures him listening to Song in her garden. Cheng appears in a separate image aiming a rifle.",
+        "To prepare for the roles, Kim practiced painting and performed horseback riding and action scenes himself. He said he used different gazes and facial expressions to distinguish Yun's more vulnerable side from Cheng's strength.",
+        "Director Han Jae Rim praised Kim's range, describing him as an actor with both a gentle image and a darker charm. Based on a webtoon, “Portraits of Delusion” premieres January 6, 2027."
+      ],
+      "socialCaption": "Kim Seon Ho plays two very different characters opposite Suzy in Portraits of Delusion. Read on HallyuScope for a look at his roles and the new stills.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimSeonHo",
+        "#Suzy",
+        "#PortraitsOfDelusion",
+        "#KDrama"
+      ],
+      "seoDescription": "Kim Seon Ho plays a painter and vampire hunter in Portraits of Delusion. See what new stills reveal about the Disney+ mystery starring Suzy.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "be321c9f16a7",
       "createdAt": "2026-12-16T03:02:07.550Z",
