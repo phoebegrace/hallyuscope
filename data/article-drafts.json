@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-17T05:31:49.449Z",
+  "updatedAt": "2026-12-17T06:03:24.461Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "0f3883a65a12",
+      "createdAt": "2026-12-17T06:03:23.921Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T06:03:23.921Z",
+      "sourcePublishedAt": "2026-12-17T05:32:47.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "nct-s-taeyong-sets-2027-asia-tour-and-prepares-new-solo-album",
+      "source": {
+        "publisher": "Soompi",
+        "title": "NCT’s Taeyong Announces Solo Asia Tour + New Solo Album In 2027",
+        "url": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
+          "chars": 1143,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/445/0000499064",
+          "chars": 756,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Domestic fan club presales begin December 21 at 8 p.m. KST, followed by global presales on December 22 and general sales on December 23."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T06:03:23.920Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0f3883a65a12.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17143007/nct-taeyong-2027-tour.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "NCT's Taeyong Sets 2027 Asia Tour and Prepares New Solo Album",
+      "dek": "The nine-show TY TRACK II - PA:JANG tour will begin in Seoul in February and conclude in Yokohama in April.",
+      "body": [
+        "NCT's Taeyong has announced a 2027 solo Asia tour, with nine concerts planned across seven cities. He is also preparing a new solo album for the first half of the year, Soompi reports.",
+        "The tour, titled TY TRACK II - PA:JANG, will open with two shows at Ticketlink Live Arena in Seoul's Olympic Park on February 20 and 21. The Seoul concerts will be followed by stops in Macau on March 6, Jakarta on March 20 and Singapore on March 27.",
+        "Taeyong will continue to Bangkok on April 3 and Kaohsiung on April 6. The tour is scheduled to close with two concerts in Yokohama on April 23 and 24.",
+        "Tickets for the Seoul shows will be sold through Ticketlink. Domestic fan club presales begin December 21 at 8 p.m. KST, followed by global presales on December 22 and general sales on December 23.",
+        "The upcoming album will follow Taeyong's full-length release WYLD, on which he participated in producing every track. His Seoul concerts will also incorporate Korean elements into the music and performances, according to a report by MHN."
+      ],
+      "socialCaption": "Taeyong is taking TY TRACK II - PA:JANG across Asia in 2027. Read HallyuScope for the tour dates and Seoul ticket schedule.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Taeyong",
+        "#NCT",
+        "#TYTRACK",
+        "#PAJANG"
+      ],
+      "seoDescription": "NCT's Taeyong announces his 2027 TY TRACK II - PA:JANG Asia tour and a new solo album. See the concert dates and Seoul ticket schedule.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "4c58c7a331a9",
       "createdAt": "2026-12-17T05:31:48.817Z",
