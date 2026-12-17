@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-17T10:03:23.137Z",
+  "updatedAt": "2026-12-17T11:02:11.036Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "853b72445170",
+      "createdAt": "2026-12-17T11:02:10.606Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T11:02:10.606Z",
+      "sourcePublishedAt": "2026-12-17T10:11:15.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hee-ae-and-noh-sang-hyun-s-gold-digger-unveils-first-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hee Ae Begins A Dangerous Romance With Noh Sang Hyun In New Drama &#8220;Gold Digger&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1898120wpp/watch-kim-hee-ae-begins-a-dangerous-romance-with-noh-sang-hyun-in-new-drama-gold-digger-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898120wpp/watch-kim-hee-ae-begins-a-dangerous-romance-with-noh-sang-hyun-in-new-drama-gold-digger-teaser",
+          "chars": 2074,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/609/0001197585",
+          "chars": 1035,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "A Korean remake of the British series of the same name",
+          "You've been that way from the very beginning, at least to me"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T11:02:10.605Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/853b72445170.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17140321/gold-digger.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Hee Ae and Noh Sang Hyun's 'Gold Digger' Unveils First Teaser",
+      "dek": "The mystery romance follows a publishing CEO whose life changes when she meets a younger man with uncertain intentions.",
+      "body": [
+        "Kim Hee Ae and Noh Sang Hyun are at the center of an uneasy romance in the first teaser for the upcoming JTBC drama “Gold Digger,” Soompi reports. The series premieres January 23 at 10:40 p.m. KST.",
+        "A Korean remake of the British series of the same name, “Gold Digger” follows a successful middle-aged woman and the younger man who approaches her. As they grow closer, questions about whether his interest is genuine give way to doubt and misunderstandings between them.",
+        "Kim plays Min Young Joo, the CEO of a publishing company who has spent years building her career. Despite her professional success, she lives with the pain of divorce and finds little excitement in her daily routine. Noh plays Jung Jae Hee, whose arrival marks a change in her life.",
+        "The teaser first shows Young Joo spending time alone, contrasting her isolation with the roles she has fulfilled as a daughter, wife and mother. The mood shifts when Jae Hee, dressed in a tuxedo, sees her simply as a woman.",
+        "“You've been that way from the very beginning, at least to me,” he tells her. Scenes of their growing attachment follow, suggesting both a new chapter for Young Joo and the emotional uncertainty ahead."
+      ],
+      "socialCaption": "Kim Hee Ae and Noh Sang Hyun's new drama begins with an intriguing encounter. Read more about the first Gold Digger teaser on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoldDigger",
+        "#KimHeeAe",
+        "#NohSangHyun",
+        "#JTBCDrama"
+      ],
+      "seoDescription": "Kim Hee Ae and Noh Sang Hyun star in the first teaser for JTBC's Gold Digger, a mystery romance premiering January 23 at 10:40 p.m. KST.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "2e256665d5fa",
       "createdAt": "2026-12-17T10:02:02.345Z",
