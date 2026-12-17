@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-17T04:32:22.068Z",
+  "updatedAt": "2026-12-17T05:31:49.449Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "4c58c7a331a9",
+      "createdAt": "2026-12-17T05:31:48.817Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T05:31:48.817Z",
+      "sourcePublishedAt": "2026-12-17T04:39:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "yoon-kyung-ho-and-kim-hye-yoon-team-up-in-new-teen-cop-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Yoon Kyung Ho And Kim Hye Yoon Learn To Work Together Despite Their Hilarious Age Mix-Up In “Teen Cop”",
+        "url": "https://www.soompi.com/article/1898101wpp/yoon-kyung-ho-and-kim-hye-yoon-learn-to-work-together-despite-their-hilarious-age-mix-up-in-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898101wpp/yoon-kyung-ho-and-kim-hye-yoon-learn-to-work-together-despite-their-hilarious-age-mix-up-in-teen-cop",
+          "chars": 1932,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/408/0000331478",
+          "chars": 1208,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "become entangled in an unexpected incident",
+          "hip-hop-inspired looks for their investigation"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T05:31:48.816Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4c58c7a331a9.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17133828/teen-cop-3-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Yoon Kyung Ho and Kim Hye Yoon Team Up in New ‘Teen Cop’ Stills",
+      "dek": "The comedy-action film pairs a mature-looking high school student with a youthful detective working undercover.",
+      "body": [
+        "Yoon Kyung Ho and Kim Hye Yoon make an unlikely investigative duo in two new stills from the upcoming film “Teen Cop,” which opens in theaters on January 13, 2027.",
+        "As reported by Soompi, the comedy-action film follows 19-year-old student Gyu Jin, played by Yoon, and 30-year-old detective Hee Yeon, played by Kim, after they become entangled in an unexpected incident. Despite their 11-year age gap, their appearances often lead people to mistake Gyu Jin for an adult and Hee Yeon for a high school student.",
+        "One image shows the pair walking home after evening self-study, both dressed in school uniforms. While Gyu Jin is the actual student, Hee Yeon is wearing her uniform as part of an undercover investigation.",
+        "In the second still, they adopt hip-hop-inspired looks for their investigation. Hee Yeon wears pigtails and smoky makeup, while Gyu Jin sports a patterned orange jacket and bandana.",
+        "The characters start out wary of one another and frequently clash, but gradually learn to cooperate. Their contrasting experiences also give them common ground: Gyu Jin is accustomed to being taken for an adult, while Hee Yeon is frustrated by being mistaken for a teenager.",
+        "Directed by Yang Jun Ho, “Teen Cop” also features Lee Seo Hwan and Yoo Su Bin."
+      ],
+      "socialCaption": "A student and an undercover detective form an unlikely team in “Teen Cop.” Read on HallyuScope for a closer look at the new stills.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#YoonKyungHo",
+        "#KimHyeYoon",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "Yoon Kyung Ho and Kim Hye Yoon play an unlikely investigative pair in new stills from the comedy-action film Teen Cop, opening January 13, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "882ce53c132c",
       "createdAt": "2026-12-17T04:32:21.580Z",
