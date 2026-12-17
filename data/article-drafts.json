@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-17T08:01:01.500Z",
+  "updatedAt": "2026-12-17T09:01:25.986Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "367284ce9a33",
+      "createdAt": "2026-12-17T09:01:25.476Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T09:01:25.476Z",
+      "sourcePublishedAt": "2026-12-17T08:54:38.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-nara-and-kim-hye-yoon-share-lighter-moments-in-good-partner-2-making-of-video",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Jang Nara, Kim Hye Yoon, And More Have Fun Between Takes On Set Of “Good Partner 2”",
+        "url": "https://www.soompi.com/article/1898053wpp/watch-jang-nara-kim-hye-yoon-and-more-have-fun-between-takes-on-set-of-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898053wpp/watch-jang-nara-kim-hye-yoon-and-more-have-fun-between-takes-on-set-of-good-partner-2",
+          "chars": 1609,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "jokes with Yuna as they rehearse a dining scene"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T09:01:25.474Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/367284ce9a33.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17120901/good-partner-9.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Nara and Kim Hye Yoon share lighter moments in 'Good Partner 2' making-of video",
+      "dek": "The SBS drama's latest behind-the-scenes video follows its cast from courtroom filming to playful rehearsals.",
+      "body": [
+        "Jang Nara and Kim Hye Yoon are showing a different side of the “Good Partner 2” set in a newly released making-of video, Soompi reports.",
+        "The SBS drama follows star divorce lawyer Cha Eun Kyung, played by Jang Nara, and experienced attorney Kang Hye Seong, played by Kim Hye Yoon, as they become each other's partners. The new footage captures the cast at work and relaxing between takes.",
+        "During filming for a courtroom scene, Jang Nara and Kim Hye Yoon are joined by Ji Seung Hyun and Park Hae Jin. While the four stay focused during the scene, they spend their breaks chatting, laughing and recording videos together.",
+        "The video also follows Jang Nara with Ji Seung Hyun, who plays her on-screen husband, and Yuna, who plays their daughter. Jang Nara jokes with Yuna as they rehearse a dining scene, then shares another playful moment with her when Yuna explores Cha Eun Kyung's office.",
+        "Jang Nara and Ji Seung Hyun also joke while practicing their lines, before turning their attention to the emotional scenes being filmed. The next episode of “Good Partner 2” is scheduled to air December 18 at 9:50 p.m. KST."
+      ],
+      "socialCaption": "The cast of Good Partner 2 brings plenty of laughter between takes. Read on HallyuScope for a look at the new making-of video.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#JiSeungHyun"
+      ],
+      "seoDescription": "Jang Nara and Kim Hye Yoon join their Good Partner 2 co-stars for courtroom filming and playful rehearsals in a new behind-the-scenes video from SBS.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "6a1793a640a0",
       "createdAt": "2026-12-17T07:02:11.736Z",
