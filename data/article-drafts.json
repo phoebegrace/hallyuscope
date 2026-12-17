@@ -1,8 +1,75 @@
 {
-  "updatedAt": "2026-12-17T03:31:49.142Z",
+  "updatedAt": "2026-12-17T04:32:22.068Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "882ce53c132c",
+      "createdAt": "2026-12-17T04:32:21.580Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T04:32:21.580Z",
+      "sourcePublishedAt": "2026-12-17T04:14:31.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "seeking-the-king-stills-introduce-koo-kyo-hwan-and-seohyun-s-village-life",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Koo Kyo Hwan, Seohyun, Yoo Jae Myung, And Park Myung Hoon’s Quiet Rural Lives Take An Unusual Turn In “Seeking The King”",
+        "url": "https://www.soompi.com/article/1898070wpp/koo-kyo-hwan-seohyun-yoo-jae-myung-and-park-myung-hoons-quiet-rural-lives-take-an-unusual-turn-in-seeking-the-king"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898070wpp/koo-kyo-hwan-seohyun-yoo-jae-myung-and-park-myung-hoons-quiet-rural-lives-take-an-unusual-turn-in-seeking-the-king",
+          "chars": 2355,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/629/0000562695",
+          "chars": 1117,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "look up at a mysterious presence",
+          "searches the forest at night with a flashlight",
+          "in front of a pile of rusty scrap metal"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T04:32:21.578Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/882ce53c132c.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17131351/seeking-the-king-1-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "‘Seeking the King’ Stills Introduce Koo Kyo Hwan and Seohyun’s Village Life",
+      "dek": "The sci-fi film follows a doctor and his neighbors as a giant visitor arrives in a village near the DMZ in 1980.",
+      "body": [
+        "Koo Kyo Hwan and Girls’ Generation’s Seohyun settle into life at a rural health center in new stills from the upcoming sci-fi film “Seeking the King.” Their characters are among the residents whose lives take an unexpected turn when a mysterious giant comes to their village.",
+        "Directed by Won Shin Yeon, the film is set in Punchbowl Village in Yanggu, Gangwon Province, in the summer of 1980. Koo plays military doctor Kim Do Jin, while Seohyun stars as nurse Jung Ae. Yoo Jae Myung plays Jung Ae’s father, Joo Bok, and Park Myung Hoon takes the role of Kwan Woo, a commander at a nearby military unit.",
+        "The 10 newly released images include Do Jin’s first meeting with Jung Ae at the health center. Others show him looking startled at a window and hiding in the forest. In one forest scene, he and young villager Deok Jin, played by Park Ye Rin, look up at a mysterious presence.",
+        "Jung Ae is pictured caring for patients alongside Do Jin. Elsewhere, Joo Bok searches the forest at night with a flashlight and speaks animatedly to Kwan Woo in front of a pile of rusty scrap metal. Another still shows the commander smiling from a jeep.",
+        "“Seeking the King” is scheduled to open during the Lunar New Year holiday in February 2027."
+      ],
+      "socialCaption": "Koo Kyo Hwan and Seohyun face an unusual arrival in “Seeking the King.” Read on HallyuScope for a closer look at the new stills and cast.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SeekingTheKing",
+        "#KooKyoHwan",
+        "#Seohyun",
+        "#YooJaeMyung"
+      ],
+      "seoDescription": "New Seeking the King stills introduce Koo Kyo Hwan and Seohyun as villagers facing a mysterious giant in the upcoming Korean sci-fi film.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8470648bb8d8",
       "createdAt": "2026-12-16T12:01:47.765Z",
