@@ -1,8 +1,258 @@
 {
-  "updatedAt": "2026-12-17T09:01:25.986Z",
+  "updatedAt": "2026-12-17T10:03:23.137Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "2e256665d5fa",
+      "createdAt": "2026-12-17T10:02:02.345Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T10:02:02.345Z",
+      "sourcePublishedAt": "2026-12-17T09:48:02.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "hwang-jung-min-and-yum-jung-ah-take-on-artifact-smugglers-in-mission-cross-2-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Hwang Jung Min, Yum Jung Ah, And More Get Swept Up In Cultural Artifacts Smuggling Case In “Mission: Cross 2”",
+        "url": "https://www.soompi.com/article/1898108wpp/hwang-jung-min-yum-jung-ah-and-more-get-swept-up-in-cultural-artifacts-smuggling-case-in-mission-cross-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898108wpp/hwang-jung-min-yum-jung-ah-and-more-get-swept-up-in-cultural-artifacts-smuggling-case-in-mission-cross-2",
+          "chars": 2225,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T10:02:02.344Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2e256665d5fa.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17143902/mission-cross.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Hwang Jung Min and Yum Jung Ah Take On Artifact Smugglers in 'Mission: Cross 2' Stills",
+      "dek": "The Netflix sequel reunites the on-screen couple for a mission to stop the smuggling of Korean cultural artifacts.",
+      "body": [
+        "Hwang Jung Min and Yum Jung Ah are back on a mission in new stills from Netflix's “Mission: Cross 2,” which follows their characters as they try to keep Korea's cultural artifacts out of smugglers' hands.",
+        "Hwang returns as Park Kang Mu, a former secret agent who became a househusband while concealing his past from his wife, violent crimes detective Mi Seon, played by Yum. In the sequel, the couple are sent to a rural village after a major mistake during an operation.",
+        "The newly released images show the pair sharing a tender moment in the village, as well as walking together with weapons. Other stills bring members of Team Cross into the investigation, including black market dealer Doo Chil, played by Lim Sung Jae, and Sang Woong, played by Jung Man Sik.",
+        "Cha In Pyo appears as the President, who gives instructions to his Chief Secretary, played by Kim Guk Hee. The opposing side is led by In Hak, played by Yoon Kyung Ho, whose organization plans to smuggle cultural assets overseas.",
+        "The stills also offer glimpses of the team exploring by torchlight and action involving shields and arrows. One image shows Mi Seon in combat gear confronting In Hak.",
+        "“Mission: Cross 2” is set to premiere on Netflix on December 25."
+      ],
+      "socialCaption": "Hwang Jung Min and Yum Jung Ah are back in action. Read on HallyuScope for a look at the new Mission: Cross 2 stills and the cast joining their mission.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MissionCross2",
+        "#HwangJungMin",
+        "#YumJungAh",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "New Mission: Cross 2 stills show Hwang Jung Min and Yum Jung Ah facing artifact smugglers in the Netflix sequel, set to premiere on December 25.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "70222455d714",
+      "createdAt": "2026-12-17T10:02:29.104Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T10:02:29.104Z",
+      "sourcePublishedAt": "2026-12-17T09:42:54.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cha-seung-won-and-kim-do-hoon-hunt-an-nis-traitor-in-retired-personnel-management-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Cha Seung Won And Kim Do Hoon Team Up To Catch A Traitor In “Retired Personnel Management” Teaser",
+        "url": "https://www.soompi.com/article/1898193wpp/watch-cha-seung-won-and-kim-do-hoon-team-up-to-catch-a-traitor-in-retired-personnel-management-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898193wpp/watch-cha-seung-won-and-kim-do-hoon-team-up-to-catch-a-traitor-in-retired-personnel-management-teaser",
+          "chars": 2211,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001310936",
+          "chars": 758,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a once legendary National Intelligence Service black agent who now runs a neighborhood car wash",
+          "a traitor within the NIS, known as Hyde, comes to light. Hyde previously colluded with a drug trafficking organization"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T10:02:29.104Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/70222455d714.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17184246/Retired-Personnel-Management-teaser-3.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Cha Seung Won and Kim Do Hoon Hunt an NIS Traitor in Retired Personnel Management Teaser",
+      "dek": "The tvN drama pairs a retired black agent with a demoted field agent for a secret mission that begins with a headbutt.",
+      "body": [
+        "Cha Seung Won and Kim Do Hoon are an unlikely team in a new highlight video for tvN's upcoming drama \"Retired Personnel Management,\" set to premiere on January 4, 2027.",
+        "Cha plays Kim Chul Soo, a once legendary National Intelligence Service black agent who now runs a neighborhood car wash. Kim Do Hoon plays Go Yo Han, an agent whose dream of becoming a heroic spy takes a hit when his overenthusiasm ruins an operation. He is subsequently demoted to the Retired Agents Management Team.",
+        "Their first encounter makes things worse for Go Yo Han. A headbutt from Kim Chul Soo costs him a chance to return to field duty, and he is then assigned to supervise the retired agent. Go Yo Han keeps demanding an explanation, but Kim Chul Soo refuses to acknowledge what happened.",
+        "The pair's rocky relationship takes a turn after a retired agent dies and a traitor within the NIS, known as Hyde, comes to light. Hyde previously colluded with a drug trafficking organization, and Kim Chul Soo is the only retired agent who knows about the traitor.",
+        "Kim Chul Soo proposes that they work together in secret, while Go Yo Han accepts in hopes of getting back into the field. The teaser follows them as they confront enemies and begin to find their rhythm as partners. In one moment, Kim Chul Soo even praises his junior.",
+        "\"Retired Personnel Management\" premieres on tvN at 8:45 p.m. KST."
+      ],
+      "socialCaption": "Cha Seung Won and Kim Do Hoon go from a headbutt to a secret partnership. Read on HallyuScope for what their new drama teaser reveals.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RetiredPersonnelManagement",
+        "#ChaSeungWon",
+        "#KimDoHoon",
+        "#tvNDrama"
+      ],
+      "seoDescription": "Cha Seung Won and Kim Do Hoon team up to hunt an NIS traitor in the new Retired Personnel Management teaser. The tvN drama premieres January 4, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "e0f116e18d50",
+      "createdAt": "2026-12-17T10:03:01.924Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T10:03:01.924Z",
+      "sourcePublishedAt": "2026-12-17T09:27:05.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "crash-2-cast-mixes-action-and-playful-moments-in-new-making-of-video",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Min Ki, Kwak Sun Young, Jisung, And More Balance Fun And Hard Work On Set Of “Crash 2”",
+        "url": "https://www.soompi.com/article/1898062wpp/watch-lee-min-ki-kwak-sun-young-jisung-and-more-balance-fun-and-hard-work-on-set-of-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898062wpp/watch-lee-min-ki-kwak-sun-young-jisung-and-more-balance-fun-and-hard-work-on-set-of-crash-2",
+          "chars": 1915,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Jisung tried to photograph Heo Sung Tae between takes; the source does not specify when this happened."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Episode 11 was scheduled to air on December 21 at 9:55 p.m. KST.",
+          "The original “Crash” was the first Korean drama to focus on traffic crime investigations."
+        ],
+        "checkedAt": "2026-12-17T10:03:01.923Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e0f116e18d50.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17124051/crash_532787.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "‘Crash 2’ Cast Mixes Action and Playful Moments in New Making-of Video",
+      "dek": "Lee Min Ki, Kwak Sun Young, Jisung and their co-stars share a look at rehearsals and action scenes from the traffic crime drama.",
+      "body": [
+        "A new making-of video from “Crash 2” takes viewers behind the scenes as its cast rehearses a grim discovery, films a nighttime lake scene and tackles action involving a fire truck.",
+        "According to Soompi, Lee Min Ki and Kwak Sun Young carefully work through their movements for a scene in which Oh Eui Sik’s character is found dead inside a car. As they discuss whether to search his body immediately, the actors come up with an unscripted remark about preserving the scene and share a laugh.",
+        "The video also follows the Traffic Crime Investigation team during a nighttime scene centered on retrieving a car from a lake. Between takes, Jisung tries to photograph Heo Sung Tae against the scenery, making excuses about his photography skills that amuse Heo and the staff.",
+        "For a larger action sequence involving multiple cars, Lee Ho Chul talks with the director about possible comic ad-libs for his appearance with a fire truck. Moon Hee and Jisung, meanwhile, film a water-spraying sequence from the vehicle.",
+        "“Crash 2” follows the 2024 drama “Crash.” In the sequel, the Namgang Police Station traffic crime team becomes a regional investigative unit under the National Office of Investigation, handling cases across the country."
+      ],
+      "socialCaption": "From a lake shoot to fire truck action, the “Crash 2” cast gives fans a look behind the scenes. Read on HallyuScope for the highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#Jisung"
+      ],
+      "seoDescription": "The cast of Crash 2 shares rehearsals, laughs and fire truck action in a new making-of video featuring Lee Min Ki, Kwak Sun Young and Jisung.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "46ec74dc2292",
+      "createdAt": "2026-12-17T10:03:22.672Z",
+      "status": "published",
+      "publishedAt": "2026-12-17T10:03:22.672Z",
+      "sourcePublishedAt": "2026-12-17T09:00:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "heo-joon-ho-hunts-vampire-created-monsters-in-new-portraits-of-delusion-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Heo Joon Ho Keeps A Close Eye On Suzy As A Ruthless Vampire Hunter In “Portraits Of Delusion”",
+        "url": "https://www.soompi.com/article/1898076wpp/heo-joon-ho-keeps-a-close-eye-on-suzy-as-a-ruthless-vampire-hunter-in-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898076wpp/heo-joon-ho-keeps-a-close-eye-on-suzy-as-a-ruthless-vampire-hunter-in-portraits-of-delusion",
+          "chars": 1678,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001310961",
+          "chars": 821,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-17T10:03:22.672Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/46ec74dc2292.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/17132906/portraits-of-delusion-8.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Heo Joon Ho Hunts Vampire-Created Monsters in New 'Portraits of Delusion' Stills",
+      "dek": "The actor plays a hunter watching Suzy's mysterious character in the Disney+ vampire thriller, set to premiere on January 6, 2027.",
+      "body": [
+        "Heo Joon Ho is on the trail of monsters and keeping watch over Suzy in the upcoming Disney+ series “Portraits of Delusion.” New character stills introduce him as Bayarma, a veteran hunter investigating mysterious killings in 1935 Gyeongseong.",
+        "Based on a webtoon, the vampire mystery thriller stars Kim Seon Ho as Yun Iho, an artist hired to paint Song Jeong Hwa, played by Suzy. She has stayed out of public view for more than 50 years, fueling rumors about her life. As Yun works on her portrait, he begins to uncover her secrets.",
+        "Bayarma's pursuit centers on Yacha, monsters created when vampires bite humans. He also closely monitors Song Jeong Hwa, suspicious about whether she has kept a promise she made to him half a century earlier.",
+        "Away from the hunt, Bayarma shows another side as the devoted father of his only daughter, Ok Soon. Heo handled weapons and performed action sequences for the role, according to Soompi.",
+        "Director Han Jae Rim praised Heo's fit for the part, saying he could not think of another actor to play the mysterious hunter. “Portraits of Delusion” premieres January 6, 2027, on Disney+."
+      ],
+      "socialCaption": "Heo Joon Ho joins Suzy and Kim Seon Ho in a vampire mystery set in 1935. Read on HallyuScope for more on his character and the premiere.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#PortraitsOfDelusion",
+        "#HeoJoonHo",
+        "#Suzy",
+        "#KimSeonHo"
+      ],
+      "seoDescription": "Heo Joon Ho plays a veteran monster hunter in Disney+'s Portraits of Delusion, starring Suzy and Kim Seon Ho and premiering January 6, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "367284ce9a33",
       "createdAt": "2026-12-17T09:01:25.476Z",
