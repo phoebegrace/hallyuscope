@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-18T12:01:52.666Z",
+  "updatedAt": "2026-12-18T13:02:17.334Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a3c6ae302d78",
+      "createdAt": "2026-12-18T13:02:15.797Z",
+      "status": "published",
+      "publishedAt": "2026-12-18T13:02:15.797Z",
+      "sourcePublishedAt": "2026-12-18T12:15:09.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-faces-evil-spirits-in-first-teaser-for-excitatio",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Jun Hyuk Vows To Save Students As He Battles Evil Spirits In “EXCITATIO” Teaser",
+        "url": "https://www.soompi.com/article/1898447wpp/watch-lee-jun-hyuk-vows-to-save-students-as-he-battles-evil-spirits-in-excitatio-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898447wpp/watch-lee-jun-hyuk-vows-to-save-students-as-he-battles-evil-spirits-in-excitatio-teaser",
+          "chars": 1598,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/416/0000328777",
+          "chars": 1204,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "memory loss, hallucinations and threatening behavior"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-18T13:02:15.796Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a3c6ae302d78.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/18211436/EXCITATIO-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Lee Jun Hyuk Faces Evil Spirits in First Teaser for EXCITATIO",
+      "dek": "The actor plays an exorcist priest trying to save students caught in a deadly mystery at a competitive high school.",
+      "body": [
+        "Lee Jun Hyuk takes on a supernatural threat in the first teaser for EXCITATIO, an upcoming SBS drama set against the pressures of South Korea's college entrance exam system.",
+        "The actor stars as Father Antonio, an exorcist priest who risks his own soul to help students targeted by evil spirits. The students are drawn to a mysterious stimulant said to improve their grades, and deaths begin to follow.",
+        "The teaser opens with Antonio crossing an icy field as he describes a terrifying vision. He speaks of his calling before raising a dagger-shaped cross, setting the stage for his confrontation with the forces threatening the students.",
+        "At Seongryeong High School, strange incidents have reportedly been occurring for six months. The preview shows memory loss, hallucinations and threatening behavior as the school grapples with the intense demands of exam preparation.",
+        "Antonio is also seen throwing himself into flames and recalling the students' pleas for help. Near the end of the teaser, he orders a spirit to leave a person's body as the exorcism battle unfolds.",
+        "Written by Jang Yoon Mi and directed by Oh Jun Hyuk, EXCITATIO premieres January 15, 2027, at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "Lee Jun Hyuk confronts evil spirits in the first EXCITATIO teaser. Read on HallyuScope for what the preview reveals and when the drama premieres.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#LeeJunHyuk",
+        "#EXCITATIO",
+        "#SBSDrama",
+        "#KDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk plays an exorcist priest in the first teaser for SBS drama EXCITATIO, a supernatural story set amid college entrance exam pressure.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "cc193fb75339",
       "createdAt": "2026-12-18T05:32:06.236Z",
