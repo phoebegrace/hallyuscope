@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-18T13:02:17.334Z",
+  "updatedAt": "2026-12-18T14:02:18.131Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "d5ec1723c164",
+      "createdAt": "2026-12-18T14:02:16.836Z",
+      "status": "published",
+      "publishedAt": "2026-12-18T14:02:16.836Z",
+      "sourcePublishedAt": "2026-12-18T13:57:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "viki-adds-16-k-dramas-for-viewers-in-southeast-asia",
+      "source": {
+        "publisher": "Soompi",
+        "title": "16 Entertaining K-Dramas Newly Available On Viki In Southeast Asia",
+        "url": "https://www.soompi.com/article/1894289wpp/16-entertaining-k-dramas-newly-available-on-viki-in-southeast-asia"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894289wpp/16-entertaining-k-dramas-newly-available-on-viki-in-southeast-asia",
+          "chars": 6172,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-18T14:02:16.834Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d5ec1723c164.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15173808/sea-december.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Viki Adds 16 K-Dramas for Viewers in Southeast Asia",
+      "dek": "The newly available titles range from romantic comedies like Emergency Couple to thrillers including Tunnel and The Guest.",
+      "body": [
+        "K-drama fans in Southeast Asia have 16 more titles to explore on Viki, with romance, fantasy, horror and crime stories among the additions, Soompi reports.",
+        "For a romantic pick, Emergency Couple stars Song Ji Hyo and Choi Jin Hyuk as divorced spouses who meet again as hospital emergency department interns. Bubble Gum follows childhood friends played by Lee Dong Wook and Jung Ryeo Won, while Tomorrow With You pairs Lee Je Hoon and Shin Min Ah in a story involving time travel and an attempt to change the future.",
+        "Choi Jin Hyuk also stars in the crime thriller Tunnel as a detective who travels from 1986 to 2017 while chasing a serial killer. In The Guest, Kim Dong Wook plays a psychic who joins forces with a detective and an exorcist priest to hunt a powerful spirit.",
+        "The selection also includes Prison Playbook, starring Park Hae Soo as a baseball pitcher adjusting to prison life, and Arthdal Chronicles, featuring Jang Dong Gun, Song Joong Ki and Kim Ji Won. Moon Geun Young and Kim Seon Ho star in Catch the Ghost, about subway police officers pursuing a serial killer.",
+        "Rounding out the additions are Priest, The Cursed, Awaken, Monstrous, Scripting Your Destiny, Dark Hole, Hometown and Adult Trainee."
+      ],
+      "socialCaption": "From time-travel mysteries to hospital romance, Viki has added 16 K-dramas in Southeast Asia. Read on HallyuScope for a look at the lineup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Viki",
+        "#EmergencyCouple",
+        "#PrisonPlaybook",
+        "#ArthdalChronicles"
+      ],
+      "seoDescription": "Viki adds 16 K-dramas in Southeast Asia, including Emergency Couple, Prison Playbook and Tunnel. Explore the lineup of romance, fantasy and thrillers.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a3c6ae302d78",
       "createdAt": "2026-12-18T13:02:15.797Z",
