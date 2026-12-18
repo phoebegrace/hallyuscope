@@ -1,8 +1,69 @@
 {
-  "updatedAt": "2026-12-18T17:31:44.504Z",
+  "updatedAt": "2026-12-18T18:31:59.236Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "462a7cf12fd4",
+      "createdAt": "2026-12-18T18:31:57.874Z",
+      "status": "published",
+      "publishedAt": "2026-12-18T18:31:57.874Z",
+      "sourcePublishedAt": "2026-12-18T17:55:01.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-mamamoo-and-cl-perform-at-2026-kbs-song-festival",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Performances From 2026 KBS Song Festival",
+        "url": "https://www.soompi.com/article/1898493wpp/watch-performances-from-2026-kbs-song-festival"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898493wpp/watch-performances-from-2026-kbs-song-festival",
+          "chars": 2115,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Choo Young Woo is an actor.",
+          "The festival closed with all artists performing 2NE1's \"I AM THE BEST.\""
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-18T18:31:57.872Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/462a7cf12fd4.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/19024232/kbs_fc4286.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "TXT, MAMAMOO and CL Perform at 2026 KBS Song Festival",
+      "dek": "The December 18 show brought together K-pop artists for group stages, covers and collaborations at KBS Arena.",
+      "body": [
+        "The 2026 KBS Song Festival brought a wide-ranging lineup to KBS Arena on December 18, with performances from TXT, MAMAMOO, CL and more. Actor Choo Young Woo and izna member Bang Jeemin hosted the show, Soompi reported.",
+        "The hosts also shared a stage, performing AKMU's \"Love Lee.\" Other covers included fromis_9's take on KARA's \"Mister\" and a joint performance of Girls' Generation's \"Genie\" by NouerA and CLOSE YOUR EYES.",
+        "Kwon Eun Bi and Yena teamed up for SISTAR19's \"Ma Boy,\" while izna performed ENHYPEN's \"Bite Me.\" BESTie joined Jun Hyun Moo for \"Love Options,\" and ALLDAY PROJECT's TARZZAN collaborated with Choi Ho Jong on \"Off da leash!\"",
+        "Among the group sets, TXT performed \"Storm is...\" and \"Angel Bite,\" while MAMAMOO took the stage with \"4 Flowers\" and \"Starry Night.\" CL performed \"SAY IT TO MY FACE\" and \"ICONIC.\"",
+        "The lineup also featured P1Harmony with \"BLOW UP\" and \"UNIQUE,\" tripleS with \"Chowall\" and \"Baby Flower,\" and KiiiKiii with \"404 (New Era)\" and \"Pop Off Pop Off.\" Jay Park and LNGSHOT performed a set that included \"Bananas,\" \"GUKBBONG\" and \"YEAH! YEAH!\"",
+        "The festival closed with all artists performing 2NE1's \"I AM THE BEST.\""
+      ],
+      "socialCaption": "From TXT and MAMAMOO to a 2NE1 finale, the KBS Song Festival had plenty to watch. Read HallyuScope for the performance highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KBSSongFestival",
+        "#TXT",
+        "#MAMAMOO",
+        "#CL"
+      ],
+      "seoDescription": "Explore highlights from the 2026 KBS Song Festival, including performances by TXT, MAMAMOO and CL, plus collaborations and K-pop covers.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "d5ec1723c164",
       "createdAt": "2026-12-18T14:02:16.836Z",
