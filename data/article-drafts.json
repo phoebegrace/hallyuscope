@@ -1,8 +1,70 @@
 {
-  "updatedAt": "2026-12-18T04:31:28.558Z",
+  "updatedAt": "2026-12-18T05:32:06.762Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "cc193fb75339",
+      "createdAt": "2026-12-18T05:32:06.236Z",
+      "status": "published",
+      "publishedAt": "2026-12-18T05:32:06.236Z",
+      "sourcePublishedAt": "2026-12-18T05:17:33.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ador-pursues-legal-action-over-malicious-posts-and-false-information-about-newjeans",
+      "source": {
+        "publisher": "Soompi",
+        "title": "NewJeans’ Agency Announces Legal Action Against Malicious Posts And False Rumors",
+        "url": "https://www.soompi.com/article/1898358wpp/newjeans-agency-announces-legal-action-against-malicious-posts-and-false-rumors"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898358wpp/newjeans-agency-announces-legal-action-against-malicious-posts-and-false-rumors",
+          "chars": 2685,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "abusive language, sexual harassment, derogatory terms and racist remarks",
+          "cases have been transferred to police stations with jurisdiction",
+          "working with an external specialist firm to monitor repeat accounts"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-18T05:32:06.234Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/cc193fb75339.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/18141712/newjeans-2026-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "ADOR Pursues Legal Action Over Malicious Posts and False Information About NewJeans",
+      "dek": "The agency says it has filed additional complaints and is monitoring accounts on Korean and international platforms.",
+      "body": [
+        "ADOR says it is pursuing legal action against people accused of posting malicious content and spreading false information about NewJeans, as it continues to monitor online communities and social media.",
+        "In a statement released December 18, the agency said it had seen a rise in false information and insults directed at the members after its regular notice for the first half of the year. ADOR said it collected evidence and filed additional legal complaints, with further complaints planned for the second half of the year.",
+        "The company said the content it is addressing includes abusive language, sexual harassment, derogatory terms and racist remarks. It is also working to preserve evidence and remove posts.",
+        "According to ADOR, authorities have identified numerous people who posted on communities including MLB Park and DC Inside. They include some DC Inside users who posted without fixed usernames. The agency said cases have been transferred to police stations with jurisdiction and that investigations, including questioning of the accused, are underway.",
+        "ADOR said it is also working with an external specialist firm to monitor repeat accounts on overseas platforms, including X, while seeking the removal of accounts and posts and pursuing legal measures.",
+        "The agency encouraged fans to report suspected violations through the HYBE Artist Rights Violation Reporting Website at protect.hybecorp.com."
+      ],
+      "socialCaption": "ADOR has shared an update on its legal response to malicious posts about NewJeans. Read the details on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NewJeans",
+        "#ADOR",
+        "#NewJeansNews",
+        "#ArtistRights"
+      ],
+      "seoDescription": "ADOR says it has filed additional legal complaints over malicious posts and false information about NewJeans and is monitoring accounts on X.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "853b72445170",
       "createdAt": "2026-12-17T11:02:10.606Z",
