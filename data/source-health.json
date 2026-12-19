@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:31:20.684Z",
+  "updatedAt": "2026-12-19T05:31:24.428Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,16 +8,17 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 611
+      "ms": 102
     },
     {
       "source": "JYP Entertainment",
       "sourceId": "jyp-entertainment-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
-      "ok": true,
-      "count": 15,
-      "ms": 152
+      "ok": false,
+      "count": 0,
+      "ms": 160,
+      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg"
     },
     {
       "source": "Soompi",
@@ -25,7 +26,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 335
+      "ms": 290
     },
     {
       "source": "Kpopmap",
@@ -33,7 +34,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 200
+      "ms": 146
     },
     {
       "source": "Google News · K-pop",
@@ -41,7 +42,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 593
+      "ms": 599
     },
     {
       "source": "Google News · PH concerts",
@@ -49,7 +50,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 68,
-      "ms": 501
+      "ms": 441
     },
     {
       "source": "Google News · PH shows",
@@ -57,15 +58,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 602
+      "ms": 527
     },
     {
       "source": "Google News · PH announcements",
       "url": "https://news.google.com/rss/search?q=%28Korean+OR+K-pop+OR+Kpop+OR+idol%29+%28%22to+hold%22+OR+%22set+to%22+OR+%22coming+to%22+OR+%22returns+to%22+OR+announces%29+%28Manila+OR+Philippines%29+%28concert+OR+fancon+OR+%22fan+meeting%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen",
-      "sourceClass": "publisher",
-      "ok": true,
-      "count": 51,
-      "ms": 578
+      "ok": false,
+      "count": 0,
+      "ms": 351,
+      "error": "429 Too Many Requests for https://news.google.com/rss/search?q=%28Korean+OR+K-pop+OR+Kpop+OR+idol%29+%28%22to+hold%22+OR+%22set+to%22+OR+%22coming+to%22+OR+%22returns+to%22+OR+announces%29+%28Manila+OR+Philippines%29+%28concert+OR+fancon+OR+%22fan+meeting%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +74,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 564
+      "ms": 602
     }
   ]
 }
