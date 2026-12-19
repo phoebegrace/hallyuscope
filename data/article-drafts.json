@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-19T02:31:49.259Z",
+  "updatedAt": "2026-12-19T03:31:54.875Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "12e26836da42",
+      "createdAt": "2026-12-19T03:31:53.303Z",
+      "status": "published",
+      "publishedAt": "2026-12-19T03:31:53.303Z",
+      "sourcePublishedAt": "2026-12-19T02:45:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "from-secret-assassins-to-army-cooks-2026-k-dramas-put-characters-in-unusual-situations",
+      "source": {
+        "publisher": "Soompi",
+        "title": "7 K-Drama Superlatives From 2026",
+        "url": "https://www.soompi.com/article/1896877wpp/7-k-drama-superlatives-from-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896877wpp/7-k-drama-superlatives-from-2026",
+          "chars": 13995,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a conservative woman who becomes a marketer for an adult products company",
+          "a mysterious game-like quest system"
+        ],
+        "missingKeyFacts": [
+          "The roundup also discusses characters’ romantic difficulties, including Yumi’s relationship struggles in “Yumi’s Cells.”"
+        ],
+        "checkedAt": "2026-12-19T03:31:53.302Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/12e26836da42.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/18121938/100-Days-of-Deception-Yumis-Cells-3-Make-Me-Tingle-Teach-You-a-Lesson.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "From Secret Assassins to Army Cooks, 2026 K-Dramas Put Characters in Unusual Situations",
+      "dek": "A Soompi roundup spotlights K-drama characters juggling secret identities, unexpected jobs and complicated workplace relationships.",
+      "body": [
+        "Secret missions and unlikely career moves are among the themes connecting characters in Soompi's roundup of 2026 K-drama superlatives. The selection ranges from an assassin balancing family life with dangerous work to a soldier pursuing a future in the kitchen.",
+        "Kong Hyo Jin plays Yoo Bo Na, a wife and mother who is secretly an assassin known as Kingfisher. Her two lives collide when her husband, a newspaper reporter, is assigned to investigate the killer without knowing he is looking for his wife.",
+        "Kim You Jung's Lee Ga Gyeong also has an identity to protect. The pickpocket poses as an interpreter trainee while working for the Korean independence movement, but her encounter with elite interpreter Kim Tae Woong, played by Park Jin Young, puts her cover at risk.",
+        "Other characters take less conventional routes at work. Nam Ji Hyun plays Gong Yeon Su, a conservative woman who becomes a marketer for an adult products company. There, she meets CEO Dokgo Dal, played by Kim Jae Yeong, whose views on intimacy and relationships differ from hers.",
+        "In \"The Legend of Kitchen Soldier,\" Park Ji Hoon plays Kang Sung Jae, who enlists in the military and encounters a mysterious game-like quest system. His new mission is to become a legendary army cook.",
+        "The roundup also highlights tricky workplace dynamics. Kim Hye Jun's Nam Da Reum joins fashion startup Appello to work with her longtime idol, but grows closer to the company's CEO. Elsewhere, Sung Hoon plays entertainment company head Kwon Do Hyuk, who creates an AI singer and meets an indie vocalist who looks just like his virtual creation."
+      ],
+      "socialCaption": "Secret identities, unusual jobs and workplace complications are shaping these K-drama stories. Read on HallyuScope for the characters behind the roundup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDrama",
+        "#KongHyoJin",
+        "#KimYouJung",
+        "#ParkJiHoon"
+      ],
+      "seoDescription": "Explore 2026 K-drama characters with secret identities and unexpected jobs, including roles played by Kong Hyo Jin, Kim You Jung and Park Ji Hoon.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "462a7cf12fd4",
       "createdAt": "2026-12-18T18:31:57.874Z",
