@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-19T03:31:54.875Z",
+  "updatedAt": "2026-12-19T04:31:49.824Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8d103622f336",
+      "createdAt": "2026-12-19T04:31:48.341Z",
+      "status": "published",
+      "publishedAt": "2026-12-19T04:31:48.341Z",
+      "sourcePublishedAt": "2026-12-19T04:03:50.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-s-jimin-leads-december-boy-group-member-brand-reputation-rankings",
+      "source": {
+        "publisher": "Soompi",
+        "title": "December Boy Group Member Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1898510wpp/december-boy-group-member-brand-reputation-rankings-announced-7"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898510wpp/december-boy-group-member-brand-reputation-rankings-announced-7",
+          "chars": 1250,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-19T04:31:48.340Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8d103622f336.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/19125720/Jimin-Park-Jinyoung-Wooyoung.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BTS's Jimin Leads December Boy Group Member Brand Reputation Rankings",
+      "dek": "GOT7's Park Jinyoung and ATEEZ's Wooyoung followed Jimin in the Korean Business Research Institute's December rankings.",
+      "body": [
+        "BTS's Jimin retained the top spot in the Korean Business Research Institute's December brand reputation rankings for individual boy group members, with an index of 4,333,191.",
+        "GOT7's Park Jinyoung placed second with 3,702,320, narrowly ahead of ATEEZ's Wooyoung in third with 3,689,378. BTS members Jin and Jungkook completed the top five, scoring 3,550,809 and 3,010,429, respectively.",
+        "Jin's index rose 3.08 percent from November, according to the results reported by Soompi. For Jimin, the institute's positivity-negativity analysis showed 95.78 percent positive reactions.",
+        "The institute analyzed data from November 19 to December 19 for 755 boy group members. Its rankings draw on measures of consumer participation, media coverage, communication and community awareness.",
+        "Among the prominent phrases associated with Jimin were \"ARMY,\" \"ARIRANG\" and \"Malaysia.\" His leading related terms included \"perform,\" \"love\" and \"donate.\""
+      ],
+      "socialCaption": "Jimin leads December's boy group member brand reputation rankings, with Park Jinyoung and Wooyoung close behind. Read the top five on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Jimin",
+        "#BTS",
+        "#ParkJinyoung",
+        "#Wooyoung"
+      ],
+      "seoDescription": "BTS's Jimin tops December's boy group member brand reputation rankings, followed by GOT7's Park Jinyoung and ATEEZ's Wooyoung. See the top five.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "12e26836da42",
       "createdAt": "2026-12-19T03:31:53.303Z",
