@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-19T07:32:02.070Z",
+  "updatedAt": "2026-12-19T08:32:04.217Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "b6759600f800",
+      "createdAt": "2026-12-19T08:32:02.728Z",
+      "status": "published",
+      "publishedAt": "2026-12-19T08:32:02.728Z",
+      "sourcePublishedAt": "2026-12-19T08:22:28.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-nara-and-kim-hye-yoon-face-a-major-law-firm-in-good-partner-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Jang Nara And Kim Hye Yoon Step Up To Protect Their Client In &#8220;Good Partner 2&#8221;",
+        "url": "https://www.soompi.com/article/1898537wpp/jang-nara-and-kim-hye-yoon-step-up-to-protect-their-client-in-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898537wpp/jang-nara-and-kim-hye-yoon-step-up-to-protect-their-client-in-good-partner-2",
+          "chars": 1829,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/465/0000021805",
+          "chars": 1056,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the emotional conflict between Eun Kyung and Tae Su over their case will reach its peak"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-19T08:32:02.727Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b6759600f800.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/19172116/Good-Partner-2-31.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Nara and Kim Hye Yoon face a major law firm in Good Partner 2",
+      "dek": "New stills from the SBS drama show the lawyers supporting a client as tensions rise between Cha Eun Kyung and Park Tae Su.",
+      "body": [
+        "Jang Nara and Kim Hye Yoon are preparing for another legal fight in Good Partner 2. Newly released stills from the SBS drama show their characters, Cha Eun Kyung and Kang Hye Seong, encouraging a client ahead of a battle against a major law firm.",
+        "The preview comes after a marriage annulment case ended in a ruling that stunned Eun Kyung. Despite evidence of the couple's love, Kim Seok Hoon, played by Kwon Hae Hyo, granted the annulment. The decision brought back memories of an unpleasant encounter Eun Kyung had with him 15 years earlier.",
+        "The previous episode closed with Seok Hoon arriving at Eun Kyung's office to speak with her. In another set of new stills, he meets Park Tae Su, played by Park Hae Jin, late at night at Tae Su's law firm.",
+        "The drama's production team said the emotional conflict between Eun Kyung and Tae Su over their case will reach its peak in episode 10. Eun Kyung and Hye Seong, meanwhile, remain focused on supporting their client as the two law firms face off.",
+        "Good Partner 2 follows star divorce lawyer Eun Kyung and experienced lawyer Hye Seong as they become partners. Episode 10 airs December 19 at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "Cha Eun Kyung and Kang Hye Seong are ready for a legal fight. Read on HallyuScope for a look at the next Good Partner 2 episode.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#ParkHaeJin"
+      ],
+      "seoDescription": "Jang Nara and Kim Hye Yoon support a client in Good Partner 2 as new stills tease a legal battle and a meeting involving Park Hae Jin's character.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8d103622f336",
       "createdAt": "2026-12-19T04:31:48.341Z",
