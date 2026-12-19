@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:31:45.657Z",
+  "updatedAt": "2026-12-19T09:31:43.663Z",
   "note": "Additive social review queue. Existing live site data files are unchanged.",
   "items": [
     {
@@ -68,6 +68,30 @@
         "status": "pending_review",
         "canvaFields": {
           "Category": "TRENDING",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "b1455348fd61",
+      "title": "When K-pop idols’ family businesses become tourist attractions",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXpqUVdtMXU4Nk5tM1BhV2MxZUk3cHNVa2d2OFVWbFFDeV9RVnU3YnhTdFdxb3Mwc0N5MFJxQkFYSWZ4VmY3ckJYd05kMEh3MFFRM0h1SnZlU25Ka1F4Wm1Wcm9fZVVOV0lIa2FRaVRLWjFPQUZrNHEydS0zVzd6cG5nemFDaWNKTkNEbnFnMnpfNVlDQ2c0cjZ6cw?oc=5",
+      "publishedAt": "2026-12-19T04:15:00.000Z",
+      "source": "The Straits Times",
+      "description": "When K-pop idols’ family businesses become tourist attractions &nbsp;&nbsp; The Straits Times",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "When K-pop idols’ family businesses become tourist attractions &nbsp;&nbsp; The Straits Times",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXpqUVdtMXU4Nk5tM1BhV2MxZUk3cHNVa2d2OFVWbFFDeV9RVnU3YnhTdFdxb3Mwc0N5MFJxQkFYSWZ4VmY3ckJYd05kMEh3MFFRM0h1SnZlU25Ka1F4Wm1Wcm9fZVVOV0lIa2FRaVRLWjFPQUZrNHEydS0zVzd6cG5nemFDaWNKTkNEbnFnMnpfNVlDQ2c0cjZ6cw",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "CONCERT NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "CONCERT NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
@@ -204,15 +228,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Recently Discovered Ultra-Rare Signed MTG K-Pop Demon Hunters Bonus Card Could Be Worth $1,000+ &nbsp;&nbsp; MTG Rocks",
-      "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rWmhlSm1mTGJwSW1nd1FKMjZ6WmNUeHFqWGNMamppREJaeUVHVFFpQmN5TWI0WEhYcjhZSG43NjNfTjNZRVIxUlRLOFpGSFJQbTF4MFJ5d2p3WkdrSy1DQ0xBMzBsQktsNlZjQ21VMA?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rWmhlSm1mTGJwSW1nd1FKMjZ6WmNUeHFqWGNMamppREJaeUVHVFFpQmN5TWI0WEhYcjhZSG43NjNfTjNZRVIxUlRLOFpGSFJQbTF4MFJ5d2p3WkdrSy1DQ0xBMzBsQktsNlZjQ21VMA",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "RECENTLY DISCOVERED ULTRA-RARE SIGNED MTG K-POP DEMON HUNTERS BONUS CARD COULD BE WORTH $1,000+",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "RECENTLY DISCOVERED ULTRA-RARE SIGNED MTG K-POP DEMON HUNTERS BONUS CARD COULD BE WORTH $1,000+",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -276,15 +300,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Universal Music Korea to debut new K-Pop group in 2027 with Jellyfish Entertainment agency &nbsp;&nbsp; MusicWeek.com",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRwalF3Z0dtMkVfQjJhZmJwR2lyTXpqbnA2X0pLQVBXbWNRVXUta0h0SnV3cWJNeklJel9odG16a0EzdHR0OGdWY1kxeXNCci0wbVVxaDhEdHM4Q2t5dUIzYnEzRFlHY0pPaHVRRjdDZVdHX09xVVhsLXJEcEhnWnRfcG5VQklpM1ktU2VXVUdnbGxJcUZtclVEU2hXYVpFNmlTbzl5OGxiQ3EzQkVqSVNlUVJoSF9sbkVDRFo4SWhRelpRMnNHMHViTmtHZjd5?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRwalF3Z0dtMkVfQjJhZmJwR2lyTXpqbnA2X0pLQVBXbWNRVXUta0h0SnV3cWJNeklJel9odG16a0EzdHR0OGdWY1kxeXNCci0wbVVxaDhEdHM4Q2t5dUIzYnEzRFlHY0pPaHVRRjdDZVdHX09xVVhsLXJEcEhnWnRfcG5VQklpM1ktU2VXVUdnbGxJcUZtclVEU2hXYVpFNmlTbzl5OGxiQ3EzQkVqSVNlUVJoSF9sbkVDRFo4SWhRelpRMnNHMHViTmtHZjd5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "UNIVERSAL MUSIC KOREA IS SET TO DEBUT NEW K-POP GROUP IN 2027 WITH JELLYFISH ENTERTAINMENT AGENCY",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "UNIVERSAL MUSIC KOREA IS SET TO DEBUT NEW K-POP GROUP IN 2027 WITH JELLYFISH ENTERTAINMENT AGENCY",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -317,22 +341,24 @@
     {
       "id": "8f18f5842902",
       "title": "WE CANNOT WAIT, QUEEN! 👑 LOOK: South Korean singer-actress IU dropped a teaser for her \"A Known Person” 2027 World Tour. The \"Palette\" and \"Eight” hitmaker is set to return to the Philippines for a two-night show in Bulacan next year. Courtesy: IU/Instagram Visit www.gmanetwork.com/news for more updates.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZnU1d1NWbVRUVlczazFIRmUxRnVSVjd2Q2piaEtpNjkwVi16OXVDVER5WHdGSlVGcWJQZG1uVkRjcXctbVE5NHJIMG5jNWw2bDBqT0xqQjAyVUlnQXRVdS1fUnRrVUV5?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrbzhvc0t2QW95Y3RpN0h5XzN1bGtDOEg0Vi1iVjktczJuRDlPdU1oelhLNkpiUjdXZ1hHUVZzaFczem44a2s4QURud3FhcW9hYUZoSnc4amF5bS1RVFFER1l0dVpJS2NQ?oc=5",
       "publishedAt": "2026-12-18T15:01:03.000Z",
       "source": "Facebook",
       "description": "WE CANNOT WAIT, QUEEN! 👑 LOOK: South Korean singer-actress IU dropped a teaser for her \"A Known Person” 2027 World Tour. The \"Palette\" and \"Eight” hitmaker is set to return to the Philippines for a two-night show in Bulacan next year. Courtesy: IU/Instagram Visit www.gmanetwork.com/news for more updates. &nbsp;&nbsp; Facebook",
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "WE CANNOT WAIT, QUEEN! 👑 LOOK: South Korean singer-actress IU dropped a teaser for her \"A Known Person” 2027 World Tour. The \"Palette\" and \"Eight” hitmaker is set to return to the Philippines for a two-night show in Bulacan next year. Courtesy: IU/Instagram Visit www.gmanetwork.com/news for more updates. &nbsp;&nbsp; Facebook",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZnU1d1NWbVRUVlczazFIRmUxRnVSVjd2Q2piaEtpNjkwVi16OXVDVER5WHdGSlVGcWJQZG1uVkRjcXctbVE5NHJIMG5jNWw2bDBqT0xqQjAyVUlnQXRVdS1fUnRrVUV5?oc=5",
+      "artist": "EIGHT",
+      "upcoming": true,
+      "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrbzhvc0t2QW95Y3RpN0h5XzN1bGtDOEg0Vi1iVjktczJuRDlPdU1oelhLNkpiUjdXZ1hHUVZzaFczem44a2s4QURud3FhcW9hYUZoSnc4amF5bS1RVFFER1l0dVpJS2NQ",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "WE CANNOT WAIT, QUEEN! 👑 LOOK: SOUTH KOREAN SINGER-ACTRESS IU DROPPED A TEASER FOR HER \"A KNOWN…",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "WE CANNOT WAIT, QUEEN! 👑 LOOK: SOUTH KOREAN SINGER-ACTRESS IU DROPPED A TEASER FOR HER \"A KNOWN…",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -396,15 +422,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Meet 8TURN: The K-Pop Group Turning Heads And Breaking Barriers &nbsp;&nbsp; Forbes",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjJiVHEtS19oT1h0ZVBlSUtJcmtkbUI3bEpFWVBwbjA3d0ZiQnNkSGJuTXRZaVhSVGIxbnJaMHJJby1iZmU3dkRvVHhfM0tjUnk4Q2libW9nc1owWlBQVUswNUZIMEU3Z3F2aFRHOFBqdFRmV1dPbWNCVVBYa0RmeWMxcmp3WEdYdDVPQ3VCY2tad1NkWTVYRHctLXlqNkswcjhpcURPc0JrM25NTEM3UXVXU0pDeEE?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjJiVHEtS19oT1h0ZVBlSUtJcmtkbUI3bEpFWVBwbjA3d0ZiQnNkSGJuTXRZaVhSVGIxbnJaMHJJby1iZmU3dkRvVHhfM0tjUnk4Q2libW9nc1owWlBQVUswNUZIMEU3Z3F2aFRHOFBqdFRmV1dPbWNCVVBYa0RmeWMxcmp3WEdYdDVPQ3VCY2tad1NkWTVYRHctLXlqNkswcjhpcURPc0JrM25NTEM3UXVXU0pDeEE",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "MEET 8TURN: THE K-POP GROUP TURNING HEADS AND BREAKING BARRIERS",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "MEET 8TURN: THE K-POP GROUP TURNING HEADS AND BREAKING BARRIERS",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -468,15 +494,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Hanteo Music Awards 2026 Opens Main Voting on December 18 as Battle of K-POP Stars Begins &nbsp;&nbsp; Hanteo News",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fS1A1UlZCM1dYYWRQUE56eWE0X1NnSkZFLWxMVGF4R0x1MEZlNDVXYlRXOXB2dGVhcW1NSzR4V2Q1UDR4a3F0SUxfYVd5MjZoNXFoM0Zn?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fS1A1UlZCM1dYYWRQUE56eWE0X1NnSkZFLWxMVGF4R0x1MEZlNDVXYlRXOXB2dGVhcW1NSzR4V2Q1UDR4a3F0SUxfYVd5MjZoNXFoM0Zn",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "TRENDING",
-        "headline": "HANTEO MUSIC AWARDS 2026 OPENS MAIN VOTING ON DECEMBER 18 AS BATTLE OF K-POP STARS BEGINS",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "HANTEO MUSIC AWARDS 2026 OPENS MAIN VOTING ON DECEMBER 18 AS BATTLE OF K-POP STARS BEGINS",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -564,39 +590,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "From the Album I Bought to an Award Trophy: Understanding the Hanteo Music Awards Through Data [HT Focus] &nbsp;&nbsp; Hanteo News",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LblQ3bTFCbDFXa0xvQnVaX0ZndHduNGRna2J1UWR1cl9PbDJwWmdtbEF0dWk3VE1LUkFMMWk1U3NfTHZkN1I1ZG5PaGtIZlV3cW1PMFFB",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LblQ3bTFCbDFXa0xvQnVaX0ZndHduNGRna2J1UWR1cl9PbDJwWmdtbEF0dWk3VE1LUkFMMWk1U3NfTHZkN1I1ZG5PaGtIZlV3cW1PMFFB?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "FROM THE ALBUM I BOUGHT TO AN AWARD TROPHY: UNDERSTANDING THE HANTEO MUSIC AWARDS THROUGH DATA [HT FOCUS]",
         "status": "needs_image",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "19ee0e331cfa",
-      "title": "When K-pop idols' family businesses become tourist attractions",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aNU04S3FXaG5JWVRCVmYtOTNOd3hlQ1JqZjNCMDMySEZya3FLTm1nTjRZLXVjRkJXaXhIaTBLeHlxQTRKT05xYWhFQW0zclhHQl9Mag?oc=5",
-      "publishedAt": "2026-12-18T10:32:23.000Z",
-      "source": "The Korea Herald",
-      "description": "When K-pop idols' family businesses become tourist attractions &nbsp;&nbsp; The Korea Herald",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "When K-pop idols' family businesses become tourist attractions &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aNU04S3FXaG5JWVRCVmYtOTNOd3hlQ1JqZjNCMDMySEZya3FLTm1nTjRZLXVjRkJXaXhIaTBLeHlxQTRKT05xYWhFQW0zclhHQl9Mag?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "CONCERT NEWS",
-        "headline": "WHEN K-POP IDOLS' FAMILY BUSINESSES BECOME TOURIST ATTRACTIONS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "CONCERT NEWS",
-          "Headline": "WHEN K-POP IDOLS' FAMILY BUSINESSES BECOME TOURIST ATTRACTIONS",
+          "Headline": "FROM THE ALBUM I BOUGHT TO AN AWARD TROPHY: UNDERSTANDING THE HANTEO MUSIC AWARDS THROUGH DATA [HT FOCUS]",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -660,15 +662,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "\"Arirang\" Leads BTS to Surge in South Korea’s K-pop Album Sales Over 100 Million in 2026 &nbsp;&nbsp; hellokpop",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmtSTVJ6ZWxwQUhqTVJuNmV3NDZXVGhQNlRxT1hhSG5DQ1NWTS1aQzZBN0xnUE1KMk9sclBQbGdlU1FGZFVZUXd3czYtbUNsckE2ejRyMG00LWJqVGozM1ZDRDNCbzdaZkg1aC12OF9VVGYwbE43RVpqUjhqNlFULVhHME1xRkZqRURMdl8wTnYzZlpVUjIxbEZCaTRRckFMcHA2Rm5rWndwcm9ucWFuZDZHOU43czNh",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmtSTVJ6ZWxwQUhqTVJuNmV3NDZXVGhQNlRxT1hhSG5DQ1NWTS1aQzZBN0xnUE1KMk9sclBQbGdlU1FGZFVZUXd3czYtbUNsckE2ejRyMG00LWJqVGozM1ZDRDNCbzdaZkg1aC12OF9VVGYwbE43RVpqUjhqNlFULVhHME1xRkZqRURMdl8wTnYzZlpVUjIxbEZCaTRRckFMcHA2Rm5rWndwcm9ucWFuZDZHOU43czNh?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "\"ARIRANG\" LEADS BTS TO SURGE IN SOUTH KOREA’S K-POP ALBUM SALES OVER 100 MILLION IN 2026",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "\"ARIRANG\" LEADS BTS TO SURGE IN SOUTH KOREA’S K-POP ALBUM SALES OVER 100 MILLION IN 2026",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -708,16 +710,40 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-Pop Winter Fashion 2026: Idol Styles & Where to Shop &nbsp;&nbsp; Dojeon Media",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekY1NXZ5RlNYTENISzhuT2FpRlYwTElDT3pYeFBlejc5NkNsYlRqRms0Rm9VTy1ZTDg4aHdGc3VLVlhCeDNCQk9oVjI2aHF5TXpCVjJJbTh1OHpsWDh0UmlLY3BhT3VlX1lVeUllTFEyanlUaklpUUFOemVDUVQ3bFZQV0MwUVF1VnhZaDRXbTJ0LW9wUlhFVkhuSFBUU191RVdVWnlwOG9xQUR6N0VsY3lyeVFrZDVQUnc",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekY1NXZ5RlNYTENISzhuT2FpRlYwTElDT3pYeFBlejc5NkNsYlRqRms0Rm9VTy1ZTDg4aHdGc3VLVlhCeDNCQk9oVjI2aHF5TXpCVjJJbTh1OHpsWDh0UmlLY3BhT3VlX1lVeUllTFEyanlUaklpUUFOemVDUVQ3bFZQV0MwUVF1VnhZaDRXbTJ0LW9wUlhFVkhuSFBUU191RVdVWnlwOG9xQUR6N0VsY3lyeVFrZDVQUnc?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "TRENDING",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP WINTER FASHION 2026: IDOL STYLES & WHERE TO SHOP",
         "status": "pending_review",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP WINTER FASHION 2026: IDOL STYLES & WHERE TO SHOP",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "b7136da95eba",
+      "title": "K-pop album sales in S. Korea top 100 mln copies in 2026",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UZ3VUbmJ3dU5KQy0wOG55TjZweDZSYk9jMVZZQVpERy1Eb2tjd3VBaklkWDJBRGZuVWVrem01QV9ySTh6VGg4Z1pBejc5WTJnRTllRmhWYUQyNkFUSGlrUnJSVEtzTEdSYnZwM3BRbGpYRmEwbGlr?oc=5",
+      "publishedAt": "2026-12-18T06:53:20.000Z",
+      "source": "Yonhap News Agency",
+      "description": "K-pop album sales in S. Korea top 100 mln copies in 2026 &nbsp;&nbsp; Yonhap News Agency",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "K-pop album sales in S. Korea top 100 mln copies in 2026 &nbsp;&nbsp; Yonhap News Agency",
+      "articleUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UZ3VUbmJ3dU5KQy0wOG55TjZweDZSYk9jMVZZQVpERy1Eb2tjd3VBaklkWDJBRGZuVWVrem01QV9ySTh6VGg4Z1pBejc5WTJnRTllRmhWYUQyNkFUSGlrUnJSVEtzTEdSYnZwM3BRbGpYRmEwbGlr?oc=5",
+      "imageUrl": null,
+      "social": {
+        "category": "COMEBACK NEWS",
+        "headline": "K-POP ALBUM SALES IN S. KOREA TOP 100 MLN COPIES IN 2026",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "COMEBACK NEWS",
+          "Headline": "K-POP ALBUM SALES IN S. KOREA TOP 100 MLN COPIES IN 2026",
+          "FeatureImage": null
         },
         "canvaDesignId": null
       }
@@ -756,15 +782,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Lights, K-pop, fireworks: DDP gets ready to ring in 2027 &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBdDFYMkF4STJ3R194ZkVacU1oUG9qQS0wQ0RCbTVjTGZ5NlhoQ1lHUU1YeW9jLS1sQmNVVThtRG12aHRONmxjWFAzNWx6cFZxeDZWRmhsZw?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBdDFYMkF4STJ3R194ZkVacU1oUG9qQS0wQ0RCbTVjTGZ5NlhoQ1lHUU1YeW9jLS1sQmNVVThtRG12aHRONmxjWFAzNWx6cFZxeDZWRmhsZw",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "LIGHTS, K-POP, FIREWORKS: DDP GETS READY TO RING IN 2027",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "LIGHTS, K-POP, FIREWORKS: DDP GETS READY TO RING IN 2027",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -804,15 +830,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Thai K-pop idol-turned-CEO Mintthy now produces GL dramas &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YbHFjRWozY1MyZEVoaWhPaFlkOXRNRWVGT2V3Si1Md3dTQm84V3dRTmNVOUhLMEFqQmh4ZGN2UFBQYWV3X00tRkY1MFNFREpJYlZZRnpNQQ?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YbHFjRWozY1MyZEVoaWhPaFlkOXRNRWVGT2V3Si1Md3dTQm84V3dRTmNVOUhLMEFqQmh4ZGN2UFBQYWV3X00tRkY1MFNFREpJYlZZRnpNQQ",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "K-DRAMA NEWS",
-        "headline": "THAI K-POP IDOL-TURNED-CEO MINTTHY NOW PRODUCES GL DRAMAS",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "K-DRAMA NEWS",
-          "Headline": "THAI K-POP IDOL-TURNED-CEO MINTTHY NOW PRODUCES GL DRAMAS",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -900,15 +926,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "CORTIS Hits It Big This Year... No. 1 on U.S. Best K-Pop Albums List, Domestic Streams Up Sixfold &nbsp;&nbsp; 스포츠조선",
-      "articleUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mMlU2UF9NS0FfUHRUX1BHamdpcE44Ri16M3BtSFhoNmVjLV96cElMMC1vdmptTjhCbGZ1N1g0dG5BOWZNb0lqY1JtSkFpVDQyUEJKaWd2UmUtb2xkcGxkNDdVQ2JsYW5kLXhyenpwT1p6bTlLbDFwcnBvQlFVQQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mMlU2UF9NS0FfUHRUX1BHamdpcE44Ri16M3BtSFhoNmVjLV96cElMMC1vdmptTjhCbGZ1N1g0dG5BOWZNb0lqY1JtSkFpVDQyUEJKaWd2UmUtb2xkcGxkNDdVQ2JsYW5kLXhyenpwT1p6bTlLbDFwcnBvQlFVQQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "CORTIS HITS IT BIG THIS YEAR... NO. 1 ON U.S. BEST K-POP ALBUMS LIST, DOMESTIC STREAMS UP SIXFOLD",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "CORTIS HITS IT BIG THIS YEAR... NO. 1 ON U.S. BEST K-POP ALBUMS LIST, DOMESTIC STREAMS UP SIXFOLD",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -924,15 +950,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "CORTIS Tops Complex's Best K-Pop Albums of 2026 &nbsp;&nbsp; 조선일보",
-      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDRfWmxBMVZSUlZpdmtVczNFeDBvdXNIWk5UWjlMM3pmX2VYUjNrRmphY2diUTJGQ2VtR0hCNmIyU0hQZW00eW5SOWFkQ0JEbWRnOHlKTkppMkc2UHJ5bWhsLUF5WUZ0OC1CdUlsb0ZScXoweUYzVHY3ampHNk5IT3dxSGNCZHZtc204LUVR?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDRfWmxBMVZSUlZpdmtVczNFeDBvdXNIWk5UWjlMM3pmX2VYUjNrRmphY2diUTJGQ2VtR0hCNmIyU0hQZW00eW5SOWFkQ0JEbWRnOHlKTkppMkc2UHJ5bWhsLUF5WUZ0OC1CdUlsb0ZScXoweUYzVHY3ampHNk5IT3dxSGNCZHZtc204LUVR",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "CORTIS TOPS COMPLEX'S BEST K-POP ALBUMS OF 2026",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "CORTIS TOPS COMPLEX'S BEST K-POP ALBUMS OF 2026",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -948,15 +974,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "PULP Loves: Our Favorite K-Pop Songs of 2026 &nbsp;&nbsp; https://pulpmagazine.com/",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wN01ObEYzeUlzNnRSTDZCeWZXczhQTlAwNlFKN0t4eFJhSUNKb01yMk9nUWE0dEFvLW4zdTdUdFFMWW9vSVdHZ0xvajdnUQ?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wN01ObEYzeUlzNnRSTDZCeWZXczhQTlAwNlFKN0t4eFJhSUNKb01yMk9nUWE0dEFvLW4zdTdUdFFMWW9vSVdHZ0xvajdnUQ",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "PULP LOVES: OUR FAVORITE K-POP SONGS OF 2026",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "PULP LOVES: OUR FAVORITE K-POP SONGS OF 2026",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -996,15 +1022,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The Top 50 K-Pop Songs of 2026 (Day Four: 20-11) &nbsp;&nbsp; https://thebiaslist.com/",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2RFSDlFNGRjdFlmajExdlYtTEpQZVFfWEQycjltM0Y3LXZKOGxxRk41SzNJV1VvLUFRTUJsdlIwam5yM3JNdllyNC1qeTJHZW5KTWJuNkZNRTM1Y2ZzeE9RM2EtbVVYS0x3dUtxLThJQ1J2RnRZenUweFREU3Y0enVGQmNYOXdz?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2RFSDlFNGRjdFlmajExdlYtTEpQZVFfWEQycjltM0Y3LXZKOGxxRk41SzNJV1VvLUFRTUJsdlIwam5yM3JNdllyNC1qeTJHZW5KTWJuNkZNRTM1Y2ZzeE9RM2EtbVVYS0x3dUtxLThJQ1J2RnRZenUweFREU3Y0enVGQmNYOXdz",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "THE TOP 50 K-POP SONGS OF 2026 (DAY FOUR: 20-11)",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "THE TOP 50 K-POP SONGS OF 2026 (DAY FOUR: 20-11)",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1068,15 +1094,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Doni Nahmias Is Dressing Athletes, Movie Stars & K-Pop Stars. He’s Still A Chill Guy. &nbsp;&nbsp; NYLON",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uSmFzdTl6R3ZoQzVZejBzdTIwMDFXYnR0Z0lwdk1KSXZlaEY5bVhpMHRuaHJpaVByNnpjNldISUFXeW9GS2ZYOFFkczVsekJ1N1V0X0pzZW9BQ3cwcGJJ?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uSmFzdTl6R3ZoQzVZejBzdTIwMDFXYnR0Z0lwdk1KSXZlaEY5bVhpMHRuaHJpaVByNnpjNldISUFXeW9GS2ZYOFFkczVsekJ1N1V0X0pzZW9BQ3cwcGJJ",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "DONI NAHMIAS IS DRESSING ATHLETES, MOVIE STARS & K-POP STARS. HE’S STILL A CHILL GUY.",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "DONI NAHMIAS IS DRESSING ATHLETES, MOVIE STARS & K-POP STARS. HE’S STILL A CHILL GUY.",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1092,15 +1118,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "10 K-Pop Acts to Watch in 2027, From CORTIS and Hearts2Hearts to oftheblue and SM’s New Boy Group &nbsp;&nbsp; International Business Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PZDk1SzBueEFfS3pYMFhMc3F3VkcyNG5MR0RXVVc2bU8wamhucmdTc2l2UUVtTk5QNTd0bVFkRGFmellnWEl1M21RQzk2ZjF3Umx2WEJocE9OMlgt?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PZDk1SzBueEFfS3pYMFhMc3F3VkcyNG5MR0RXVVc2bU8wamhucmdTc2l2UUVtTk5QNTd0bVFkRGFmellnWEl1M21RQzk2ZjF3Umx2WEJocE9OMlgt",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "10 K-POP ACTS TO WATCH IN 2027, FROM CORTIS AND HEARTS2HEARTS TO OFTHEBLUE AND SM’S NEW BOY GROUP",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "10 K-POP ACTS TO WATCH IN 2027, FROM CORTIS AND HEARTS2HEARTS TO OFTHEBLUE AND SM’S NEW BOY GROUP",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1260,15 +1286,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Riize's Shotaro voted K-pop artist most likely to bring luck during exams &nbsp;&nbsp; Korea JoongAng Daily",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjR3V1N1SlhWVlR0NEU0Tll5a0w0a29iME1zeXdyeUdFcVBzVVNXckNHajZYalFsZXc1ZjVwYnZPQjFOeHlzWGJWLXljYUxraG5GM2FhMDBaQmVoYVhOQ3RnMUdGZ01mYUNnQXF3b0M2QzVZQV9XV3BIbmxwRmU5YnMtcFl0LURnb21QcnZqQmtfMHpNSTEzT2lCeS02Y184UlZUYWNjdUNvLS0zTHBicTdodHB6eUd2RnB3UHhSS3RlWm1WLThFXw?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjR3V1N1SlhWVlR0NEU0Tll5a0w0a29iME1zeXdyeUdFcVBzVVNXckNHajZYalFsZXc1ZjVwYnZPQjFOeHlzWGJWLXljYUxraG5GM2FhMDBaQmVoYVhOQ3RnMUdGZ01mYUNnQXF3b0M2QzVZQV9XV3BIbmxwRmU5YnMtcFl0LURnb21QcnZqQmtfMHpNSTEzT2lCeS02Y184UlZUYWNjdUNvLS0zTHBicTdodHB6eUd2RnB3UHhSS3RlWm1WLThFXw",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "RIIZE'S SHOTARO VOTED K-POP ARTIST MOST LIKELY TO BRING LUCK DURING EXAMS",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "RIIZE'S SHOTARO VOTED K-POP ARTIST MOST LIKELY TO BRING LUCK DURING EXAMS",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1429,15 +1455,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-pop star Miyeon to hold first fan concert in January to celebrate birthday &nbsp;&nbsp; K-VIBE",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LM3YzX01xa2J6ZFRFOHd0WWJSNF9SNzl5NGtzOXkxeEJCenpXbDNmTUdVUmtvMDM0OWtQbjV0TEdIOXNqaURUQ09oR21NZVZQUFBFdWtMT3NwRzRn0gFXQVVfeXFMTk15VU5GSkYwaWo4TjVZdy05NGowYkVhSUp5eEFfb1JmV1dLQm9YMVM3N3VlZWtFQTU5dTdRYWpGM0dMc0pEcERaRllTRC1XdjJMOWdiVGlZ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LM3YzX01xa2J6ZFRFOHd0WWJSNF9SNzl5NGtzOXkxeEJCenpXbDNmTUdVUmtvMDM0OWtQbjV0TEdIOXNqaURUQ09oR21NZVZQUFBFdWtMT3NwRzRn0gFXQVVfeXFMTk15VU5GSkYwaWo4TjVZdy05NGowYkVhSUp5eEFfb1JmV1dLQm9YMVM3N3VlZWtFQTU5dTdRYWpGM0dMc0pEcERaRllTRC1XdjJMOWdiVGlZ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP STAR MIYEON IS SET TO HOLD FIRST FAN CONCERT IN JANUARY TO CELEBRATE BIRTHDAY - K-VIBE",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP STAR MIYEON IS SET TO HOLD FIRST FAN CONCERT IN JANUARY TO CELEBRATE BIRTHDAY - K-VIBE",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1669,15 +1695,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The Top 50 K-Pop Songs of 2026 (Day Three: 30-21) &nbsp;&nbsp; https://thebiaslist.com/",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzh2N1RxZmdWLXNHc3lqZkphZVgyZ29hTTVQRlh2Rlp1cGxkNmxxSGQ0d3V5VTA5ejhaX3l5bWFQMWtkMC1kVnJSODhzcGpVN25oMDREY2ZoaF9qOFVBSUxhemNyZEtWVWpXcGExQjhpOW9MZnM5YTlCdjRsUFFKWWZ5UnpsM19nZ1E?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzh2N1RxZmdWLXNHc3lqZkphZVgyZ29hTTVQRlh2Rlp1cGxkNmxxSGQ0d3V5VTA5ejhaX3l5bWFQMWtkMC1kVnJSODhzcGpVN25oMDREY2ZoaF9qOFVBSUxhemNyZEtWVWpXcGExQjhpOW9MZnM5YTlCdjRsUFFKWWZ5UnpsM19nZ1E",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "THE TOP 50 K-POP SONGS OF 2026 (DAY THREE: 30-21)",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "THE TOP 50 K-POP SONGS OF 2026 (DAY THREE: 30-21)",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1717,15 +1743,39 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Ningning, Shuhua break K-pop's silence against hate, ridicule &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0kzZ2wyTzk3V3ZaZm5ocldQYzJBOE5SME1JQUEyU05tUGoyNHhsczR2QTJ4SGxVOG9MeUU0RG5mRG04ZzctUVJfOFpMUjVINjgtQUxtb2FMeU1kNlg0WVpyTGlxakNiZDNkQk55cVAxd1RVdDBITEticEI0UU50b29WQTRRWjRBeUYwUHlCU21SallDZ0tUcm5MUFJMbWVGUEpaQ0RTQ0tnVWlHYS1N0gG0AUFVX3lxTE1STFVZNG1fZUxzekxHU011WVYzMlRSYzJPUWZYSFFDcFFOdmZiUkFUQUhtSy1TcHA5aXY5U3pTY1c2MHZYRTduNkp1VmppV3d3dzlhbDM5N3V3N0UyODNZSU5HNzlMVEhCMnBWRk5uT1dwVFRrMmlaUklIT2x3ZTNWVnNkNkVjb0x0bXlJcFU1RkxTSTJwbExjSVNFUGhyY1dna0tnRFVlamQ4bmlSdjA1aWJkLQ?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0kzZ2wyTzk3V3ZaZm5ocldQYzJBOE5SME1JQUEyU05tUGoyNHhsczR2QTJ4SGxVOG9MeUU0RG5mRG04ZzctUVJfOFpMUjVINjgtQUxtb2FMeU1kNlg0WVpyTGlxakNiZDNkQk55cVAxd1RVdDBITEticEI0UU50b29WQTRRWjRBeUYwUHlCU21SallDZ0tUcm5MUFJMbWVGUEpaQ0RTQ0tnVWlHYS1N0gG0AUFVX3lxTE1STFVZNG1fZUxzekxHU011WVYzMlRSYzJPUWZYSFFDcFFOdmZiUkFUQUhtSy1TcHA5aXY5U3pTY1c2MHZYRTduNkp1VmppV3d3dzlhbDM5N3V3N0UyODNZSU5HNzlMVEhCMnBWRk5uT1dwVFRrMmlaUklIT2x3ZTNWVnNkNkVjb0x0bXlJcFU1RkxTSTJwbExjSVNFUGhyY1dna0tnRFVlamQ4bmlSdjA1aWJkLQ",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "NINGNING, SHUHUA BREAK K-POP'S SILENCE AGAINST HATE, RIDICULE",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "NINGNING, SHUHUA BREAK K-POP'S SILENCE AGAINST HATE, RIDICULE",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "dedae33ec203",
+      "title": "82MAJOR Proves Its Global Presence With No. 9 Spot on Billboard’s ‘25 Best K-Pop Songs’",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGZqNjJfSWhKeXBscnN3OFlaRzZfQl90T252V0RpU1IwSURtMElaZWFlSXpaaEZaZHNmN0Z0eWdSM1FHbWN5RFVLQ0R6dlhLd3o0M3FhWlJHdjVrd2VZdElvOVN6NGhGWDc5Zm9oOEdDTlpnS0xYRHlRM0pGWnNERFVDZw?oc=5",
+      "publishedAt": "2026-12-16T13:36:56.000Z",
+      "source": "스포츠조선",
+      "description": "82MAJOR Proves Its Global Presence With No. 9 Spot on Billboard’s ‘25 Best K-Pop Songs’ &nbsp;&nbsp; 스포츠조선",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "82MAJOR Proves Its Global Presence With No. 9 Spot on Billboard’s ‘25 Best K-Pop Songs’ &nbsp;&nbsp; 스포츠조선",
+      "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGZqNjJfSWhKeXBscnN3OFlaRzZfQl90T252V0RpU1IwSURtMElaZWFlSXpaaEZaZHNmN0Z0eWdSM1FHbWN5RFVLQ0R6dlhLd3o0M3FhWlJHdjVrd2VZdElvOVN6NGhGWDc5Zm9oOEdDTlpnS0xYRHlRM0pGWnNERFVDZw",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "TRENDING",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "TRENDING",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1741,15 +1791,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "MANILA, Philippines — K-pop boy band AHOF, OPM singer Maki and P-pop group BGYO will share the stage at “IAM Next: IdolFest,” a concert set for Jan. 16, 2027, at the Smart Araneta Coliseum. Read more: https://tmt.ph/2491230 &nbsp;&nbsp; LinkedIn",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWEVzQk5qUXRkenpnR29KbnliMFh6SWpINTdWTEFhRzBLLUZEU1JZV1VSM25GMXdXVnRBOGwxenBRWTBkdzhxUEtiU0RaeVZjdk5CR1N2anZ6WlJZQ081a29qS2lWd0gyZ1A1eXcwdDJCTXU2MTEyeDlSYjE2Z3RZM0Z3eXpYdUhxaWcwZng0dlRtWTdHc0Q0S3hNR1JCeldvY1J4MUl5WmFwUUNvcjFyZmlvLXJ0ZS1DNUhOVA?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWEVzQk5qUXRkenpnR29KbnliMFh6SWpINTdWTEFhRzBLLUZEU1JZV1VSM25GMXdXVnRBOGwxenBRWTBkdzhxUEtiU0RaeVZjdk5CR1N2anZ6WlJZQ081a29qS2lWd0gyZ1A1eXcwdDJCTXU2MTEyeDlSYjE2Z3RZM0Z3eXpYdUhxaWcwZng0dlRtWTdHc0Q0S3hNR1JCeldvY1J4MUl5WmFwUUNvcjFyZmlvLXJ0ZS1DNUhOVA",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "MANILA, PHILIPPINES — K-POP BOY BAND AHOF, OPM SINGER MAKI AND P-POP GROUP BGYO WILL SHARE THE STAGE…",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "MANILA, PHILIPPINES — K-POP BOY BAND AHOF, OPM SINGER MAKI AND P-POP GROUP BGYO WILL SHARE THE STAGE…",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1765,15 +1815,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "BGYO, Maki and AHOF to headline IAM NEXT: IdolFest &nbsp;&nbsp; Daily Tribune",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcU5DOG84SUJDUTRZbVM1d2l4YzhUNmlOakJISHphak8zS294RkhTX1hEdGdMNFdjd3VneFVJXzFkd1JGcW1vdDVmbzJrWXNTT0szbDhpS2xmWHhYZElLS01zTnlaN3BNNzdfSHJJaUpfR0p0QXNNSkU1ZGVlZkVLS0tXdmpBZFppaUE?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcU5DOG84SUJDUTRZbVM1d2l4YzhUNmlOakJISHphak8zS294RkhTX1hEdGdMNFdjd3VneFVJXzFkd1JGcW1vdDVmbzJrWXNTT0szbDhpS2xmWHhYZElLS01zTnlaN3BNNzdfSHJJaUpfR0p0QXNNSkU1ZGVlZkVLS0tXdmpBZFppaUE",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "BGYO, MAKI AND AHOF TO HEADLINE IAM NEXT: IDOLFEST",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "BGYO, MAKI AND AHOF TO HEADLINE IAM NEXT: IDOLFEST",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1828,6 +1878,32 @@
       }
     },
     {
+      "id": "e69cc7ab5a6d",
+      "title": "KAI And SEHUN Bring EXO-KASE’s ‘SILENT CITY’ Fancon Tour To Manila",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qSDQzQy1KS1hwaVk3dUtGa3JqZ3B5THZiZW95QjVJZ19EVmJFTDcwVUVwMnJEUnRpbEhB?oc=5",
+      "publishedAt": "2026-12-16T10:38:00.000Z",
+      "source": "Howl.Link",
+      "description": "KAI And SEHUN Bring EXO-KASE’s ‘SILENT CITY’ Fancon Tour To Manila &nbsp;&nbsp; Howl.Link",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "KAI And SEHUN Bring EXO-KASE’s ‘SILENT CITY’ Fancon Tour To Manila &nbsp;&nbsp; Howl.Link",
+      "artist": "EXO",
+      "upcoming": false,
+      "articleUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qSDQzQy1KS1hwaVk3dUtGa3JqZ3B5THZiZW95QjVJZ19EVmJFTDcwVUVwMnJEUnRpbEhB?oc=5",
+      "imageUrl": null,
+      "social": {
+        "category": "CONCERT NEWS",
+        "headline": "KAI AND SEHUN BRING EXO-KASE’S ‘SILENT CITY’ FANCON TOUR TO MANILA",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "CONCERT NEWS",
+          "Headline": "KAI AND SEHUN BRING EXO-KASE’S ‘SILENT CITY’ FANCON TOUR TO MANILA",
+          "FeatureImage": null
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
       "id": "eead9a6f653e",
       "title": "Lee Sang-Yeob, Leo Of K-Pop Group VIXX & Ki Eun-Se Lead Korean Horror Film From Abner Pastoll",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb05vMHhrUkdLYkpHZU9ZYkI2dTl3WkRaWW93SGlsTlcxMFRwZjlWSm1iUEN3YUNDSTdudWN0Z2lzYXkyV0tOS0VDM3NnZzhiWjRQcUx4c1VHanV5SVhkUWRWREtiZEZLWWJyX2x5NnRwaUtEclk1SURveFd5NTBGVmxrcnlkZ0E2Snd2eG9aV1FMSl92ZkQtejBQRXNzQQ?oc=5",
@@ -1837,15 +1913,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Lee Sang-Yeob, Leo Of K-Pop Group VIXX & Ki Eun-Se Lead Korean Horror Film From Abner Pastoll &nbsp;&nbsp; Deadline",
-      "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb05vMHhrUkdLYkpHZU9ZYkI2dTl3WkRaWW93SGlsTlcxMFRwZjlWSm1iUEN3YUNDSTdudWN0Z2lzYXkyV0tOS0VDM3NnZzhiWjRQcUx4c1VHanV5SVhkUWRWREtiZEZLWWJyX2x5NnRwaUtEclk1SURveFd5NTBGVmxrcnlkZ0E2Snd2eG9aV1FMSl92ZkQtejBQRXNzQQ?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb05vMHhrUkdLYkpHZU9ZYkI2dTl3WkRaWW93SGlsTlcxMFRwZjlWSm1iUEN3YUNDSTdudWN0Z2lzYXkyV0tOS0VDM3NnZzhiWjRQcUx4c1VHanV5SVhkUWRWREtiZEZLWWJyX2x5NnRwaUtEclk1SURveFd5NTBGVmxrcnlkZ0E2Snd2eG9aV1FMSl92ZkQtejBQRXNzQQ",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "LEE SANG-YEOB, LEO OF K-POP GROUP VIXX & KI EUN-SE LEAD KOREAN HORROR FILM FROM ABNER PASTOLL",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "LEE SANG-YEOB, LEO OF K-POP GROUP VIXX & KI EUN-SE LEAD KOREAN HORROR FILM FROM ABNER PASTOLL",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1861,15 +1937,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-pop group AHOF, BGYO, Maki to headline 2027 'IdolFest' Manila concert &nbsp;&nbsp; GMA Network",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHQzR2t0TXN5R2FzRFVYamRTekNlWXE3bHFWV1I4UjNpZm9ibV9DMm1vZk5oWWh0dUJrc2M5dHNXNURla2NCRlBzODZmZTJiNmJHZFZrY2Q2SjNIcm1fdDVJMklrbEtUQk52MlN3Ni14c1p3V3ZQQmxQeHFRWXctM1ZuN3h4ZkcweGl0XzMyejIwNFgzTlFrWklGN0dDQmJpdmVmc2ZYWHV2U2Y1VjRBZUVsaURvTmtBUENZYzZETG1pakdiRXJ30gHMAUFVX3lxTE93NGNoZG9wR0pVOGxzemctT0tVdGtNSkd4cEk0VWdidFk2YlNwRDE1SjMzVjUySkc0SFFkVHVtWTJ4bnUtOFBGZ1NyYkRVZm9DMGRvMWE1Mm4yeDhJZ1liMmduSUVtTV9ab2ZwWDNORm5FclJRRkVObTlEcjU5c2RpS2xycnJUVHFxNVZud2VJU1pLLW5BeVlEYm9GTlhhSmhUNXFxUEhQZHlUWUc4S3RLUndiOVhwZzhqemhBeXRaOUdHOHUyVTFlS29xTg?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHQzR2t0TXN5R2FzRFVYamRTekNlWXE3bHFWV1I4UjNpZm9ibV9DMm1vZk5oWWh0dUJrc2M5dHNXNURla2NCRlBzODZmZTJiNmJHZFZrY2Q2SjNIcm1fdDVJMklrbEtUQk52MlN3Ni14c1p3V3ZQQmxQeHFRWXctM1ZuN3h4ZkcweGl0XzMyejIwNFgzTlFrWklGN0dDQmJpdmVmc2ZYWHV2U2Y1VjRBZUVsaURvTmtBUENZYzZETG1pakdiRXJ30gHMAUFVX3lxTE93NGNoZG9wR0pVOGxzemctT0tVdGtNSkd4cEk0VWdidFk2YlNwRDE1SjMzVjUySkc0SFFkVHVtWTJ4bnUtOFBGZ1NyYkRVZm9DMGRvMWE1Mm4yeDhJZ1liMmduSUVtTV9ab2ZwWDNORm5FclJRRkVObTlEcjU5c2RpS2xycnJUVHFxNVZud2VJU1pLLW5BeVlEYm9GTlhhSmhUNXFxUEhQZHlUWUc4S3RLUndiOVhwZzhqemhBeXRaOUdHOHUyVTFlS29xTg",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "K-POP GROUP AHOF, BGYO, MAKI TO HEADLINE 2027 'IDOLFEST' MANILA CONCERT",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "K-POP GROUP AHOF, BGYO, MAKI TO HEADLINE 2027 'IDOLFEST' MANILA CONCERT",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2031,15 +2107,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-pop groups set to debut in 2027: oftheblue and more &nbsp;&nbsp; Lifestyle Asia Hong Kong",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSDdQZ0Q2bkFiN0tNT0FHVlZnMk05VkVTS0pVanhRSjlWWEw5ZGoxbVBOcFc5YS1MLWVlcXhrVzR5TlN6SjZOeG80aGtnTGNHRXRIY1MwcGltbHZNbmo3dmt1amhxRWNhT3BId256aGk4NGNHbVNtYUlLU2RSVkxNXzFmZ1ZNSU520gGOAUFVX3lxTE1aeWtyWEV5SW1hLVdsTXFqOGYxZEF3NE1LUkJOSmRtNFVPcHFtLVdRVUFVMzhnZjV0MVFoZnUwd2RoZklZTmphbHZpcmRCX1U4X3VzWmtIUG1qcFd2dTE4UTk4d1BrMHRjSmpiTk9aZFBZLWVwN1N1SW9mZUpIZFA4NDJTR1MtNUtYYkdrR2c",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSDdQZ0Q2bkFiN0tNT0FHVlZnMk05VkVTS0pVanhRSjlWWEw5ZGoxbVBOcFc5YS1MLWVlcXhrVzR5TlN6SjZOeG80aGtnTGNHRXRIY1MwcGltbHZNbmo3dmt1amhxRWNhT3BId256aGk4NGNHbVNtYUlLU2RSVkxNXzFmZ1ZNSU520gGOAUFVX3lxTE1aeWtyWEV5SW1hLVdsTXFqOGYxZEF3NE1LUkJOSmRtNFVPcHFtLVdRVUFVMzhnZjV0MVFoZnUwd2RoZklZTmphbHZpcmRCX1U4X3VzWmtIUG1qcFd2dTE4UTk4d1BrMHRjSmpiTk9aZFBZLWVwN1N1SW9mZUpIZFA4NDJTR1MtNUtYYkdrR2c?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP GROUPS SET IS SET TO DEBUT IN 2027: OFTHEBLUE AND MORE",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP GROUPS SET IS SET TO DEBUT IN 2027: OFTHEBLUE AND MORE",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2055,15 +2131,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Why self-producing idols are finding K-pop success &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tLUtDOTEwS0pKNEl0ZDY3ZFpJQm13NU9wZEZDSnp0Q1M1T2VuVDBtT2prdkR4SkUyTGpIMmJPSmk4M0lNcHJoaFJ3SjdNWklRd1pTcHhTNA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tLUtDOTEwS0pKNEl0ZDY3ZFpJQm13NU9wZEZDSnp0Q1M1T2VuVDBtT2prdkR4SkUyTGpIMmJPSmk4M0lNcHJoaFJ3SjdNWklRd1pTcHhTNA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "WHY SELF-PRODUCING IDOLS ARE FINDING K-POP SUCCESS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "WHY SELF-PRODUCING IDOLS ARE FINDING K-POP SUCCESS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2129,15 +2205,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Where I go for K-pop merch, rare photocards and concert keepsakes in Singapore &nbsp;&nbsp; Bandwagon",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0lOYzlSQnBwVE13Q0NnRjNMa1NCaE5LMHV4Ty10LTg0Sk1GTktCN2ZRazlfOERuOEYxdGRfdUFzVFNMOExQUmVSUDJ0Q2llZGxvZlZCdF9Lb1VLU1NkbDBqQnFUbVJjckNJd3ZXUGRNUWtYRUpQY1ZnY085U1EtV0hpOEUwdWotWnlvQmF5b0ZKel9OTWRPZUFESUwyMEFxcFNhY2lhb0hvYm9ReW11c05yMnlOM19xTjc4?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0lOYzlSQnBwVE13Q0NnRjNMa1NCaE5LMHV4Ty10LTg0Sk1GTktCN2ZRazlfOERuOEYxdGRfdUFzVFNMOExQUmVSUDJ0Q2llZGxvZlZCdF9Lb1VLU1NkbDBqQnFUbVJjckNJd3ZXUGRNUWtYRUpQY1ZnY085U1EtV0hpOEUwdWotWnlvQmF5b0ZKel9OTWRPZUFESUwyMEFxcFNhY2lhb0hvYm9ReW11c05yMnlOM19xTjc4",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "WHERE I GO FOR K-POP MERCH, RARE PHOTOCARDS AND CONCERT KEEPSAKES IN SINGAPORE",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "WHERE I GO FOR K-POP MERCH, RARE PHOTOCARDS AND CONCERT KEEPSAKES IN SINGAPORE",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2153,15 +2229,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "What happens outside a K-pop concert in Singapore? An insider’s guide to Kallang &nbsp;&nbsp; Bandwagon",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHU3UUJpOU0yOEZkZEdZZEdHV083b2NjWHl1WV92bktGSVR3MFZIcFB0ckRMcmlTeTl4RUpXdzkycC05NGExWFQ2ZU5RdWN4c3Q3ZDlGUkpWOEFuLV9fQnFfVkFjRlduZFNmWVl6dzVWNkhZT1ZleHFnU2JRNTh1LVRMTzJBWHN0LW5VTElRZTFRM3JuTFlNNHZIS2NvNWw0MGdjZGltSWU3ZUlXd0FlWVlTR2h1aVk?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHU3UUJpOU0yOEZkZEdZZEdHV083b2NjWHl1WV92bktGSVR3MFZIcFB0ckRMcmlTeTl4RUpXdzkycC05NGExWFQ2ZU5RdWN4c3Q3ZDlGUkpWOEFuLV9fQnFfVkFjRlduZFNmWVl6dzVWNkhZT1ZleHFnU2JRNTh1LVRMTzJBWHN0LW5VTElRZTFRM3JuTFlNNHZIS2NvNWw0MGdjZGltSWU3ZUlXd0FlWVlTR2h1aVk",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "WHAT HAPPENS OUTSIDE A K-POP CONCERT IN SINGAPORE? AN INSIDER’S GUIDE TO KALLANG",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "WHAT HAPPENS OUTSIDE A K-POP CONCERT IN SINGAPORE? AN INSIDER’S GUIDE TO KALLANG",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2201,15 +2277,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Le Sserafim Achieves Highest Ranking Among Fourth-Generation K-Pop Girl Groups &nbsp;&nbsp; 조선일보",
-      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1g3V3dOR0NjdzVrNHNoWHdURXYyYVI2dEJJb0Z3YkE4SHVDbzVsTnJqLU1ONURLZzJPTllDNW15Z2l6dDVva1hIeWw0NUxHZDJaTjRhYmpCTG1DMF9xQ3puMWliSXo4MnQ2YWhpS0Y1dWpBNjUxdzJyVWJvZkltLXU2MUcxZ2NGdVBBbVln?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1g3V3dOR0NjdzVrNHNoWHdURXYyYVI2dEJJb0Z3YkE4SHVDbzVsTnJqLU1ONURLZzJPTllDNW15Z2l6dDVva1hIeWw0NUxHZDJaTjRhYmpCTG1DMF9xQ3puMWliSXo4MnQ2YWhpS0Y1dWpBNjUxdzJyVWJvZkltLXU2MUcxZ2NGdVBBbVln",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "TRENDING",
-        "headline": "LE SSERAFIM ACHIEVES HIGHEST RANKING AMONG FOURTH-GENERATION K-POP GIRL GROUPS",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "LE SSERAFIM ACHIEVES HIGHEST RANKING AMONG FOURTH-GENERATION K-POP GIRL GROUPS",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2225,15 +2301,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Seventeen trails only BTS among K-pop boy bands on Pollstar's 2026 touring list &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0JZd1F0YUc0QWl6Y2hpTGRCZk1IMVpmR203M2w4UGVQdUkzWHpfdHJqWVZrc1l2VjBqMlptLWFWRlBaQ2RBbUNYWVJqeHNnRlpwdU05OGtnRDM3TEEtZ0xFcTdtXzNjSEdobDhseFExV2l4blo3bGVCeFBwZzhjQml0R25LLU55V0pDTDVkVnZvbW45V00xaVViQ05OZmRxM0JyYmVkNTdTMnlsZ3VHODJyTWNtdmswcmgxb2Q3SlFHYjAxZllMUzRLN1BDd25NVmfSAdcBQVVfeXFMUElkcFRmS1VyYS0wa0Y5NmRNdXJhd3RVeWdQbFRBejUxM3E0UTl3bmtzSm8yVWN4MnN3aDB0WVhrbHl0b3pKNzJsS3p0MWhlbFQ4ek8zQmY2TXhCQ05HNnV5bUZNMzRKWm1vSGJpTVNyNGVFLVBEZFhnLXdQenJnRV9zWlF3Q0Yxa0hDWVdNVmpEbC1UX3pCTDJ5N3VpTmdlQ19Jb3lPa1JuTENWWWowVGg2RnVCY1VYZ2RBSEhsTC1zWk9uVVVjSGI0bEx2eGJEaHVDbjNEVEE?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0JZd1F0YUc0QWl6Y2hpTGRCZk1IMVpmR203M2w4UGVQdUkzWHpfdHJqWVZrc1l2VjBqMlptLWFWRlBaQ2RBbUNYWVJqeHNnRlpwdU05OGtnRDM3TEEtZ0xFcTdtXzNjSEdobDhseFExV2l4blo3bGVCeFBwZzhjQml0R25LLU55V0pDTDVkVnZvbW45V00xaVViQ05OZmRxM0JyYmVkNTdTMnlsZ3VHODJyTWNtdmswcmgxb2Q3SlFHYjAxZllMUzRLN1BDd25NVmfSAdcBQVVfeXFMUElkcFRmS1VyYS0wa0Y5NmRNdXJhd3RVeWdQbFRBejUxM3E0UTl3bmtzSm8yVWN4MnN3aDB0WVhrbHl0b3pKNzJsS3p0MWhlbFQ4ek8zQmY2TXhCQ05HNnV5bUZNMzRKWm1vSGJpTVNyNGVFLVBEZFhnLXdQenJnRV9zWlF3Q0Yxa0hDWVdNVmpEbC1UX3pCTDJ5N3VpTmdlQ19Jb3lPa1JuTENWWWowVGg2RnVCY1VYZ2RBSEhsTC1zWk9uVVVjSGI0bEx2eGJEaHVDbjNEVEE",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "SEVENTEEN TRAILS ONLY BTS AMONG K-POP BOY BANDS ON POLLSTAR'S 2026 TOURING LIST",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "SEVENTEEN TRAILS ONLY BTS AMONG K-POP BOY BANDS ON POLLSTAR'S 2026 TOURING LIST",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2273,15 +2349,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Lee reveals letter in Korean from Italian prime minister's K-pop-loving daughter &nbsp;&nbsp; Korea JoongAng Daily",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHlxdFpMYW9vd3ZNcC1rNWp0NEJQUkE0R2MxUGdUTVlsQldraVo3UDlNUWNyVVJLdy1kMjNFU21VSXd5LUdpQWg0X1pzcm16Mk5aRENpVEJINy1QVmtXdlNDUC1EeHc0RXU5NC1ETkd5bVZwankzQjlMLWhKRFRSdkc1Qm12MjVyTmpGQTh2cldYZFZEWGpOUEJGTkh0TWRCOU0wbkpZRklOdmVnanFVXzdqbXI0bkpvNF9XMThxdlR3cTEyUlE",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHlxdFpMYW9vd3ZNcC1rNWp0NEJQUkE0R2MxUGdUTVlsQldraVo3UDlNUWNyVVJLdy1kMjNFU21VSXd5LUdpQWg0X1pzcm16Mk5aRENpVEJINy1QVmtXdlNDUC1EeHc0RXU5NC1ETkd5bVZwankzQjlMLWhKRFRSdkc1Qm12MjVyTmpGQTh2cldYZFZEWGpOUEJGTkh0TWRCOU0wbkpZRklOdmVnanFVXzdqbXI0bkpvNF9XMThxdlR3cTEyUlE?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "LEE REVEALS LETTER IN KOREAN FROM ITALIAN PRIME MINISTER'S K-POP-LOVING DAUGHTER",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "LEE REVEALS LETTER IN KOREAN FROM ITALIAN PRIME MINISTER'S K-POP-LOVING DAUGHTER",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2329,80 +2405,6 @@
         "status": "pending_review",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "731682a4eaa2",
-      "title": "Stray Kids set YouTube record among 4th-gen K-pop boy bands",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVU4azF5dDU3T0hoOG9lU1U2N2NTemFOUGducnV5X1Vmc1BSUmQwZGoxUlkzWWJNM1FRY1VpR1BnOEJsc2FlcUxQYXhKbzRWT3FtdEZDYzZWc3BPb3hNckdnYi1ud0tReWRHWHRURkFPcWJBclJsU3hYU3NkRUUxYlg4SEUxSTNoWl8wSjFPMTItTk9mQUhmaNIBmAFBVV95cUxPbTRGZ1l2N3Vma1EtMENoLVp0Ukt5eXVVV20xbmxFVGN4YjdDMjRUT0VZWXJLNkRQWGtHQWdXVEFYbl93WFdYQ19idDQ0bHh2VkZhOTFrRmxkS2N2VEFRTzd5ekVZOWZWQkpIMjljSGlvcW1zZG5mbjJsSmdGQnF3UUIxMDMzU200TjFXTGMtNTFxT191Rko3Ug?oc=5",
-      "publishedAt": "2026-12-15T23:32:01.000Z",
-      "source": "Qazinform",
-      "description": "Stray Kids set YouTube record among 4th-gen K-pop boy bands &nbsp;&nbsp; Qazinform",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Stray Kids set YouTube record among 4th-gen K-pop boy bands &nbsp;&nbsp; Qazinform",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVU4azF5dDU3T0hoOG9lU1U2N2NTemFOUGducnV5X1Vmc1BSUmQwZGoxUlkzWWJNM1FRY1VpR1BnOEJsc2FlcUxQYXhKbzRWT3FtdEZDYzZWc3BPb3hNckdnYi1ud0tReWRHWHRURkFPcWJBclJsU3hYU3NkRUUxYlg4SEUxSTNoWl8wSjFPMTItTk9mQUhmaNIBmAFBVV95cUxPbTRGZ1l2N3Vma1EtMENoLVp0Ukt5eXVVV20xbmxFVGN4YjdDMjRUT0VZWXJLNkRQWGtHQWdXVEFYbl93WFdYQ19idDQ0bHh2VkZhOTFrRmxkS2N2VEFRTzd5ekVZOWZWQkpIMjljSGlvcW1zZG5mbjJsSmdGQnF3UUIxMDMzU200TjFXTGMtNTFxT191Rko3Ug",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "d5ebc7f5cb57",
-      "title": "How BTS and the K-Pop industry bridge historically divided cultures today",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY25EUXpTU1Ffc0VnWXZ4akhsZTIyMlcxRkEtbjRCaXlvZzBuQVVkbWZJYVRxekZkR2cwQW9WdlNycFBCd0pINjA2YUlzUjE5dEZucUY4emN6UG0wSk8wSFBzRFM2Q3BCZUlSUURJOWZBZEdPanlTaE1NMzJGQWJaOXlEd0lkc1R6U0tzdTJrck1hdU9SWjN4TzEzU0VqT0duUEJsZFYyQUFzUUJTTE0tc285cFJEYl9xeThUVV9Eem9zTGtCWUtZ?oc=5",
-      "publishedAt": "2026-12-15T21:24:45.000Z",
-      "source": "HS Insider",
-      "description": "How BTS and the K-Pop industry bridge historically divided cultures today &nbsp;&nbsp; HS Insider",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "How BTS and the K-Pop industry bridge historically divided cultures today &nbsp;&nbsp; HS Insider",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY25EUXpTU1Ffc0VnWXZ4akhsZTIyMlcxRkEtbjRCaXlvZzBuQVVkbWZJYVRxekZkR2cwQW9WdlNycFBCd0pINjA2YUlzUjE5dEZucUY4emN6UG0wSk8wSFBzRFM2Q3BCZUlSUURJOWZBZEdPanlTaE1NMzJGQWJaOXlEd0lkc1R6U0tzdTJrck1hdU9SWjN4TzEzU0VqT0duUEJsZFYyQUFzUUJTTE0tc285cFJEYl9xeThUVV9Eem9zTGtCWUtZ",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "0b21b67faa02",
-      "title": "IU brings two-night concert to Bulacan in 2027",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGdEeUh6NmFJeEZuZnl6OWNpdkcwWHR5Q2FkZzU5QlFjX2dYY01uQ29FR1N2TUl1b2p3Znh4TUFRV2RITF9zNWZMVTc3c1NyZkpyM0VhS0JlTjJ6N0F5YnlNYVJ0SlJhN3RlUHpzbUNjQXEwT0lITmlTNUoxSVBuekdpRGNldTQ?oc=5",
-      "publishedAt": "2026-12-15T19:24:14.000Z",
-      "source": "Daily Tribune",
-      "description": "IU brings two-night concert to Bulacan in 2027 &nbsp;&nbsp; Daily Tribune",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "IU brings two-night concert to Bulacan in 2027 &nbsp;&nbsp; Daily Tribune",
-      "artist": "IU",
-      "upcoming": true,
-      "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGdEeUh6NmFJeEZuZnl6OWNpdkcwWHR5Q2FkZzU5QlFjX2dYY01uQ29FR1N2TUl1b2p3Znh4TUFRV2RITF9zNWZMVTc3c1NyZkpyM0VhS0JlTjJ6N0F5YnlNYVJ0SlJhN3RlUHpzbUNjQXEwT0lITmlTNUoxSVBuekdpRGNldTQ",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "needs_image",
-        "canvaFields": {
-          "Category": "CONCERT NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
