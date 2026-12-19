@@ -1,25 +1,23 @@
 {
-  "updatedAt": "2026-12-19T06:21:24.342Z",
+  "updatedAt": "2026-12-19T07:31:46.491Z",
   "sources": [
     {
       "source": "HYBE LABELS",
       "sourceId": "hybe-labels-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
-      "ok": false,
-      "count": 0,
-      "ms": 102,
-      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA"
+      "ok": true,
+      "count": 15,
+      "ms": 198
     },
     {
       "source": "JYP Entertainment",
       "sourceId": "jyp-entertainment-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
-      "ok": false,
-      "count": 0,
-      "ms": 89,
-      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg"
+      "ok": true,
+      "count": 15,
+      "ms": 196
     },
     {
       "source": "Soompi",
@@ -27,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 317
+      "ms": 326
     },
     {
       "source": "Kpopmap",
@@ -35,7 +33,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 137
+      "ms": 181
     },
     {
       "source": "Google News · K-pop",
@@ -43,15 +41,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 602
+      "ms": 620
     },
     {
       "source": "Google News · PH concerts",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 68,
-      "ms": 414
+      "count": 67,
+      "ms": 494
     },
     {
       "source": "Google News · PH shows",
@@ -59,7 +57,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 480
+      "ms": 545
     },
     {
       "source": "Google News · PH announcements",
@@ -67,7 +65,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 51,
-      "ms": 487
+      "ms": 533
     },
     {
       "source": "Google News · comebacks",
@@ -75,7 +73,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 508
+      "ms": 630
     }
   ]
 }
