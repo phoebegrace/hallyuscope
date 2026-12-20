@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-19T23:30:56.789Z",
+  "updatedAt": "2026-12-20T00:32:00.623Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "2c4642a219d4",
+      "createdAt": "2026-12-20T00:31:59.161Z",
+      "status": "published",
+      "publishedAt": "2026-12-20T00:31:59.161Z",
+      "sourcePublishedAt": "2026-12-19T23:32:34.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "from-royal-courts-to-corporate-rivalries-7-dramas-starring-2pm-members",
+      "source": {
+        "publisher": "Soompi",
+        "title": "9 Dramas To Watch If You Love The 2PM Members",
+        "url": "https://www.soompi.com/article/1894637wpp/9-dramas-to-watch-if-you-love-the-2pm-members"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1894637wpp/9-dramas-to-watch-if-you-love-the-2pm-members",
+          "chars": 7949,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Chansung plays JJ in \"So I Married the Anti-Fan.\" The source describes the role but does not name the drama."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-20T00:31:59.160Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2c4642a219d4.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/18122943/The-Red-Sleeve-The-First-Night-With-the-Duke.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "From Royal Courts to Corporate Rivalries, 7 Dramas Starring 2PM Members",
+      "dek": "Soompi's drama recommendations feature 2PM's Taecyeon, Lee Junho and Chansung in roles spanning historical romance, workplace comedy and family suspense.",
+      "body": [
+        "Fans looking for a new K-drama can find 2PM members playing everything from a prince to an entertainment agency CEO. A Soompi roundup highlights performances by Taecyeon, Lee Junho and Chansung across several genres.",
+        "Taecyeon takes on two very different historical roles. In \"The First Night With the Duke,\" he plays Yi Beon, a prince whose romance changes course after a college student enters the world of a novel. Seohyun plays Cha Sun Chaek, who finds herself inhabiting a minor character in the story.",
+        "In \"Secret Royal Inspector and Joy,\" Taecyeon's Ra Yi Eon dreams of running a dumpling restaurant but is appointed a secret royal inspector. He joins forces with Kim Jo Yi, played by Kim Hye Yoon, to investigate corruption.",
+        "Lee Junho plays future King Jeongjo in \"The Red Sleeve,\" a historical romance about his relationship with court lady Seong Deok Im, played by Lee Se Young. For a contemporary drama, \"Just Between Lovers\" follows his character Lee Gang Doo and fellow survivor Ha Moon Soo, played by Won Jin Ah, as they grow closer after a building collapse.",
+        "Junho also appears in the workplace comedy \"Good Manager\" as finance director Seo Yul, who clashes with accountant Kim Sung Ryong, played by Namkoong Min.",
+        "Chansung plays a supportive brother amid family betrayal in the mystery melodrama \"Show Window: The Queen's House.\" He takes a more antagonistic role in \"So I Married the Anti-Fan\" as JJ, an agency CEO whose past with a K-pop star fuels their rivalry."
+      ],
+      "socialCaption": "Looking for a drama starring a 2PM member? Read HallyuScope's guide to seven picks, from historical romance to workplace comedy.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#2PM",
+        "#Taecyeon",
+        "#LeeJunho",
+        "#Chansung"
+      ],
+      "seoDescription": "Explore seven dramas starring 2PM members Taecyeon, Lee Junho and Chansung, from historical romance to workplace comedy and family suspense.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "b6759600f800",
       "createdAt": "2026-12-19T08:32:02.728Z",
