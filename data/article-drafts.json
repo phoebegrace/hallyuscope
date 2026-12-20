@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-20T04:02:00.962Z",
+  "updatedAt": "2026-12-20T05:02:04.270Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "86ed0b319c6d",
+      "createdAt": "2026-12-20T05:02:02.565Z",
+      "status": "published",
+      "publishedAt": "2026-12-20T05:02:02.565Z",
+      "sourcePublishedAt": "2026-12-20T04:22:20.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-and-gong-myoung-reconnect-in-new-on-your-ground-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Han Hyo Joo And Gong Myoung Get A Second Chance At First Love In &#8220;On Your Ground&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1898628wpp/watch-han-hyo-joo-and-gong-myoung-get-a-second-chance-at-first-love-in-on-your-ground-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898628wpp/watch-han-hyo-joo-and-gong-myoung-get-a-second-chance-at-first-love-in-on-your-ground-teaser",
+          "chars": 1641,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "whose promising career is interrupted by a life-changing accident"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-20T05:02:02.563Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/86ed0b319c6d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/20132018/On-Your-Ground-6.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Han Hyo Joo and Gong Myoung Reconnect in New On Your Ground Teaser",
+      "dek": "The MBC romance follows a baseball player and his high school first love as they reunite 13 years later.",
+      "body": [
+        "A new teaser for MBC's upcoming romance drama “On Your Ground” brings Han Hyo Joo and Gong Myoung together as former first loves facing a new chapter.",
+        "Gong Myoung plays Kang Hae Hwan, a baseball player whose promising career is interrupted by a life-changing accident. Han Hyo Joo stars as Seo Hee Seung, a lawyer turned agent who reconnects with him as he works toward a return to the field.",
+        "The teaser moves between the pair's high school days and their reunion 13 years later. Jeon So Young plays the younger Hee Seung, while Yoo Ji Hoon portrays the young Hae Hwan.",
+        "As teenagers, Hee Seung encourages Hae Hwan to keep doing his best, reminding him that she is watching. She offers him similar words when they meet again as adults, drawing a parallel between their past and present.",
+        "The preview also shows Hee Seung's determination to become Hae Hwan's agent as he struggles to get back to baseball. Their renewed connection hints at both a professional partnership and another chance at romance.",
+        "“On Your Ground” premieres December 25 at 9:50 p.m. KST and will be available on Viki, Soompi reported."
+      ],
+      "socialCaption": "Han Hyo Joo and Gong Myoung reunite as first loves in the new On Your Ground teaser. Read more about their characters on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#KDrama"
+      ],
+      "seoDescription": "Han Hyo Joo and Gong Myoung play former first loves in the new On Your Ground teaser. The MBC romance premieres December 25 and will stream on Viki.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "2c4642a219d4",
       "createdAt": "2026-12-20T00:31:59.161Z",
