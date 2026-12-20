@@ -1,8 +1,70 @@
 {
-  "updatedAt": "2026-12-20T11:32:09.544Z",
+  "updatedAt": "2026-12-20T12:31:58.931Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "f266be8e2079",
+      "createdAt": "2026-12-20T12:31:57.486Z",
+      "status": "published",
+      "publishedAt": "2026-12-20T12:31:57.486Z",
+      "sourcePublishedAt": "2026-12-20T12:01:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-woo-bin-suzy-and-more-stars-mark-15-years-since-2011-screen-debuts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "17 Actors Who Made Their Screen Debut 15 Years Ago",
+        "url": "https://www.soompi.com/article/1896032wpp/17-actors-who-made-their-screen-debut-15-years-ago"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1896032wpp/17-actors-who-made-their-screen-debut-15-years-ago",
+          "chars": 8896,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Gyeong Su Jin and Sung Hoon debuted in New Tales of Gisaeng.",
+          "Roh Jeong Eui made her official screen debut in Bachelor's Vegetable Store after a brief 2010 appearance in Quiz of God.",
+          "Park Jeong Min debuted in the film Bleak Night.",
+          "Byun Yo Han debuted in the short film Working on Saturday."
+        ],
+        "checkedAt": "2026-12-20T12:31:57.485Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f266be8e2079.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/15153450/15-years.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Woo Bin, Suzy and More Stars Mark 15 Years Since 2011 Screen Debuts",
+      "dek": "A look back at the dramas and films that introduced a generation of Korean actors to the screen.",
+      "body": [
+        "From school dramas to feature films, 2011 marked the start of screen careers for several actors now familiar to K-drama fans. Soompi has highlighted performers celebrating 15 years since their debuts, including Kim Woo Bin, Kim Ji Won, Park Bo Gum and Suzy.",
+        "Kim Woo Bin, who had previously worked as a model, made his screen debut in the drama \"White Christmas.\" He went on to break out in \"School 2013\" and later appeared in \"Heirs,\" \"Uncontrollably Fond\" and \"Our Blues.\" Fellow \"White Christmas\" debutant Sung Joon built a drama career that includes \"Flower Band,\" \"Discovery of Love\" and \"The Fiery Priest 2.\"",
+        "Kim Ji Won first appeared on screen in \"High Kick: Revenge of the Short Legged.\" Her subsequent roles include parts in \"Heirs,\" \"Descendants of the Sun,\" \"Fight for My Way\" and \"Queen of Tears.\"",
+        "Park Bo Gum made his debut in the film \"Blind\" before gaining widespread recognition through \"Reply 1988.\" His later projects include \"Love in the Moonlight,\" \"Record of Youth\" and \"When Life Gives You Tangerines.\" Park Seo Joon also began on film, debuting in \"Perfect Game\" before starring in dramas such as \"She Was Pretty,\" \"What's Wrong With Secretary Kim\" and \"Itaewon Class.\"",
+        "For K-pop fans, \"Dream High\" was the screen starting point for both Suzy and IU. Suzy, who had debuted as a member of miss A, later appeared in \"While You Were Sleeping\" and \"Start-Up.\" IU's acting credits include \"Moon Lovers: Scarlet Heart Ryeo.\""
+      ],
+      "socialCaption": "Kim Woo Bin, Suzy and more stars began their screen careers in 2011. Read on HallyuScope to revisit the projects that started their acting journeys.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimWooBin",
+        "#KimJiWon",
+        "#ParkBoGum",
+        "#Suzy"
+      ],
+      "seoDescription": "Kim Woo Bin, Kim Ji Won, Park Bo Gum and Suzy are among the Korean stars marking 15 years since their screen debuts in 2011. See where they started.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8660a6654905",
       "createdAt": "2026-12-20T11:32:07.639Z",
