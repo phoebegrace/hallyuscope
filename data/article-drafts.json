@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-20T22:30:02.357Z",
+  "updatedAt": "2026-12-20T23:31:37.368Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9a5715fd7c3d",
+      "createdAt": "2026-12-20T23:31:35.488Z",
+      "status": "published",
+      "publishedAt": "2026-12-20T23:31:35.488Z",
+      "sourcePublishedAt": "2026-12-20T22:54:59.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "rescene-leads-december-rookie-idol-brand-reputation-rankings-for-sixth-straight-month",
+      "source": {
+        "publisher": "Soompi",
+        "title": "December Rookie Idol Group Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1898860wpp/december-rookie-idol-group-brand-reputation-rankings-announced-4"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898860wpp/december-rookie-idol-group-brand-reputation-rankings-announced-4",
+          "chars": 1347,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-20T23:31:35.487Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9a5715fd7c3d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21075315/RESCENE-ILLIT-CORTIS.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "RESCENE leads December rookie idol brand reputation rankings for sixth straight month",
+      "dek": "ILLIT rose to second place, followed by CORTIS, TWS and BABYMONSTER in the Korean Business Research Institute's December rankings.",
+      "body": [
+        "RESCENE has topped the Korean Business Research Institute's rookie idol group brand reputation rankings for the sixth consecutive month, with ILLIT moving up to second place.",
+        "The December rankings, reported by Soompi, are based on data collected from November 1 to December 1. The institute evaluated rookie groups using measures of consumer participation, media coverage, interaction and community awareness.",
+        "RESCENE recorded a brand reputation index of 6,523,455. The group's keyword analysis included “REMINE,” “With” and “LOVE ATTACK,” while associated terms included “appear,” “advertise” and “collaborate.” The institute's analysis of positive and negative responses found that 94.91 percent of reactions were positive.",
+        "ILLIT took second with an index of 3,638,684, up 129.08 percent from November. CORTIS followed in third place with a score of 1,737,363.",
+        "TWS climbed to fourth after its index increased by 35.47 percent to 1,102,815. BABYMONSTER rounded out the top five with 1,032,261, an increase of 108.90 percent from the previous month."
+      ],
+      "socialCaption": "RESCENE holds the top spot as ILLIT climbs to No. 2. Read the full top five on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#RESCENE",
+        "#ILLIT",
+        "#CORTIS",
+        "#RookieIdolRankings"
+      ],
+      "seoDescription": "RESCENE tops December's rookie idol brand reputation rankings for a sixth month, while ILLIT rises to second and CORTIS takes third place.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "68e9616c7655",
       "createdAt": "2026-12-20T22:30:00.475Z",
