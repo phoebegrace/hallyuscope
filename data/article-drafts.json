@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-20T10:31:41.355Z",
+  "updatedAt": "2026-12-20T11:32:09.544Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8660a6654905",
+      "createdAt": "2026-12-20T11:32:07.639Z",
+      "status": "published",
+      "publishedAt": "2026-12-20T11:32:07.639Z",
+      "sourcePublishedAt": "2026-12-20T11:27:14.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-nara-and-kim-hye-yoon-share-a-playful-moment-on-the-good-partner-2-set",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Jang Nara Finds Kim Hye Yoon Adorable On Heartwarming Set Of &#8220;Good Partner 2&#8221;",
+        "url": "https://www.soompi.com/article/1898734wpp/watch-jang-nara-finds-kim-hye-yoon-adorable-on-heartwarming-set-of-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898734wpp/watch-jang-nara-finds-kim-hye-yoon-adorable-on-heartwarming-set-of-good-partner-2",
+          "chars": 1103,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Jang Nara congratulates Kim Hye Yoon on a recent award before filming and gives her a pat on the back."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-20T11:32:07.637Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8660a6654905.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/20201620/good-partner-2-3.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jang Nara and Kim Hye Yoon Share a Playful Moment on the Good Partner 2 Set",
+      "dek": "A new making-of video takes viewers behind the scenes of the SBS drama, with Jang Nara, Kim Hye Yoon and Ji Seung Hyun.",
+      "body": [
+        "SBS has released a new behind-the-scenes video for Good Partner 2, offering a look at how its cast prepares for scenes and spends time together between takes.",
+        "In the footage, Jang Nara congratulates Kim Hye Yoon on a recent award before filming and gives her a pat on the back. Later, Kim works on memorizing difficult dialogue, using small hand movements to help her remember key phrases. Jang watches with a smile and praises her effort.",
+        "The video also shows a lighter moment between Jang and Ji Seung Hyun. While filming together, Jang suggests parodying a meme about someone crying, and Ji gets into character as the pair share a laugh.",
+        "Alongside the playful exchanges, the making-of footage highlights the cast's preparation and teamwork on set. Fans can see both the work that goes into the performances and the friendly moments that unfold around filming.",
+        "Good Partner 2 airs on Fridays and Saturdays at 9:50 p.m. KST. The series is also available on Viki, along with the first season of Good Partner."
+      ],
+      "socialCaption": "Jang Nara and Kim Hye Yoon share a warm moment on the Good Partner 2 set. Read more about the making-of video on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#JiSeungHyun"
+      ],
+      "seoDescription": "See what happens when Jang Nara, Kim Hye Yoon and Ji Seung Hyun share laughs and prepare for scenes in a new Good Partner 2 making-of video.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a978d890e9e7",
       "createdAt": "2026-12-20T10:31:39.687Z",
