@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-20T21:31:00.653Z",
+  "updatedAt": "2026-12-20T22:30:02.357Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "68e9616c7655",
+      "createdAt": "2026-12-20T22:30:00.475Z",
+      "status": "published",
+      "publishedAt": "2026-12-20T22:30:00.475Z",
+      "sourcePublishedAt": "2026-12-20T22:17:08.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-and-silica-gel-make-nme-s-best-albums-of-2026-list",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BTS And Silica Gel Make NME&#8217;s &#8220;The 50 Best Albums Of 2026&#8221; List",
+        "url": "https://www.soompi.com/article/1898852wpp/bts-and-silica-gel-make-nmes-the-50-best-albums-of-2026-list"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898852wpp/bts-and-silica-gel-make-nmes-the-50-best-albums-of-2026-list",
+          "chars": 1312,
+          "depth": 1
+        },
+        {
+          "publisher": "Nme",
+          "url": "https://www.nme.com/lists/end-of-year/best-albums-2026-3979017",
+          "chars": 16000,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-20T22:30:00.474Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/68e9616c7655.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21071454/BTS-Silica-Gel.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "BTS and Silica Gel make NME's best albums of 2026 list",
+      "dek": "BTS's comeback album ARIRANG placed No. 34, while Silica Gel's third album Ballad of You landed at No. 48.",
+      "body": [
+        "BTS and Silica Gel have earned spots on NME's list of the 50 best albums of 2026, with the British music publication recognizing two releases from South Korea across its genre-spanning roundup.",
+        "As reported by Soompi, BTS's ARIRANG ranked No. 34. NME writer Rhian Daly highlighted the album's connection to the group's Korean roots and its global appeal, singling out the beat of “Hooligan” and the forceful sound of “Aliens.”",
+        "The March release marked BTS's return as a full group after all seven members completed their mandatory military service. Daly also noted that the members' solo releases and tours kept BTS present in pop culture during that period.",
+        "Silica Gel appeared at No. 48 with Ballad of You, the South Korean band's third album. Daly praised its experimental approach and playful spirit, pointing to the melodies of “Crybaby” and the electronic sounds of “Up Quark.”",
+        "NME's annual selection brings together albums across a range of styles, with releases from returning acts alongside work by newer artists."
+      ],
+      "socialCaption": "BTS and Silica Gel have made NME's best albums of 2026 list. Read on HallyuScope to see where they ranked and which songs stood out.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#SilicaGel",
+        "#ARIRANG",
+        "#BalladOfYou"
+      ],
+      "seoDescription": "BTS's ARIRANG and Silica Gel's Ballad of You made NME's best albums of 2026 list. See their rankings and the tracks singled out by the publication.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "b708ea718ac2",
       "createdAt": "2026-12-20T17:33:02.735Z",
