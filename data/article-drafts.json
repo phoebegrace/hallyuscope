@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-20T16:31:45.334Z",
+  "updatedAt": "2026-12-20T17:33:04.373Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "b708ea718ac2",
+      "createdAt": "2026-12-20T17:33:02.735Z",
+      "status": "published",
+      "publishedAt": "2026-12-20T17:33:02.735Z",
+      "sourcePublishedAt": "2026-12-20T16:46:36.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "txt-leads-billboard-world-albums-chart-for-third-week-as-aespa-debuts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "TXT, Stray Kids, ATEEZ, aespa, ILLIT, CORTIS, ENHYPEN, BTS, P1Harmony, And More Sweep Top Spots On Billboard World Albums Chart",
+        "url": "https://www.soompi.com/article/1898796wpp/txt-stray-kids-ateez-aespa-illit-cortis-enhypen-bts-p1harmony-and-more-sweep-top-spots-on-billboard-world-albums-chart"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898796wpp/txt-stray-kids-ateez-aespa-illit-cortis-enhypen-bts-p1harmony-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+          "chars": 2099,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 435,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-20T17:33:02.734Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b708ea718ac2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21000019/TXT-Stray-Kids-ATEEZ-aespa.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "TXT Leads Billboard World Albums Chart for Third Week as aespa Debuts",
+      "dek": "TXT's “PERFECT STORM” held No. 1 on the chart dated December 19, while Stray Kids placed four albums in the top 25.",
+      "body": [
+        "TXT's “PERFECT STORM” has secured a third consecutive week at No. 1 on Billboard's World Albums chart, leading a field that includes multiple releases from Stray Kids, ILLIT and BTS.",
+        "For the week ending December 19, “PERFECT STORM” also ranked No. 112 on the Billboard 200 in its third week on that chart, according to Soompi.",
+        "Stray Kids followed at No. 2 on World Albums with “THIS & THAT,” which reached its 18th week on both the World Albums chart and the Billboard 200. The group had three more entries on World Albums: “KARMA” at No. 13, “DO IT” at No. 15 and “ATE” at No. 24.",
+        "ATEEZ's “GOLDEN HOUR : Part.6” remained at No. 3 in its fourth week, while ILLIT's “BREAK EVEN” rose to No. 4 in its seventh. ILLIT also appeared at No. 22 with “MAMIHLAPINATAPAI” and No. 25 with “bomb.”",
+        "CORTIS took No. 5 with “GREENGREEN,” followed by aespa's Japanese mini album “KISS N TELL,” which debuted at No. 6. ENHYPEN's “THE SIN : BLISS” ranked No. 7, and P1Harmony's “BLOW UP” came in at No. 10.",
+        "BTS's “Proof” climbed to No. 9 in its 230th week on the chart. The group's Japanese album “Map of the Soul: 7 ~The Journey~” rose to No. 11 in its 58th week."
+      ],
+      "socialCaption": "TXT holds No. 1 as aespa makes a World Albums chart debut. Read the full chart roundup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TXT",
+        "#StrayKids",
+        "#aespa",
+        "#WorldAlbums"
+      ],
+      "seoDescription": "TXT leads Billboard's World Albums chart for a third week, while Stray Kids lands four albums and aespa debuts with Japanese mini album KISS N TELL.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "f266be8e2079",
       "createdAt": "2026-12-20T12:31:57.486Z",
