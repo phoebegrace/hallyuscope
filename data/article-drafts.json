@@ -1,8 +1,70 @@
 {
-  "updatedAt": "2026-12-20T23:31:37.368Z",
+  "updatedAt": "2026-12-21T00:31:54.211Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "0ce0da525f4e",
+      "createdAt": "2026-12-21T00:31:52.321Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T00:31:52.321Z",
+      "sourcePublishedAt": "2026-12-20T23:52:07.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-meets-kim-yun-seok-s-stranded-ghost-in-my-ghostly-running-mate-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Seon Ho Is The Only Person Who Can See Kim Yun Seok In &#8220;My Ghostly Running Mate&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1898866wpp/watch-kim-seon-ho-is-the-only-person-who-can-see-kim-yun-seok-in-my-ghostly-running-mate-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898866wpp/watch-kim-seon-ho-is-the-only-person-who-can-see-kim-yun-seok-in-my-ghostly-running-mate-teaser",
+          "chars": 1642,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a veteran politician who returns to the past as a ghost",
+          "follows the unlikely partnership between Goo Young Jin",
+          "no grand ambitions for his future"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T00:31:52.319Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0ce0da525f4e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21084905/My-Ghostly-Running-Mate-5.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Seon Ho Meets Kim Yun Seok's Stranded Ghost in My Ghostly Running Mate Teaser",
+      "dek": "The tvN drama pairs a rookie civil servant with a veteran politician who returns to the past as a ghost.",
+      "body": [
+        "Kim Yun Seok is a ghost in need of company, and Kim Seon Ho may be his only hope, in a new teaser for tvN's upcoming drama \"My Ghostly Running Mate.\"",
+        "Based on a web novel, the series follows the unlikely partnership between Goo Young Jin, a seasoned politician played by Kim Yun Seok, and Cha Jae Rim, a rookie civil servant played by Kim Seon Ho. Goo returns to the past as a ghost after his life is cut short.",
+        "The teaser finds Goo confined to a small patch of grass by an invisible barrier. He tries to talk to passersby, but nobody can see or hear him. Seasons change as he remains alone in the same spot.",
+        "His desperate cry finally catches the attention of Cha, an ordinary civil servant with little knowledge of politics and no grand ambitions for his future. When Goo asks whether Cha can see him, the answer is a matter-of-fact yes.",
+        "Before his death, Goo served six terms in the National Assembly and wielded influence as a political kingmaker. His encounter with Cha sets up a partnership between two people with very different levels of political experience.",
+        "\"My Ghostly Running Mate\" premieres January 16, 2027, at 9:10 p.m. KST."
+      ],
+      "socialCaption": "Kim Seon Ho can see Kim Yun Seok's ghost in the new My Ghostly Running Mate teaser. Read on HallyuScope for the story and premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MyGhostlyRunningMate",
+        "#KimSeonHo",
+        "#KimYunSeok",
+        "#tvNDrama"
+      ],
+      "seoDescription": "Kim Seon Ho meets Kim Yun Seok's stranded ghost in the My Ghostly Running Mate teaser. The tvN drama premieres January 16, 2027, at 9:10 p.m. KST.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9a5715fd7c3d",
       "createdAt": "2026-12-20T23:31:35.488Z",
