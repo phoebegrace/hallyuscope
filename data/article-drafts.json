@@ -1,8 +1,80 @@
 {
-  "updatedAt": "2026-12-21T09:07:53.307Z",
+  "updatedAt": "2026-12-21T10:31:44.062Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c6729c067c7f",
+      "createdAt": "2026-12-21T10:31:41.977Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T10:31:41.977Z",
+      "sourcePublishedAt": "2026-12-21T09:47:21.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "song-hye-kyo-and-gong-yoo-face-new-setbacks-in-tantara-s-final-part",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Song Hye Kyo And Gong Yoo Put Everything On The Line To Make Seolhyun A Successful Singer In “Tantara” Part 3 Teaser",
+        "url": "https://www.soompi.com/article/1899092wpp/watch-song-hye-kyo-and-gong-yoo-put-everything-on-the-line-to-make-seolhyun-a-successful-singer-in-tantara-part-3-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899092wpp/watch-song-hye-kyo-and-gong-yoo-put-everything-on-the-line-to-make-seolhyun-a-successful-singer-in-tantara-part-3-teaser",
+          "chars": 3683,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/109/0005655758",
+          "chars": 2141,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The new trailer opens with Go De Gi, played by Oh Ha Jo, announcing Min Hee's upcoming television appearance.",
+          "Seok Gil Yeo is taken away amid a crowd of reporters",
+          "Jae Gwan watching from the control room"
+        ],
+        "missingKeyFacts": [
+          "Min Ja and Dong Gu have entered the mochi business, on which they have staked their futures.",
+          "Part 1 recorded 1.9 million views in its first three days, ranking sixth on Netflix's global non-English TV list and reaching the Top 10 in 10 countries."
+        ],
+        "checkedAt": "2026-12-21T10:31:41.975Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c6729c067c7f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21184649/tantara-3-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Song Hye Kyo and Gong Yoo Face New Setbacks in Tantara's Final Part",
+      "dek": "The Netflix drama's Part 3 trailer follows Min Hee's path toward a singing debut as Min Ja and Dong Gu confront fresh challenges.",
+      "body": [
+        "Netflix has released a trailer and new stills for the third and final part of “Tantara,” with Song Hye Kyo and Gong Yoo's characters putting their ambitions on the line as Seolhyun's Min Hee moves closer to her singing debut.",
+        "Set in the Korean entertainment industry from the 1960s through the 1980s, the series follows a group of aspiring performers and entrepreneurs chasing success. Part 3 arrives on Netflix on December 25.",
+        "In Part 2, Min Ja, played by Song Hye Kyo, and Dong Gu, played by Gong Yoo, saw an opportunity in show business and set out to develop Min Hee as a singer. They succeeded in getting her accepted as a protégé of Seok Gil Yeo, played by Cha Seung Won.",
+        "The pair also reunited with childhood acquaintance Jae Gwan, now a radio producer played by Kim Jeong Woo. Their reunion took an uneasy turn when he rejected a work-related request.",
+        "The new trailer opens with Go De Gi, played by Oh Ha Jo, announcing Min Hee's upcoming television appearance. She has begun to attract fans, but her training appears far from easy: Seok Gil Yeo is shown coaching her passionately and losing his temper.",
+        "Other scenes suggest more trouble ahead for the group. Min Ja lets out her frustration in the rain, while Seok Gil Yeo is taken away amid a crowd of reporters.",
+        "The newly released stills revisit Min Ja and Dong Gu's move into show business after working at the Joker Club. They also show Min Ja embracing Min Hee, whose relationship with her had previously been complicated by both affection and resentment. Images from the final part include a performance by Min Hee and Seok Gil Yeo, with Jae Gwan watching from the control room."
+      ],
+      "socialCaption": "Min Hee's debut is getting closer, but the road ahead looks rocky. Read more about the final Tantara teaser on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Tantara",
+        "#SongHyeKyo",
+        "#GongYoo",
+        "#Seolhyun"
+      ],
+      "seoDescription": "Netflix's Tantara unveils its final part trailer, as Song Hye Kyo and Gong Yoo's characters help Seolhyun's Min Hee pursue a singing debut.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "4b23de78975f",
       "createdAt": "2026-12-21T08:32:07.927Z",
