@@ -1,8 +1,134 @@
 {
-  "updatedAt": "2026-12-21T05:31:51.449Z",
+  "updatedAt": "2026-12-21T06:32:14.523Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "07ac95f5b2c3",
+      "createdAt": "2026-12-21T06:32:01.364Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T06:32:01.364Z",
+      "sourcePublishedAt": "2026-12-21T06:28:35.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "iu-and-faker-to-appear-on-jtbc-s-chef-my-fridge",
+      "source": {
+        "publisher": "Soompi",
+        "title": "IU And Faker Confirmed To Guest On &#8220;Chef &#038; My Fridge&#8221;",
+        "url": "https://www.soompi.com/article/1899031wpp/iu-and-faker-confirmed-to-guest-on-chef-my-fridge"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899031wpp/iu-and-faker-confirmed-to-guest-on-chef-my-fridge",
+          "chars": 586,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/009/0005780613",
+          "chars": 585,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T06:32:01.363Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/07ac95f5b2c3.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21152811/iu-faker.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "IU and Faker to Appear on JTBC's 'Chef & My Fridge'",
+      "dek": "The singer and League of Legends player will make their first appearances on the cooking variety show in episodes airing January 3 and 10.",
+      "body": [
+        "IU and professional League of Legends player Faker are heading to the kitchen together on JTBC's \"Chef & My Fridge.\"",
+        "A JTBC representative confirmed their appearances on December 21, according to Soompi. The episodes featuring the two guests are scheduled to air on January 3 and 10.",
+        "It will be the first time either IU or Faker has appeared on the show. The cooking competition challenges chefs to prepare dishes in 15 minutes using ingredients from celebrities' refrigerators. Chefs featured on the program include Choi Hyun Seok, Jung Ho Young, Son Jong Won and Sam Kim.",
+        "The appearances also fall around a new music release for IU. Her sixth full-length album, \"Unknown Person,\" is scheduled for release on January 4 at 6 p.m., following her 2021 album \"LILAC.\"",
+        "Faker, whose real name is Lee Sang Hyeok, made his professional debut in 2013 and has won multiple League of Legends World Championships."
+      ],
+      "socialCaption": "IU and Faker are joining Chef & My Fridge for the first time. Read on HallyuScope for the episode dates and more.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#IU",
+        "#Faker",
+        "#ChefAndMyFridge",
+        "#LeagueOfLegends"
+      ],
+      "seoDescription": "IU and League of Legends star Faker will make their first appearances on JTBC's Chef & My Fridge in episodes airing January 3 and 10.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "cac28f716587",
+      "createdAt": "2026-12-21T06:32:12.473Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T06:32:12.473Z",
+      "sourcePublishedAt": "2026-12-21T06:17:26.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hee-ae-and-noh-sang-hyun-lead-script-reading-for-jtbc-s-gold-digger",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hee Ae, Noh Sang Hyun, And More Impress At Script Reading For New Drama “Gold Digger”",
+        "url": "https://www.soompi.com/article/1898949wpp/kim-hee-ae-noh-sang-hyun-and-more-impress-at-script-reading-for-new-drama-gold-digger"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898949wpp/kim-hee-ae-noh-sang-hyun-and-more-impress-at-script-reading-for-new-drama-gold-digger",
+          "chars": 3035,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/629/0000563582",
+          "chars": 1477,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T06:32:12.473Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/cac28f716587.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21150518/gold-digger-1-.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Hee Ae and Noh Sang Hyun Lead Script Reading for JTBC's 'Gold Digger'",
+      "dek": "The upcoming mystery romance follows a publishing CEO and a younger designer whose relationship unsettles her family.",
+      "body": [
+        "JTBC has unveiled a look at the script reading for “Gold Digger,” its upcoming Korean remake of the British series of the same name. Kim Hee Ae and Noh Sang Hyun lead the cast as two people drawn into a relationship clouded by doubts about each other's intentions.",
+        "Kim plays Min Young Joo, the successful CEO of publishing company Yeoreum. Noh takes the role of Jung Jae Hee, a freelance designer whose easygoing manner helps put people at ease. His arrival brings unexpected emotional upheaval for Young Joo, who has built a successful career while carrying a sense of loneliness.",
+        "The reading also introduced the actors playing Young Joo's children. Kim Ji Eun portrays eldest daughter Seo Hyun Seo, who works with her mother on the publisher's editorial team. Hyun Seo faces complicated feelings when she learns about the relationship.",
+        "Cha Hak Yeon plays eldest son Seo Hyun Cheol, a film production company producer who supported his mother after his father's infidelity. He struggles with confusion when Jae Hee enters her life. Park Su Oh plays youngest son Seo Hyun Min, who openly shows his distrust of Jae Hee.",
+        "The 12-episode drama is written by Sun Young and directed by Im Hyun Wook. “Gold Digger” premieres on January 23, 2027, at 10:40 p.m. KST on JTBC."
+      ],
+      "socialCaption": "Kim Hee Ae and Noh Sang Hyun lead the cast of JTBC's “Gold Digger.” Read on HallyuScope for the characters and premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoldDigger",
+        "#KimHeeAe",
+        "#NohSangHyun",
+        "#JTBCDrama"
+      ],
+      "seoDescription": "Kim Hee Ae and Noh Sang Hyun lead JTBC's Gold Digger remake. Meet the cast and learn when the mystery romance is set to premiere.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "dc2c06de9cad",
       "createdAt": "2026-12-21T05:31:50.554Z",
