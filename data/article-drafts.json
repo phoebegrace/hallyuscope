@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-21T06:32:14.523Z",
+  "updatedAt": "2026-12-21T07:31:10.732Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "625c89bf0b7b",
+      "createdAt": "2026-12-21T07:31:09.923Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T07:31:09.923Z",
+      "sourcePublishedAt": "2026-12-21T07:05:39.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-substitute-teases-a-final-deal-between-bae-hyeon-seong-and-cha-kang-yoon",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Bae Hyeon Seong And Cha Kang Yoon Meet For One Last Deal With Their Lives On The Line In “The Substitute” Finale",
+        "url": "https://www.soompi.com/article/1899039wpp/bae-hyeon-seong-and-cha-kang-yoon-meet-for-one-last-deal-with-their-lives-on-the-line-in-the-substitute-finale"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899039wpp/bae-hyeon-seong-and-cha-kang-yoon-meet-for-one-last-deal-with-their-lives-on-the-line-in-the-substitute-finale",
+          "chars": 3232,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/396/0000764242",
+          "chars": 1234,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T07:31:09.922Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/625c89bf0b7b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21160520/The-Substitute-1-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "The Substitute teases a final deal between Bae Hyeon Seong and Cha Kang Yoon",
+      "dek": "New finale stills bring the crime thriller's central rivals together as the investigation into an exam-cheating scheme reaches a turning point.",
+      "body": [
+        "The Substitute is heading into its final two episodes with another confrontation between Nam Jae Yeop and Kang Geon Tae. New stills show the two students, played by Bae Hyeon Seong and Cha Kang Yoon, meeting again after a series of dangerous deals.",
+        "The TVING crime thriller follows three high school students whose competing goals lead them toward a serious crime on the day of the college entrance exam. At its center is a top student on a special scholarship who is forced to sit the exam for someone who knows his secret.",
+        "The latest images also show Jae Yeop and Geon Tae facing Nam Dong Sik, played by Park Hyuk Kwon. Geon Tae looks determined, while Jae Yeop appears tense. In an earlier preview, Geon Tae said he would make evidence himself if none existed.",
+        "Episodes 7 and 8 revealed what happened when Joo Hee Dong, played by Park Yoon Ho, fell. After learning about Jae Yeop's fraudulent admission to Jeonggyeong High School and Geon Tae's role in taking an English exam for someone else, Hee Dong fought with Jae Yeop and fell. Geon Tae was later framed and arrested after Dong Sik manipulated the investigation.",
+        "Detective Shim Kyung Oh, played by Uhm Ji Won, faces a choice of her own. Geon Tae planned to give her a USB containing evidence of the cheating scheme, but she did not appear at their meeting after a threat involving her son. Geon Tae went on to make a false statement to clear his name.",
+        "Soompi reported that the final two episodes are scheduled for release on December 21 at 6 p.m. KST."
+      ],
+      "socialCaption": "The Substitute is setting up one more deal between its central rivals. Read HallyuScope for the key developments heading into the finale.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheSubstitute",
+        "#BaeHyeonSeong",
+        "#ChaKangYoon",
+        "#UhmJiWon"
+      ],
+      "seoDescription": "The Substitute finale brings Bae Hyeon Seong and Cha Kang Yoon's characters face to face as the exam-cheating investigation reaches a turning point.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "07ac95f5b2c3",
       "createdAt": "2026-12-21T06:32:01.364Z",
