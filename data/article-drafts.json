@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-21T01:31:50.671Z",
+  "updatedAt": "2026-12-21T02:14:23.241Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "af0da2d4bb75",
+      "createdAt": "2026-12-21T02:14:21.347Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T02:14:21.347Z",
+      "sourcePublishedAt": "2026-12-21T01:59:46.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-substitute-reveals-the-truth-behind-hee-dong-s-fall-with-two-episodes-left",
+      "source": {
+        "publisher": "Soompi",
+        "title": "4 Painful Moments From Episodes 7-8 Of &#8220;The Substitute&#8221;",
+        "url": "https://www.soompi.com/article/1898661wpp/4-painful-moments-from-episodes-7-8-of-the-substitute"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898661wpp/4-painful-moments-from-episodes-7-8-of-the-substitute",
+          "chars": 6132,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T02:14:21.345Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/af0da2d4bb75.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/20161300/The_Substitute_7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "The Substitute Reveals the Truth Behind Hee Dong's Fall With Two Episodes Left",
+      "dek": "Episodes 7 and 8 revisit a school friendship and uncover the events that left Joo Hee Dong gravely injured.",
+      "body": [
+        "The Substitute is approaching its finale with new revelations about Joo Hee Dong's fall and the strained relationships surrounding him. With two episodes left, the drama has returned to the past to explain how its central characters reached this point.",
+        "Spoilers for episodes 7 and 8 follow.",
+        "Rather than immediately continuing from the previous episode's cliffhanger, episode 7 opens with a flashback to Kang Geon Tae's school days. When Joo Hee Dong sees scars on Geon Tae's body in an empty classroom, he protects his classmate's privacy instead of questioning him. The moment casts their friendship in a more painful light as their present-day relationship unravels.",
+        "The latest episodes also reveal that Hee Dong's fall, which left him on the verge of death, was an accident involving Nam Jae Yeop. Although Jae Yeop feels guilty, his father moves quickly to conceal his son's involvement, telling his secretary to keep the truth hidden as he focuses on his political campaign.",
+        "Jae Yeop later tells Geon Tae why Hee Dong had come to meet him. Hee Dong had gathered evidence of Jae Yeop's academic cheating, dating back to middle school, and planned to use it to force him to stop blackmailing Geon Tae.",
+        "The revelation comes after Hee Dong's own friendship with Geon Tae had been damaged. Even after Geon Tae helped cause him to fail the English section of the CSAT, Hee Dong tried to intervene when he learned his friend was being blackmailed.",
+        "The fallout reaches beyond the three young men. Geon Tae's sister and longtime guardian, Kang Iyeon, blames herself for his involvement in illegal proxy exams. Detective Shim Kyung Oh, meanwhile, feels guilty that her son has fallen into bad company while she has been occupied with her work."
+      ],
+      "socialCaption": "The truth behind Hee Dong's fall has come to light. Read on HallyuScope for the key revelations from The Substitute's latest episodes.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheSubstitute",
+        "#ParkYoonHo",
+        "#ChaKangYoon",
+        "#BaeHyeonSeong"
+      ],
+      "seoDescription": "The Substitute episodes 7 and 8 reveal the truth about Hee Dong's fall and revisit his friendship with Geon Tae as the drama approaches its finale.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "0ce0da525f4e",
       "createdAt": "2026-12-21T00:31:52.321Z",
