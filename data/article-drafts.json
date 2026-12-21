@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-21T04:31:35.627Z",
+  "updatedAt": "2026-12-21T05:31:51.449Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "dc2c06de9cad",
+      "createdAt": "2026-12-21T05:31:50.554Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T05:31:50.554Z",
+      "sourcePublishedAt": "2026-12-21T05:14:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "crash-2-stills-preview-a-tense-confrontation-and-tunnel-emergency",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki And Kwak Sun Young Intervene As Heo Sung Tae Confronts His Wife’s Killer In “Crash 2”",
+        "url": "https://www.soompi.com/article/1898997wpp/lee-min-ki-and-kwak-sun-young-intervene-as-heo-sung-tae-confronts-his-wifes-killer-in-crash-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898997wpp/lee-min-ki-and-kwak-sun-young-intervene-as-heo-sung-tae-confronts-his-wifes-killer-in-crash-2",
+          "chars": 1999,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/312/0000789839",
+          "chars": 891,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T05:31:50.552Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/dc2c06de9cad.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21134125/crash_556302.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Crash 2 Stills Preview a Tense Confrontation and Tunnel Emergency",
+      "dek": "Heo Sung Tae's Jung Chae Man faces the person behind his wife's hit-and-run as his colleagues try to stop him in episode 11.",
+      "body": [
+        "New stills from \"Crash 2\" put Jung Chae Man at the center of a tense confrontation after a long-running investigation leads to someone he trusted.",
+        "In the images, Jung Chae Man, played by Heo Sung Tae, points a gun at Son Mi Na, his superior and the person revealed to be behind his wife's hit-and-run. Cha Yeon Ho, played by Lee Min Ki, reaches for Jung Chae Man's hand, while Kwak Sun Young's Min So Hee tries to persuade him to put the gun down.",
+        "The previous episode uncovered the truth about the hit-and-run and a police shooting from 10 years earlier. Investigators found additional DNA on the steering wheel of the vehicle involved and traced an accomplice's phone location, leading them to Son Mi Na, played by Shim So Young.",
+        "Other stills preview a separate emergency for the Traffic Crime Investigation team. While heading to a company outing, the investigators encounter an accident in a tunnel and move to protect civilians amid smoke and confusion.",
+        "The production team also teased an investigation into events following a chain-reaction collision in the tunnel, alongside Jung Chae Man's decision when he confronts Son Mi Na.",
+        "\"Crash 2\" follows the 2024 drama \"Crash\" and sees the traffic crime team expand from Namgang Police Station into a regional unit under the National Office of Investigation. Episode 11 airs December 21 at 9:55 p.m. KST on ENA."
+      ],
+      "socialCaption": "A confrontation and a tunnel emergency await the team in Crash 2. Read on HallyuScope for the episode 11 preview.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#HeoSungTae"
+      ],
+      "seoDescription": "Crash 2 previews Jung Chae Man's confrontation with Son Mi Na and a tunnel emergency facing the traffic crime team in episode 11.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "f9977f22fcc8",
       "createdAt": "2026-12-21T03:32:10.993Z",
