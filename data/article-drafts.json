@@ -1,8 +1,69 @@
 {
-  "updatedAt": "2026-12-21T07:31:10.732Z",
+  "updatedAt": "2026-12-21T08:32:08.363Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "4b23de78975f",
+      "createdAt": "2026-12-21T08:32:07.927Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T08:32:07.927Z",
+      "sourcePublishedAt": "2026-12-20T08:11:23.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "illit-holds-no-1-for-fourth-week-on-soompi-s-k-pop-chart",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Soompi&#8217;s K-Pop Music Chart 2026, December Week 4",
+        "url": "https://www.soompi.com/article/1899040wpp/soompis-k-pop-music-chart-2026-december-week-4"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899040wpp/soompis-k-pop-music-chart-2026-december-week-4",
+          "chars": 1077,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The chart is for the fourth week of December 2026."
+        ],
+        "copiedPhrases": [
+          "one of two title tracks from CODE KUNST's sixth full-length album"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T08:32:07.926Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4b23de78975f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/11163019/music-chart.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "ILLIT Holds No. 1 for Fourth Week on Soompi's K-Pop Chart",
+      "dek": "CODE KUNST and BTS's Jungkook enter the top 10 as the chart's top three remain unchanged.",
+      "body": [
+        "ILLIT's “You're Under Arrest” has secured a fourth consecutive week at No. 1 on Soompi's K-Pop Music Chart for the fourth week of December 2026.",
+        "The rest of the top three also held steady. RESCENE's “With” remained at No. 2, followed by A2O LITE's “NEON” at No. 3.",
+        "The week's only new top 10 entry came from CODE KUNST and BTS's Jungkook. Their collaboration “Love is Blind” climbed 13 places to No. 8.",
+        "The English-language R&B song is one of two title tracks from CODE KUNST's sixth full-length album, “Prankstar.” It explores the tension between attraction and commitment.",
+        "Soompi's chart combines rankings from Circle and Hanteo with Apple Music Korea, Soompi Airplay and YouTube K-pop songs and music videos. Circle accounts for 30 percent of the chart, while Hanteo and YouTube each contribute 20 percent. Apple Music Korea and Soompi Airplay each make up 15 percent."
+      ],
+      "socialCaption": "ILLIT stays on top as CODE KUNST and Jungkook climb into the top 10. Read on HallyuScope for this week's chart highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ILLIT",
+        "#CODEKUNST",
+        "#Jungkook",
+        "#RESCENE"
+      ],
+      "seoDescription": "ILLIT tops Soompi's K-pop chart for a fourth week, while CODE KUNST and BTS's Jungkook reach the top 10 with their song Love is Blind.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "625c89bf0b7b",
       "createdAt": "2026-12-21T07:31:09.923Z",
