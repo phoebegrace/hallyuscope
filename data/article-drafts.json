@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-21T13:30:58.720Z",
+  "updatedAt": "2026-12-21T14:32:15.341Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "201990b50b4a",
+      "createdAt": "2026-12-21T14:32:14.341Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T14:32:14.341Z",
+      "sourcePublishedAt": "2026-12-21T13:50:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-helps-gong-myoung-chase-a-baseball-comeback-in-on-your-ground-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Han Hyo Joo Refuses To Give Up On Gong Myoung As He Fights His Way Back To The Mound In “On Your Ground” Teaser",
+        "url": "https://www.soompi.com/article/1899155wpp/watch-han-hyo-joo-refuses-to-give-up-on-gong-myoung-as-he-fights-his-way-back-to-the-mound-in-on-your-ground-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899155wpp/watch-han-hyo-joo-refuses-to-give-up-on-gong-myoung-as-he-fights-his-way-back-to-the-mound-in-on-your-ground-teaser",
+          "chars": 2555,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/408/0000331814",
+          "chars": 1134,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a gifted pitcher who once reached the Major Leagues"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T14:32:14.339Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/201990b50b4a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21225007/on-your-ground-highlight.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Han Hyo Joo Helps Gong Myoung Chase a Baseball Comeback in 'On Your Ground' Teaser",
+      "dek": "The MBC romance follows a former star pitcher and his first love as they reunite amid the pressures of professional baseball.",
+      "body": [
+        "Han Hyo Joo and Gong Myoung are stepping up to the plate in the new highlight teaser for MBC's 'On Your Ground,' a romance about a baseball player trying to rebuild his career with help from a lawyer-turned-agent.",
+        "Gong Myoung plays Kang Hae Hwan, a gifted pitcher who once reached the Major Leagues. A car accident in the United States left him in a two-year slump, and the former Miracle ace now faces the possibility of being released by his team.",
+        "Han Hyo Joo stars as Seo Hee Seung, a successful lawyer with a sports agent license. Sent to agency Donghaeng by her law firm's CEO, she asks to lead a division and promises to recruit the best player within a year.",
+        "Her work puts her in a competitive scouting world that includes Yoon Yi Seok, played by Sung Joon. He is Miracle's current ace, a position once held by Hae Hwan. Kim Shin Rock plays Donghaeng CEO Dong Chi Young.",
+        "Hee Seung's path takes a personal turn when she meets Hae Hwan again at a police station, 13 years after they were each other's first loves. He does not recognize her at first, but she stands by him and helps him pursue a return to the mound.",
+        "'On Your Ground' premieres December 25 at 9:50 p.m. KST and will be available on Viki."
+      ],
+      "socialCaption": "Han Hyo Joo and Gong Myoung reunite as first loves in 'On Your Ground.' Read HallyuScope for what the new teaser reveals.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#SungJoon"
+      ],
+      "seoDescription": "Han Hyo Joo supports Gong Myoung's baseball comeback in the new 'On Your Ground' teaser. Find out about the cast, story and premiere on MBC.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "46ea541ad039",
       "createdAt": "2026-12-21T12:32:06.473Z",
