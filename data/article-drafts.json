@@ -1,8 +1,139 @@
 {
-  "updatedAt": "2026-12-21T02:14:23.241Z",
+  "updatedAt": "2026-12-21T03:32:24.200Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "f9977f22fcc8",
+      "createdAt": "2026-12-21T03:32:10.993Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T03:32:10.993Z",
+      "sourcePublishedAt": "2026-12-21T03:25:44.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "signal-part-2-stills-preview-a-divide-between-kim-hye-soo-and-lee-je-hoon",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Soo And Lee Je Hoon Struggle To Rewrite The Present In “Signal: Part 2”",
+        "url": "https://www.soompi.com/article/1898925wpp/kim-hye-soo-and-lee-je-hoon-struggle-to-rewrite-the-present-in-signal-part-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898925wpp/kim-hye-soo-and-lee-je-hoon-struggle-to-rewrite-the-present-in-signal-part-2",
+          "chars": 3009,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/311/0002091573",
+          "chars": 1578,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T03:32:10.992Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f9977f22fcc8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21112354/signal-2-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Signal: Part 2 Stills Preview a Divide Between Kim Hye Soo and Lee Je Hoon",
+      "dek": "New images from episode 6 put the detectives under pressure as they pursue clues and disagree over Bae Geum Ju.",
+      "body": [
+        "Kim Hye Soo and Lee Je Hoon face fresh questions in newly released stills from episode 6 of tvN's \"Signal: Part 2,\" the sequel to the 2016 drama about detectives communicating across time through a walkie-talkie.",
+        "The images show their characters, Cha Su Hyeon and Park Hae Young, looking intently at a cellphone together. Another still shows Su Hyeon holding a walkie-talkie, while Hae Young appears with a facial injury and handcuffed to someone.",
+        "According to Soompi, the upcoming episode will bring the detectives' differing views of Bae Geum Ju, played by Ahn Jae Hong, into focus. A preview also suggests that Su Hyeon in the present may connect by radio with Lee Kyo Shin, played by Jo Woo Jin, in the past.",
+        "In the previous episode, Geum Ju warned Cha Su Min, played by Lim Hwa Young, to flee after hearing a voice over the radio. She was nevertheless killed by Baek Seong Jin, played by Won Hyun Jun. When her present-day case file changed to list a fall as the cause of death, Su Hyeon realized that events in the past could alter the present.",
+        "Su Hyeon then shared her suspicions about Kyo Shin with Hae Young. As they revisited several cases in search of evidence, they found a wiretapped recording among Choi Soon Ja's belongings.",
+        "Hae Young also found Geum Ju's church membership card while searching a cult hideout, leading him to suspect that Geum Ju had been working with Kyo Shin. A flashback showed Geum Ju using the walkie-talkie as leverage while trying to persuade Kyo Shin to spare him.",
+        "Episode 6 airs December 21 at 10 p.m. KST."
+      ],
+      "socialCaption": "New Signal: Part 2 stills put Su Hyeon and Hae Young on a tense path. Read on HallyuScope for the clues behind their disagreement.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Signal: Part 2 episode 6 stills show Kim Hye Soo and Lee Je Hoon facing new clues and conflicting suspicions about Ahn Jae Hong's character, Bae Geum Ju.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "5213dca83382",
+      "createdAt": "2026-12-21T03:32:22.177Z",
+      "status": "published",
+      "publishedAt": "2026-12-21T03:32:22.177Z",
+      "sourcePublishedAt": "2026-12-21T02:39:15.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "gong-yoo-and-song-hye-kyo-return-to-the-set-in-new-tantara-photos",
+      "source": {
+        "publisher": "Soompi",
+        "title": "“Tantara” Shares Behind-The-Scenes Photos Of Gong Yoo, Song Hye Kyo, And More",
+        "url": "https://www.soompi.com/article/1898906wpp/tantara-shares-behind-the-scenes-photos-of-gong-yoo-song-hye-kyo-and-more"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898906wpp/tantara-shares-behind-the-scenes-photos-of-gong-yoo-song-hye-kyo-and-more",
+          "chars": 1749,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/445/0000499285",
+          "chars": 841,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "portray the younger versions of Min Ja, Dong Gu, and Jae Gwan, respectively"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-21T03:32:22.176Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/5213dca83382.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21103913/tantara_b57955.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Gong Yoo and Song Hye Kyo Return to the Set in New 'Tantara' Photos",
+      "dek": "Netflix has released behind-the-scenes stills from Part 1 of the entertainment industry drama as Part 2 begins streaming.",
+      "body": [
+        "Netflix's \"Tantara\" is revisiting its first chapter with a collection of behind-the-scenes photos featuring Gong Yoo, Song Hye Kyo and their fellow cast members.",
+        "Set in the Korean entertainment industry from the 1960s through the 1980s, the series follows characters pursuing success despite difficult circumstances. The new stills look back at the making of Part 1, including moments with Song and Gong, who play Min Ja and Dong Gu.",
+        "In one image, the two actors carefully review footage. Other photos revisit the scenes in which their characters reunite as adults and spend happy time together.",
+        "The collection also brings together Lee Ha Nee, who plays Yang Ja, and three younger cast members. Jung Seo Yeon, Lee Jae Hee and Choi Eun Joon portray the younger versions of Min Ja, Dong Gu and Jae Gwan, respectively.",
+        "Another photo shows Na Moon Hee, who plays Mal Soon, listening to director Lee Yoon Jung. Jung Seo Yeon and Choi Ha Yoon, who plays young Min Hee, are pictured smiling and dancing together.",
+        "Part 2 follows Min Ja and Dong Gu as they enter the management business and recruit Min Hee, played by Seolhyun, as their first singer. Their story intersects with composer Seok Gil Yeo, played by Cha Seung Won, while an adult Jae Gwan, played by Kim Jeong Woo, reunites with them. Part 2 is now streaming on Netflix."
+      ],
+      "socialCaption": "Step behind the scenes of Tantara with Gong Yoo, Song Hye Kyo and the cast. Read on HallyuScope for a look at the new photos and Part 2.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Tantara",
+        "#GongYoo",
+        "#SongHyeKyo",
+        "#Seolhyun"
+      ],
+      "seoDescription": "Netflix shares Tantara Part 1 behind-the-scenes photos of Gong Yoo, Song Hye Kyo and the cast as the drama's second part begins streaming.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "af0da2d4bb75",
       "createdAt": "2026-12-21T02:14:21.347Z",
