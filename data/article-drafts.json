@@ -1,8 +1,198 @@
 {
-  "updatedAt": "2026-12-22T05:31:31.895Z",
+  "updatedAt": "2026-12-22T06:32:39.057Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "b5fc43081b83",
+      "createdAt": "2026-12-22T06:32:11.329Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T06:32:11.329Z",
+      "sourcePublishedAt": "2026-12-22T06:19:21.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-byung-hun-and-han-ji-min-lead-spy-drama-the-koreans",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Byung Hun And Han Ji Min’s Undercover Lives Are Put At Risk By Neighbor Lee Hee Joon In New Drama “The Koreans”",
+        "url": "https://www.soompi.com/article/1899305wpp/lee-byung-hun-and-han-ji-mins-undercover-lives-are-put-at-risk-by-neighbor-lee-hee-joon-in-new-drama-the-koreans"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899305wpp/lee-byung-hun-and-han-ji-mins-undercover-lives-are-put-at-risk-by-neighbor-lee-hee-joon-in-new-drama-the-koreans",
+          "chars": 1152,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/438/0000082764",
+          "chars": 3035,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Soompi cited the lineup announcement identifying Ahn Gil Ho as director and Park Eun Kyo as writer."
+        ],
+        "copiedPhrases": [
+          "a counterintelligence detective who previously worked in the violent crimes unit"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T06:32:11.328Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b5fc43081b83.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22132957/the-koreans.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Lee Byung Hun and Han Ji Min Lead Spy Drama The Koreans",
+      "dek": "The Disney+ adaptation of The Americans places two undercover spies next door to a counterintelligence detective in 1990s Seoul.",
+      "body": [
+        "Disney+ has unveiled a first look at the lead characters in The Koreans, an espionage drama starring Lee Byung Hun, Han Ji Min and Lee Hee Joon. The series is scheduled to premiere in the second half of 2027.",
+        "As Soompi reports, the Korean adaptation of The Americans follows a married pair of North Korean spies living as an ordinary middle-class family in Seoul. Their carefully maintained cover is threatened when a counterintelligence detective moves in next door.",
+        "Lee Byung Hun plays Kim Myung Joon, an elite spy who has hidden his identity in South Korea for more than a decade. Han Ji Min plays Yoon Hwa Kyung, a fellow North Korean spy living under the guise of being his wife.",
+        "Lee Hee Joon takes the role of Cha Ki Seok, their new neighbor and a counterintelligence detective who previously worked in the violent crimes unit. The proximity puts the characters on opposing sides while the drama explores questions of family, belief and identity.",
+        "The series is directed by Ahn Gil Ho and written by Park Eun Kyo, according to the lineup announcement cited by Soompi. Imaginus and Studio AA are producing the drama, which is part of Disney+'s 2027 Korean original slate."
+      ],
+      "socialCaption": "Lee Byung Hun and Han Ji Min play undercover spies with a detective next door in The Koreans. Read on HallyuScope for the cast and premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheKoreans",
+        "#LeeByungHun",
+        "#HanJiMin",
+        "#LeeHeeJoon"
+      ],
+      "seoDescription": "Lee Byung Hun, Han Ji Min and Lee Hee Joon star in The Koreans, a Disney+ spy drama set in 1990s Seoul and slated for release in the second half of 2027.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "f1473e42b99a",
+      "createdAt": "2026-12-22T06:32:24.077Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T06:32:24.077Z",
+      "sourcePublishedAt": "2026-12-22T06:11:52.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "park-seo-joon-leads-disney-crime-noir-born-guilty-alongside-um-tae-goo-and-jo-hye-joo",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Park Seo Joon, Um Tae Goo, And Jo Hye Joo Plunge Into The Drug Trade In New Drama “Born Guilty”",
+        "url": "https://www.soompi.com/article/1899297wpp/park-seo-joon-um-tae-goo-and-jo-hye-joo-plunge-into-the-drug-trade-in-new-drama-born-guilty"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899297wpp/park-seo-joon-um-tae-goo-and-jo-hye-joo-plunge-into-the-drug-trade-in-new-drama-born-guilty",
+          "chars": 1132,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/438/0000082764",
+          "chars": 3035,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a key supplier in the drug trade who is also Paengi’s first love"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T06:32:24.077Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f1473e42b99a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22124536/born-guilty.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Park Seo Joon Leads Disney+ Crime Noir 'Born Guilty' Alongside Um Tae Goo and Jo Hye Joo",
+      "dek": "The upcoming series follows three characters drawn into a dangerous drug business in a city caught up in 1980s redevelopment.",
+      "body": [
+        "Disney+ has revealed a first look at Park Seo Joon, Um Tae Goo and Jo Hye Joo in the upcoming crime-action noir “Born Guilty,” set to premiere in the first half of 2027.",
+        "Set in a lawless city during the redevelopment boom of the 1980s, the series follows three people who put their lives on the line in a risky business venture. Park plays Paengi, an ambitious villain who enters the drug trade and brings the other two characters into his scheme, Soompi reported.",
+        "Um plays Saengdak, a member of the North Gang who hopes to change his life. He turns against his organization after accepting an offer from Paengi.",
+        "Jo plays Bok Hee, a key supplier in the drug trade who is also Paengi’s first love. The unpredictable character joins a venture that sends all three into chaos.",
+        "Hong Won Chan wrote and directed the series, which Disney+ included in its 2027 Korean original lineup."
+      ],
+      "socialCaption": "Park Seo Joon, Um Tae Goo and Jo Hye Joo are entering the world of crime noir. Read on HallyuScope for their characters and the premiere window.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BornGuilty",
+        "#ParkSeoJoon",
+        "#UmTaeGoo",
+        "#JoHyeJoo"
+      ],
+      "seoDescription": "Park Seo Joon, Um Tae Goo and Jo Hye Joo star in Disney+ crime noir Born Guilty, following a dangerous drug venture in a city during the 1980s.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "4a29eaa1f10d",
+      "createdAt": "2026-12-22T06:32:38.426Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T06:32:38.426Z",
+      "sourcePublishedAt": "2026-12-22T05:59:39.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "six-k-dramas-that-take-different-routes-to-justice",
+      "source": {
+        "publisher": "Soompi",
+        "title": "7 K-Drama Stories That Deliver Pure Justice",
+        "url": "https://www.soompi.com/article/1898561wpp/7-k-drama-stories-that-deliver-pure-justice"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1898561wpp/7-k-drama-stories-that-deliver-pure-justice",
+          "chars": 7480,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T06:32:38.425Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4a29eaa1f10d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22145840/crash-taxi-driver.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Six K-Dramas That Take Different Routes to Justice",
+      "dek": "From vigilante taxi drivers to detectives connected across time, these dramas put their own spin on the pursuit of justice.",
+      "body": [
+        "K-dramas have no shortage of heroes willing to challenge powerful people. In a recent selection, Soompi highlighted stories that approach justice through traffic investigations, vigilante operations, military courts and even a mysterious walkie-talkie.",
+        "In \"Crash 2,\" Lee Min Ki and Kwak Sun Young play investigators Cha Yeon Ho and Min So Hee, whose traffic crime team takes on cases ranging from hit-and-runs to insurance fraud. The second installment sees the squad become a regional unit tackling larger conspiracies.",
+        "\"Taxi Driver\" follows a very different operation. Lee Je Hoon plays Kim Do Gi, a former special forces officer working with the Rainbow Taxi team to seek revenge for victims failed by the law. His undercover missions take him inside criminal organizations, with disguises that include a K-pop manager and a sports agent.",
+        "For a courtroom story with a spectacle at its center, \"The Devil Judge\" stars Ji Sung as Kang Yo Han, a judge whose trials are broadcast live and put defendants' guilt to a public vote. His methods draw suspicion from fellow judge Kim Ga On, played by Park Jin Young.",
+        "Comedy and action meet in \"The Fiery Priest,\" where Kim Nam Gil plays a former intelligence agent turned priest investigating an elderly priest's murder. He joins forces with a detective and a prosecutor to confront corruption.",
+        "\"Military Prosecutor Doberman\" pairs Ahn Bo Hyun and Jo Bo Ah as prosecutors in an uneasy alliance against abuse of power. Meanwhile, \"Signal,\" starring Kim Hye Soo, Lee Je Hoon and Cho Jin Woong, connects investigators across time as they pursue cold cases."
+      ],
+      "socialCaption": "From Rainbow Taxi's undercover missions to a courtroom built for live TV, explore six justice-driven K-dramas on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDrama",
+        "#TaxiDriver",
+        "#Signal",
+        "#TheDevilJudge"
+      ],
+      "seoDescription": "Explore six justice-driven K-dramas, from Taxi Driver and Signal to The Devil Judge, Crash 2, The Fiery Priest and Military Prosecutor Doberman.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "201990b50b4a",
       "createdAt": "2026-12-21T14:32:14.341Z",
