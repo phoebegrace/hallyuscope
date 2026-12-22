@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-22T14:01:50.715Z",
+  "updatedAt": "2026-12-22T15:02:02.855Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "ac1d09f5a6ca",
+      "createdAt": "2026-12-22T15:02:02.140Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T15:02:02.140Z",
+      "sourcePublishedAt": "2026-12-22T14:30:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "stray-kids-felix-misses-recording-after-influenza-a-diagnosis",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Stray Kids&#8217; Felix Sits Out Schedule After Being Diagnosed With Type A Influenza",
+        "url": "https://www.soompi.com/article/1899483wpp/stray-kids-felix-sits-out-schedule-after-being-diagnosed-with-type-a-influenza"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899483wpp/stray-kids-felix-sits-out-schedule-after-being-diagnosed-with-type-a-influenza",
+          "chars": 1956,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "does not officially announce guests ahead of filming"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T15:02:02.138Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ac1d09f5a6ca.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22232827/Felix.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Stray Kids' Felix Misses Recording After Influenza A Diagnosis",
+      "dek": "JYP Entertainment said Felix is resting after receiving treatment and will update fans on any changes to his upcoming schedule.",
+      "body": [
+        "Stray Kids member Felix missed a television recording after being diagnosed with influenza A, JYP Entertainment announced on December 22.",
+        "In an evening statement, the agency said Felix had visited a hospital earlier that day after suddenly developing a cough and body aches. Medical examinations confirmed the diagnosis, and he received treatment and medication. He is now resting as he recovers, following medical advice.",
+        "The illness prevented Felix from attending Stray Kids' recording of the music talk show \"The Seasons: Sung Si Kyung's Ear Candy\" that day. JYP said it could not notify fans of his absence beforehand because of the nature of the program, which does not officially announce guests ahead of filming.",
+        "The agency asked for understanding and apologized to STAY, the group's fans, who had been looking forward to seeing him participate.",
+        "JYP said it would issue further notices if there are changes to Felix's upcoming schedule and would support his recovery."
+      ],
+      "socialCaption": "Felix is resting after an influenza A diagnosis kept him from a Stray Kids recording. Read JYP Entertainment's update on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#StrayKids",
+        "#Felix",
+        "#STAY",
+        "#TheSeasons"
+      ],
+      "seoDescription": "Stray Kids' Felix missed a television recording after an influenza A diagnosis. JYP Entertainment says he is receiving treatment and resting.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9d885f22fb07",
       "createdAt": "2026-12-22T12:02:04.890Z",
