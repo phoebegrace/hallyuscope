@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:30:52.180Z",
+  "updatedAt": "2026-12-22T19:30:42.962Z",
   "note": "Release dates from attributed publisher schedules and existing editorial records. Publisher listings are labelled separately from official sources; conflicting dates are retained for review.",
   "items": [
     {
@@ -84,7 +84,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "nct-jnjm-both-sides-2026",
@@ -233,7 +233,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "lngshot-training-day-2026",
@@ -245,7 +245,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-20T19:00:44.088Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "yuna-itzy-ice-cream-2026",
@@ -401,7 +401,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "unchild-unchild-2026",
@@ -413,7 +413,7 @@
       "sourceName": "High Up Ent",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "vvs-tay-the-night-2026",
@@ -509,7 +509,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "babymonster-choom-2026",
@@ -521,7 +521,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "cortis-greengreen-2026",
@@ -533,7 +533,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "pow-the-demo-tape-1-why-2026",
@@ -725,7 +725,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "heart-of-woman-heart-byte-legacy-2026",
@@ -749,7 +749,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "meovv-2nd-ep-bite-now-2026",
@@ -833,7 +833,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "boynextdoor-1st-studio-home-2026",
@@ -881,7 +881,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "riize-the-ii-2026",
@@ -1232,6 +1232,18 @@
       "lastCheckedAt": "2026-12-18T00:30:45.031Z"
     },
     {
+      "id": "nouera-exe-2026",
+      "artist": "NouerA",
+      "title": ".exe",
+      "date": "2026-07-27",
+      "type": "4th Mini Album",
+      "sourceUrl": "https://kpopofficial.com/album/nouera-exe/",
+      "sourceName": "KPOP OFFICIAL",
+      "sourceClass": "publisher",
+      "status": "Scheduled",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
+    },
+    {
       "id": "pow-flavor-2026",
       "artist": "POW",
       "title": "FLAVOR",
@@ -1242,6 +1254,18 @@
       "sourceClass": "publisher",
       "status": "Scheduled",
       "lastCheckedAt": "2026-12-21T13:00:52.078Z"
+    },
+    {
+      "id": "kard-where-to-now-part-2-nowhere-2026",
+      "artist": "KARD",
+      "title": "Where To Now? (Part.2) : NOWHERE",
+      "date": "2026-07-28",
+      "type": "1st Album",
+      "sourceUrl": "https://kpopofficial.com/album/kard-where-to-now-part-2-nowhere/",
+      "sourceName": "KPOP OFFICIAL",
+      "sourceClass": "publisher",
+      "status": "Scheduled",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "unis-japan-uni-sparkle-2026",
@@ -1349,7 +1373,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "artms-hyper-ego-2026",
@@ -1385,7 +1409,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "wayv-vision-wings-2026",
@@ -1433,7 +1457,7 @@
       "sourceUrl": "https://kpopofficial.com/album/txt-setsuna-hanabi/",
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
-      "lastCheckedAt": "2026-12-14T00:00:37.704Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "boynextdoor-boom-boom-boom-2026",
@@ -1517,7 +1541,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "tuide-tune-play-2026",
@@ -1877,7 +1901,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T05:30:43.332Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "lee-changsub-lee-make-fragmenta-amoris-2026",
@@ -1949,7 +1973,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "ncv-achieve-2026",
@@ -2167,7 +2191,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-20T19:00:44.088Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "a2o-lite-debut-neon-2026",
@@ -2203,7 +2227,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-04T06:30:36.235Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "triples-love-pop-pt-2-2026",
@@ -2304,7 +2328,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "babymonster-deserve-2026",
@@ -2328,7 +2352,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "xiaojun-hey-somebody-2026",
@@ -2340,7 +2364,7 @@
       "sourceName": "SMTOWN",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "riize-insomnia-2026",
@@ -2414,7 +2438,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T18:00:44.652Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "tws-to-us-2026",
@@ -2426,7 +2450,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "xikers-route-zero-the-calling-2026",
@@ -2498,7 +2522,7 @@
       "sourceName": "SMTOWN",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "unchild-ting-ting-2026",
@@ -2608,7 +2632,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "lngshot-swish-2026",
@@ -2980,7 +3004,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "h1-key-unbelievable-2026",
@@ -3006,7 +3030,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "enhypen-i-want-you-2026",
@@ -3030,7 +3054,7 @@
       "sourceName": "Korea JoongAng Daily",
       "sourceClass": "publisher",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "txt-perfect-storm-2026",
@@ -3106,7 +3130,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "titleTrack": "Angel Bite",
       "mvUrl": "https://www.youtube.com/watch?v=M9G4guYg-i8"
     },
@@ -3120,7 +3144,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "yoon-ji-hwan-still-i-love-you-2026",
@@ -3244,7 +3268,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "buyLinks": [
         {
           "label": "EPISODE ver.",
@@ -3262,7 +3286,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "ateez-2026",
@@ -3382,7 +3406,7 @@
       "sourceName": "HYBE LABELS",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "enhypen-sin-parallel-world-2026",
@@ -3434,7 +3458,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "yves-cute-and-anxiety-2026",
@@ -3503,7 +3527,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "nayeon-na-sty-2026",
@@ -3518,7 +3542,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "titleTrack": "BABY ANGEL",
       "mvUrl": "https://www.youtube.com/watch?v=0JQ9k6kcKVs"
     },
@@ -3532,7 +3556,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "santos-bravos-x-team-origami-2026",
@@ -3544,7 +3568,7 @@
       "sourceName": "HYBE LABELS",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "bigflo-come-back-home-2026",
@@ -3607,7 +3631,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "all-n-four-seasons-2026",
@@ -3875,7 +3899,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "titleTrack": "Greedy",
       "mvUrl": "https://www.youtube.com/watch?v=9AzCkUyVmdE"
     },
@@ -3937,7 +3961,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "titleTrack": "OVER U",
       "mvUrl": "https://www.youtube.com/watch?v=c8LmsX4xMvs"
     },
@@ -4062,7 +4086,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "titleTrack": "Unspecial",
       "mvUrl": "https://www.youtube.com/watch?v=facbcD1b2B4"
     },
@@ -4100,7 +4124,7 @@
       "sourceName": "SMTOWN",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "txt-sweet-dreams-2026",
@@ -4112,7 +4136,7 @@
       "sourceName": "HYBE LABELS",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "dosie-hurts-more-now-2026",
@@ -4151,7 +4175,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "titleTrack": "Waking Up The City",
       "mvUrl": "https://www.youtube.com/watch?v=wWvcqdz_jgE"
     },
@@ -4177,7 +4201,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "me-i-rock-roll-pretty-2026",
@@ -4213,7 +4237,7 @@
       "sourceName": "JYP Entertainment",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "tnagr-ballin-2026",
@@ -4273,7 +4297,7 @@
       "sourceName": "HYBE LABELS",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z",
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z",
       "dateConflict": {
         "reportedDate": "2026-09-11",
         "sourceUrl": "https://kpopofficial.com/album/le-sserafim-made-my-night/",
@@ -4300,7 +4324,7 @@
       "sourceName": "SMTOWN",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "j-ust-at-last-love-2026",
@@ -4382,7 +4406,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "the-deep-quest-2026",
@@ -4550,7 +4574,7 @@
       "sourceName": "SEVENTEEN",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "youth-is-now-denim-don-t-2026",
@@ -4586,7 +4610,7 @@
       "sourceName": "JYP Entertainment",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "hebi-our-season-2026",
@@ -4598,7 +4622,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "we-go-6-1004-2026",
@@ -4610,7 +4634,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "jin-dear-sleepless-me-2026",
@@ -4646,7 +4670,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "suakim-red-socks-are-missing-2026",
@@ -4658,7 +4682,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "m-c-the-max-winter-2026",
@@ -4670,7 +4694,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "hades-zoom-2026",
@@ -4682,7 +4706,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "five-o-one-for-your-love-2026",
@@ -4694,7 +4718,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "gavy-nj-project-group-h7-love-all-2026",
@@ -4706,7 +4730,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "gwyn-dorado-goose-s-dream-kor-ver-2026",
@@ -4718,7 +4742,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "mv-2026",
@@ -4730,7 +4754,7 @@
       "sourceName": "1theK",
       "sourceClass": "official",
       "status": "Released",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "oftheblue-out-of-the-blue-2027",
@@ -4742,7 +4766,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "onf-nocturne-2027",
@@ -4754,7 +4778,7 @@
       "sourceName": "KPOP OFFICIAL",
       "sourceClass": "publisher",
       "status": "Scheduled",
-      "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+      "lastCheckedAt": "2026-12-22T19:30:42.962Z"
     },
     {
       "id": "baby-dont-cry-daybreak-2027",
@@ -4777,5 +4801,5 @@
       "links": null
     }
   ],
-  "lastCheckedAt": "2026-12-22T19:01:20.234Z"
+  "lastCheckedAt": "2026-12-22T19:30:42.962Z"
 }
