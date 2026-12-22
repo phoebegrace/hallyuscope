@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-22T16:53:35.643Z",
+  "updatedAt": "2026-12-22T18:02:44.558Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "db0e9a68fc03",
+      "createdAt": "2026-12-22T18:02:44.028Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T18:02:44.028Z",
+      "sourcePublishedAt": "2026-12-22T17:07:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cortis-greengreen-returns-to-billboard-200-for-22nd-week",
+      "source": {
+        "publisher": "Soompi",
+        "title": "CORTIS&#8217;s &#8220;GREENGREEN&#8221; Re-Enters Billboard 200 7 Months After Release",
+        "url": "https://www.soompi.com/article/1899501wpp/cortiss-greengreen-re-enters-billboard-200-7-months-after-release"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899501wpp/cortiss-greengreen-re-enters-billboard-200-7-months-after-release",
+          "chars": 1007,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/top-album-sales/",
+          "chars": 438,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "which ranks the most popular albums in the United States each week"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T18:02:44.026Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/db0e9a68fc03.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23020353/CORTIS.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "CORTIS' 'GREENGREEN' Returns to Billboard 200 for 22nd Week",
+      "dek": "The group's second EP re-entered the U.S. albums chart at No. 177 more than seven months after its release.",
+      "body": [
+        "CORTIS' second EP, “GREENGREEN,” is back on the Billboard 200, landing at No. 177 on the chart for the week ending December 26.",
+        "Billboard announced the album's return on December 22, local time. The placement marks the EP's 22nd week on the Billboard 200, which ranks the most popular albums in the United States each week.",
+        "According to Soompi, CORTIS is the second K-pop boy group after BTS to spend 22 weeks on the chart with an album.",
+        "“GREENGREEN” also returned to Billboard's Top Album Sales chart at No. 27, placing it among the week's top-selling albums in the United States. It has spent 30 non-consecutive weeks on that chart.",
+        "On the World Albums chart, the EP climbed to No. 2 in its 33rd consecutive week. Its title track, “REDRED,” ranked No. 164 on the Global Excl. U.S. chart, where it has spent 31 non-consecutive weeks."
+      ],
+      "socialCaption": "CORTIS' “GREENGREEN” is back on the Billboard 200. Read HallyuScope for the EP's latest chart placements.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CORTIS",
+        "#GREENGREEN",
+        "#REDRED",
+        "#Billboard200"
+      ],
+      "seoDescription": "CORTIS' GREENGREEN returns to the Billboard 200 at No. 177, marking its 22nd week on the chart. See the EP's latest Billboard rankings.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "087133d7c954",
       "createdAt": "2026-12-22T16:02:28.898Z",
