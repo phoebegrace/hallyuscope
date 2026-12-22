@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-22T11:01:44.313Z",
+  "updatedAt": "2026-12-22T12:02:05.643Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9d885f22fb07",
+      "createdAt": "2026-12-22T12:02:04.890Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T12:02:04.890Z",
+      "sourcePublishedAt": "2026-12-22T11:23:41.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-min-jae-signs-with-ahn-hyo-seop-s-agency-the-present-company",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Min Jae Signs With Ahn Hyo Seop&#8217;s Agency",
+        "url": "https://www.soompi.com/article/1899468wpp/kim-min-jae-signs-with-ahn-hyo-seops-agency"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899468wpp/kim-min-jae-signs-with-ahn-hyo-seops-agency",
+          "chars": 1462,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/396/0000764368",
+          "chars": 1221,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T12:02:04.889Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9d885f22fb07.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22202237/kim-min-jae-2026.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Min Jae Signs With Ahn Hyo Seop's Agency, The Present Company",
+      "dek": "The actor joins a roster that includes Ahn Hyo Seop, Shin Sae Kyeong, Park So Dam and Seolhyun.",
+      "body": [
+        "Kim Min Jae has signed an exclusive contract with The Present Company, the agency announced on December 22. The move brings the actor under the same management as Ahn Hyo Seop, who founded the company with his manager in 2022.",
+        "The agency said it was drawn to Kim's range across genres and his ability to interpret characters, as well as his talents in music and dance. It also pledged to support his work in productions and help him pursue opportunities in other fields and markets, both in Korea and abroad.",
+        "Kim, who debuted in 2014, is known for playing nurse Park Eun Tak across three seasons of the Dr. Romantic series. He also led two seasons of Poong, the Joseon Psychiatrist.",
+        "His other roles include pianist Park Joon Young in Do You Like Brahms? and Jin Moo Hak in Dali and Cocky Prince. He also played independence activist Yoon Bong Gil in the KBS docudrama My Friend Yoon Bong Gil.",
+        "The Present Company's roster includes Shin Sae Kyeong, Park So Dam and Seolhyun, alongside Ahn Hyo Seop. KPop Demon Hunters director Maggie Kang is also with the agency."
+      ],
+      "socialCaption": "Kim Min Jae has joined The Present Company. Read on HallyuScope for more on his new agency and career.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimMinJae",
+        "#AhnHyoSeop",
+        "#ThePresentCompany",
+        "#DrRomantic"
+      ],
+      "seoDescription": "Kim Min Jae signs with The Present Company, joining Ahn Hyo Seop's agency as it plans to support the actor's work in Korea and abroad.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c53777541bd2",
       "createdAt": "2026-12-22T10:01:47.946Z",
