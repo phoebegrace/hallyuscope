@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-22T21:01:54.258Z",
+  "updatedAt": "2026-12-22T22:02:10.334Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "7940a928e203",
+      "createdAt": "2026-12-22T22:02:09.248Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T22:02:09.248Z",
+      "sourcePublishedAt": "2026-12-22T21:32:26.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cube-entertainment-targets-early-2027-debut-for-new-girl-group",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Cube Confirms Plans To Debut New Girl Group In Early 2027",
+        "url": "https://www.soompi.com/article/1899526wpp/cube-confirms-plans-to-debut-new-girl-group-in-early-2027"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899526wpp/cube-confirms-plans-to-debut-new-girl-group-in-early-2027",
+          "chars": 500,
+          "depth": 1
+        },
+        {
+          "publisher": "Isplus",
+          "url": "https://isplus.com/article/view/isp202612220145",
+          "chars": 656,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The new girl group is targeting a debut in early 2027. The source says the first quarter of next year but does not specify the year."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T22:02:09.246Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7940a928e203.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23062929/Cube-Entertainment.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Cube Entertainment Targets Early 2027 Debut for New Girl Group",
+      "dek": "The agency is preparing its first new girl group since LIGHTSUM debuted in 2021.",
+      "body": [
+        "Cube Entertainment is preparing to launch a new girl group in the first quarter of 2027, a company representative confirmed to Soompi on December 22.",
+        "The planned debut would be Cube's first for a girl group in approximately six years. LIGHTSUM was the agency's most recent girl group to debut, launching in 2021.",
+        "Before LIGHTSUM, Cube debuted i-dle in 2018. The upcoming group will add another name to the agency's girl group lineup."
+      ],
+      "socialCaption": "Cube Entertainment is preparing a new girl group for early 2027. Read on HallyuScope for the debut timeline.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CubeEntertainment",
+        "#LIGHTSUM",
+        "#idle",
+        "#KpopDebut"
+      ],
+      "seoDescription": "Cube Entertainment is preparing a new girl group for an early 2027 debut, its first girl group launch since LIGHTSUM debuted in 2021.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "db0e9a68fc03",
       "createdAt": "2026-12-22T18:02:44.028Z",
