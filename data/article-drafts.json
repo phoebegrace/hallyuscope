@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-12-22T08:32:12.000Z",
+  "updatedAt": "2026-12-22T09:01:55.764Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "d7023b1d29d5",
+      "createdAt": "2026-12-22T09:01:54.867Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T09:01:54.867Z",
+      "sourcePublishedAt": "2026-12-22T08:36:05.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "crash-2-heads-into-finale-with-t-c-i-facing-a-dangerous-tunnel-case",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Brace For Their Final Investigation In “Crash 2” Finale",
+        "url": "https://www.soompi.com/article/1899408wpp/lee-min-ki-kwak-sun-young-and-heo-sung-tae-brace-for-their-final-investigation-in-crash-2-finale"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899408wpp/lee-min-ki-kwak-sun-young-and-heo-sung-tae-brace-for-their-final-investigation-in-crash-2-finale",
+          "chars": 2021,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/241/0003547902",
+          "chars": 1013,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "an organized insurance fraud scheme involving external signal interference",
+          "semiconductor transport company Jeongho Transportation and an insurance claims adjuster",
+          "the full story behind another crime concealed by the tunnel accident"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T09:01:54.865Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d7023b1d29d5.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22173555/crash-2-12.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Crash 2 Heads Into Finale With T.C.I. Facing a Dangerous Tunnel Case",
+      "dek": "New stills preview a confrontation for Lee Min Ki and his fellow investigators as the team pursues the truth behind the Mabu Tunnel collision.",
+      "body": [
+        "The Traffic Crime Investigation team is heading into its final case on “Crash 2,” with new stills teasing danger for Cha Yeon Ho, Min So Hee and Jung Chae Man.",
+        "The ENA drama’s finale airs December 22 at 9:55 p.m. KST. Ahead of the episode, Soompi reported that the team’s investigation into a chain-reaction collision in Mabu Tunnel will lead to another crime hidden behind the accident.",
+        "In the previous episode, Cha Yeon Ho, played by Lee Min Ki, and Min So Hee, played by Kwak Sun Young, found a special optical filter at the scene. The discovery raised suspicions of an organized insurance fraud scheme involving external signal interference.",
+        "As the investigators followed insurance claims, they found possible connections involving semiconductor transport company Jeongho Transportation and an insurance claims adjuster. The team was then attacked as it closed in on the case.",
+        "One of the newly released stills shows Yeon Ho blocking a knife as a Jeongho Transportation employee tries to stab him. Another captures So Hee watching intently near a cargo truck, while Jung Chae Man, played by Heo Sung Tae, subdues someone.",
+        "A previous preview also pointed to a possible connection with shoddy construction, suggesting that the investigation could reach beyond insurance fraud. The production team said the finale will reveal the full story behind another crime concealed by the tunnel accident.",
+        "The second installment of “Crash” follows the T.C.I. team as it expands from Namgang Police Station into a regional investigative unit handling traffic crime cases nationwide."
+      ],
+      "socialCaption": "The T.C.I. team faces a dangerous final investigation in “Crash 2.” Read on HallyuScope for what the new finale stills reveal.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#LeeMinKi",
+        "#KwakSunYoung",
+        "#HeoSungTae"
+      ],
+      "seoDescription": "Crash 2 finale stills preview danger for Lee Min Ki, Kwak Sun Young and Heo Sung Tae as the T.C.I. team investigates the Mabu Tunnel collision.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "d76e93f317ae",
       "createdAt": "2026-12-22T07:31:47.177Z",
