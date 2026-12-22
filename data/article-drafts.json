@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-22T06:32:39.057Z",
+  "updatedAt": "2026-12-22T07:31:48.128Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "d76e93f317ae",
+      "createdAt": "2026-12-22T07:31:47.177Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T07:31:47.177Z",
+      "sourcePublishedAt": "2026-12-22T06:52:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-paints-suzy-s-past-in-new-portraits-of-delusion-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Seon Ho Brings Suzy’s Mysterious Life Story To Life On Canvas In “Portraits Of Delusion”",
+        "url": "https://www.soompi.com/article/1899354wpp/kim-seon-ho-brings-suzys-mysterious-life-story-to-life-on-canvas-in-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899354wpp/kim-seon-ho-brings-suzys-mysterious-life-story-to-life-on-canvas-in-portraits-of-delusion",
+          "chars": 1370,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T07:31:47.176Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d76e93f317ae.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22155211/Portraits-of-Delusion-2-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Seon Ho Paints Suzy's Past in New Portraits of Delusion Stills",
+      "dek": "The upcoming vampire mystery follows an artist commissioned to paint a reclusive woman with a story stretching back decades.",
+      "body": [
+        "Kim Seon Ho picks up his paintbrush for Suzy in new stills from the upcoming drama \"Portraits of Delusion,\" a vampire mystery thriller set in 1935 Gyeongseong.",
+        "Based on a webtoon, the drama stars Kim as Yun Iho, an artist hired to paint Song Jeong Hwa, played by Suzy. Jeong Hwa has not appeared in public for more than half a century, and rumors surround the reclusive woman.",
+        "One still shows Iho arriving at the Nammun Hotel, where he notices a portrait depicting Jeong Hwa as a woman in her 70s. When he meets her, however, she looks decades younger than the woman in the painting.",
+        "Curious about the discrepancy and her past, Iho asks Jeong Hwa to tell him her true story. She responds with an account that takes him back 50 years. Another still shows the artist beginning to translate her story onto canvas.",
+        "As Iho learns more about the woman he has been hired to paint, her hidden secrets begin to emerge. \"Portraits of Delusion\" is scheduled to premiere on January 6, 2027."
+      ],
+      "socialCaption": "Kim Seon Ho meets Suzy's mysterious character in new Portraits of Delusion stills. Read on HallyuScope for the story behind his portrait commission.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#PortraitsOfDelusion",
+        "#KimSeonHo",
+        "#Suzy",
+        "#KDrama"
+      ],
+      "seoDescription": "Kim Seon Ho paints Suzy's mysterious past in new Portraits of Delusion stills. The vampire mystery drama premieres on January 6, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "b5fc43081b83",
       "createdAt": "2026-12-22T06:32:11.329Z",
