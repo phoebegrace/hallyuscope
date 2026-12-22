@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-22T15:02:02.855Z",
+  "updatedAt": "2026-12-22T16:02:29.352Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "087133d7c954",
+      "createdAt": "2026-12-22T16:02:28.898Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T16:02:28.898Z",
+      "sourcePublishedAt": "2026-12-22T15:31:20.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "park-jinyoung-and-kim-you-jung-lead-december-actor-brand-reputation-rankings",
+      "source": {
+        "publisher": "Soompi",
+        "title": "December Actor Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1899495wpp/december-actor-brand-reputation-rankings-announced-4"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899495wpp/december-actor-brand-reputation-rankings-announced-4",
+          "chars": 1246,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The institute analyzed media coverage, participation, interaction and community indexes for 100 actors who appeared in dramas, films or streaming content released between November 22 and December 22."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T16:02:28.897Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/087133d7c954.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23002736/Park-Jinyoung-Kim-You-Jung-Jeon-Do-Yeon-XPN.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Park Jinyoung and Kim You Jung Lead December Actor Brand Reputation Rankings",
+      "dek": "The “100 Days of Deception” co-stars held the top two places for a second consecutive month, followed by Jeon Do Yeon.",
+      "body": [
+        "GOT7’s Park Jinyoung has taken first place in the Korean Business Research Institute’s December actor brand reputation rankings, with his “100 Days of Deception” co-star Kim You Jung following at No. 2.",
+        "It is the second consecutive month that the stars of the tvN drama have occupied the top two spots, Soompi reported. Park earned a brand reputation index of 7,263,847, while Kim recorded 6,149,439.",
+        "Jeon Do Yeon ranked third with an index of 3,410,460. The actor recently received an award for her performance in the film “Possible Love.”",
+        "Shin Min Ah, whose recent work includes “The Remarried Empress,” placed fourth with 2,894,490. Kim Hye Yoon, who stars in “Good Partner 2,” rounded out the top five with 2,736,258.",
+        "The institute analyzed media coverage, participation, interaction and community indexes for 100 actors who appeared in dramas, films or streaming content released between November 22 and December 22."
+      ],
+      "socialCaption": "Park Jinyoung and Kim You Jung lead December’s actor brand reputation rankings. Read on HallyuScope to see who joined them in the top five.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ParkJinyoung",
+        "#KimYouJung",
+        "#100DaysOfDeception",
+        "#JeonDoYeon"
+      ],
+      "seoDescription": "Park Jinyoung and Kim You Jung top December’s actor brand reputation rankings, with Jeon Do Yeon, Shin Min Ah and Kim Hye Yoon in the top five.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "ac1d09f5a6ca",
       "createdAt": "2026-12-22T15:02:02.140Z",
