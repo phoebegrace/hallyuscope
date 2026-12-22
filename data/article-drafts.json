@@ -1,8 +1,137 @@
 {
-  "updatedAt": "2026-12-22T09:01:55.764Z",
+  "updatedAt": "2026-12-22T10:02:05.369Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c53777541bd2",
+      "createdAt": "2026-12-22T10:01:47.946Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T10:01:47.946Z",
+      "sourcePublishedAt": "2026-12-22T09:45:35.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "oh-ye-ju-faces-a-chilling-exam-in-new-excitatio-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Oh Ye Ju Looks Possessed As Her Obsession With Top Grades Takes A Chilling Turn In “EXCITATIO”",
+        "url": "https://www.soompi.com/article/1899429wpp/oh-ye-ju-looks-possessed-as-her-obsession-with-top-grades-takes-a-chilling-turn-in-excitatio"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899429wpp/oh-ye-ju-looks-possessed-as-her-obsession-with-top-grades-takes-a-chilling-turn-in-excitatio",
+          "chars": 2059,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001311980",
+          "chars": 794,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T10:01:47.945Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c53777541bd2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22184517/EXCITATIO-01.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Oh Ye Ju Faces a Chilling Exam in New EXCITATIO Stills",
+      "dek": "The actress plays an ambitious transfer student drawn into mysterious events at her new high school in the upcoming exorcism drama.",
+      "body": [
+        "Oh Ye Ju's pursuit of top grades takes an unsettling turn in newly released stills from EXCITATIO, an upcoming drama set against the pressures of Korea's college entrance exam system.",
+        "The actress plays Gong Ha Rang, a student who moves to Seoul alone and transfers to Seongryeong High School with the goal of entering a prestigious medical school. Previously the top student at her school in the countryside, she is determined to maintain the grades she needs to reach her dream.",
+        "As Soompi reports, the stills show Ha Rang excited to begin at her new school. But another image from an exam reveals a different expression, with an eerie smile suggesting something may have changed.",
+        "Ha Rang becomes caught up in mysterious incidents surrounding Seongryeong High alongside her supervising priest, Antonio, played by Lee Jun Hyuk. The story follows students who are drawn to a stimulant that promises better grades and become targets of evil spirits. As students die, an exorcist priest puts his own soul at risk to save them.",
+        "The production team praised Oh's portrayal of a student gradually overtaken by desire and anxiety. EXCITATIO premieres January 15, 2027, at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Oh Ye Ju's new student faces a sinister turn in EXCITATIO. Read more about her role and the drama on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OhYeJu",
+        "#EXCITATIO",
+        "#LeeJunHyuk",
+        "#KDrama"
+      ],
+      "seoDescription": "Oh Ye Ju plays an ambitious transfer student in EXCITATIO, a new exorcism drama starring Lee Jun Hyuk. See what the latest stills reveal.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "9eaab03da089",
+      "createdAt": "2026-12-22T10:02:04.453Z",
+      "status": "published",
+      "publishedAt": "2026-12-22T10:02:04.453Z",
+      "sourcePublishedAt": "2026-12-22T09:08:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "signal-part-2-preview-puts-cha-su-hyeon-in-danger-after-timeline-changes",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hye Soo Is Left Severely Injured As Lee Je Hoon Desperately Tries To Reach Someone In “Signal: Part 2”",
+        "url": "https://www.soompi.com/article/1899417wpp/watch-kim-hye-soo-is-left-severely-injured-as-lee-je-hoon-desperately-tries-to-reach-someone-in-signal-part-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899417wpp/watch-kim-hye-soo-is-left-severely-injured-as-lee-je-hoon-desperately-tries-to-reach-someone-in-signal-part-2",
+          "chars": 2465,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001311850",
+          "chars": 938,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Baek was subsequently recorded as having died in a drunk-driving accident, while Bae served time for murder."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-22T10:02:04.452Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9eaab03da089.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/22180808/signal-part-2-7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Signal: Part 2 Preview Puts Cha Su Hyeon in Danger After Timeline Changes",
+      "dek": "New stills and a preview for episode 7 show Kim Hye Soo's detective injured as Lee Je Hoon's Park Hae Young tries to make contact by walkie-talkie.",
+      "body": [
+        "Cha Su Hyeon's fate is in question in the latest preview for “Signal: Part 2,” following a walkie-talkie conversation that appeared to alter her surroundings and made her disappear.",
+        "Soompi reports that newly released episode 7 stills show Cha, played by Kim Hye Soo, with fellow investigators. Other images feature Park Hae Young (Lee Je Hoon) urgently using a walkie-talkie and Bae Geum Ju (Ahn Jae Hong) setting out to find someone. The preview also shows a badly injured Cha collapsing.",
+        "The second season of the 2016 drama follows detectives communicating across time to investigate long-unsolved cases. In the recent storyline, Bae discovered in 1995 that Baek Seong Jin was involved in his grandmother's death and decided to seek revenge. Baek was subsequently recorded as having died in a drunk-driving accident, while Bae served time for murder.",
+        "In 2016, Cha's attempt to prove Lee Kyo Shin's crimes ran into trouble after a witness died mysteriously. Park obtained evidence related to Lee but surrendered it to save Lee Seon Hwa, who was later found dead.",
+        "Cha then asked Bae, speaking to her from the past, to take the evidence to her younger self. In the new preview, Bae recounts that conversation, while Park warns that Lee will become even more dangerous.",
+        "Episode 7 airs December 22 at 10 p.m. KST."
+      ],
+      "socialCaption": "Cha Su Hyeon is injured as another timeline shift raises the stakes in Signal: Part 2. Read on HallyuScope for what the episode 7 preview reveals.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Signal: Part 2 previews an injured Cha Su Hyeon and a desperate Park Hae Young as episode 7 follows the consequences of changes to the past.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "d7023b1d29d5",
       "createdAt": "2026-12-22T09:01:54.867Z",
