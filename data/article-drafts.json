@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-23T11:31:26.604Z",
+  "updatedAt": "2026-12-23T12:32:21.874Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "97bd6b7c2b14",
+      "createdAt": "2026-12-23T12:32:21.254Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T12:32:21.254Z",
+      "sourcePublishedAt": "2026-12-23T11:33:39.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-sun-bin-and-park-ji-hwan-face-off-in-the-prison-gourmet-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Sun Bin, Park Ji Hwan, And Bae Hyeon Seong Compete To Become Prison’s Top Chef In New Comedy Film “The Prison Gourmet”",
+        "url": "https://www.soompi.com/article/1899933wpp/watch-lee-sun-bin-park-ji-hwan-and-bae-hyeon-seong-compete-to-become-prisons-top-chef-in-new-comedy-film-the-prison-gourmet"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899933wpp/watch-lee-sun-bin-park-ji-hwan-and-bae-hyeon-seong-compete-to-become-prisons-top-chef-in-new-comedy-film-the-prison-gourmet",
+          "chars": 2566,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/382/0001311805",
+          "chars": 1204,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T12:32:21.253Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/97bd6b7c2b14.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23203330/the-prison-gourmet-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Sun Bin and Park Ji Hwan Face Off in The Prison Gourmet Teaser",
+      "dek": "The upcoming comedy sends a fallen star chef into a prison kitchen for a cooking contest with an unconventional rival and a gifted newcomer.",
+      "body": [
+        "Lee Sun Bin is heading to the prison kitchen in The Prison Gourmet, an upcoming comedy that has released two character posters and a teaser trailer.",
+        "Lee plays Jessica, a star chef whose career takes a sudden downturn before she begins working in the prison kitchen. There, she meets Jung Bae, played by Park Ji Hwan, a resourceful cook with his own secret methods, and Soo Hyun, a naturally talented cook played by Bae Hyeon Seong. The story also follows the inmates of Cell No. 3.",
+        "The posters introduce the contrast between Jessica and Jung Bae. Jessica looks directly ahead with the confidence of a perfectionist chef, while Jung Bae sprinkles a mysterious powder, hinting at his less conventional approach to flavor.",
+        "The teaser opens with a spread of food before turning to the three cooks. Jung Bae shows off his skills with a wok and brings out his secret powder, while Soo Hyun appears unsure of himself despite his gift for cooking. The footage also previews a contest to determine the prison's top chef.",
+        "Chef Lim Tae Hoon, known as the Iron Bag Chef from Netflix's Culinary Class Wars, makes a surprise appearance in the teaser. The film's cast also includes Park Young Kyu, Jo Bok Rae and Jo Dong In. Kim Gu Jeong wrote and directed the film.",
+        "The Prison Gourmet is scheduled to open during next year's Lunar New Year holiday."
+      ],
+      "socialCaption": "A star chef and a secret-powder specialist enter the same prison kitchen. Read HallyuScope for the teaser and cast details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ThePrisonGourmet",
+        "#LeeSunBin",
+        "#ParkJiHwan",
+        "#BaeHyeonSeong"
+      ],
+      "seoDescription": "The Prison Gourmet teaser introduces Lee Sun Bin, Park Ji Hwan and Bae Hyeon Seong in a comedy about a cooking contest in a prison kitchen.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c10cfd5bc45b",
       "createdAt": "2026-12-23T10:15:42.401Z",
