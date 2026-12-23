@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-23T18:32:11.333Z",
+  "updatedAt": "2026-12-23T19:32:06.901Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "90123e6dc739",
+      "createdAt": "2026-12-23T19:32:06.392Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T19:32:06.392Z",
+      "sourcePublishedAt": "2026-12-23T19:01:32.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cortis-meomuru-and-bestie-lead-circle-s-weekly-charts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "CORTIS, BESTie, ILLIT, MEOMURU, And More Top Circle Weekly Charts",
+        "url": "https://www.soompi.com/article/1900024wpp/cortis-bestie-illit-meomuru-and-more-top-circle-weekly-charts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900024wpp/cortis-bestie-illit-meomuru-and-more-top-circle-weekly-charts",
+          "chars": 2136,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Virtual girl group HADES took two of the top three places on the download chart, with new title track “ZOOM” debuting at No. 1 and B-side “ABC” entering at No. 3."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T19:32:06.390Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/90123e6dc739.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/24035247/CORTIS-BESTie-ILLIT.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "CORTIS, MEOMURU and BESTie lead Circle's weekly charts",
+      "dek": "CORTIS returned to No. 1 on the album chart, while MEOMURU and BESTie extended their runs on Circle's song rankings.",
+      "body": [
+        "CORTIS reclaimed the top spot on Circle's weekly physical album chart with “GREENGREEN,” while MEOMURU and BESTie continued their chart runs for the week of December 6 to 12.",
+        "As Soompi reported, AI project MEOMURU's “The Adult I Dreamed Of” led both the overall digital and streaming charts for a fourth consecutive week. The two rankings shared the same top five: ILLIT's “You're Under Arrest” followed at No. 2, A2O LITE's “NEON” at No. 3, BESTie's “Love Options” at No. 4 and RESCENE's “With” at No. 5.",
+        "“Love Options” held No. 1 on the global K-pop chart for a fourth straight week, ahead of MEOMURU's song. CODE KUNST's “Love is Blind,” featuring BTS's Jungkook, rose to No. 3, followed by “You're Under Arrest” and HUNTR/X's “Golden” from the “Kpop Demon Hunters” soundtrack.",
+        "On the physical album chart, A2O SOUL's debut mini album “SUPERSTAR” climbed to No. 2 behind “GREENGREEN.” Mark Lee's “WINDMILL” placed third, ENHYPEN's “THE SIN : PARALLEL WORLD” rose to fourth and WE GO-6's debut EP “SIX HEARTS” came in fifth.",
+        "Virtual girl group HADES took two of the top three places on the download chart, with new title track “ZOOM” debuting at No. 1 and B-side “ABC” entering at No. 3. MEOMURU's song landed between them at No. 2.",
+        "ILLIT also held No. 1 on the social chart, followed by BTS, PSY, BESTie and A2O LITE."
+      ],
+      "socialCaption": "CORTIS, MEOMURU and BESTie are among Circle's latest chart leaders. Read on HallyuScope for the week's rankings.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CORTIS",
+        "#MEOMURU",
+        "#BESTie",
+        "#CircleChart"
+      ],
+      "seoDescription": "CORTIS returns to No. 1 on Circle's album chart as MEOMURU and BESTie extend their leads. See the latest weekly K-pop chart rankings.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "0b5fb15f8e28",
       "createdAt": "2026-12-23T18:32:10.841Z",
