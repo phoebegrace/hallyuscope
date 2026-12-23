@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T06:00:44.285Z",
+  "checkedAt": "2026-12-23T06:30:43.911Z",
   "refreshMinutes": 30,
   "sources": [
     {
@@ -11,7 +11,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "No usable schedule records returned; keeping the last known dates."
     },
     {
@@ -23,7 +23,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "No usable schedule records returned; keeping the last known dates."
     },
     {
@@ -35,7 +35,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 403"
     },
     {
@@ -46,8 +46,8 @@
       "parser": "kpop-official",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 39,
-      "checkedAt": "2026-12-23T06:00:44.285Z"
+      "count": 40,
+      "checkedAt": "2026-12-23T06:30:43.911Z"
     },
     {
       "id": "yt-ucef_bc-kvd7onseifs3py9g",
@@ -56,10 +56,9 @@
       "kind": "comebacks",
       "parser": "youtube-mv",
       "sourceClass": "official",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
-      "error": "HTTP 503"
+      "ok": true,
+      "count": 8,
+      "checkedAt": "2026-12-23T06:30:43.911Z"
     },
     {
       "id": "yt-uc3izksevpdzpsbawxbxunda",
@@ -70,7 +69,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -82,7 +81,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -94,7 +93,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -106,7 +105,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -118,7 +117,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -130,7 +129,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -142,7 +141,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -154,7 +153,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -166,7 +165,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -178,7 +177,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -190,7 +189,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -202,7 +201,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -214,7 +213,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -226,7 +225,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -238,7 +237,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -250,7 +249,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -262,7 +261,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -274,7 +273,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -286,7 +285,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     },
     {
@@ -298,7 +297,7 @@
       "sourceClass": "official",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-23T06:00:44.285Z",
+      "checkedAt": "2026-12-23T06:30:43.911Z",
       "error": "HTTP 503"
     }
   ],
@@ -312,6 +311,6 @@
     "records": 343,
     "added": 0,
     "changed": 0,
-    "successfulSources": 1
+    "successfulSources": 2
   }
 }
