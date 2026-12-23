@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-23T17:26:56.047Z",
+  "updatedAt": "2026-12-23T18:32:11.333Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "0b5fb15f8e28",
+      "createdAt": "2026-12-23T18:32:10.841Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T18:32:10.841Z",
+      "sourcePublishedAt": "2026-12-23T18:23:30.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "keyvitup-agency-apologizes-over-rukia-controversy-warns-against-false-claims",
+      "source": {
+        "publisher": "Soompi",
+        "title": "KEYVITUP&#8217;s Agency Apologizes For Rukia&#8217;s Controversy + Warns Against False Claims",
+        "url": "https://www.soompi.com/article/1900005wpp/keyvitups-agency-apologizes-for-rukias-controversy-warns-against-false-claims"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900005wpp/keyvitups-agency-apologizes-for-rukias-controversy-warns-against-false-claims",
+          "chars": 1875,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T18:32:10.840Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0b5fb15f8e28.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/24032142/Rukia.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "KEYVITUP Agency Apologizes Over Rukia Controversy, Warns Against False Claims",
+      "dek": "iNKODE Entertainment said Rukia is reflecting on his behavior and called on fans not to spread unverified claims about KEYVITUP members.",
+      "body": [
+        "KEYVITUP's agency has apologized to fans following a controversy involving member Rukia, while warning that it will take action against false claims and malicious posts about its artists.",
+        "In a statement released December 23, iNKODE Entertainment said Rukia was reflecting on his behavior and the disappointment it caused fans. The apology followed accusations that he had used a private Instagram account to message multiple women and then stopped responding to them.",
+        "The agency said it was taking the situation seriously and would reinforce the standards of responsibility and conduct expected of all KEYVITUP members. It also pledged to pay closer attention to artist management and guidance to prevent similar incidents.",
+        "Alongside its apology, iNKODE addressed what it described as unverified claims circulating online about some members of the group. The company said it was monitoring posts and materials and would take firm action against falsehoods, malicious slander and other content that violates its artists' rights.",
+        "The agency added that its response could include legal measures when necessary. It also asked fans not to create or share posts based on groundless speculation, and apologized again for causing concern."
+      ],
+      "socialCaption": "KEYVITUP's agency has apologized over the controversy involving Rukia. Read its response on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KEYVITUP",
+        "#Rukia",
+        "#iNKODE",
+        "#KEYVITUPRukia"
+      ],
+      "seoDescription": "KEYVITUP's agency iNKODE apologizes over the Rukia controversy and says it may take legal action against false claims and malicious posts.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "779f4f5dea6b",
       "createdAt": "2026-12-23T15:31:39.090Z",
