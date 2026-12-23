@@ -1,8 +1,135 @@
 {
-  "updatedAt": "2026-12-23T00:01:09.422Z",
+  "updatedAt": "2026-12-23T01:01:51.617Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "e3e161f3389e",
+      "createdAt": "2026-12-23T01:01:15.308Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T01:01:15.308Z",
+      "sourcePublishedAt": "2026-12-23T00:53:05.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-meets-a-politician-s-ghost-in-my-ghostly-running-mate-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Seon Ho Is Forced Into Politics By Kim Yun Seok&#8217;s Ghost In &#8220;My Ghostly Running Mate&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1899569wpp/watch-kim-seon-ho-is-forced-into-politics-by-kim-yun-seoks-ghost-in-my-ghostly-running-mate-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899569wpp/watch-kim-seon-ho-is-forced-into-politics-by-kim-yun-seoks-ghost-in-my-ghostly-running-mate-teaser",
+          "chars": 1669,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a veteran politician who returns to the past as a ghost",
+          "a six-term National Assembly member and influential political kingmaker",
+          "the small patch of grass where he finds himself",
+          "the only person who can see and touch him"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T01:01:15.307Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e3e161f3389e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23095013/My-Ghostly-Running-Mate-6.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Seon Ho Meets a Politician's Ghost in My Ghostly Running Mate Teaser",
+      "dek": "Kim Yun Seok plays a veteran politician determined to push a reluctant civil servant into politics in tvN's upcoming drama.",
+      "body": [
+        "Kim Seon Ho's quiet life as a civil servant takes an unexpected turn when he meets Kim Yun Seok's ghost in a new teaser for tvN's My Ghostly Running Mate.",
+        "Based on a web novel, the drama follows an unlikely partnership between Goo Young Jin, a veteran politician who returns to the past as a ghost, and Cha Jae Rim, a rookie civil servant with little interest in politics. The series premieres January 16, 2027, at 9:10 p.m. KST.",
+        "As Soompi reports, Goo Young Jin was a six-term National Assembly member and influential political kingmaker. After waking up as a ghost, he discovers that no one can see or hear him and that he cannot leave the small patch of grass where he finds himself.",
+        "That changes when he encounters Cha Jae Rim, the only person who can see and touch him. Goo Young Jin tries to win him over with promises of wealth and stories of his past achievements, but the civil servant remains unmoved.",
+        "The ghost is undeterred, bringing chaos into Cha Jae Rim's routine. By the end of the teaser, Goo Young Jin has a clear goal for his new companion: getting him into politics."
+      ],
+      "socialCaption": "A political ghost has big plans for Kim Seon Ho's reluctant civil servant. Read on HallyuScope for the teaser details and premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MyGhostlyRunningMate",
+        "#KimSeonHo",
+        "#KimYunSeok",
+        "#tvNDrama"
+      ],
+      "seoDescription": "Kim Seon Ho meets Kim Yun Seok's political ghost in a new teaser for tvN drama My Ghostly Running Mate, premiering January 16, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "5be5e6f72862",
+      "createdAt": "2026-12-23T01:01:51.012Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T01:01:51.012Z",
+      "sourcePublishedAt": "2026-12-23T00:19:28.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "exchange-5-sets-january-2027-premiere-with-returning-panel",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Hit Dating Show &#8220;EXchange&#8221; Announces Season 5 Premiere Date With New Teaser",
+        "url": "https://www.soompi.com/article/1899561wpp/watch-hit-dating-show-exchange-announces-season-5-premiere-date-with-new-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899561wpp/watch-hit-dating-show-exchange-announces-season-5-premiere-date-with-new-teaser",
+          "chars": 966,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/311/0002092262",
+          "chars": 1008,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The fifth season is scheduled to premiere at 6 p.m. on January 27."
+        ],
+        "checkedAt": "2026-12-23T01:01:51.012Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/5be5e6f72862.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23091844/EXchange-5.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "EXchange 5 sets January 2027 premiere with returning panel",
+      "dek": "TVING's dating reality series will bring back its original celebrity panelists for a fifth season, following a teaser featuring moments from earlier installments.",
+      "body": [
+        "EXchange is coming back for a fifth season. TVING announced on December 23 that the dating reality series, also known as Transit Love, will premiere its new installment on January 27, 2027.",
+        "The show brings former couples together under one roof, where they take part in dating missions and get to know other participants. By the end of the season, they face a choice between returning to a past relationship and pursuing someone new.",
+        "The original celebrity panel will also return, Soompi reported. Simon Dominic, Lee Yong Jin, Kim Ye Won and Girl's Day's Yura have been with the series since its first season.",
+        "TVING released a first teaser alongside the announcement, looking back at memorable scenes from Seasons 3 and 4. Among them are emotional exchanges involving former partners and the new relationships taking shape in the shared house.",
+        "According to Xports News, Season 4 led TVING's weekly ranking for contributions to paid subscriptions for 16 consecutive weeks. The fifth season is set to arrive roughly a year after Season 4 ended."
+      ],
+      "socialCaption": "EXchange has a return date and its original panel is coming back. Read the season details on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXchange5",
+        "#TransitLove",
+        "#EXchange",
+        "#Yura"
+      ],
+      "seoDescription": "EXchange 5 premieres on January 27, 2027, with its original celebrity panel returning. TVING has also released a teaser featuring past seasons.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "4a415d3e950e",
       "createdAt": "2026-12-23T00:01:08.856Z",
