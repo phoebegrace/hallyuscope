@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-23T09:32:08.009Z",
+  "updatedAt": "2026-12-23T10:15:44.718Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c10cfd5bc45b",
+      "createdAt": "2026-12-23T10:15:42.401Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T10:15:42.401Z",
+      "sourcePublishedAt": "2026-12-23T09:57:36.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-and-oh-ye-ju-face-unease-at-school-in-new-excitatio-posters",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Jun Hyuk Senses An Evil Presence At School As Oh Ye Ju Encounters A Mysterious Stimulant In “EXCITATIO”",
+        "url": "https://www.soompi.com/article/1899912wpp/lee-jun-hyuk-senses-an-evil-presence-at-school-as-oh-ye-ju-encounters-a-mysterious-stimulant-in-excitatio"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899912wpp/lee-jun-hyuk-senses-an-evil-presence-at-school-as-oh-ye-ju-encounters-a-mysterious-stimulant-in-excitatio",
+          "chars": 2081,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001312118",
+          "chars": 1140,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T10:15:42.399Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c10cfd5bc45b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23185719/EXCITATIO-posters.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Jun Hyuk and Oh Ye Ju Face Unease at School in New EXCITATIO Posters",
+      "dek": "SBS has unveiled character posters for its upcoming exorcism drama, which premieres on January 15, 2027.",
+      "body": [
+        "Lee Jun Hyuk and Oh Ye Ju are entering a high school shadowed by supernatural danger in new posters for SBS drama \"EXCITATIO.\"",
+        "Set against Korea's competitive college entrance exam system, the series follows students drawn to a mysterious stimulant that promises better grades. As they become targets of evil spirits and students begin to die, an exorcist priest puts his own soul at risk to save them.",
+        "Lee plays Father Antonio, the new supervising priest at Seongryeong High School. Secretly dispatched by the Vatican, he appears in his character poster standing still among a crowd of students, clutching a rosary as a dark hand looms over his priestly robes.",
+        "Oh plays Gong Ha Rang, a transfer student who moved to Seoul alone in pursuit of a place at a prestigious medical school. Her poster shows her surrounded by students whose eyes are covered as they continue filling out exam papers.",
+        "Ha Rang is the only student with her eyes open in the image. Pink pills are scattered across her paper, and she holds one with an anxious expression.",
+        "\"EXCITATIO\" premieres January 15, 2027, at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "Lee Jun Hyuk and Oh Ye Ju face different dangers in the new EXCITATIO posters. Read more about their characters and the premiere on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXCITATIO",
+        "#LeeJunHyuk",
+        "#OhYeJu",
+        "#SBSDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk and Oh Ye Ju appear in new posters for SBS drama EXCITATIO, a school exorcism story premiering January 15, 2027, at 9:50 p.m. KST.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "69bf07beb904",
       "createdAt": "2026-12-23T09:31:54.784Z",
