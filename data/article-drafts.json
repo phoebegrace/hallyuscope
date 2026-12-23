@@ -1,8 +1,70 @@
 {
-  "updatedAt": "2026-12-23T19:32:06.901Z",
+  "updatedAt": "2026-12-23T20:32:10.524Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "213f76044d2d",
+      "createdAt": "2026-12-23T20:32:09.899Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T20:32:09.899Z",
+      "sourcePublishedAt": "2026-12-23T19:37:20.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "hearts2hearts-and-kiiikiii-land-on-nme-s-best-songs-of-2026-list",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Hearts2Hearts And KiiiKiii Make NME&#8217;s &#8220;The 50 Best Songs Of 2026&#8221; List",
+        "url": "https://www.soompi.com/article/1900036wpp/hearts2hearts-and-kiiikiii-make-nmes-the-50-best-songs-of-2026-list"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900036wpp/hearts2hearts-and-kiiikiii-make-nmes-the-50-best-songs-of-2026-list",
+          "chars": 1135,
+          "depth": 1
+        },
+        {
+          "publisher": "Nme",
+          "url": "https://www.nme.com/lists/end-of-year/best-songs-2026-3978405",
+          "chars": 16000,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T20:32:09.898Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/213f76044d2d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/24043537/Hearts2Hearts-KiiiKiii.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Hearts2Hearts and KiiiKiii Land on NME's Best Songs of 2026 List",
+      "dek": "Hearts2Hearts' “RUDE!” ranked No. 16, while KiiiKiii's “404 (New Era)” came in at No. 34 on the British publication's year-end list.",
+      "body": [
+        "Hearts2Hearts and KiiiKiii have both earned spots on NME's list of the 50 best songs of 2026, with “RUDE!” and “404 (New Era)” representing the rookie K-pop girl groups in the year-end ranking.",
+        "Hearts2Hearts placed No. 16 with “RUDE!” NME's Zi Wei Puah highlighted the track's lively house-pop sound, comparing its blend of playful attitude and contemporary pop to the energy of early-2010s K-pop. Puah also singled out its spoken-word bridge.",
+        "KiiiKiii followed at No. 34 with “404 (New Era).” Writing for NME, Tássia Assis described it as a house track that draws on 1990s nostalgia and the idea of going off the grid. Assis also noted its buoyant beat and spoken verses.",
+        "The two songs appeared on a list spanning multiple genres, part of NME's annual look back at the music of the year."
+      ],
+      "socialCaption": "Hearts2Hearts and KiiiKiii made NME's best songs of 2026 list. Read HallyuScope for their rankings and what NME said about each track.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Hearts2Hearts",
+        "#KiiiKiii",
+        "#RUDE",
+        "#404NewEra"
+      ],
+      "seoDescription": "Hearts2Hearts' “RUDE!” and KiiiKiii's “404 (New Era)” made NME's best songs of 2026 list. Find out where the two K-pop tracks ranked.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "90123e6dc739",
       "createdAt": "2026-12-23T19:32:06.392Z",
