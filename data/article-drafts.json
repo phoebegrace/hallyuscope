@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-23T02:29:26.307Z",
+  "updatedAt": "2026-12-23T03:31:40.838Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "7f1329ac80da",
+      "createdAt": "2026-12-23T03:31:40.173Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T03:31:40.173Z",
+      "sourcePublishedAt": "2026-12-23T02:56:23.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jung-kyung-ho-and-jeon-yeo-been-s-synaptic-romance-sets-january-premiere",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Jung Kyung Ho And Jeon Yeo Been’s New Drama “Synaptic Romance” Confirms Premiere Date With Sneak Peek At Script Reading",
+        "url": "https://www.soompi.com/article/1899603wpp/watch-jung-kyung-ho-and-jeon-yeo-beens-new-drama-synaptic-romance-confirms-premiere-date"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899603wpp/watch-jung-kyung-ho-and-jeon-yeo-beens-new-drama-synaptic-romance-confirms-premiere-date",
+          "chars": 3310,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/052/0002450745",
+          "chars": 1651,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "YCB is a fictional broadcaster."
+        ],
+        "copiedPhrases": [
+          "Yi Joon's insistence on sticking to the facts"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T03:31:40.171Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7f1329ac80da.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23111856/synaptic-romance.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Jung Kyung Ho and Jeon Yeo Been's Synaptic Romance Sets January Premiere",
+      "dek": "ENA's newsroom romantic comedy will premiere on January 25, 2027, following the release of a look at its cast's script reading.",
+      "body": [
+        "Jung Kyung Ho and Jeon Yeo Been are heading to the newsroom for Synaptic Romance, a new ENA drama premiering January 25, 2027, at 10 p.m. KST.",
+        "The romantic comedy follows a star anchor experiencing premature menopause and a ratings-driven writer as they try to rescue a program at the bottom of the viewership rankings. Their efforts to keep the broadcast alive also stir up romantic feelings neither expected.",
+        "Soompi reported that the drama shared a video from its script reading, where director Lee Chang Min joined leads Jung, Jeon, Choi Dae Hoon and Kang Mal Geum. The series was written by Lee Re.",
+        "Jung plays Na Yi Joon, a prominent anchor at fictional broadcaster YCB. His character's polished on-air manner is tested when menopausal symptoms bring emotions he struggles to control. Jeon plays Seo Hae Yoon, a newsroom writer willing to consider sensational stories in pursuit of better ratings. Her approach puts her at odds with Yi Joon's insistence on sticking to the facts.",
+        "Choi plays YCB reporter Ji Han Soo, who dreams of becoming an anchor and finding romance. Kang takes the role of broadcast writer Heo Mi Eun, who speaks bluntly but changes her tone around someone she likes.",
+        "The Monday-Tuesday drama will also be available on KT Genie TV and Coupang Play."
+      ],
+      "socialCaption": "Jung Kyung Ho and Jeon Yeo Been are teaming up for Synaptic Romance. Read on HallyuScope for the premiere date and cast details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SynapticRomance",
+        "#JungKyungHo",
+        "#JeonYeoBeen",
+        "#ENADrama"
+      ],
+      "seoDescription": "Jung Kyung Ho and Jeon Yeo Been star in ENA's Synaptic Romance, premiering January 25, 2027. Meet the cast and their newsroom characters.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "6d19b2eaec6a",
       "createdAt": "2026-12-23T02:02:25.207Z",
