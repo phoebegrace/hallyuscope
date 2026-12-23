@@ -1,8 +1,138 @@
 {
-  "updatedAt": "2026-12-23T07:31:46.952Z",
+  "updatedAt": "2026-12-23T08:32:32.219Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c789c38c4c41",
+      "createdAt": "2026-12-23T08:32:15.621Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T08:32:15.621Z",
+      "sourcePublishedAt": "2026-12-23T08:10:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ode-to-my-father-2-sets-january-2027-release-with-lee-sung-min-and-kang-ha-neul",
+      "source": {
+        "publisher": "Soompi",
+        "title": "“Ode To My Father 2” Confirms Premiere Date With Heartwarming New Poster",
+        "url": "https://www.soompi.com/article/1899861wpp/ode-to-my-father-2-confirms-premiere-date-with-heartwarming-new-poster"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899861wpp/ode-to-my-father-2-confirms-premiere-date-with-heartwarming-new-poster",
+          "chars": 1760,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/629/0000564115",
+          "chars": 1104,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The film follows the two as they gradually come to understand each other.",
+          "The greatest story of the most ordinary family."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T08:32:15.620Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c789c38c4c41.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23170951/ode-to-my-father-2-4.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Ode to My Father 2 Sets January 2027 Release With Lee Sung Min and Kang Ha Neul",
+      "dek": "The sequel to the 2014 film brings the actors together as a father and son whose different choices put their relationship to the test.",
+      "body": [
+        "Ode to My Father 2 will open in theaters on January 27, 2027, with Lee Sung Min and Kang Ha Neul playing a father and son navigating family conflict in Busan.",
+        "The sequel to the 2014 film Ode to My Father centers on Jin Man, played by Lee, who has spent years running Saemaeul Store at Gukje Market to support his family. Kang plays his youngest son, Se Joo, whose life takes a different direction from the one his father imagined.",
+        "After Se Joo enters college and encounters a new world, his choices bring him into conflict with Jin Man. The film follows the two as they gradually come to understand each other.",
+        "A newly released teaser poster offers a happier glimpse of the pair. Se Joo carries his father on his back in a Gukje Market alley, while Jin Man smiles and raises a fist. Neighbors smile around them, and the image uses warm colors reminiscent of an old film photograph.",
+        "The poster carries the tagline, \"The greatest story of the most ordinary family.\"",
+        "Director Yoon Je Kyun returns for the sequel. The cast also includes Moon So Ri, Kim Geum Soon, Jung Sung Il, Park Jin Joo and Woo Ji Hyun. The film reunites Lee and Kang, who previously appeared together in the drama Misaeng."
+      ],
+      "socialCaption": "Lee Sung Min and Kang Ha Neul play a father and son in Ode to My Father 2. Read on HallyuScope for the release date and story details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OdeToMyFather2",
+        "#LeeSungMin",
+        "#KangHaNeul",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "Ode to My Father 2 opens January 27, 2027, starring Lee Sung Min and Kang Ha Neul as a father and son facing conflict over their different choices.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "e9e9528ef0c6",
+      "createdAt": "2026-12-23T08:32:31.631Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T08:32:31.631Z",
+      "sourcePublishedAt": "2026-12-23T07:54:27.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "disney-previews-2027-korean-drama-lineup-from-vampire-mystery-to-espionage",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Disney+ Previews 2027 K-Drama Lineup",
+        "url": "https://www.soompi.com/article/1899426wpp/watch-disney-previews-2027-k-drama-lineup"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899426wpp/watch-disney-previews-2027-k-drama-lineup",
+          "chars": 2849,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a dangerous business venture with their lives at stake",
+          "a counterintelligence investigator who moves in next door"
+        ],
+        "missingKeyFacts": [
+          "In “The Miracles of the Namiya General Store,” the thieves reply to letters seeking advice and uncover a connection to their own lives."
+        ],
+        "checkedAt": "2026-12-23T08:32:31.631Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e9e9528ef0c6.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23143130/disney-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Disney+ Previews 2027 Korean Drama Lineup, From Vampire Mystery to Espionage",
+      "dek": "Suzy, Kim Seon Ho, Park Seo Joon and Lee Byung Hun are among the stars featured in the platform's upcoming slate.",
+      "body": [
+        "Disney+ has previewed its 2027 Korean drama lineup, with new series spanning vampire mystery, crime noir, workplace drama and espionage. The platform shared a first look at the slate on December 22, according to Soompi.",
+        "In the original series \"Portraits of Delusion,\" Kim Seon Ho plays Yun Iho, an artist hired to paint the reclusive Song Jeong Hwa, played by Suzy. Set in 1935 Gyeongseong, the vampire mystery follows Iho as he begins to uncover the secrets surrounding a woman who has not appeared in public for more than 50 years.",
+        "Park Seo Joon, Um Tae Goo and Jo Hye Joo star in \"Born Guilty,\" a crime-action noir set in a lawless city during the redevelopment boom of the 1980s. Their characters enter a dangerous business venture with their lives at stake.",
+        "Nam Joo Hyuk leads \"CODE\" as Yoon Tae Joo, a lawyer whose pursuit of success draws him into the world of a wish-granting app. Park Jeong Min stars in the office drama \"A Man's Man,\" playing a corporate CEO who loses everything before returning to his days as a rookie employee 20 years earlier.",
+        "The slate also includes \"The Koreans,\" a Korean adaptation of \"The Americans\" starring Lee Byung Hun, Han Ji Min and Lee Hee Joon. Set in 1990s Seoul, the espionage drama follows a married pair of North Korean spies posing as an ordinary family and a counterintelligence investigator who moves in next door.",
+        "Another featured story is \"The Miracles of the Namiya General Store,\" based on Higashino Keigo's novel about three thieves who hide in a store connecting the past and present."
+      ],
+      "socialCaption": "Disney+ has previewed its 2027 Korean drama slate. Read on HallyuScope for the stars and stories behind the lineup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#DisneyPlus",
+        "#PortraitsOfDelusion",
+        "#BornGuilty",
+        "#TheKoreans"
+      ],
+      "seoDescription": "Disney+ previews its 2027 Korean drama lineup, featuring Suzy, Kim Seon Ho, Park Seo Joon and Lee Byung Hun in stories spanning mystery, crime and espionage.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "7f1329ac80da",
       "createdAt": "2026-12-23T03:31:40.173Z",
