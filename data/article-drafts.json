@@ -1,8 +1,148 @@
 {
-  "updatedAt": "2026-12-23T08:32:32.219Z",
+  "updatedAt": "2026-12-23T09:32:08.009Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "69bf07beb904",
+      "createdAt": "2026-12-23T09:31:54.784Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T09:31:54.784Z",
+      "sourcePublishedAt": "2026-12-23T09:25:33.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hee-ae-and-noh-sang-hyun-s-romance-faces-scrutiny-in-gold-digger-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hee Ae&#8217;s Life Takes An Unexpected Turn After Meeting Noh Sang Hyun In New “Gold Digger” Teaser",
+        "url": "https://www.soompi.com/article/1899824wpp/watch-kim-hee-aes-life-takes-an-unexpected-turn-after-meeting-noh-sang-hyun-in-new-gold-digger-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899824wpp/watch-kim-hee-aes-life-takes-an-unexpected-turn-after-meeting-noh-sang-hyun-in-new-gold-digger-teaser",
+          "chars": 2225,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/629/0000564641",
+          "chars": 1042,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "running hand in hand through the rain"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T09:31:54.782Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/69bf07beb904.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23182528/gold-digger-teaser-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Hee Ae and Noh Sang Hyun's romance faces scrutiny in 'Gold Digger' teaser",
+      "dek": "The JTBC mystery romance, a remake of a British series, follows a successful woman and a younger man whose feelings come under suspicion.",
+      "body": [
+        "Kim Hee Ae finds a new connection with Noh Sang Hyun in the latest teaser for JTBC's upcoming drama “Gold Digger,” but their romance is shadowed by questions about trust and public judgment.",
+        "The mystery romance stars Kim as Min Young Joo, a successful middle-aged woman, and Noh as Jung Jae Hee, a charming younger man who approaches her. As their relationship develops, the pair repeatedly question and misunderstand each other's true feelings.",
+        "The teaser opens with Young Joo reflecting on a life spent doing her best, while admitting she is unsure whether it made her happy. Her routine begins to change after Jae Hee enters her life, and she smiles as he takes her arm.",
+        "The preview then shows the couple running hand in hand through the rain and sharing an intimate moment in a car. Over the scenes, Young Joo describes seeing the world glare and point fingers at her, before saying that she does not care because of him.",
+        "Based on the British series of the same name, “Gold Digger” is written by Sun Young and directed by Lim Hyun Wook. The 12-episode drama premieres January 23, 2027, at 10:40 p.m. KST."
+      ],
+      "socialCaption": "Kim Hee Ae and Noh Sang Hyun grow closer in the new “Gold Digger” teaser. Read on HallyuScope for a look at their characters and the drama's premiere.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoldDigger",
+        "#KimHeeAe",
+        "#NohSangHyun",
+        "#JTBCKDrama"
+      ],
+      "seoDescription": "Kim Hee Ae and Noh Sang Hyun star in the new teaser for JTBC's mystery romance Gold Digger, premiering January 23, 2027, at 10:40 p.m. KST.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "c6707f7cfa45",
+      "createdAt": "2026-12-23T09:32:07.433Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T09:32:07.433Z",
+      "sourcePublishedAt": "2026-12-23T08:50:45.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-reviewing-lead-role-in-noir-drama-gamblers",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Seon Ho In Talks To Star In New Noir Drama",
+        "url": "https://www.soompi.com/article/1899881wpp/kim-seon-ho-in-talks-to-star-in-new-noir-drama"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899881wpp/kim-seon-ho-in-talks-to-star-in-new-noir-drama",
+          "chars": 1565,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/117/0004135366",
+          "chars": 788,
+          "depth": 2
+        },
+        {
+          "publisher": "Joynews24",
+          "url": "https://www.joynews24.com/view/9991265",
+          "chars": 934,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "tracing a list of debts left by a friend",
+          "a quantitative researcher at a mid-sized hedge fund in Seoul",
+          "develops derivatives and statistical arbitrage strategies",
+          "creating casino and online betting strategies for a small group of VIP clients"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T09:32:07.432Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c6707f7cfa45.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23175031/kim-seon-ho-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Seon Ho Reviewing Lead Role in Noir Drama 'Gamblers'",
+      "dek": "The actor has been offered the role of a hedge fund researcher with a second life advising gamblers.",
+      "body": [
+        "Kim Seon Ho is considering a lead role in the noir drama “Gamblers,” according to his agency Fantagio.",
+        "On December 23, MyDaily reported that the actor had decided to appear in the series. Fantagio later clarified that he had received an offer and was reviewing it, Soompi and Joynews24 reported.",
+        "The drama, whose English title is a literal translation, follows a baccarat specialist who returns to the gambling world while tracing a list of debts left by a friend. The character was once known in casinos around the world.",
+        "Kim has been offered the role of Lee Seo Hoo, a quantitative researcher at a mid-sized hedge fund in Seoul. During the day, Lee develops derivatives and statistical arbitrage strategies. At night, he works as a “mathematical consultant,” creating casino and online betting strategies for a small group of VIP clients.",
+        "Lee approaches both finance and gambling with the belief that bets should be placed to avoid losing rather than to win. The series will focus on the emotions arising from relationships between its characters, building tension around them rather than concentrating solely on the games.",
+        "Kim is also set to appear in the Disney+ series “Portraits of Delusion” and the tvN drama “My Ghostly Running Mate.”"
+      ],
+      "socialCaption": "Kim Seon Ho is considering a noir drama role with a double life. Read on HallyuScope for more about the character and story.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimSeonHo",
+        "#Gamblers",
+        "#KDrama",
+        "#KoreanDrama"
+      ],
+      "seoDescription": "Kim Seon Ho is reviewing an offer to lead the noir drama Gamblers, playing a hedge fund researcher who also advises VIP clients on betting strategies.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c789c38c4c41",
       "createdAt": "2026-12-23T08:32:15.621Z",
