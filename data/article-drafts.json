@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-23T01:01:51.617Z",
+  "updatedAt": "2026-12-23T02:02:25.817Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "6d19b2eaec6a",
+      "createdAt": "2026-12-23T02:02:25.207Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T02:02:25.207Z",
+      "sourcePublishedAt": "2026-12-23T01:14:04.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "signal-part-2-rises-ahead-of-finale-as-crash-2-ends-at-4-percent",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;Signal: Part 2&#8221; Heads Into Finale On Ratings Rise As &#8220;Crash 2&#8221; Comes To An End",
+        "url": "https://www.soompi.com/article/1899585wpp/signal-part-2-heads-into-finale-on-ratings-rise-as-crash-2-comes-to-an-end"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899585wpp/signal-part-2-heads-into-finale-on-ratings-rise-as-crash-2-comes-to-an-end",
+          "chars": 460,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/001/0016515504",
+          "chars": 579,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T02:02:25.206Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6d19b2eaec6a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23101212/Signal-Part-2-Crash-2-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Signal: Part 2 Rises Ahead of Finale as Crash 2 Ends at 4 Percent",
+      "dek": "The two Korean crime dramas drew nationwide ratings of 5.0 percent and 4.0 percent, respectively, on December 22.",
+      "body": [
+        "tvN's Signal: Part 2 gained viewers ahead of its final episode, while ENA's Crash 2 closed its run with a 4.0 percent nationwide rating.",
+        "According to Nielsen Korea figures reported by Soompi, Signal: Part 2 recorded an average nationwide rating of 5.0 percent on December 22, marking a slight rise with one episode remaining.",
+        "Crash 2, starring Lee Min Ki and Kwak Sun Young, ended the same day. Its finale's 4.0 percent rating kept the drama relatively stable as it wrapped up its second season.",
+        "The final episode brought the Traffic Crime Investigation team into a case involving a tunnel collision and a decade of concealed wrongdoing. Cha Yeon Ho, played by Lee Min Ki, finds evidence on an old phone belonging to an accident victim, leading investigators toward those who hid problems with the tunnel's construction.",
+        "The case also brings a change to the team: Jung Chae Man, played by Heo Sung Tae, transfers, and Kwak Sun Young's Min So Hee becomes its new leader.",
+        "Crash 2 followed the first season, which aired in 2024. Its returning stars included Lee Min Ki, Kwak Sun Young and Heo Sung Tae, with NCT's Jisung joining the cast for the second season."
+      ],
+      "socialCaption": "Signal: Part 2 rose ahead of its finale as Crash 2 wrapped up. Read on HallyuScope for the ratings and finale highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#Crash2",
+        "#LeeMinKi",
+        "#Jisung"
+      ],
+      "seoDescription": "Signal: Part 2 earns a 5.0 percent nationwide rating ahead of its finale, while Crash 2 ends at 4.0 percent. See the ratings and finale highlights.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "e3e161f3389e",
       "createdAt": "2026-12-23T01:01:15.308Z",
