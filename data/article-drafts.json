@@ -1,8 +1,78 @@
 {
-  "updatedAt": "2026-12-23T14:31:57.885Z",
+  "updatedAt": "2026-12-23T15:31:39.594Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "779f4f5dea6b",
+      "createdAt": "2026-12-23T15:31:39.090Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T15:31:39.090Z",
+      "sourcePublishedAt": "2026-12-23T14:37:48.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bestie-prepares-full-group-comeback-for-first-half-of-2027",
+      "source": {
+        "publisher": "Soompi",
+        "title": "BESTie Confirms Comeback Plans; Reportedly Returning In March",
+        "url": "https://www.soompi.com/article/1899947wpp/bestie-confirms-comeback-plans-reportedly-returning-in-march"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899947wpp/bestie-confirms-comeback-plans-reportedly-returning-in-march",
+          "chars": 1553,
+          "depth": 1
+        },
+        {
+          "publisher": "Dispatch",
+          "url": "https://www.dispatch.co.kr/2352548",
+          "chars": 969,
+          "depth": 2
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/468/0001289631",
+          "chars": 794,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T15:31:39.088Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/779f4f5dea6b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23233418/BESTie.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "BESTie prepares full-group comeback for first half of 2027",
+      "dek": "The four-member group is working on a new album after its 2013 song “Love Options” found a new audience.",
+      "body": [
+        "BESTie is preparing to return as a full group in the first half of 2027, following a renewed wave of attention for its song “Love Options.”",
+        "A representative confirmed the comeback plans to Dispatch on December 23, saying the members had discussed returning together. Sports Seoul reported that the group was aiming to release a new album in March, while Dispatch said a March or April release was anticipated.",
+        "Bang Yoon Tae, CEO of BESTie’s former agency YNB Entertainment, will oversee the album. The group is considering songs and a concept, but has yet to choose a title track, according to Dispatch.",
+        "The preparations come after “Love Options,” released in 2013, gained traction through short-form videos. The song’s resurgence reached a milestone on December 18, when it earned BESTie its first music show win on KBS2’s “Music Bank.”",
+        "All four members, Hyeyeon, Uji, Dahye and Haeryung, announced their reunion in October, Sports Seoul reported. BESTie’s last comeback was in 2015.",
+        "The group is also set to hold a fan meeting in Macau on December 27. All four members are scheduled to appear on JTBC’s “Knowing Bros,” also known as “Ask Us Anything,” in January."
+      ],
+      "socialCaption": "BESTie is preparing new music as a full group. Read on HallyuScope for the comeback timeline and what the members have planned next.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BESTie",
+        "#LoveOptions",
+        "#BESTieComeback",
+        "#KnowingBros"
+      ],
+      "seoDescription": "BESTie is preparing a full-group comeback for the first half of 2027 after its 2013 song Love Options gained renewed popularity and a first music show win.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "97bd6b7c2b14",
       "createdAt": "2026-12-23T12:32:21.254Z",
