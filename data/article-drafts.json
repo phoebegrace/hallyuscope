@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-22T23:01:49.738Z",
+  "updatedAt": "2026-12-23T00:01:09.422Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "4a415d3e950e",
+      "createdAt": "2026-12-23T00:01:08.856Z",
+      "status": "published",
+      "publishedAt": "2026-12-23T00:01:08.856Z",
+      "sourcePublishedAt": "2026-12-22T23:52:38.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-yoon-goes-back-to-school-undercover-in-teen-cop-trailer",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hye Yoon And Yoon Kyung Ho Team Up For Undercover Investigation In &#8220;Teen Cop&#8221; Trailer",
+        "url": "https://www.soompi.com/article/1899550wpp/watch-kim-hye-yoon-and-yoon-kyung-ho-team-up-for-undercover-investigation-in-teen-cop-trailer"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899550wpp/watch-kim-hye-yoon-and-yoon-kyung-ho-team-up-for-undercover-investigation-in-teen-cop-trailer",
+          "chars": 2244,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "arrive at school as transfer students on the same day",
+          "warned that an undercover detective is coming"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-23T00:01:08.855Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4a415d3e950e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/23085214/Yoon-Kyung-Ho-Kim-Hye-Yoon.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Hye Yoon Goes Back to School Undercover in 'Teen Cop' Trailer",
+      "dek": "The comedy-action film pairs Kim's detective with Yoon Kyung Ho's high school student in an investigation complicated by their appearances.",
+      "body": [
+        "Kim Hye Yoon is heading back to the classroom as an undercover detective in the new trailer for the comedy-action film “Teen Cop,” which opens in theaters on January 13.",
+        "As Soompi reports, Kim plays Hee Yeon, a 30-year-old detective whose youthful appearance makes her suited to posing as a student. Yoon Kyung Ho plays Gyu Jin, a high schooler who faces the opposite problem: He looks much older than his age.",
+        "The pair arrive at school as transfer students on the same day. Their teacher has been warned that an undercover detective is coming and mistakes Gyu Jin for the officer, while taking Hee Yeon for an ordinary student.",
+        "Gyu Jin eventually joins Hee Yeon's Narcotics Investigation Team 2, whose other members are Team Leader Kang, played by Lee Seo Hwan, and Detective Park, played by Yoo Su Bin. In one trailer scene, Gyu Jin wears a wire to a meeting for the investigation, only to drop his earpiece.",
+        "The newly released posters also play on the duo's contrasting appearances. One shows Hee Yeon staring ahead as Gyu Jin peers from behind her, while another brings him together with the investigation team."
+      ],
+      "socialCaption": "Kim Hye Yoon goes undercover at school in the new 'Teen Cop' trailer. Read more on HallyuScope for the story behind her unlikely partner.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#KimHyeYoon",
+        "#YoonKyungHo",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "Kim Hye Yoon plays an undercover detective alongside Yoon Kyung Ho in the new 'Teen Cop' trailer. The comedy-action film opens January 13.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "7940a928e203",
       "createdAt": "2026-12-22T22:02:09.248Z",
