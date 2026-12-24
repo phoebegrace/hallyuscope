@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-24T06:31:52.548Z",
+  "updatedAt": "2026-12-24T07:31:52.372Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "88f7f9c0d339",
+      "createdAt": "2026-12-24T07:31:51.650Z",
+      "status": "published",
+      "publishedAt": "2026-12-24T07:31:51.650Z",
+      "sourcePublishedAt": "2026-12-24T07:03:37.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "moon-sang-min-receives-offer-for-romance-film-da-capo",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Moon Sang Min Joins Jeon So Young In Talks For New Romance Film",
+        "url": "https://www.soompi.com/article/1900186wpp/moon-sang-min-joins-jeon-so-young-in-talks-for-new-romance-film"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900186wpp/moon-sang-min-joins-jeon-so-young-in-talks-for-new-romance-film",
+          "chars": 969,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/437/0000527190",
+          "chars": 738,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Moon's three upcoming series are scheduled for release next year."
+        ],
+        "checkedAt": "2026-12-24T07:31:51.649Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/88f7f9c0d339.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/24160238/moon-sang-min-jeon-so-young.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Moon Sang Min Receives Offer for Romance Film Da Capo",
+      "dek": "The actor is considering a role in director Lee Eon Hee's youth romance, with Jeon So Young also in talks.",
+      "body": [
+        "Moon Sang Min has received an offer to star in the upcoming romance film “Da Capo,” his agency Awesome ENT confirmed. Jeon So Young is also in talks for the film's female lead.",
+        "JTBC Entertainment News reported on December 24 that Moon had been selected for the male lead. Awesome ENT responded that the film was one of the projects offered to the actor, according to Soompi. His casting has not been confirmed.",
+        "“Da Capo,” a literal title, is a youth romance about love and growth. Lee Eon Hee, whose previous films include “Love in the Big City,” “Missing” and “The Accidental Detective 2: In Action,” will direct. Showbox is handling investment and distribution.",
+        "Moon has reportedly been offered a role that was previously offered to Kim Jae Won. Jeon, meanwhile, is discussing an appearance as the female lead.",
+        "Moon also has three series lined up for release: Netflix's “She, Wolf” and “No Crushing Allowed,” and Disney+'s “The Miracles of the Namiya General Store.” His film credits include “Pavane,” which marked his screen debut."
+      ],
+      "socialCaption": "Moon Sang Min has been offered a role in the romance film Da Capo, with Jeon So Young also in talks. Read on HallyuScope for the casting updates.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MoonSangMin",
+        "#JeonSoYoung",
+        "#DaCapo",
+        "#LeeEonHee"
+      ],
+      "seoDescription": "Moon Sang Min has received an offer for the romance film Da Capo, directed by Lee Eon Hee. Jeon So Young is also in talks for the film's female lead.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "213f76044d2d",
       "createdAt": "2026-12-23T20:32:09.899Z",

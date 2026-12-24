@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-24T06:31:51.765Z",
+  "updatedAt": "2026-12-24T07:31:40.140Z",
   "note": "Additive social review queue. Existing live site data files are unchanged.",
   "items": [
+    {
+      "id": "1b5855481331",
+      "title": "South Korea opens door to royalties for AI-assisted K-pop",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VS2ZhQUR2a04zVDc2RDdzRnNJd1FJYmVxSjROMVNCNHEtdlhMQ3RiTnNGeGc2ZHZkTFBTZ2RBRnh2ZUtuaV85cURHTFgwMEg1?oc=5",
+      "publishedAt": "2026-12-24T07:21:28.000Z",
+      "source": "The Edge Malaysia",
+      "description": "South Korea opens door to royalties for AI-assisted K-pop &nbsp;&nbsp; The Edge Malaysia",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "South Korea opens door to royalties for AI-assisted K-pop &nbsp;&nbsp; The Edge Malaysia",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VS2ZhQUR2a04zVDc2RDdzRnNJd1FJYmVxSjROMVNCNHEtdlhMQ3RiTnNGeGc2ZHZkTFBTZ2RBRnh2ZUtuaV85cURHTFgwMEg1",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "88f7f9c0d339",
+      "title": "Moon Sang Min Joins Jeon So Young In Talks For New Romance Film",
+      "url": "https://www.soompi.com/article/1900186wpp/moon-sang-min-joins-jeon-so-young-in-talks-for-new-romance-film",
+      "publishedAt": "2026-12-24T07:03:37.000Z",
+      "source": "Soompi",
+      "description": "Moon Sang Min may be starring in the upcoming film “Da Capo” (literal title)! On December 24, JTBC Entertainment News reported that Moon Sang Min is set to play the male lead in “Da Capo.” In response to the report, his agency Awesome ENT clarified that the film is “one of the projects he has received&#8230; Continue reading Moon Sang Min Joins Jeon So Young In Talks For New Romance Film The post Moon Sang Min Joins Jeon So Young In Talks For New Romance Film appeared first on Soompi .",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "Moon Sang Min may be starring in the upcoming film “Da Capo” (literal title)! On December 24, JTBC Entertainment News reported that Moon Sang Min is set to play the male lead in “Da Capo.” In response to the report, his agency Awesome ENT clarified that the film is “one of the projects he has received&#8230; Continue reading Moon Sang Min Joins Jeon So Young In Talks For New Romance Film The post Moon Sang Min Joins Jeon So Young In Talks For New Romance Film appeared first on Soompi .",
+      "articleUrl": "https://www.soompi.com/article/1900186wpp/moon-sang-min-joins-jeon-so-young-in-talks-for-new-romance-film",
+      "imageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/24160238/moon-sang-min-jeon-so-young.jpg",
+      "social": {
+        "category": "K-DRAMA NEWS",
+        "headline": "MOON SANG MIN JOINS JEON SO YOUNG IN TALKS FOR NEW ROMANCE FILM: SOOMPI",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "K-DRAMA NEWS",
+          "Headline": "MOON SANG MIN JOINS JEON SO YOUNG IN TALKS FOR NEW ROMANCE FILM: SOOMPI",
+          "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/24160238/moon-sang-min-jeon-so-young.jpg"
+        },
+        "canvaDesignId": null
+      }
+    },
     {
       "id": "8e0281074c4c",
       "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -12,14 +60,38 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 &nbsp;&nbsp; CNBC",
-      "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw",
+      "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "FROM A KOSPI BOOM TO K-POP AI: HOW THE TECHNOLOGY RESHAPED SOUTH KOREA IN 2026",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
+          "Headline": "FROM A KOSPI BOOM TO K-POP AI: HOW THE TECHNOLOGY RESHAPED SOUTH KOREA IN 2026",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "d8508a87e527",
+      "title": "ICON DROP Unveils First Teaser on Christmas Eve, Blending K-Pop and Fashion",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1weklaM0NKODBoTVlMOE4xMkdjb0U4dnFVdVM2RzhMYVNoMXBCYnVTZkpIMXdZQkVudmlNMWNDTmtNajJUUXVfa3dSQllRdEVRT0R4QQ?oc=5",
+      "publishedAt": "2026-12-24T05:14:20.000Z",
+      "source": "매일경제",
+      "description": "ICON DROP Unveils First Teaser on Christmas Eve, Blending K-Pop and Fashion &nbsp;&nbsp; 매일경제",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "ICON DROP Unveils First Teaser on Christmas Eve, Blending K-Pop and Fashion &nbsp;&nbsp; 매일경제",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1weklaM0NKODBoTVlMOE4xMkdjb0U4dnFVdVM2RzhMYVNoMXBCYnVTZkpIMXdZQkVudmlNMWNDTmtNajJUUXVfa3dSQllRdEVRT0R4QQ",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "COMEBACK NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "COMEBACK NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
@@ -36,15 +108,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-Pop Group RESCENE, the Group of the Moment, Poses at SBS Gayo Daejeon &nbsp;&nbsp; 스포츠조선",
-      "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTBKMFZHN0RZMnJTdDVOREVGSVRvSFpvYzUyMXR4c19qWXZhcHlGNWNvRUpfOE5aQWRzVzljWURGWUtvd3FkWlM4b0ZuOWxKVmVrczl1dW4xM0U1Y3pFdWdHcUFCbDZJcEdyajI5RThmNHphTEtRQVBUd1hVN3R2MXZNYw",
+      "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTBKMFZHN0RZMnJTdDVOREVGSVRvSFpvYzUyMXR4c19qWXZhcHlGNWNvRUpfOE5aQWRzVzljWURGWUtvd3FkWlM4b0ZuOWxKVmVrczl1dW4xM0U1Y3pFdWdHcUFCbDZJcEdyajI5RThmNHphTEtRQVBUd1hVN3R2MXZNYw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP GROUP RESCENE, THE GROUP OF THE MOMENT, POSES AT SBS GAYO DAEJEON",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP GROUP RESCENE, THE GROUP OF THE MOMENT, POSES AT SBS GAYO DAEJEON",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -84,15 +156,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "[Kim Do-heon's Ear] The Era of K-pop Referencing K-pop, Year-End Reckoning 2026 ① &nbsp;&nbsp; DIPE.CO.KR",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Eai10dWFoVDY4cUZQMGgxdUpfTExSYUZaOEJiTXpRM2UxaFUyTk1FT1dKV1o1ZVo5ZlVrRzhGR2lpTDhm",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Eai10dWFoVDY4cUZQMGgxdUpfTExSYUZaOEJiTXpRM2UxaFUyTk1FT1dKV1o1ZVo5ZlVrRzhGR2lpTDhm?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "[KIM DO-HEON'S EAR] THE ERA OF K-POP REFERENCING K-POP, YEAR-END RECKONING 2026 ①",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "[KIM DO-HEON'S EAR] THE ERA OF K-POP REFERENCING K-POP, YEAR-END RECKONING 2026 ①",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -156,16 +228,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "CORTIS’ ‘REDRED’ Lands in Top 10 on Three International 2026 K-Pop Lists &nbsp;&nbsp; 매일경제",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0WFE0X3JTZ1prZ1RteVJLd1I4LVJ0QWxuWWlYY3NjRkVDWlZycm1zWGptNU92TXVhMUstMGtKU0hfdUNmUWU2NTQ2MGNzcnRN?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0WFE0X3JTZ1prZ1RteVJLd1I4LVJ0QWxuWWlYY3NjRkVDWlZycm1zWGptNU92TXVhMUstMGtKU0hfdUNmUWU2NTQ2MGNzcnRN",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "CORTIS’ ‘REDRED’ LANDS IN TOP 10 ON THREE INTERNATIONAL 2026 K-POP LISTS",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "CORTIS’ ‘REDRED’ LANDS IN TOP 10 ON THREE INTERNATIONAL 2026 K-POP LISTS",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -228,15 +300,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-Pop Artists Claim Over 30 Spots On Billboard Japan's 2026 Year-End Top Album Sales Chart &nbsp;&nbsp; Soompi",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMlA0bnpxMFVYLXliYlNKa1l0cnJwVXdsdmRIV21tZmU3bFNmUUtlM2drdnVGWTB5cnluTlZhcHBoNVBsa1FJSXRPMDZtQlBYSy1IOTIzNGxTci1ES2c3eV9wZU41c1MtaUZRWlJYcG1MQjc0NFVZZ1RzMFdyYVBNaDRnbk5NNUY0WHdvdkxzN1BPSEpkSUs2aUZkRUxHcFRNb3d3eHJkcXZCMGtfZEo2M3hDU19CYS0xei1kS3JzeUM2WjQ3M2l1a1g4OA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMlA0bnpxMFVYLXliYlNKa1l0cnJwVXdsdmRIV21tZmU3bFNmUUtlM2drdnVGWTB5cnluTlZhcHBoNVBsa1FJSXRPMDZtQlBYSy1IOTIzNGxTci1ES2c3eV9wZU41c1MtaUZRWlJYcG1MQjc0NFVZZ1RzMFdyYVBNaDRnbk5NNUY0WHdvdkxzN1BPSEpkSUs2aUZkRUxHcFRNb3d3eHJkcXZCMGtfZEo2M3hDU19CYS0xei1kS3JzeUM2WjQ3M2l1a1g4OA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP ARTISTS CLAIM OVER 30 SPOTS ON BILLBOARD JAPAN'S 2026 YEAR-END TOP ALBUM SALES CHART",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP ARTISTS CLAIM OVER 30 SPOTS ON BILLBOARD JAPAN'S 2026 YEAR-END TOP ALBUM SALES CHART",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -396,16 +468,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The Best Dressed K-Pop Stars of 2026, Ranked &nbsp;&nbsp; Complex",
-      "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aQ3VubWtOYmVDS1lRekhfZFpqa1Y5dE5ma1pLNDBid3dlRjlRa0VHM1JIOFM1R0V3TVZ5clBLUUpMY1RZckQweFJYOGx2dEdfZ3RfRnRISHFjUFA0MktaeF9JX0tVWnY5VDVYVkktX1VDR3l2cmdFSG1VSmhEajA?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aQ3VubWtOYmVDS1lRekhfZFpqa1Y5dE5ma1pLNDBid3dlRjlRa0VHM1JIOFM1R0V3TVZ5clBLUUpMY1RZckQweFJYOGx2dEdfZ3RfRnRISHFjUFA0MktaeF9JX0tVWnY5VDVYVkktX1VDR3l2cmdFSG1VSmhEajA",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "THE BEST DRESSED K-POP STARS OF 2026, RANKED",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "THE BEST DRESSED K-POP STARS OF 2026, RANKED",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -444,16 +516,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "10 K-Pop Girl Groups That Ruled 2026: From BLACKPINK and aespa to ILLIT and IVE &nbsp;&nbsp; Dojeon Media",
-      "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUVJRFFxb2lJSGNoYktOYmNGMmlvWG9QcW91ek4wYkhrenVUaUxucVoyYll2U0lrZEFtbXZtaGQyVVZ3TzlIUUx4S0NjSk5aWEstNUdEN0Q0ZnE4RDZyWGhGRjdXMEtpVk1heEJVbXo2MVJSUzB6Qmp6Z1l2YzVqZ3BhMmN5WFlOVWNwT20zV0xlSWRINWQ0RWNmZFB5RWdYVldKUndkZzEydVBYZWkzSw?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUVJRFFxb2lJSGNoYktOYmNGMmlvWG9QcW91ek4wYkhrenVUaUxucVoyYll2U0lrZEFtbXZtaGQyVVZ3TzlIUUx4S0NjSk5aWEstNUdEN0Q0ZnE4RDZyWGhGRjdXMEtpVk1heEJVbXo2MVJSUzB6Qmp6Z1l2YzVqZ3BhMmN5WFlOVWNwT20zV0xlSWRINWQ0RWNmZFB5RWdYVldKUndkZzEydVBYZWkzSw",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "10 K-POP GIRL GROUPS THAT RULED 2026: FROM BLACKPINK AND AESPA TO ILLIT AND IVE",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "10 K-POP GIRL GROUPS THAT RULED 2026: FROM BLACKPINK AND AESPA TO ILLIT AND IVE",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -492,15 +564,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Netflix Taps ‘KPop Demon Hunters’ to Chase Licensing Riches &nbsp;&nbsp; Bloomberg.com",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1ZEOFRlOXM0Mk0wa0NDOUZZd3ZhZnZZSVQ0cDF2eU9sTDVwT2NhVHBqbnpXWEhoZkRnTG5pY1h3b3VDZnlUUjNES3NnU055VWFvUHI0b0xvdUtuMUVPcUdUd0dvV0d4bG1na21GYS1jUmN1ZHVLUUJwc1IyWmY0SXpHVnQ3SmR3UU00cmFubUREVXVFbWczWWdMdkFaZFhxU2MwN3E0S25qSjE0",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1ZEOFRlOXM0Mk0wa0NDOUZZd3ZhZnZZSVQ0cDF2eU9sTDVwT2NhVHBqbnpXWEhoZkRnTG5pY1h3b3VDZnlUUjNES3NnU055VWFvUHI0b0xvdUtuMUVPcUdUd0dvV0d4bG1na21GYS1jUmN1ZHVLUUJwc1IyWmY0SXpHVnQ3SmR3UU00cmFubUREVXVFbWczWWdMdkFaZFhxU2MwN3E0S25qSjE0?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "NETFLIX TAPS ‘KPOP DEMON HUNTERS’ TO CHASE LICENSING RICHES",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "NETFLIX TAPS ‘KPOP DEMON HUNTERS’ TO CHASE LICENSING RICHES",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -540,16 +612,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-pop star Ailee, ‘Single’s Inferno’ husband Choi Si-hun divorce after 2 years of marriage &nbsp;&nbsp; Manila Bulletin",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakJJWjNEMlJWbHVsb2RkQ2hkVEpnalRMNlB3UGZXdnR5bDgtNFdhN1ZmaWgxNEhuRTBBd18xdjI3cHdCa1NORUQ1eGhHMjlXclpIZnN0VmhVY0haNFAydDh6Q2duU0dpR3ctSlk1WWVJN1JmemJhNTlXQ1kyTDVZVFdWR3NYUnotU0JlZ2RNLTdXTk9Ra3F0djVzZV93bE5QM1dHWFZnQkE3MmtkbU5QVzNvQ043UQ?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakJJWjNEMlJWbHVsb2RkQ2hkVEpnalRMNlB3UGZXdnR5bDgtNFdhN1ZmaWgxNEhuRTBBd18xdjI3cHdCa1NORUQ1eGhHMjlXclpIZnN0VmhVY0haNFAydDh6Q2duU0dpR3ctSlk1WWVJN1JmemJhNTlXQ1kyTDVZVFdWR3NYUnotU0JlZ2RNLTdXTk9Ra3F0djVzZV93bE5QM1dHWFZnQkE3MmtkbU5QVzNvQ043UQ",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "K-POP STAR AILEE, ‘SINGLE’S INFERNO’ HUSBAND CHOI SI-HUN DIVORCE AFTER 2 YEARS OF MARRIAGE",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "K-POP STAR AILEE, ‘SINGLE’S INFERNO’ HUSBAND CHOI SI-HUN DIVORCE AFTER 2 YEARS OF MARRIAGE",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -684,16 +756,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "BTS’ Jimin’s Solo Track “Like Crazy” Surpasses 1.5 Billion Spotify Streams &nbsp;&nbsp; hellokpop",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGludU9abGdLd21WOVhtVTNiVUVCNWpxRmU2MS14Z2RHS0FhNkdEX3FvVkJCMmZVSmdKWVhCamZIREFSRm50NW5KZ2QtR1c0dmUxdThFQkRMNklBWGJXUS1YN0hnSDhVeHJvczE2a29FZzFZS2tFY29uWXQ3dWN2Zko0bWJNVjRZODhUM1dGTmNKYUdiSl9sLS1SWnpBWDRZaG5vZw?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGludU9abGdLd21WOVhtVTNiVUVCNWpxRmU2MS14Z2RHS0FhNkdEX3FvVkJCMmZVSmdKWVhCamZIREFSRm50NW5KZ2QtR1c0dmUxdThFQkRMNklBWGJXUS1YN0hnSDhVeHJvczE2a29FZzFZS2tFY29uWXQ3dWN2Zko0bWJNVjRZODhUM1dGTmNKYUdiSl9sLS1SWnpBWDRZaG5vZw",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "BTS’ JIMIN’S SOLO TRACK “LIKE CRAZY” SURPASSES 1.5 BILLION SPOTIFY STREAMS",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "BTS’ JIMIN’S SOLO TRACK “LIKE CRAZY” SURPASSES 1.5 BILLION SPOTIFY STREAMS",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -732,15 +804,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours! &nbsp;&nbsp; Dojeon Media",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUVHYk9iZmsxTmo4SWxhcDNrV1JvZTF5TWJrUXBacFdzcjR0M3FlQms5RlBlaGQ0WXlhVGJCWkhSZFNTNmZsam1HNW0zTTVsa3kybnhoYlp5RnFNdGxJTHRQeGx5bXVGV0tFcHRHbHZFRk9FcUJDTjhxaXZXRHZPTlVudGFELUVMckYyaTZCdkI2b2RJMTlzckJVWjgxSjZzNG5mTnpndDh0T3JwVG5lMFF1ckhXX0l5SU9wRnlPTjN1SWhQanZiZA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUVHYk9iZmsxTmo4SWxhcDNrV1JvZTF5TWJrUXBacFdzcjR0M3FlQms5RlBlaGQ0WXlhVGJCWkhSZFNTNmZsam1HNW0zTTVsa3kybnhoYlp5RnFNdGxJTHRQeGx5bXVGV0tFcHRHbHZFRk9FcUJDTjhxaXZXRHZPTlVudGFELUVMckYyaTZCdkI2b2RJMTlzckJVWjgxSjZzNG5mTnpndDh0T3JwVG5lMFF1ckhXX0l5SU9wRnlPTjN1SWhQanZiZA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "[DAY 10] DEAR SANTA: 10 K-POP WISHES FANS WANT TO COME TRUE THIS CHRISTMAS, FROM BTS COMEBACKS TO…",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "[DAY 10] DEAR SANTA: 10 K-POP WISHES FANS WANT TO COME TRUE THIS CHRISTMAS, FROM BTS COMEBACKS TO…",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -780,15 +852,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "GMA News. . IShowSpeed does ‘Hooligan’ dance challenge with BTS | GMA News BTS' NEWEST MEMBER?! 😭💜 IShowSpeed joined all seven members of BTS for a dance video featuring their “Hooligan” track! COURTESY: IShowSpeed/Instagram MUSIC COURTESY: BIGHIT MUSIC Visit gmanetwork.com/news for more updates. &nbsp;&nbsp; Facebook",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTB6amYyMXFHUHoxZjZxMWRmV0NMbGVZeDVaM3psWHkzSjZoaFNQQkI0QkJwMHpmOVd6ejhDWWpqXy04dC1Ob0h2TWlxMG43aTFpQkRSN0NOaTNxRFdVZXdmNzFYY2VYd2tIb1hobGw4am1uUWl2ejZSOC1VNUlIeGFNbUtyRUd6U0NlVGpVNnVOTUV2TW9yNnhVaFFzbS1kQ01DVkJSeTJDaU1NbkIwTkRiNlJST1U",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTB6amYyMXFHUHoxZjZxMWRmV0NMbGVZeDVaM3psWHkzSjZoaFNQQkI0QkJwMHpmOVd6ejhDWWpqXy04dC1Ob0h2TWlxMG43aTFpQkRSN0NOaTNxRFdVZXdmNzFYY2VYd2tIb1hobGw4am1uUWl2ejZSOC1VNUlIeGFNbUtyRUd6U0NlVGpVNnVOTUV2TW9yNnhVaFFzbS1kQ01DVkJSeTJDaU1NbkIwTkRiNlJST1U?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "GMA NEWS. . ISHOWSPEED DOES ‘HOOLIGAN’ DANCE CHALLENGE WITH BTS: GMA NEWS BTS' NEWEST MEMBER?! 😭💜…",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "GMA NEWS. . ISHOWSPEED DOES ‘HOOLIGAN’ DANCE CHALLENGE WITH BTS: GMA NEWS BTS' NEWEST MEMBER?! 😭💜…",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -867,6 +939,30 @@
       }
     },
     {
+      "id": "e3b06510c85e",
+      "title": "Stray Kids' Lee Know to drop solo album before enlistment",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3VjTXlKa0lRVXpDb0VDTjFWUHFlTW9EVGo2TGNxRXgxa1JuUkZiVXgzNk5qS2gtd09xQWFYLWoyV0k4ZmpGTXFPQWl4amtackkxR2Foc1FsN0NHb0ltb1BJSE9vdjEyNE9jRU80WXFsdVZGVjA0Z1hrSTBJYnBpc1dVaElTdjJpM1BQYl9TMnRJcW1FU2RsSllDeDl6SFdxQVRzRC1ndDBDbThBVTY0NjRkS2rSAboBQVVfeXFMT1kwQ1JKQTNaVE1xUXcyX1BQZjRWdUlzZ2JzSmxqcGRnaDBsLUg2QjdtMHRCQzkwMWNiRWpuUVdac2cxWGtkem9qVzIxZEt3Zk1fUmFJanRfN0kxOXEzMjRZaGpIU0pvTkZQckg0ZnZfU0RNZWlCOTRzSEh3dUR3U0tsaExfNU05VmNlaUlTdjFTZ3EteGZrV1Rna3p6T2VqeTJUc002QWJuVkVGWEY5ZDRfeldkX1pEVTdB?oc=5",
+      "publishedAt": "2026-12-23T02:06:08.000Z",
+      "source": "The Korea Times",
+      "description": "Stray Kids' Lee Know to drop solo album before enlistment &nbsp;&nbsp; The Korea Times",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "Stray Kids' Lee Know to drop solo album before enlistment &nbsp;&nbsp; The Korea Times",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3VjTXlKa0lRVXpDb0VDTjFWUHFlTW9EVGo2TGNxRXgxa1JuUkZiVXgzNk5qS2gtd09xQWFYLWoyV0k4ZmpGTXFPQWl4amtackkxR2Foc1FsN0NHb0ltb1BJSE9vdjEyNE9jRU80WXFsdVZGVjA0Z1hrSTBJYnBpc1dVaElTdjJpM1BQYl9TMnRJcW1FU2RsSllDeDl6SFdxQVRzRC1ndDBDbThBVTY0NjRkS2rSAboBQVVfeXFMT1kwQ1JKQTNaVE1xUXcyX1BQZjRWdUlzZ2JzSmxqcGRnaDBsLUg2QjdtMHRCQzkwMWNiRWpuUVdac2cxWGtkem9qVzIxZEt3Zk1fUmFJanRfN0kxOXEzMjRZaGpIU0pvTkZQckg0ZnZfU0RNZWlCOTRzSEh3dUR3U0tsaExfNU05VmNlaUlTdjFTZ3EteGZrV1Rna3p6T2VqeTJUc002QWJuVkVGWEY5ZDRfeldkX1pEVTdB",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "COMEBACK NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "COMEBACK NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
       "id": "112718b374d3",
       "title": "BTS Had a Blockbuster Year. K-Pop Stocks Had a Bloodbath",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSaUJ6cXBHekFROXU3ODVCdFh6S0RSUTFxenNTZWRPSmFZQTZrdUV3VmxLNDhXTXU0dnZDeHNHbExZQ0VNbHpGT3NvSWJzR1d4eEZ0Rmt1cw?oc=5",
@@ -884,30 +980,6 @@
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "8136aeca63c0",
-      "title": "Stray Kids' Lee Know to drop solo album before enlistment",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VNVdNWkJMczBCVVg4NTZXNjVqaFBGN3BJVmhNa1RmdXA2SmlYTFlIU0lzcEt3MERPNTQ2TjNwc0JRZHk5VnFzV2ttZWJVVVpaQjFlbkloVQ?oc=5",
-      "publishedAt": "2026-12-23T01:51:22.000Z",
-      "source": "The Korea Herald",
-      "description": "Stray Kids' Lee Know to drop solo album before enlistment &nbsp;&nbsp; The Korea Herald",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Stray Kids' Lee Know to drop solo album before enlistment &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VNVdNWkJMczBCVVg4NTZXNjVqaFBGN3BJVmhNa1RmdXA2SmlYTFlIU0lzcEt3MERPNTQ2TjNwc0JRZHk5VnFzV2ttZWJVVVpaQjFlbkloVQ",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "COMEBACK NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
@@ -1020,16 +1092,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Hearts2Hearts, Global Popularity…UK NME's K-pop No. 1 of the Year &nbsp;&nbsp; DIPE.CO.KR",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FTHp6X014MDlTX1Nxb0g1NEJ4TVZoVjAzWTZucWtXMTVtZnVSOFUyc2s4N2UwOFh3VGdsV2xJWFdlVFVk?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FTHp6X014MDlTX1Nxb0g1NEJ4TVZoVjAzWTZucWtXMTVtZnVSOFUyc2s4N2UwOFh3VGdsV2xJWFdlVFVk",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "HEARTS2HEARTS, GLOBAL POPULARITY…UK NME'S K-POP NO. 1 OF THE YEAR",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "HEARTS2HEARTS, GLOBAL POPULARITY…UK NME'S K-POP NO. 1 OF THE YEAR",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1044,15 +1116,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Hearts2Hearts tops NME's year-end K-pop list with 'RUDE!' &nbsp;&nbsp; Aju Press",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTGEteFA0bV9jaVdYZU95LUpkUTlickRzT1NLbU1nNDc1WTZKZFV0a054dFdvN3JJOHJSTVNDa2drT3JFSjJXdEl5QW1YWGNpamEza0RPSWJmMDA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTGEteFA0bV9jaVdYZU95LUpkUTlickRzT1NLbU1nNDc1WTZKZFV0a054dFdvN3JJOHJSTVNDa2drT3JFSjJXdEl5QW1YWGNpamEza0RPSWJmMDA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "HEARTS2HEARTS TOPS NME'S YEAR-END K-POP LIST WITH 'RUDE!'",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "HEARTS2HEARTS TOPS NME'S YEAR-END K-POP LIST WITH 'RUDE!'",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1116,15 +1188,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The Best 4th Generation K-pop Girl Groups &nbsp;&nbsp; Ranker",
-      "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zbnR3ZFBmYVZzVXVLQ2lrWkw3LUdDLTVhZ1ZPaTc4S0IzeDNpWGdfWTZSZlY0NDEwSzNfQ0kwZm1nZVdxbWVza0NzQ0hYZWE3UVowcFJ1bWt3RmphYVhwdVhGVVg2RjhmOU1r",
+      "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zbnR3ZFBmYVZzVXVLQ2lrWkw3LUdDLTVhZ1ZPaTc4S0IzeDNpWGdfWTZSZlY0NDEwSzNfQ0kwZm1nZVdxbWVza0NzQ0hYZWE3UVowcFJ1bWt3RmphYVhwdVhGVVg2RjhmOU1r?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "THE BEST 4TH GENERATION K-POP GIRL GROUPS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "THE BEST 4TH GENERATION K-POP GIRL GROUPS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1140,15 +1212,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Forever K-Pop tribute concert coming to Champaign’s Virginia Theatre &nbsp;&nbsp; WAND",
-      "articleUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRERvWVNEQU9kaVRxamNqbWpvWjBucUJjZ1hEVHV2ckpQWDlNN3pfM2g1aE5HcmFIejc1TVFUUnBDY2hURS15a3NNX3UxbGhRUGdfTlgyWk91Yl90MXNhSHZnR1paQWdlZDZJWV9qajJCSl94Y1NkcnRJbHRkbnNxZU04R2w0bDlLWkFPR1BfS3R0dXZURC1HVV9WRjg0QllV0gG0AUFVX3lxTE5vRnphbTRPb2l5VzM0YTkxOGNuZlFzeDBpb0FnN0ZwbkpUMmxwRlRmYW1hSFRJLWhCMlVMM3Bmb2hFUlYtcm9pTFB3SHJ6alJFQWpqU2tXbFJJODBHQmJxdEpkLVp1ald1dS1fUldFSkp5Rm5RVnJXWTBNYWVMSGZDcWpQR0szS3Y2N1FvUUI4eXNPVWZIelkzaEVRU2xPX244LXQ4aFpVTTdFRDlhd2tJYi1ybg",
+      "articleUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRERvWVNEQU9kaVRxamNqbWpvWjBucUJjZ1hEVHV2ckpQWDlNN3pfM2g1aE5HcmFIejc1TVFUUnBDY2hURS15a3NNX3UxbGhRUGdfTlgyWk91Yl90MXNhSHZnR1paQWdlZDZJWV9qajJCSl94Y1NkcnRJbHRkbnNxZU04R2w0bDlLWkFPR1BfS3R0dXZURC1HVV9WRjg0QllV0gG0AUFVX3lxTE5vRnphbTRPb2l5VzM0YTkxOGNuZlFzeDBpb0FnN0ZwbkpUMmxwRlRmYW1hSFRJLWhCMlVMM3Bmb2hFUlYtcm9pTFB3SHJ6alJFQWpqU2tXbFJJODBHQmJxdEpkLVp1ald1dS1fUldFSkp5Rm5RVnJXWTBNYWVMSGZDcWpQR0szS3Y2N1FvUUI4eXNPVWZIelkzaEVRU2xPX244LXQ4aFpVTTdFRDlhd2tJYi1ybg?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "FOREVER K-POP TRIBUTE CONCERT COMING TO CHAMPAIGN’S VIRGINIA THEATRE",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "FOREVER K-POP TRIBUTE CONCERT COMING TO CHAMPAIGN’S VIRGINIA THEATRE",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1260,16 +1332,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The RGM Top 10 K-pop Artists from 2026 &nbsp;&nbsp; RGM : Reyt Good Magazine",
-      "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRGxvc3RMWm54ZXB3YVZycGlsa05TRGE3SUdCbEtyUG5XLWhvbHluZHNmc1lwb2JLRlA2dHRaci1FTERsMjhFMURPUmVhanJoRmV4NVlHQ0xqUzRKcmhEUTBfdTJDTGU2Tl9yS2tqc20?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRGxvc3RMWm54ZXB3YVZycGlsa05TRGE3SUdCbEtyUG5XLWhvbHluZHNmc1lwb2JLRlA2dHRaci1FTERsMjhFMURPUmVhanJoRmV4NVlHQ0xqUzRKcmhEUTBfdTJDTGU2Tl9yS2tqc20",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "THE RGM TOP 10 K-POP ARTISTS FROM 2026",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "THE RGM TOP 10 K-POP ARTISTS FROM 2026",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1308,15 +1380,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The Top K-Pop Albums of 2026: Full Albums &nbsp;&nbsp; https://thebiaslist.com/",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGZBZllCX3RjTW0xVG1NWkpmLV91ajNsbmxiR3dLSjBzSGVjNHFiX3JDVm8xVXVPMGJjRVQ3MjF2Z19jVlk3bUZpak1kQjNDUF83SGZ3X1A5SENWbmEzckFwaUhmS2E5SlVlWGhTR3pFSGd3VUJPMzNDTVVNNTdWYktR",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGZBZllCX3RjTW0xVG1NWkpmLV91ajNsbmxiR3dLSjBzSGVjNHFiX3JDVm8xVXVPMGJjRVQ3MjF2Z19jVlk3bUZpak1kQjNDUF83SGZ3X1A5SENWbmEzckFwaUhmS2E5SlVlWGhTR3pFSGd3VUJPMzNDTVVNNTdWYktR?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "THE TOP K-POP ALBUMS OF 2026: FULL ALBUMS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "THE TOP K-POP ALBUMS OF 2026: FULL ALBUMS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1380,15 +1452,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Fiesta Ready To Go pairs with LNGSHOT to give Korean pop a spicy Indonesian twist &nbsp;&nbsp; marketech apac",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWppQVg0X05TemIxd1FtWC1adHF4RDVDWWQ2TTJ4UjhPWWxLNzBtSGxWVkNRNEZjazhqTG1pSmpHR2x0YjBPdHg2NWFJUjRKYzBrN2tzTlVuSkV5UDg2akZLS1F1RldLaGZyVk5pODZJeHIxbmppQ2swRDdoTUlrV2lLX3huNHg4TWd6YWF1X1FaYjctUWtzX2lKZmtmb2FBd1pSVUFEVW1ZRDZPb1E",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWppQVg0X05TemIxd1FtWC1adHF4RDVDWWQ2TTJ4UjhPWWxLNzBtSGxWVkNRNEZjazhqTG1pSmpHR2x0YjBPdHg2NWFJUjRKYzBrN2tzTlVuSkV5UDg2akZLS1F1RldLaGZyVk5pODZJeHIxbmppQ2swRDdoTUlrV2lLX3huNHg4TWd6YWF1X1FaYjctUWtzX2lKZmtmb2FBd1pSVUFEVW1ZRDZPb1E?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "FIESTA READY TO GO PAIRS WITH LNGSHOT TO GIVE KOREAN POP A SPICY INDONESIAN TWIST",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "FIESTA READY TO GO PAIRS WITH LNGSHOT TO GIVE KOREAN POP A SPICY INDONESIAN TWIST",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1404,15 +1476,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "#SHOWBIZ: K-pop star Ailee confirms divorce from Single's Inferno's Choi Si Hun &nbsp;&nbsp; NST Online",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWd3SXNUdzNFSU9Gc0JHYXNRYk91eHFEa1BCZUxnWHhMaDkyNG5QTnFxRFdYNTNoZ05YeVVSdXZEblk0UjJpVFplcXpSdl9RTTk2ekZhRXVNWGZaMlI0MFlOeFktemdWWkxraloyUVhhRnY4LV9jVFpGRzdYTHk5Ulo3NzJEbU4xb2hvMFBaMEVSVnhubHBuU0s3VUk4UVZjbHZMQ1V4LVRVZjRzZVEwbDdYOXlYbWNvYWYwUzk5WdIBxAFBVV95cUxQZERPWThUSk5lLXVQZS10dHl1ZW1SSnh2cmQ2OXd5MnVab0t6ajJCREJXWWV5dHhLTEwyQ3FOcUNKczR2WFk3OFR0ZVlhU1RDVUxFNnl0ck00Q0RWc0hXc0tCR2N1TTJxZFI3QlVobmlEQkdCV3VsUnRNTF9WczhiTjVPTXl1aVRKc1NCeDY1MU1kWVdPRFMyMWx5U2otTTdDekJuM0pvamdmU2NXdUJBX1V2c0VqUEM2ZGpUYXZCU1lENldl",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWd3SXNUdzNFSU9Gc0JHYXNRYk91eHFEa1BCZUxnWHhMaDkyNG5QTnFxRFdYNTNoZ05YeVVSdXZEblk0UjJpVFplcXpSdl9RTTk2ekZhRXVNWGZaMlI0MFlOeFktemdWWkxraloyUVhhRnY4LV9jVFpGRzdYTHk5Ulo3NzJEbU4xb2hvMFBaMEVSVnhubHBuU0s3VUk4UVZjbHZMQ1V4LVRVZjRzZVEwbDdYOXlYbWNvYWYwUzk5WdIBxAFBVV95cUxQZERPWThUSk5lLXVQZS10dHl1ZW1SSnh2cmQ2OXd5MnVab0t6ajJCREJXWWV5dHhLTEwyQ3FOcUNKczR2WFk3OFR0ZVlhU1RDVUxFNnl0ck00Q0RWc0hXc0tCR2N1TTJxZFI3QlVobmlEQkdCV3VsUnRNTF9WczhiTjVPTXl1aVRKc1NCeDY1MU1kWVdPRFMyMWx5U2otTTdDekJuM0pvamdmU2NXdUJBX1V2c0VqUEM2ZGpUYXZCU1lENldl?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "#SHOWBIZ: K-POP STAR AILEE CONFIRMS DIVORCE FROM SINGLE'S INFERNO'S CHOI SI HUN",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "#SHOWBIZ: K-POP STAR AILEE CONFIRMS DIVORCE FROM SINGLE'S INFERNO'S CHOI SI HUN",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1452,15 +1524,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-pop, trademarks, and the price of a name &nbsp;&nbsp; BusinessWorld",
-      "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFlQODlQekRkUDVwNF9zQm1QZ3RVRkR1WkVRMi1Id0dFSWlldnVPaDZCZXI0WmZ6TnVIdmlaWk9MZDBEY1BtcUFwSmY3cHV0RmNJOUl0YnFZSmw2NVA1Qi1fMVBRY0J6b2dEbERhSTZzT1dfWlBEM0RQZmZWOFl2RHFaTS0zT0ZEcWZNSmR5NFhnVjJ5ME0w",
+      "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFlQODlQekRkUDVwNF9zQm1QZ3RVRkR1WkVRMi1Id0dFSWlldnVPaDZCZXI0WmZ6TnVIdmlaWk9MZDBEY1BtcUFwSmY3cHV0RmNJOUl0YnFZSmw2NVA1Qi1fMVBRY0J6b2dEbERhSTZzT1dfWlBEM0RQZmZWOFl2RHFaTS0zT0ZEcWZNSmR5NFhnVjJ5ME0w?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP, TRADEMARKS, AND THE PRICE OF A NAME",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP, TRADEMARKS, AND THE PRICE OF A NAME",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1476,16 +1548,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "KiiiKiii Earns Spot in The Hollywood Reporter's Best K-Pop Songs of 2026 &nbsp;&nbsp; 조선일보",
-      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2hlc1NscWhqbkJUNWRpMDZITkJpZlR2XzBlbHp6VkR5SnZVbGRyMWo5bDVncmdEU09mWnJJUUlPc0hMdzdLWTBiaUdaOTRsQ1VicXIyM0I2aE9aSUxWOTBCNzRUT0ZzT2ZlcTdEdEM0WjBFb2IwOWp4Q0p0TklCa2hpcngzbXFFMy1wQkZR?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2hlc1NscWhqbkJUNWRpMDZITkJpZlR2XzBlbHp6VkR5SnZVbGRyMWo5bDVncmdEU09mWnJJUUlPc0hMdzdLWTBiaUdaOTRsQ1VicXIyM0I2aE9aSUxWOTBCNzRUT0ZzT2ZlcTdEdEM0WjBFb2IwOWp4Q0p0TklCa2hpcngzbXFFMy1wQkZR",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "KIIIKIII EARNS SPOT IN THE HOLLYWOOD REPORTER'S BEST K-POP SONGS OF 2026",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "KIIIKIII EARNS SPOT IN THE HOLLYWOOD REPORTER'S BEST K-POP SONGS OF 2026",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1572,15 +1644,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The 25 best K-pop songs of 2026 &nbsp;&nbsp; NME",
-      "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZHJ6NzNHOWtPTW80dVJtdV94WDFEYXptZTlwaFF0c2NjemtuLU4wTU5mOUNBc0dEXzBGTmVjNDZrRy1POERZd2VVaFJBMUV2bHM0TVJ0blRKVktXemhYbG51WXpxbWlZd3BRelJKTVNqamZj",
+      "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZHJ6NzNHOWtPTW80dVJtdV94WDFEYXptZTlwaFF0c2NjemtuLU4wTU5mOUNBc0dEXzBGTmVjNDZrRy1POERZd2VVaFJBMUV2bHM0TVJ0blRKVktXemhYbG51WXpxbWlZd3BRelJKTVNqamZj?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "THE 25 BEST K-POP SONGS OF 2026",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "THE 25 BEST K-POP SONGS OF 2026",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1764,16 +1836,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Tencent Music Takes 4.3% Stake in YG Amid K-Pop Expansion &nbsp;&nbsp; Digital Music News",
-      "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXNHbTUyV2lyVFNSZUFUc05yd0k1OE9QLVNEeTBlaVNmdlcxWFA3SjRiaml6Sl9Ea2RpQlktOElLYzhSalhsM3c4YXFpX19FUGkxTWg0a3R2MzZMMWtydXdWRlRVZ0kwbU5xUDhCcEM5M0hvc0tac2w3RWpMX0NicENnM0ZGWnc?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXNHbTUyV2lyVFNSZUFUc05yd0k1OE9QLVNEeTBlaVNmdlcxWFA3SjRiaml6Sl9Ea2RpQlktOElLYzhSalhsM3c4YXFpX19FUGkxTWg0a3R2MzZMMWtydXdWRlRVZ0kwbU5xUDhCcEM5M0hvc0tac2w3RWpMX0NicENnM0ZGWnc",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "TENCENT MUSIC TAKES 4.3% STAKE IN YG AMID K-POP EXPANSION",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "TENCENT MUSIC TAKES 4.3% STAKE IN YG AMID K-POP EXPANSION",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1877,14 +1949,14 @@
     {
       "id": "bd1436dea2fe",
       "title": "Arirang in Advent: What a K-pop week teaches Singapore’s Church about drawing a crowd",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVU5ObG9EbGRIVFZiWGRGZWxCWU1YNkFvOXV2cndUZGEwVFBZcWpBM1hrLVlDODdGU0g5VTlMbHBFbkFBZmh1eVl0d0Jjc0FVeVpaZkotaFZSRlc2eVlIbWtxajNxMFRuUEJZNndTRF84TUt1ckZINVdkaUt2SW9XX19BS1FLanRoU1ZsVHZEdV9BUlVXSlkybHExMjFiOUtpYzV5T1ZyQ3JLRGNGOS1mSHQ4Slg0aVQxLXJrdjFjczRjNXFiemc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVZGWld6OE1HVVRQVUxpZWVZdGY2a0VVNGVwalZVUUtWWHFZSi02OFNWUlRRSzN3aDNTeVEybUt2QVhSa0dpc3RPTC1HaWhWclFwVGhfQ1ZpY2xKSTJkUUw1UFNOa1BQa21jUjZETVBZazZoRks2ZGdzN2xmblcxSTZ1WVprcmlpbHVwcEU1VnZRRzVxMnBvVncyTVRTYmZlNFhrdWdnSUZRTkM1RENLclNKUUszUGI5ZXRRNmZTYVJsRWpCSWc?oc=5",
       "publishedAt": "2026-12-22T04:23:23.000Z",
       "source": "Herald Malaysia Online",
       "description": "Arirang in Advent: What a K-pop week teaches Singapore’s Church about drawing a crowd &nbsp;&nbsp; Herald Malaysia Online",
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Arirang in Advent: What a K-pop week teaches Singapore’s Church about drawing a crowd &nbsp;&nbsp; Herald Malaysia Online",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVU5ObG9EbGRIVFZiWGRGZWxCWU1YNkFvOXV2cndUZGEwVFBZcWpBM1hrLVlDODdGU0g5VTlMbHBFbkFBZmh1eVl0d0Jjc0FVeVpaZkotaFZSRlc2eVlIbWtxajNxMFRuUEJZNndTRF84TUt1ckZINVdkaUt2SW9XX19BS1FLanRoU1ZsVHZEdV9BUlVXSlkybHExMjFiOUtpYzV5T1ZyQ3JLRGNGOS1mSHQ4Slg0aVQxLXJrdjFjczRjNXFiemc",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVZGWld6OE1HVVRQVUxpZWVZdGY2a0VVNGVwalZVUUtWWHFZSi02OFNWUlRRSzN3aDNTeVEybUt2QVhSa0dpc3RPTC1HaWhWclFwVGhfQ1ZpY2xKSTJkUUw1UFNOa1BQa21jUjZETVBZazZoRks2ZGdzN2xmblcxSTZ1WVprcmlpbHVwcEU1VnZRRzVxMnBvVncyTVRTYmZlNFhrdWdnSUZRTkM1RENLclNKUUszUGI5ZXRRNmZTYVJsRWpCSWc",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "TRENDING",
@@ -1908,16 +1980,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The 30 Best K-pop Songs of 2026 &nbsp;&nbsp; The Hollywood Reporter",
-      "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lNE8xRmxGVXNNWHhMT0ZESTJPbS00NDRyTXZyVW9ZLXJiLXNxMXNQYWdPczJ6MEZQMi1WQmlKR09YbjRlSTJhZEhJc1hCTmFpcXhmSHRld0hpbzR0VVRNcHZ0T1VNQU9GY2tMc0JnRQ?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lNE8xRmxGVXNNWHhMT0ZESTJPbS00NDRyTXZyVW9ZLXJiLXNxMXNQYWdPczJ6MEZQMi1WQmlKR09YbjRlSTJhZEhJc1hCTmFpcXhmSHRld0hpbzR0VVRNcHZ0T1VNQU9GY2tMc0JnRQ",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "THE 30 BEST K-POP SONGS OF 2026",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "THE 30 BEST K-POP SONGS OF 2026",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1956,16 +2028,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Viva-TITAN deal to allow Pinoy fans more K-pop experiences &nbsp;&nbsp; Manila Bulletin",
-      "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWVGNFpTWGp0LVJUa3pZVjQ2Q3BCeEJtTmdzelNLMkRUTW4zUzYtUFpyT00tYUhWVmNXQ2lGUHVVQXJHT3lvdWV4NXM3U1Q5T19mMWhxNDJoMFc5TGhvVVB4SllpendndV9FZjU3akZMaXdSQ3kybjZEMUozQ1h1VWpoaExSZUExOGVMSTZ2Mk0?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWVGNFpTWGp0LVJUa3pZVjQ2Q3BCeEJtTmdzelNLMkRUTW4zUzYtUFpyT00tYUhWVmNXQ2lGUHVVQXJHT3lvdWV4NXM3U1Q5T19mMWhxNDJoMFc5TGhvVVB4SllpendndV9FZjU3akZMaXdSQ3kybjZEMUozQ1h1VWpoaExSZUExOGVMSTZ2Mk0",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "VIVA-TITAN DEAL TO ALLOW PINOY FANS MORE K-POP EXPERIENCES",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "VIVA-TITAN DEAL TO ALLOW PINOY FANS MORE K-POP EXPERIENCES",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1980,15 +2052,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Illit’s ‘It’s Me’ earns highest K-pop entry on Japanese TV annual ranking &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VMjRHMmEzU2VZZUVuMTkxYWJUTWppZ1ZrN0gwTW1RakR3eDk1U05pcG1TNF9ubGRQckU3NXptNVBQX1V3Z296MmhsZDJkME04UXVsZVpRYw",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VMjRHMmEzU2VZZUVuMTkxYWJUTWppZ1ZrN0gwTW1RakR3eDk1U05pcG1TNF9ubGRQckU3NXptNVBQX1V3Z296MmhsZDJkME04UXVsZVpRYw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "TRENDING",
-        "headline": "GOOGLE NEWS",
+        "headline": "ILLIT’S ‘IT’S ME’ EARNS HIGHEST K-POP ENTRY ON JAPANESE TV ANNUAL RANKING",
         "status": "pending_review",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "ILLIT’S ‘IT’S ME’ EARNS HIGHEST K-POP ENTRY ON JAPANESE TV ANNUAL RANKING",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2004,15 +2076,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "i-dle wraps up 2026 with world tour, solo albums, film roles &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDZuSkdEdXB6U0hHTHo3OTJndFJ1Q3ZXQ3JNdGVMalJlZGg3Nzd6UGhGR0pCcDFpc210d18xaHRCT1hxMThkY19xRFQxV0tnWWUyWTFlUEo1YUFkZ2tEMER5QWJoalIyM2Yzdk5YWjNXWGstYUN3YVJCbkM3NHlLWUNWOTBDZVlsZU1MWS1YZ0EwTUx5Xy1xd2pvZXBfak5mZlJ2LTh0Q2FUTHprZjJTYWxzRjJwblXSAbwBQVVfeXFMUEZXS2NzWEhULW5tSlpfeVFycDZkYlBwZzB2ZnhycnVTUHRaMllPbUhjZFg3bFAtRnVVQWJmTUVfT3JETVpTa2ZNbWlFUDJPY3lsV2lHMk5EV1dXaGx0QkV0eHk2YV9za3FnbVZ1WFMyRzZIYm1QR3ZpYXlJQlBiMV9tOVZ3OGx1OFNJcmktbmJsMmJBQlZ5ZUlaVjlMckxPSDl4ZXpmZ1lzRm81UFNSSVY1Wkw2VFg0NkYwbzA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDZuSkdEdXB6U0hHTHo3OTJndFJ1Q3ZXQ3JNdGVMalJlZGg3Nzd6UGhGR0pCcDFpc210d18xaHRCT1hxMThkY19xRFQxV0tnWWUyWTFlUEo1YUFkZ2tEMER5QWJoalIyM2Yzdk5YWjNXWGstYUN3YVJCbkM3NHlLWUNWOTBDZVlsZU1MWS1YZ0EwTUx5Xy1xd2pvZXBfak5mZlJ2LTh0Q2FUTHprZjJTYWxzRjJwblXSAbwBQVVfeXFMUEZXS2NzWEhULW5tSlpfeVFycDZkYlBwZzB2ZnhycnVTUHRaMllPbUhjZFg3bFAtRnVVQWJmTUVfT3JETVpTa2ZNbWlFUDJPY3lsV2lHMk5EV1dXaGx0QkV0eHk2YV9za3FnbVZ1WFMyRzZIYm1QR3ZpYXlJQlBiMV9tOVZ3OGx1OFNJcmktbmJsMmJBQlZ5ZUlaVjlMckxPSDl4ZXpmZ1lzRm81UFNSSVY1Wkw2VFg0NkYwbzA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "I-DLE WRAPS UP 2026 WITH WORLD TOUR, SOLO ALBUMS, FILM ROLES",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "I-DLE WRAPS UP 2026 WITH WORLD TOUR, SOLO ALBUMS, FILM ROLES",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2028,16 +2100,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "NCT 127, NCT DREAM set sights on next decade with Coachella debut &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnBlT0FjbmZJdnZiOV9YNVFjUUd1Q0Y2d2UxWElRVE10RXBVcTZLTFJBbnMyOUw0WDd4ZmViXzN0MTZLNm1ISVZNdmV5bWdPUU04TlAwLV9JSnFFTW9LcDhfV0NpbFZfQVJIYjNPQXFDOUp1NmNlM2tEOEtEX0hybTRhNHdLLWstNEtadUo5dWd3d2xReUgtNUd5T0ctM3lDMzZxN0FhOFlUaXluVXhIQXhMaE1jVlYtNlYwTnh0TdIBxAFBVV95cUxPOWZvVnpIeFFMRlBWenNDT3luY3lZWFBSZnpISGNKV0NGYlZwSkM5NTBqU3p0aUZXd1FER3NfMS1DRXJXc0R6bjFFZjhoUDhnUWtCRjFYRlJ1TUJiYVd5aWFDOU1XUWFEZ21BbGhmNy1HMS1VTTk5elA0U2p1d3NKVE9UYy0yRUluamVZMGRZNDNUWEk0NGhIY3NwS2pDM0kzbVFZbG1CYTBhQWYtbEJoYU9jSFowMkJMN0NUYnp2U1A4bmR5?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnBlT0FjbmZJdnZiOV9YNVFjUUd1Q0Y2d2UxWElRVE10RXBVcTZLTFJBbnMyOUw0WDd4ZmViXzN0MTZLNm1ISVZNdmV5bWdPUU04TlAwLV9JSnFFTW9LcDhfV0NpbFZfQVJIYjNPQXFDOUp1NmNlM2tEOEtEX0hybTRhNHdLLWstNEtadUo5dWd3d2xReUgtNUd5T0ctM3lDMzZxN0FhOFlUaXluVXhIQXhMaE1jVlYtNlYwTnh0TdIBxAFBVV95cUxPOWZvVnpIeFFMRlBWenNDT3luY3lZWFBSZnpISGNKV0NGYlZwSkM5NTBqU3p0aUZXd1FER3NfMS1DRXJXc0R6bjFFZjhoUDhnUWtCRjFYRlJ1TUJiYVd5aWFDOU1XUWFEZ21BbGhmNy1HMS1VTTk5elA0U2p1d3NKVE9UYy0yRUluamVZMGRZNDNUWEk0NGhIY3NwS2pDM0kzbVFZbG1CYTBhQWYtbEJoYU9jSFowMkJMN0NUYnp2U1A4bmR5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "NCT 127, NCT DREAM SET SIGHTS ON NEXT DECADE WITH COACHELLA DEBUT",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "NCT 127, NCT DREAM SET SIGHTS ON NEXT DECADE WITH COACHELLA DEBUT",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -2052,15 +2124,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "[K-pop Wrap-up 2026] When K-pop songs found their moment onstage &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtYXVJR1JZVG93OFJPOUZNNUlMaTMycTF5NGRUYXFJTl9BMG5CVHFfdFBvWUVnYzNJYW5lMG52dnQ0eVkxWGdDNXVwQWNtV1EtRGZUSnpPUQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtYXVJR1JZVG93OFJPOUZNNUlMaTMycTF5NGRUYXFJTl9BMG5CVHFfdFBvWUVnYzNJYW5lMG52dnQ0eVkxWGdDNXVwQWNtV1EtRGZUSnpPUQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "[K-POP WRAP-UP 2026] WHEN K-POP SONGS FOUND THEIR MOMENT ONSTAGE",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "[K-POP WRAP-UP 2026] WHEN K-POP SONGS FOUND THEIR MOMENT ONSTAGE",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2172,15 +2244,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-Pop Top Ten Chart 3rd Week of December 2026 &nbsp;&nbsp; KBS WORLD Radio",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUtCYUJSZHBpcXk3UHJORWhyUGpTbTU4ZXl4NWJXX2d6WXhxYmNtWlpKenpDUWxNaElNWEVpMVNubWFCR2dZNENCLWd5UkpkSExPNVJHZnp6d1V5ZW1oWF9WM19oVmNFVGh2NTktd2tJQmpaR3J0UTBhT3ZlV2IxRWxoQzRmY1I4NHh0RW1QSmtLdjFSdW00emJ1MFV4NElhMW1WbjBXSmhxOGZyYllPNDV6c1hTY21Vb0ZOd09Xa1pBeElK",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUtCYUJSZHBpcXk3UHJORWhyUGpTbTU4ZXl4NWJXX2d6WXhxYmNtWlpKenpDUWxNaElNWEVpMVNubWFCR2dZNENCLWd5UkpkSExPNVJHZnp6d1V5ZW1oWF9WM19oVmNFVGh2NTktd2tJQmpaR3J0UTBhT3ZlV2IxRWxoQzRmY1I4NHh0RW1QSmtLdjFSdW00emJ1MFV4NElhMW1WbjBXSmhxOGZyYllPNDV6c1hTY21Vb0ZOd09Xa1pBeElK?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "TRENDING",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP TOP TEN CHART 3RD WEEK OF DECEMBER 2026",
         "status": "pending_review",
         "canvaFields": {
           "Category": "TRENDING",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP TOP TEN CHART 3RD WEEK OF DECEMBER 2026",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2268,15 +2340,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "[K-pop Wrap-up 2026] Six K-pop stories that mattered &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52NFBNczNuLS11WC1UVFNWbXZFbjhWS292Y2ROVWJTYTNybkI3VFZpZUVYR3ZBRjNBQkVMeHBwQU9KZ0d5NlRkdm1OeTJaTnRPMGxUa0trUQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52NFBNczNuLS11WC1UVFNWbXZFbjhWS292Y2ROVWJTYTNybkI3VFZpZUVYR3ZBRjNBQkVMeHBwQU9KZ0d5NlRkdm1OeTJaTnRPMGxUa0trUQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "[K-POP WRAP-UP 2026] SIX K-POP STORIES THAT MATTERED",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "[K-POP WRAP-UP 2026] SIX K-POP STORIES THAT MATTERED",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2316,86 +2388,14 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "S. Korean K-pop group Click-B &nbsp;&nbsp; K-VIBE",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1ajNoRW1iT1JidjhvVVZUQ3BIU3RUcFJCS1VtN1JuN2U0VldsVm9waWgxVkZQOTJMVmsycjlxbmtJcW1saTNrVlZaUG5VNzNqM2FKdEZjbWNYeDjSAVZBVV95cUxNdkhSa2xDNFR2ZlM1ZFg3QUtPZTVBRVRrdXdMRmhJTVhHNHpud0lxNHJBS0hDYXpfV2ZpeFhoX3dtM0tfWXFRV2F5ZXhCY3BTODBFTnFVQQ?oc=5",
-      "imageUrl": null,
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "S. KOREAN K-POP GROUP CLICK-B - K-VIBE",
-        "status": "needs_image",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "S. KOREAN K-POP GROUP CLICK-B - K-VIBE",
-          "FeatureImage": null
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "9d72870557f8",
-      "title": "YG, Tencent Music broaden partnership to tap concert, IP markets",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGpvTFZaU0gySDJjNllfLWc3X1cyeThJSGxXOXF3OFFpT2JtcFp6UUkwaUJOUnZmbUd3VXhPYzNrMV83ZWJuWlFOUXRlYUl4RnNNWTAzMDRZUGwwb01HaGlIbVJUQlh5S0h5NzNnT2pOd3RleEtWWXNqRnVYUHkybm90bFktSjJNZnkwVlhSU1dmLUppZ3VodGludEJZMkw1d0tGUEdEVHJMX2dNeHJ1SFJ5WUJ2bG52M292T9IBwgFBVV95cUxPNnlsR2NSS1ZibTQzWk10cGttQXgwQ1g1VEttUGMwMFFwTk11YXVnOE1MWnl1aFZ2XzYzbFRyRXZkcldwbmVWT3p1WlZBZmtWNHVfY3VObko0b3pZdWQtZkNZMlBYSjR6ekl0OExhWjd3M3RoNFlQZlhQQWs0ZFNKUEY2ZWJ0bDNhZTI4VjhhQXI2d3N4MXJEUFk3a29RdnJGUFdJcG45aFlpN0tMcC1Odk5ZMUs4cGQwdHVIYWZHb3VXZw?oc=5",
-      "publishedAt": "2026-12-21T05:23:02.000Z",
-      "source": "The Korea Times",
-      "description": "YG, Tencent Music broaden partnership to tap concert, IP markets &nbsp;&nbsp; The Korea Times",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "YG, Tencent Music broaden partnership to tap concert, IP markets &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGpvTFZaU0gySDJjNllfLWc3X1cyeThJSGxXOXF3OFFpT2JtcFp6UUkwaUJOUnZmbUd3VXhPYzNrMV83ZWJuWlFOUXRlYUl4RnNNWTAzMDRZUGwwb01HaGlIbVJUQlh5S0h5NzNnT2pOd3RleEtWWXNqRnVYUHkybm90bFktSjJNZnkwVlhSU1dmLUppZ3VodGludEJZMkw1d0tGUEdEVHJMX2dNeHJ1SFJ5WUJ2bG52M292T9IBwgFBVV95cUxPNnlsR2NSS1ZibTQzWk10cGttQXgwQ1g1VEttUGMwMFFwTk11YXVnOE1MWnl1aFZ2XzYzbFRyRXZkcldwbmVWT3p1WlZBZmtWNHVfY3VObko0b3pZdWQtZkNZMlBYSjR6ekl0OExhWjd3M3RoNFlQZlhQQWs0ZFNKUEY2ZWJ0bDNhZTI4VjhhQXI2d3N4MXJEUFk3a29RdnJGUFdJcG45aFlpN0tMcC1Odk5ZMUs4cGQwdHVIYWZHb3VXZw?oc=5",
-      "imageUrl": null,
-      "social": {
-        "category": "CONCERT NEWS",
-        "headline": "YG, TENCENT MUSIC BROADEN PARTNERSHIP TO TAP CONCERT, IP MARKETS",
-        "status": "needs_image",
-        "canvaFields": {
-          "Category": "CONCERT NEWS",
-          "Headline": "YG, TENCENT MUSIC BROADEN PARTNERSHIP TO TAP CONCERT, IP MARKETS",
-          "FeatureImage": null
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "b928f7df7431",
-      "title": "Naver blocks 160,000 unauthorized K-pop merchandise listings using AI",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1RyWkQzVHZNell5Q01YVWxlUzhRaTJMS295TFNJUjExbW12T2tITGxlY0xISU8yeFM4U2ljYk0tOWpRSGI2SWJvS3RTbldJZFRWSmhUYmpBUzdkV1BBQkdremxHN2t6X190bmRPU1NTdlVTNkZ0V0ZWSTRkMDN6U09BWHdlQWdBdURsX3gwWFFHUmR3UmNNM3hya1Q4a0d0a3haOFFpSURHdjdwc01fQS1xalJRMnpyWGdFNUhWdGZ0M1HSAcgBQVVfeXFMT3A2U3JvZkd3V1IzalZLTGdYdlYzckJKWEZZSUxOS3Z5bF9Cdmloa0lIRFpmMDAxWW95V2w4WW9IcDFqMTBmRjhpZWtqa05MSEdqZjlVbEloZVdMTEY2U3AwNVNtenEtTENLQWluZXVVNEZVeFhWOHBaQVJzOEVPMTJITWJVVWt3QkRuLUFQaEt6UlJCZjIzckZYTm1TM0prQXZSQUNMODZjRUZsaGF2MXNnX0ZqWHFZSXJwXzdQS2QzZzJvclF2NlA?oc=5",
-      "publishedAt": "2026-12-21T05:09:04.000Z",
-      "source": "The Korea Times",
-      "description": "Naver blocks 160,000 unauthorized K-pop merchandise listings using AI &nbsp;&nbsp; The Korea Times",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Naver blocks 160,000 unauthorized K-pop merchandise listings using AI &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1RyWkQzVHZNell5Q01YVWxlUzhRaTJMS295TFNJUjExbW12T2tITGxlY0xISU8yeFM4U2ljYk0tOWpRSGI2SWJvS3RTbldJZFRWSmhUYmpBUzdkV1BBQkdremxHN2t6X190bmRPU1NTdlVTNkZ0V0ZWSTRkMDN6U09BWHdlQWdBdURsX3gwWFFHUmR3UmNNM3hya1Q4a0d0a3haOFFpSURHdjdwc01fQS1xalJRMnpyWGdFNUhWdGZ0M1HSAcgBQVVfeXFMT3A2U3JvZkd3V1IzalZLTGdYdlYzckJKWEZZSUxOS3Z5bF9Cdmloa0lIRFpmMDAxWW95V2w4WW9IcDFqMTBmRjhpZWtqa05MSEdqZjlVbEloZVdMTEY2U3AwNVNtenEtTENLQWluZXVVNEZVeFhWOHBaQVJzOEVPMTJITWJVVWt3QkRuLUFQaEt6UlJCZjIzckZYTm1TM0prQXZSQUNMODZjRUZsaGF2MXNnX0ZqWHFZSXJwXzdQS2QzZzJvclF2NlA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1ajNoRW1iT1JidjhvVVZUQ3BIU3RUcFJCS1VtN1JuN2U0VldsVm9waWgxVkZQOTJMVmsycjlxbmtJcW1saTNrVlZaUG5VNzNqM2FKdEZjbWNYeDjSAVZBVV95cUxNdkhSa2xDNFR2ZlM1ZFg3QUtPZTVBRVRrdXdMRmhJTVhHNHpud0lxNHJBS0hDYXpfV2ZpeFhoX3dtM0tfWXFRV2F5ZXhCY3BTODBFTnFVQQ",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
         "headline": "GOOGLE NEWS",
-        "status": "pending_review",
+        "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
-      "id": "112e69c937cd",
-      "title": "BESTie goes viral again with 'Thank U Very Much,' 12 years after its release",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON3d1d2VDcVg3ZklGT2lOTjF2R252bHlsUGw2QVlPQWctUmNwYjJuQkNTRGlXYS1WWTNWRk04U0k1T1FRZ0RhQTV4NHZPNDhwYVd3ZlY4V3NxX3o5N0dZa0QyNlNiZUZVek9xa1g4MlRaa0swQU1mWHpqUFNjOEFTTDY2bWdJMDlJR1h2Rkdjd1dqMTRINXNlMW56RjlxQTlQa18zd25HSFREdk93a0hVMUE3Mk91Tk9PSjgycEpqNnpZR2xEd081MlI2OA?oc=5",
-      "publishedAt": "2026-12-21T03:21:35.000Z",
-      "source": "Korea JoongAng Daily",
-      "description": "BESTie goes viral again with 'Thank U Very Much,' 12 years after its release &nbsp;&nbsp; Korea JoongAng Daily",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "BESTie goes viral again with 'Thank U Very Much,' 12 years after its release &nbsp;&nbsp; Korea JoongAng Daily",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON3d1d2VDcVg3ZklGT2lOTjF2R252bHlsUGw2QVlPQWctUmNwYjJuQkNTRGlXYS1WWTNWRk04U0k1T1FRZ0RhQTV4NHZPNDhwYVd3ZlY4V3NxX3o5N0dZa0QyNlNiZUZVek9xa1g4MlRaa0swQU1mWHpqUFNjOEFTTDY2bWdJMDlJR1h2Rkdjd1dqMTRINXNlMW56RjlxQTlQa18zd25HSFREdk93a0hVMUE3Mk91Tk9PSjgycEpqNnpZR2xEd081MlI2OA",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "COMEBACK NEWS",
           "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
