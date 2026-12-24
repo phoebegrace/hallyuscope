@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-24T11:36:53.599Z",
+  "updatedAt": "2026-12-24T13:01:43.176Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1b7922960d71",
+      "createdAt": "2026-12-24T13:01:42.374Z",
+      "status": "published",
+      "publishedAt": "2026-12-24T13:01:42.374Z",
+      "sourcePublishedAt": "2026-12-24T12:20:04.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "yoon-sea-takes-on-a-powerful-aunt-in-sbs-drama-excitatio",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Yoon Sea Is Hell-Bent On Getting Her Niece Oh Ye Ju Into Medical School In New Drama “EXCITATIO”",
+        "url": "https://www.soompi.com/article/1900261wpp/yoon-sea-is-hell-bent-on-getting-her-niece-oh-ye-ju-into-medical-school-in-new-drama-excitatio"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900261wpp/yoon-sea-is-hell-bent-on-getting-her-niece-oh-ye-ju-into-medical-school-in-new-drama-excitatio",
+          "chars": 1715,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/416/0000328910",
+          "chars": 1104,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "holds considerable influence in the admissions scene at Seongryeong High School",
+          "an exorcist priest risks his soul to save them"
+        ],
+        "missingKeyFacts": [
+          "The students begin dying one by one."
+        ],
+        "checkedAt": "2026-12-24T13:01:42.372Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1b7922960d71.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/24211953/EXCITATIO-2-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Yoon Sea Takes On a Powerful Aunt in SBS Drama 'EXCITATIO'",
+      "dek": "The first stills introduce Yoon Sea as a well-connected guardian determined to get her niece into medical school.",
+      "body": [
+        "Yoon Sea is stepping into the competitive world of school admissions in SBS's upcoming drama 'EXCITATIO.' The network has released the first stills of the actor as Kang Hee Kyung, an influential figure whose ambitions are focused on her niece, Gong Ha Rang, played by Oh Ye Ju.",
+        "Hee Kyung is married to a hospital director and holds considerable influence in the admissions scene at Seongryeong High School. Other parents look up to her, and the new images show her poised and confident among them, Soompi reported.",
+        "Her relationship with Ha Rang reveals another side of the character. After her niece moves to Seoul alone to pursue a place at a prestigious medical school, Hee Kyung takes her in and supports her, paying close attention to her physical condition. Another still shows Hee Kyung looking at Ha Rang with an ambitious gaze.",
+        "Set against Korea's competitive college entrance exam system, 'EXCITATIO' follows students drawn to a mysterious stimulant that promises better grades. They become targets of evil spirits, and an exorcist priest risks his soul to save them.",
+        "The cast also includes Lee Jun Hyuk as Father Antonio, Kim Chang Wan as Cardinal Philip and Ryu Da In as Kim Ye Jin. 'EXCITATIO' premieres January 15, 2027, at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "Yoon Sea plays an influential aunt with big plans for her niece in 'EXCITATIO.' Read more about her character and the drama on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXCITATIO",
+        "#YoonSea",
+        "#OhYeJu",
+        "#LeeJunHyuk"
+      ],
+      "seoDescription": "Yoon Sea plays an influential aunt determined to get her niece into medical school in SBS's upcoming drama EXCITATIO. See the premiere date and cast.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "99d1e8122f11",
       "createdAt": "2026-12-24T09:31:53.078Z",
