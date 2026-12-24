@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:50:31.216Z",
+  "updatedAt": "2026-12-24T20:01:28.309Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 111
+      "ms": 112
     },
     {
       "source": "JYP Entertainment",
@@ -17,7 +17,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": true,
       "count": 15,
-      "ms": 1042
+      "ms": 154
     },
     {
       "source": "Soompi",
@@ -25,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 355
+      "ms": 267
     },
     {
       "source": "Kpopmap",
@@ -33,7 +33,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 162
+      "ms": 199
     },
     {
       "source": "Google News · K-pop",
@@ -41,23 +41,23 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 592
+      "ms": 630
     },
     {
       "source": "Google News · PH concerts",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 61,
-      "ms": 450
+      "count": 60,
+      "ms": 463
     },
     {
       "source": "Google News · PH shows",
       "url": "https://news.google.com/rss/search?q=%28%22in+Manila%22+OR+%22Manila+concert%22+OR+%22Philippine+Arena%22+OR+%22Araneta+Coliseum%22+OR+%22MOA+Arena%22+OR+Bulacan+OR+Cebu%29+%28%22ticket+prices%22+OR+%22seat+plan%22+OR+fancon+OR+%22fan+meeting%22+OR+%22fan+concert%22+OR+%22world+tour%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen",
-      "sourceClass": "publisher",
-      "ok": true,
-      "count": 100,
-      "ms": 465
+      "ok": false,
+      "count": 0,
+      "ms": 361,
+      "error": "429 Too Many Requests for https://news.google.com/rss/search?q=%28%22in+Manila%22+OR+%22Manila+concert%22+OR+%22Philippine+Arena%22+OR+%22Araneta+Coliseum%22+OR+%22MOA+Arena%22+OR+Bulacan+OR+Cebu%29+%28%22ticket+prices%22+OR+%22seat+plan%22+OR+fancon+OR+%22fan+meeting%22+OR+%22fan+concert%22+OR+%22world+tour%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
       "source": "Google News · PH announcements",
@@ -65,7 +65,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 53,
-      "ms": 513
+      "ms": 667
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +73,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 523
+      "ms": 569
     }
   ]
 }
