@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-24T08:31:41.582Z",
+  "updatedAt": "2026-12-24T09:31:53.781Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "99d1e8122f11",
+      "createdAt": "2026-12-24T09:31:53.078Z",
+      "status": "published",
+      "publishedAt": "2026-12-24T09:31:53.078Z",
+      "sourcePublishedAt": "2026-12-24T09:18:10.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-and-kim-seon-ho-s-two-characters-share-a-connection-in-portraits-of-delusion-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Suzy Shares Complicated Connections With Two Kim Seon Ho Characters In “Portraits Of Delusion”",
+        "url": "https://www.soompi.com/article/1900225wpp/suzy-shares-complicated-connections-with-two-kim-seon-ho-characters-in-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900225wpp/suzy-shares-complicated-connections-with-two-kim-seon-ho-characters-in-portraits-of-delusion",
+          "chars": 2224,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/109/0005657054",
+          "chars": 1530,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Based on a webtoon, the vampire mystery thriller is set in 1935 Gyeongseong."
+        ],
+        "missingKeyFacts": [
+          "Suzy and Kim Seon Ho are confirmed to appear together on the variety show “Salon Drip” to promote the series."
+        ],
+        "checkedAt": "2026-12-24T09:31:53.076Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/99d1e8122f11.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/24181759/Portraits-of-Delusion-7-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Suzy and Kim Seon Ho's Two Characters Share a Connection in 'Portraits of Delusion' Stills",
+      "dek": "New images from the Disney+ vampire mystery show Suzy's character growing close to two men, both played by Kim Seon Ho.",
+      "body": [
+        "Disney+ has released new stills from “Portraits of Delusion,” offering a look at Suzy's mysterious hotel owner and her relationships with two characters played by Kim Seon Ho.",
+        "Based on a webtoon, the vampire mystery thriller is set in 1935 Gyeongseong. Suzy plays Song Jeong Hwa, the owner of Nammun Hotel, who has stayed out of public view for more than half a century. Kim plays Yun Iho, an artist hired to paint her portrait, as well as Cheon Jin Lin.",
+        "Yun arrives at the hotel expecting to paint a woman in her 70s, but instead meets Jeong Hwa. As he listens to her story in preparation for the portrait, he becomes drawn into her life and her secrets, Soompi reported.",
+        "The new images suggest that Jeong Hwa, initially guarded around the artist, begins to let him closer. In one still, she falls asleep against his shoulder. Another shows Yun holding her with a worried expression.",
+        "The photos also reveal a different side of Jeong Hwa's relationship with Cheon. He has an arm around her at the hideout of a secret vampire-hunting organization, while another image shows her crying in his arms.",
+        "Directed by Han Jae Rim, “Portraits of Delusion” premieres January 6, 2027, on Disney+."
+      ],
+      "socialCaption": "Suzy's hotel owner is connected to two Kim Seon Ho characters in new “Portraits of Delusion” stills. Read on HallyuScope for a closer look at the mystery.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Suzy",
+        "#KimSeonHo",
+        "#PortraitsOfDelusion",
+        "#현혹"
+      ],
+      "seoDescription": "New Portraits of Delusion stills show Suzy with two Kim Seon Ho characters in the Disney+ vampire mystery, premiering January 6, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "88f7f9c0d339",
       "createdAt": "2026-12-24T07:31:51.650Z",
