@@ -1,8 +1,66 @@
 {
-  "updatedAt": "2026-12-24T16:01:23.914Z",
+  "updatedAt": "2026-12-24T17:01:55.469Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a207cd5ce1f4",
+      "createdAt": "2026-12-24T17:01:50.695Z",
+      "status": "published",
+      "publishedAt": "2026-12-24T17:01:50.695Z",
+      "sourcePublishedAt": "2026-12-24T16:06:47.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "boa-txt-and-ive-take-the-stage-on-day-1-of-sbs-gayo-daejeon",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Performances From 2026 SBS Gayo Daejeon &#8211; Day 1",
+        "url": "https://www.soompi.com/article/1900274wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-1"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900274wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-1",
+          "chars": 2101,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-24T17:01:50.693Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a207cd5ce1f4.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/25010628/sbs_abb269.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "BoA, TXT and IVE Take the Stage on Day 1 of SBS Gayo Daejeon",
+      "dek": "The first night of the two-day event featured solo stages, collaborations and covers of K-pop hits at KINTEX.",
+      "body": [
+        "SBS Gayo Daejeon opened its two-day run on December 24 at KINTEX, with TXT's Yeonjun, IVE's An Yu Jin and RIIZE's Sungchan hosting the first night.",
+        "The three hosts also performed during the show. An Yu Jin sang FIN.K.L's \"White,\" while Yeonjun and Sungchan teamed up for SS501's \"Snow Prince.\" Yeonjun later presented a solo set of \"Ice Cream\" and \"Fxxking Star.\"",
+        "BoA performed \"Better\" and \"Crazier\" before joining Miyeon, Minnie and &TEAM for \"No.1.\" Miyeon and Minnie also covered BoA's \"Merry-Chri,\" while &TEAM performed her song \"My Name.\"",
+        "Other cover stages included Hearts2Hearts' take on EXO's \"Growl,\" RIIZE's performance of H.O.T.'s \"Hope\" and RESCENE's version of Shinhwa's \"Perfect Man.\" Leeseo, Kyujin and Minami performed TVXQ's \"MIROTIC,\" while Yunho, Jihoon and Kyungmin took on the group's \"Rising Sun.\"",
+        "The group lineup also included IVE, who performed \"Girls Girls Girls\" and \"Looks Can Kill,\" and TXT, who sang \"Touch the Sky,\" \"Sweetest Escape\" and \"Angel Bite.\" ENHYPEN, NMIXX, NCT 127, NCT WISH, izna and KickFlip were among the other acts onstage.",
+        "Nayeon performed \"CANDYFLOSS\" and \"BABY ANGEL,\" while Yunho sang \"Time's Tickin'\" and \"Spotlight.\" Leejung and Babyzoo also appeared in a six-song performance."
+      ],
+      "socialCaption": "BoA, TXT, IVE and more took the stage at SBS Gayo Daejeon. Read on HallyuScope for the first night's performance highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SBSGayoDaejeon",
+        "#BoA",
+        "#TXT",
+        "#IVE"
+      ],
+      "seoDescription": "BoA, TXT, IVE and more performed on day one of SBS Gayo Daejeon 2026, featuring collaborations and covers of songs by EXO, TVXQ and more.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1b7922960d71",
       "createdAt": "2026-12-24T13:01:42.374Z",
