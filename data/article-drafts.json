@@ -1,8 +1,66 @@
 {
-  "updatedAt": "2026-12-25T12:31:38.197Z",
+  "updatedAt": "2026-12-25T13:31:50.360Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c8c0f1f8d639",
+      "createdAt": "2026-12-25T13:31:47.786Z",
+      "status": "published",
+      "publishedAt": "2026-12-25T13:31:47.786Z",
+      "sourcePublishedAt": "2026-12-25T12:55:24.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jisoo-shinyu-and-woonhak-host-christmas-day-performances-at-sbs-gayo-daejeon",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Performances From 2026 SBS Gayo Daejeon &#8211; Day 2",
+        "url": "https://www.soompi.com/article/1900481wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900481wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-2",
+          "chars": 1035,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-25T13:31:47.785Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c8c0f1f8d639.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/25215344/2026-sbs-gayo-daejeon-day-6-perf.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jisoo, Shinyu and Woonhak Host Christmas Day Performances at SBS Gayo Daejeon",
+      "dek": "SHINee, Stray Kids, T-ARA and more performed on the second day of the 2026 SBS Gayo Daejeon in Ilsan.",
+      "body": [
+        "The 2026 SBS Gayo Daejeon wrapped up on December 25 with a second day of performances at KINTEX in Ilsan, South Korea. TWS member Shinyu, BLACKPINK's Jisoo and BOYNEXTDOOR's Woonhak hosted the event, according to Soompi.",
+        "The three hosts also shared a stage, with Jisoo performing Justin Bieber's “Mistletoe” alongside Shinyu and Woonhak. TWS performed “Call My Name” and a holiday version of “SODA SODA.”",
+        "SHINee's set included “Note,” “Sherlock (Clue + Note),” “Lucifer,” “View,” “Atmos” and “Replay.” Stray Kids performed “This & That,” “Double Knot” and “RUN IT,” while T-ARA took the stage with “You Drive Me Crazy” and “Roly-Poly.”",
+        "Other performances included BABYMONSTER's “CHOOM” and “SUGAR HONEY ICE TEA,” TREASURE's “ZOOM ZOOM” and a band version of “SHOCK,” and MEOVV's “Indestructible” and holiday remix of “GO HARD.”",
+        "Gawon, Narin, Annie and Bailey performed BIGBANG's “BANG BANG BANG,” while Sooin, Anna, Ella and Youngseo covered 2NE1's “Can't Nobody.” CORTIS performed Rain's “Instead Of Saying Goodbye.”",
+        "The lineup also featured CL with Tarzzan and Woochan on “Hello Bi+ches,” i-dle's Soyeon with “I'm gonna TOESA” and “icebluerabbit,” AND2BLE with “We Wish You a Merry Christmas” and “French Kissing,” and A2O SOUL with “SUPERSTAR” and “Dancing in the Dark.”"
+      ],
+      "socialCaption": "Jisoo, Shinyu and Woonhak hosted a Christmas Day show packed with performances. Read the set highlights on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SBSGayoDaejeon",
+        "#Jisoo",
+        "#SHINee",
+        "#StrayKids"
+      ],
+      "seoDescription": "Jisoo, Shinyu and Woonhak hosted day two of the 2026 SBS Gayo Daejeon, featuring performances by SHINee, Stray Kids, T-ARA and more.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "83e97a103b23",
       "createdAt": "2026-12-25T04:31:57.838Z",
