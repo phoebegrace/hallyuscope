@@ -1,8 +1,142 @@
 {
-  "updatedAt": "2026-12-25T01:31:44.547Z",
+  "updatedAt": "2026-12-25T02:32:08.781Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "039bebfa9795",
+      "createdAt": "2026-12-25T02:31:52.402Z",
+      "status": "published",
+      "publishedAt": "2026-12-25T02:31:52.402Z",
+      "sourcePublishedAt": "2026-12-25T02:19:25.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kcm-and-wife-bang-ye-won-are-expecting-their-fourth-child",
+      "source": {
+        "publisher": "Soompi",
+        "title": "KCM And His Wife Expecting Their Fourth Child",
+        "url": "https://www.soompi.com/article/1900340wpp/kcm-and-his-wife-expecting-their-fourth-child"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900340wpp/kcm-and-his-wife-expecting-their-fourth-child",
+          "chars": 868,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/609/0001200076",
+          "chars": 554,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "because of personal circumstances, including KCM's military service and business setbacks",
+          "KCM had promised Bang that they would eventually have a formal wedding"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-25T02:31:52.400Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/039bebfa9795.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/25111548/Bang-Ye-Won-KCM.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "KCM and Wife Bang Ye Won Are Expecting Their Fourth Child",
+      "dek": "The pregnancy news comes after the couple held their wedding ceremony in October, years after registering their marriage.",
+      "body": [
+        "Singer KCM and his wife, Bang Ye Won, are expecting their fourth child, his agency A2Z Entertainment announced on December 25.",
+        "Bang is four months pregnant, according to the agency. The couple have two daughters and a son, and have shared their family life on the KBS 2TV show \"The Return of Superman.\"",
+        "The news follows their wedding ceremony in October. Although KCM and Bang legally registered their marriage in 2021, they had waited years to hold a formal wedding.",
+        "Their first daughter was born in 2012. The couple were unable to hold a wedding at the time because of personal circumstances, including KCM's military service and business setbacks. After registering their marriage in 2021, they held a small family ceremony during the COVID-19 pandemic.",
+        "KCM had promised Bang that they would eventually have a formal wedding. After the October ceremony and their honeymoon, he thanked those who had celebrated with them and sent their congratulations from afar.",
+        "The couple welcomed their second daughter in 2022 and their son in 2025."
+      ],
+      "socialCaption": "KCM and Bang Ye Won are preparing to welcome their fourth child. Read more about their family news on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KCM",
+        "#BangYeWon",
+        "#TheReturnOfSuperman",
+        "#KCMFamily"
+      ],
+      "seoDescription": "KCM and his wife Bang Ye Won are expecting their fourth child, his agency says, months after the couple held their long-awaited wedding ceremony.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "74b89e6da5c4",
+      "createdAt": "2026-12-25T02:32:07.347Z",
+      "status": "published",
+      "publishedAt": "2026-12-25T02:32:07.347Z",
+      "sourcePublishedAt": "2026-12-25T01:43:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "nine-to-six-enters-final-week-after-ratings-slip-to-3-6-percent",
+      "source": {
+        "publisher": "Soompi",
+        "title": "&#8220;Nine To Six&#8221; Heads Into Final Week On Slight Ratings Dip",
+        "url": "https://www.soompi.com/article/1900334wpp/nine-to-six-heads-into-final-week-on-slight-ratings-dip"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900334wpp/nine-to-six-heads-into-final-week-on-slight-ratings-dip",
+          "chars": 780,
+          "depth": 1
+        },
+        {
+          "publisher": "Tenasia",
+          "url": "https://www.tenasia.co.kr/article/2026122517784",
+          "chars": 1745,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a workaholic who has long put romance aside to focus on her career"
+        ],
+        "missingKeyFacts": [
+          "Kim Dong Seok hit Seon Woo out of jealousy and fled the scene."
+        ],
+        "checkedAt": "2026-12-25T02:32:07.346Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/74b89e6da5c4.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/25104114/Yook-Sungjae-Park-Min-Young-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Nine to Six Enters Final Week After Ratings Slip to 3.6 Percent",
+      "dek": "The SBS romance drama starring Park Min Young and BTOB's Yook Sungjae has two episodes left after a dramatic tenth installment.",
+      "body": [
+        "SBS romance drama \"Nine to Six\" is heading into its final week with a slight dip in ratings. Its December 24 episode earned an average nationwide rating of 3.6 percent, according to Nielsen Korea.",
+        "The figure was down 0.1 percentage point from the previous episode's 3.7 percent, Tenasia reported. The drama has two episodes remaining.",
+        "Park Min Young stars as Kang Ji Yi, a workaholic who has long put romance aside to focus on her career. Yook Sungjae of BTOB plays Han Seon Woo, whose relationship with Ji Yi brings changes to both their personal and professional lives.",
+        "In episode 10, the couple faced opposition at home and trouble at work. Ji Yi's mother objected to her relationship with Seon Woo, while a company test drive event ran into difficulties. With help from Park Hyun Tae and Seon Woo, Ji Yi managed to turn the event around.",
+        "The episode ended on a more dangerous note. After Ji Yi became caught up in allegations involving a manipulated agreement, Seon Woo submitted a statement taking responsibility and handed in his resignation. He was then hit by a car driven by Kim Dong Seok, leaving Ji Yi calling out to him as he lay injured."
+      ],
+      "socialCaption": "Nine to Six is nearing its finale after a tense episode for Park Min Young and Yook Sungjae's characters. Read HallyuScope for the ratings and episode highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NineToSix",
+        "#ParkMinYoung",
+        "#YookSungjae",
+        "#BTOB"
+      ],
+      "seoDescription": "Nine to Six heads into its final week with a 3.6 percent nationwide rating after episode 10 put Park Min Young and Yook Sungjae's characters in crisis.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a207cd5ce1f4",
       "createdAt": "2026-12-24T17:01:50.695Z",
