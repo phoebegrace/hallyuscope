@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-25T03:31:40.145Z",
+  "updatedAt": "2026-12-25T04:31:59.378Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "83e97a103b23",
+      "createdAt": "2026-12-25T04:31:57.838Z",
+      "status": "published",
+      "publishedAt": "2026-12-25T04:31:57.838Z",
+      "sourcePublishedAt": "2026-12-25T03:41:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-and-gong-myoung-reunite-as-first-loves-in-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Han Hyo Joo And Gong Myoung Share A Fateful Reunion In &#8220;On Your Ground&#8221; Premiere",
+        "url": "https://www.soompi.com/article/1900359wpp/han-hyo-joo-and-gong-myoung-share-a-fateful-reunion-in-on-your-ground-premiere"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900359wpp/han-hyo-joo-and-gong-myoung-share-a-fateful-reunion-in-on-your-ground-premiere",
+          "chars": 2352,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/144/0001156733",
+          "chars": 913,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-25T04:31:57.837Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/83e97a103b23.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/25123842/On-Your-Ground-9.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Hyo Joo and Gong Myoung Reunite as First Loves in 'On Your Ground'",
+      "dek": "The MBC romance brings a lawyer into the world of baseball, where she encounters a former pitching star facing a career crisis.",
+      "body": [
+        "Han Hyo Joo and Gong Myoung play former first loves whose paths cross again in MBC's baseball romance “On Your Ground.” The drama premieres December 25 at 9:50 p.m. KST and will be available on Viki.",
+        "Han stars as Seo Hee Seung, a successful attorney sent by her law firm's CEO to work at sports agency Donghaeng. New stills from the premiere show her taking on the assignment and entering the competition to recruit players.",
+        "With no background in baseball, Hee Seung studies the sport through books and gets to know the agency's athletes. Among them is Kang Hae Hwan, played by Gong Myoung, whom she first loved in high school 13 years earlier.",
+        "Hae Hwan was once celebrated as a pitching prodigy, but an accident interrupted his career. Despite extensive rehabilitation, he has been away from the mound for two years and faces uncertainty about his return.",
+        "His longtime agent Dong Chi Young, played by Kim Shin Rock, is also Donghaeng's CEO. She searches for ways to help him return, but their relationship becomes strained when he pushes back against plans he feels do not account for his wishes.",
+        "One of the released images captures their confrontation. Meanwhile, Hee Seung and Hae Hwan's shared history and lingering feelings will play a part in his journey back to baseball, according to Soompi."
+      ],
+      "socialCaption": "Han Hyo Joo and Gong Myoung's characters meet again as a baseball career hangs in the balance. Read on HallyuScope for the story behind their reunion.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#KimShinRock"
+      ],
+      "seoDescription": "Han Hyo Joo and Gong Myoung reunite as former first loves in MBC's On Your Ground, a baseball romance premiering December 25 and streaming on Viki.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "039bebfa9795",
       "createdAt": "2026-12-25T02:31:52.402Z",
