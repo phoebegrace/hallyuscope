@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-26T04:31:48.174Z",
+  "updatedAt": "2026-12-26T05:31:58.202Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "28ac43730cb1",
+      "createdAt": "2026-12-26T05:31:55.654Z",
+      "status": "published",
+      "publishedAt": "2026-12-26T05:31:55.654Z",
+      "sourcePublishedAt": "2026-12-26T05:26:51.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-leads-december-singer-brand-reputation-rankings-followed-by-lim-young-woong",
+      "source": {
+        "publisher": "Soompi",
+        "title": "December Singer Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1900539wpp/december-singer-brand-reputation-rankings-announced-7"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900539wpp/december-singer-brand-reputation-rankings-announced-7",
+          "chars": 943,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-26T05:31:55.653Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/28ac43730cb1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/26142446/BTS-ATEEZ-RESCENE-ILLIT.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BTS Leads December Singer Brand Reputation Rankings, Followed by Lim Young Woong",
+      "dek": "ATEEZ, RESCENE and ILLIT joined BTS and Lim Young Woong in the top five of the Korean Business Research Institute's December list.",
+      "body": [
+        "BTS took the top spot in the Korean Business Research Institute's December singer brand reputation rankings, according to Soompi. The group earned an index of 5,240,401, up 24.68 percent from November.",
+        "Lim Young Woong placed second with an index of 3,940,577. ATEEZ followed in third with 2,902,612, while RESCENE ranked fourth at 2,759,322.",
+        "ILLIT completed the top five with an index of 2,618,315. The group's score rose 46.75 percent from the previous month, a larger percentage increase than the one reported for BTS.",
+        "The institute compiled the rankings using data collected from November 26 through December 26. Its analysis considered media coverage, consumer participation, interaction and community awareness.",
+        "BTS finished more than 1.2 million points ahead of Lim Young Woong. The next three acts were closer together, with fewer than 300,000 points separating ATEEZ in third from ILLIT in fifth."
+      ],
+      "socialCaption": "BTS leads December's singer brand reputation rankings. Read on HallyuScope to see who joined the group in the top five.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#LimYoungWoong",
+        "#ATEEZ",
+        "#ILLIT"
+      ],
+      "seoDescription": "BTS tops the December singer brand reputation rankings, followed by Lim Young Woong, ATEEZ, RESCENE and ILLIT. See the top five scores.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c8c0f1f8d639",
       "createdAt": "2026-12-25T13:31:47.786Z",
