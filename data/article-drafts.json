@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-12-26T07:01:16.388Z",
+  "updatedAt": "2026-12-26T08:01:54.667Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9c15bf14536e",
+      "createdAt": "2026-12-26T08:01:52.274Z",
+      "status": "published",
+      "publishedAt": "2026-12-26T08:01:52.274Z",
+      "sourcePublishedAt": "2026-12-26T07:46:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "gong-myoung-and-han-hyo-joo-face-an-awkward-reunion-in-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Gong Myoung Gives Han Hyo Joo The Cold Shoulder In &#8220;On Your Ground&#8221;",
+        "url": "https://www.soompi.com/article/1900552wpp/gong-myoung-gives-han-hyo-joo-the-cold-shoulder-in-on-your-ground"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900552wpp/gong-myoung-gives-han-hyo-joo-the-cold-shoulder-in-on-your-ground",
+          "chars": 1756,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/421/0009365587",
+          "chars": 1190,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The characters were former high school sweethearts; the sources identify them as first loves but do not establish that they dated."
+        ],
+        "copiedPhrases": [
+          "responds coldly to her questions",
+          "unable to return to the pitcher's mound for two years"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-26T08:01:52.272Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9c15bf14536e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/26164231/On-Your-Ground-11.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Gong Myoung and Han Hyo Joo Face an Awkward Reunion in On Your Ground",
+      "dek": "The former high school sweethearts meet again at a police station as Gong Myoung's baseball player faces an assault accusation.",
+      "body": [
+        "Han Hyo Joo and Gong Myoung's characters are back in each other's lives after 13 years in MBC's romance drama On Your Ground, but their reunion is far from warm.",
+        "The first episode ended with lawyer Seo Hee Seung, played by Han Hyo Joo, unexpectedly encountering her high school first love, baseball player Kang Hae Hwan, at a police station. In the second episode, she becomes his legal representative in an assault case.",
+        "New stills show a contrast in their reactions. Hee Seung recognizes Hae Hwan immediately, while he looks at her indifferently with injuries on his face. He also responds coldly to her questions, according to Soompi.",
+        "Hae Hwan, played by Gong Myoung, has been unable to return to the pitcher's mound for two years following a life-changing accident. Now accused of assault, he faces a warning that his team could release him.",
+        "His longtime agent Dong Chi Young, played by Kim Shin Rock, tries to address the situation, but Hae Hwan is reluctant to discuss the incident and insists on handling it himself. His response puts further strain on their relationship.",
+        "On Your Ground follows Hae Hwan's efforts to return to baseball after reconnecting with Hee Seung, a lawyer turned agent. The 10-episode drama airs on Fridays and Saturdays at 9:50 p.m. KST, with its second episode scheduled for December 26."
+      ],
+      "socialCaption": "A first-love reunion takes an uneasy turn in On Your Ground. Read on HallyuScope for what awaits Gong Myoung and Han Hyo Joo's characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#GongMyoung",
+        "#HanHyoJoo",
+        "#KimShinRock"
+      ],
+      "seoDescription": "Gong Myoung and Han Hyo Joo reunite in On Your Ground as their characters face an awkward encounter and a baseball player's legal crisis.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "28ac43730cb1",
       "createdAt": "2026-12-26T05:31:55.654Z",
