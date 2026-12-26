@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2026-12-26T10:01:52.109Z",
+  "updatedAt": "2026-12-26T11:01:53.421Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "b6fe913abdb8",
+      "createdAt": "2026-12-26T11:01:51.193Z",
+      "status": "published",
+      "publishedAt": "2026-12-26T11:01:51.193Z",
+      "sourcePublishedAt": "2026-12-26T10:12:53.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-woo-bin-faces-a-coaching-dilemma-in-tvn-s-gift",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Woo Bin Is Torn Over Whether To Step In For Han Si Hyun In &#8220;GIFT&#8221;",
+        "url": "https://www.soompi.com/article/1900568wpp/kim-woo-bin-is-torn-over-whether-to-step-in-for-han-si-hyun-in-gift"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900568wpp/kim-woo-bin-is-torn-over-whether-to-step-in-for-han-si-hyun-in-gift",
+          "chars": 1398,
+          "depth": 1
+        },
+        {
+          "publisher": "News1",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6399052",
+          "chars": 350,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Based on a popular webtoon, \"GIFT\" stars Kim Woo Bin as a former professional baseball pitching coach who gains a special ability after an unexpected accident."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-26T11:01:51.192Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b6fe913abdb8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/26191143/Kim-Woo-Bin-10.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Woo Bin Faces a Coaching Dilemma in tvN's 'GIFT'",
+      "dek": "New stills from the sports drama show Jung Min Yong weighing whether to intervene as his pitcher Cha Tae Hoon attracts outside attention.",
+      "body": [
+        "Kim Woo Bin's character Jung Min Yong has a decision to make in the next episode of tvN's baseball drama \"GIFT.\" As his player Cha Tae Hoon, played by Han Si Hyun, draws attention for his pitching, the coach must decide how involved he should be.",
+        "Jung Min Yong believes players should be free to make their own choices, including when it comes to agency contracts. But he also finds himself questioning whether staying out of the situation is best for Cha Tae Hoon, Soompi reported.",
+        "Newly released stills capture the coach considering his options, with one showing him on a phone call. His response to the situation will also be part of his growth as a mentor.",
+        "Based on a popular webtoon, \"GIFT\" stars Kim Woo Bin as a former professional baseball pitching coach who gains a special ability after an unexpected accident. He goes on to lead a high school baseball team ranked last in the nation.",
+        "The next episode airs December 26 at 9:10 p.m. KST on tvN."
+      ],
+      "socialCaption": "Kim Woo Bin's coach faces a tough call in the next episode of 'GIFT.' Read on HallyuScope for what the new stills reveal.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimWooBin",
+        "#HanSiHyun",
+        "#GIFT",
+        "#tvNDrama"
+      ],
+      "seoDescription": "Kim Woo Bin's coach faces a dilemma over Han Si Hyun's rising pitcher in new stills from tvN's sports drama 'GIFT,' airing December 26.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9c15bf14536e",
       "createdAt": "2026-12-26T08:01:52.274Z",
