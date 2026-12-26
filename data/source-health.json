@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:02:35.351Z",
+  "updatedAt": "2026-12-26T07:00:52.912Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": false,
       "count": 0,
-      "ms": 158,
+      "ms": 833,
       "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA"
     },
     {
@@ -18,7 +18,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": false,
       "count": 0,
-      "ms": 429,
+      "ms": 200,
       "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg"
     },
     {
@@ -27,7 +27,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 313
+      "ms": 255
     },
     {
       "source": "Kpopmap",
@@ -35,7 +35,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 249
+      "ms": 133
     },
     {
       "source": "Google News · K-pop",
@@ -43,15 +43,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 629
+      "ms": 592
     },
     {
       "source": "Google News · PH concerts",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 59,
-      "ms": 436
+      "count": 60,
+      "ms": 437
     },
     {
       "source": "Google News · PH shows",
@@ -59,7 +59,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 619
+      "ms": 464
     },
     {
       "source": "Google News · PH announcements",
@@ -67,7 +67,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 52,
-      "ms": 598
+      "ms": 467
     },
     {
       "source": "Google News · comebacks",
@@ -75,7 +75,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 526
+      "ms": 507
     }
   ]
 }
