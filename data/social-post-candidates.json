@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-26T00:08:51.242Z",
+  "updatedAt": "2026-12-26T01:31:50.391Z",
   "note": "Additive social review queue. Existing live site data files are unchanged.",
   "items": [
+    {
+      "id": "5d33d26fec9d",
+      "title": "\"You Can Tell Lee Soo-man's Instincts Are Still Alive\": The Comeback of K-Pop's 30-Year-Aged \"Seed Soy Sauce\" [Soup]",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ubWllWWRDVG4xd0RpY0R2VVNPX3JkS0dwX3dRZS1SNWhuQV9lZ3BtRGczRmtsZ1dyYU9Qby03aVVkSmZ0SXRrV2NrNTVqcTJNTDNwUk54RUZFamZmUm5xTVc5UXM1R1FJX2RkeE9B?oc=5",
+      "publishedAt": "2026-12-26T00:02:11.000Z",
+      "source": "news.sbs.co.kr",
+      "description": "\"You Can Tell Lee Soo-man's Instincts Are Still Alive\": The Comeback of K-Pop's 30-Year-Aged \"Seed Soy Sauce\" [Soup] &nbsp;&nbsp; news.sbs.co.kr",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "\"You Can Tell Lee Soo-man's Instincts Are Still Alive\": The Comeback of K-Pop's 30-Year-Aged \"Seed Soy Sauce\" [Soup] &nbsp;&nbsp; news.sbs.co.kr",
+      "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ubWllWWRDVG4xd0RpY0R2VVNPX3JkS0dwX3dRZS1SNWhuQV9lZ3BtRGczRmtsZ1dyYU9Qby03aVVkSmZ0SXRrV2NrNTVqcTJNTDNwUk54RUZFamZmUm5xTVc5UXM1R1FJX2RkeE9B",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "COMEBACK NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "COMEBACK NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
     {
       "id": "58afdf8798b9",
       "title": "LNGSHOT Is On The Rise: Jay Park’s Group Enters The Billboard 200",
@@ -36,15 +60,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "KPop Demon Hunters Meets GTA 6 In New Open-World Game Coming January 2027 &nbsp;&nbsp; ScreenRant",
-      "articleUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0R6T1cxYk9qTWQ3TTFHOFZsb3psMGV6M2VqWjVuSmhFMHNTT3VsV0I3LUc3QzJ1MVRlblZ0RFpoTEFDX21ycmJJajRBNWd3SUZJUTYwZ004aDB6SDhtQ3liVDZrRnYxNWdubE9ual85UUJYOVJMblI1b2JhajZ5Uw",
+      "articleUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0R6T1cxYk9qTWQ3TTFHOFZsb3psMGV6M2VqWjVuSmhFMHNTT3VsV0I3LUc3QzJ1MVRlblZ0RFpoTEFDX21ycmJJajRBNWd3SUZJUTYwZ004aDB6SDhtQ3liVDZrRnYxNWdubE9ual85UUJYOVJMblI1b2JhajZ5Uw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "KPOP DEMON HUNTERS MEETS GTA 6 IN NEW OPEN-WORLD GAME COMING JANUARY 2027",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "KPOP DEMON HUNTERS MEETS GTA 6 IN NEW OPEN-WORLD GAME COMING JANUARY 2027",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -326,15 +350,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "[Exclusive] Samsung Humanoid Robot to Make K-Pop Dance Debut at CES 2027 &nbsp;&nbsp; 매일경제",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcjhTY25NQ3NYRlB4NEprSE1rWHpuZXA2S3JSQlJPd2htUEFIUXBkV1FPZUw3cHhYOTNXc0kzNlhTa3hBN0JfMWNBTQ",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcjhTY25NQ3NYRlB4NEprSE1rWHpuZXA2S3JSQlJPd2htUEFIUXBkV1FPZUw3cHhYOTNXc0kzNlhTa3hBN0JfMWNBTQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "[EXCLUSIVE] SAMSUNG HUMANOID ROBOT TO MAKE K-POP DANCE DEBUT AT CES 2027",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "[EXCLUSIVE] SAMSUNG HUMANOID ROBOT TO MAKE K-POP DANCE DEBUT AT CES 2027",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1192,15 +1216,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "\"This Year's K-pop Is, Red Red\"…CORTIS Selected for Top 10 by Overseas Media &nbsp;&nbsp; DIPE.CO.KR",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE83eUhXbmtBWmVpMzhfcUJzMmJwQkt5RTVNRmpPLUtwSEpINkhiSWFnY0RrR2VNb3NrbENEM1g5cDlFUjIw",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE83eUhXbmtBWmVpMzhfcUJzMmJwQkt5RTVNRmpPLUtwSEpINkhiSWFnY0RrR2VNb3NrbENEM1g5cDlFUjIw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "\"THIS YEAR'S K-POP IS, RED RED\"…CORTIS SELECTED FOR TOP 10 BY OVERSEAS MEDIA",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "\"THIS YEAR'S K-POP IS, RED RED\"…CORTIS SELECTED FOR TOP 10 BY OVERSEAS MEDIA",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1360,15 +1384,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The Best Dressed K-Pop Stars of 2026, Ranked &nbsp;&nbsp; Complex",
-      "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aQ3VubWtOYmVDS1lRekhfZFpqa1Y5dE5ma1pLNDBid3dlRjlRa0VHM1JIOFM1R0V3TVZ5clBLUUpMY1RZckQweFJYOGx2dEdfZ3RfRnRISHFjUFA0MktaeF9JX0tVWnY5VDVYVkktX1VDR3l2cmdFSG1VSmhEajA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aQ3VubWtOYmVDS1lRekhfZFpqa1Y5dE5ma1pLNDBid3dlRjlRa0VHM1JIOFM1R0V3TVZ5clBLUUpMY1RZckQweFJYOGx2dEdfZ3RfRnRISHFjUFA0MktaeF9JX0tVWnY5VDVYVkktX1VDR3l2cmdFSG1VSmhEajA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "THE BEST DRESSED K-POP STARS OF 2026, RANKED",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "THE BEST DRESSED K-POP STARS OF 2026, RANKED",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1687,30 +1711,6 @@
       }
     },
     {
-      "id": "8c84b322d1d9",
-      "title": "BTS’ Jimin’s Solo Track “Like Crazy” Surpasses 1.5 Billion Spotify Streams",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGludU9abGdLd21WOVhtVTNiVUVCNWpxRmU2MS14Z2RHS0FhNkdEX3FvVkJCMmZVSmdKWVhCamZIREFSRm50NW5KZ2QtR1c0dmUxdThFQkRMNklBWGJXUS1YN0hnSDhVeHJvczE2a29FZzFZS2tFY29uWXQ3dWN2Zko0bWJNVjRZODhUM1dGTmNKYUdiSl9sLS1SWnpBWDRZaG5vZw?oc=5",
-      "publishedAt": "2026-12-23T07:30:28.000Z",
-      "source": "hellokpop",
-      "description": "BTS’ Jimin’s Solo Track “Like Crazy” Surpasses 1.5 Billion Spotify Streams &nbsp;&nbsp; hellokpop",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "BTS’ Jimin’s Solo Track “Like Crazy” Surpasses 1.5 Billion Spotify Streams &nbsp;&nbsp; hellokpop",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGludU9abGdLd21WOVhtVTNiVUVCNWpxRmU2MS14Z2RHS0FhNkdEX3FvVkJCMmZVSmdKWVhCamZIREFSRm50NW5KZ2QtR1c0dmUxdThFQkRMNklBWGJXUS1YN0hnSDhVeHJvczE2a29FZzFZS2tFY29uWXQ3dWN2Zko0bWJNVjRZODhUM1dGTmNKYUdiSl9sLS1SWnpBWDRZaG5vZw",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
       "id": "3142a52750ff",
       "title": "BTS' Jimin earns 1.5 bil. Spotify streams with solo track 'Like Crazy'",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT0FNRy00Z014Tkk0eU1hdXM4ZmF0MzA2WmF5WjBjdVNxNlVkZ2NDbnZqTnprYU10X1hCc0JwLWY5amZDd1dQUHcwRTdobWJCTjdLUlFEdWwxNXRYY0VSNkh3YUVnLW5LaUcwQmhHSmx4eXpnMXNKeWZrNTA3d01JXzZFWlhzNy14OG1hdE51QkhZc3I0cVMzWjNLbGdtOXU0ejV2SzRnYzNYT2xtQzgyQWhBMjlUSVVGdW1xNk5XekxUQWppUVHSAcYBQVVfeXFMTU9BTUctNGdNeE5JNHlNYXVzOGZhdDMwNlpheVowY3VTcTZVZGdjQ252ak56a2FNdF9YQnNCcC1mOWpmQ3dXUFB3MEU3aG1iQk43S1JRRHVsMTV0WGNFUjZId2FFZy1uS2lHMEJoR0pseHl6ZzFzSnlmazUwN3dNSV82RVpYczcteDhtYXROdUJIWXNyNHFTM1ozS2xnbTl1NHo1dks0Z2MzWE9sbUM4MkFoQTI5VElVRnVtcTZOV3pMVEFqaVFR?oc=5",
@@ -1744,15 +1744,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "[Day 10] Dear Santa: 10 K-Pop Wishes Fans Want to Come True This Christmas, From BTS Comebacks to World Tours! &nbsp;&nbsp; Dojeon Media",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUVHYk9iZmsxTmo4SWxhcDNrV1JvZTF5TWJrUXBacFdzcjR0M3FlQms5RlBlaGQ0WXlhVGJCWkhSZFNTNmZsam1HNW0zTTVsa3kybnhoYlp5RnFNdGxJTHRQeGx5bXVGV0tFcHRHbHZFRk9FcUJDTjhxaXZXRHZPTlVudGFELUVMckYyaTZCdkI2b2RJMTlzckJVWjgxSjZzNG5mTnpndDh0T3JwVG5lMFF1ckhXX0l5SU9wRnlPTjN1SWhQanZiZA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUVHYk9iZmsxTmo4SWxhcDNrV1JvZTF5TWJrUXBacFdzcjR0M3FlQms5RlBlaGQ0WXlhVGJCWkhSZFNTNmZsam1HNW0zTTVsa3kybnhoYlp5RnFNdGxJTHRQeGx5bXVGV0tFcHRHbHZFRk9FcUJDTjhxaXZXRHZPTlVudGFELUVMckYyaTZCdkI2b2RJMTlzckJVWjgxSjZzNG5mTnpndDh0T3JwVG5lMFF1ckhXX0l5SU9wRnlPTjN1SWhQanZiZA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "[DAY 10] DEAR SANTA: 10 K-POP WISHES FANS WANT TO COME TRUE THIS CHRISTMAS, FROM BTS COMEBACKS TO…",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "[DAY 10] DEAR SANTA: 10 K-POP WISHES FANS WANT TO COME TRUE THIS CHRISTMAS, FROM BTS COMEBACKS TO…",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1960,15 +1960,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Hearts2Hearts tops NME's year-end K-pop list with 'RUDE!' &nbsp;&nbsp; Aju Press",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTGEteFA0bV9jaVdYZU95LUpkUTlickRzT1NLbU1nNDc1WTZKZFV0a054dFdvN3JJOHJSTVNDa2drT3JFSjJXdEl5QW1YWGNpamEza0RPSWJmMDA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTGEteFA0bV9jaVdYZU95LUpkUTlickRzT1NLbU1nNDc1WTZKZFV0a054dFdvN3JJOHJSTVNDa2drT3JFSjJXdEl5QW1YWGNpamEza0RPSWJmMDA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "HEARTS2HEARTS TOPS NME'S YEAR-END K-POP LIST WITH 'RUDE!'",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "HEARTS2HEARTS TOPS NME'S YEAR-END K-POP LIST WITH 'RUDE!'",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -2121,30 +2121,6 @@
       }
     },
     {
-      "id": "8f15a26181ea",
-      "title": "Want BTS Soundcheck Access? Japan VVIP Tickets Come With a 44% Price Hike",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeW9xalRpbG50a0E1WU4zWDZ1bmdmTUZ3WWx2LThjUEUxcEhnZFZlcGI2ZUxjOFAtVVM3V0dSMVJ0QWhKU3RwMXF3ZXJkeF8ydG9KQm1TMThNNWdCTXBZRnRQSGhIWEVGUFNvNUVWMTR0Rjl0WV8wUFNDODRtM2RqV2YzMHRKbUVoTUhQY1FseUtSOHVIeHN0U3RvVGh6T2Ztendjc09DVQ?oc=5",
-      "publishedAt": "2026-12-22T12:06:49.000Z",
-      "source": "Dojeon Media",
-      "description": "Want BTS Soundcheck Access? Japan VVIP Tickets Come With a 44% Price Hike &nbsp;&nbsp; Dojeon Media",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "Want BTS Soundcheck Access? Japan VVIP Tickets Come With a 44% Price Hike &nbsp;&nbsp; Dojeon Media",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeW9xalRpbG50a0E1WU4zWDZ1bmdmTUZ3WWx2LThjUEUxcEhnZFZlcGI2ZUxjOFAtVVM3V0dSMVJ0QWhKU3RwMXF3ZXJkeF8ydG9KQm1TMThNNWdCTXBZRnRQSGhIWEVGUFNvNUVWMTR0Rjl0WV8wUFNDODRtM2RqV2YzMHRKbUVoTUhQY1FseUtSOHVIeHN0U3RvVGh6T2Ztendjc09DVQ",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
       "id": "0d716aae99ab",
       "title": "#SHOWBIZ: K-pop star Ailee confirms divorce from Single's Inferno's Choi Si Hun",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWd3SXNUdzNFSU9Gc0JHYXNRYk91eHFEa1BCZUxnWHhMaDkyNG5QTnFxRFdYNTNoZ05YeVVSdXZEblk0UjJpVFplcXpSdl9RTTk2ekZhRXVNWGZaMlI0MFlOeFktemdWWkxraloyUVhhRnY4LV9jVFpGRzdYTHk5Ulo3NzJEbU4xb2hvMFBaMEVSVnhubHBuU0s3VUk4UVZjbHZMQ1V4LVRVZjRzZVEwbDdYOXlYbWNvYWYwUzk5WdIBxAFBVV95cUxQZERPWThUSk5lLXVQZS10dHl1ZW1SSnh2cmQ2OXd5MnVab0t6ajJCREJXWWV5dHhLTEwyQ3FOcUNKczR2WFk3OFR0ZVlhU1RDVUxFNnl0ck00Q0RWc0hXc0tCR2N1TTJxZFI3QlVobmlEQkdCV3VsUnRNTF9WczhiTjVPTXl1aVRKc1NCeDY1MU1kWVdPRFMyMWx5U2otTTdDekJuM0pvamdmU2NXdUJBX1V2c0VqUEM2ZGpUYXZCU1lENldl?oc=5",
@@ -2232,6 +2208,30 @@
         "category": "HALLYU NEWS",
         "headline": "GOOGLE NEWS",
         "status": "needs_image",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "fc0298dfb6dc",
+      "title": "'Rose doesn't even answer my calls': The K-pop stories behind the 2026 headlines",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWmxtMzRqQTd1RS13d2pTQkNoZkRidTVEcjZ1cVNLQ3c0bTliLThoSEVCQ1hrdFZ4UmIwNU9mQ0RST2Q2Zlo5VUFZXy1yeEo4TFVXbEMwbUJhSlNMR3h5R3VfNjI0SXlWOVQ5elNDNjdQQ1ZWYUtfaUoxWkFPem5fbmZ4YmNaR3ZuYVI0ZkNCUHF6SEhaMVZGRjdub3otWlloOGZhNXF6dWJZdktpdnQ5T3NzcGx2c1EtYjFiX2U5VGk1SVoxZzR5MmQ4NU1qZ0Znal9RVkdJTk55bUVVLW5aeW9n?oc=5",
+      "publishedAt": "2026-12-22T08:20:00.000Z",
+      "source": "The Star",
+      "description": "'Rose doesn't even answer my calls': The K-pop stories behind the 2026 headlines &nbsp;&nbsp; The Star",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "'Rose doesn't even answer my calls': The K-pop stories behind the 2026 headlines &nbsp;&nbsp; The Star",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWmxtMzRqQTd1RS13d2pTQkNoZkRidTVEcjZ1cVNLQ3c0bTliLThoSEVCQ1hrdFZ4UmIwNU9mQ0RST2Q2Zlo5VUFZXy1yeEo4TFVXbEMwbUJhSlNMR3h5R3VfNjI0SXlWOVQ5elNDNjdQQ1ZWYUtfaUoxWkFPem5fbmZ4YmNaR3ZuYVI0ZkNCUHF6SEhaMVZGRjdub3otWlloOGZhNXF6dWJZdktpdnQ5T3NzcGx2c1EtYjFiX2U5VGk1SVoxZzR5MmQ4NU1qZ0Znal9RVkdJTk55bUVVLW5aeW9n",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
           "Headline": "GOOGLE NEWS",
