@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-12-26T17:31:46.877Z",
+  "updatedAt": "2026-12-26T18:14:03.169Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "c21b46daea48",
+      "createdAt": "2026-12-26T18:14:01.031Z",
+      "status": "published",
+      "publishedAt": "2026-12-26T18:14:01.031Z",
+      "sourcePublishedAt": "2026-12-26T17:53:10.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-young-hee-wins-first-grand-prize-at-2026-kbs-entertainment-awards",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Winners Of 2026 KBS Entertainment Awards",
+        "url": "https://www.soompi.com/article/1900578wpp/winners-of-2026-kbs-entertainment-awards"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900578wpp/winners-of-2026-kbs-entertainment-awards",
+          "chars": 3190,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/015/0005370029",
+          "chars": 2203,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Kim Young Hee won her first Daesang at the 2026 KBS Entertainment Awards, taking the Grand Prize for her work on comedy program \"Gag Concert\" and its spin-off \"Malja Show.\""
+        ],
+        "missingKeyFacts": [
+          "The ceremony marked the 40th year of the KBS Entertainment Awards."
+        ],
+        "checkedAt": "2026-12-26T18:14:01.029Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/c21b46daea48.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/27025056/kbs_f1c880.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "Kim Young Hee Wins First Grand Prize at 2026 KBS Entertainment Awards",
+      "dek": "The comedian took the ceremony's top honor for her work on Gag Concert and Malja Show, while Mr. House Husband was named Program of the Year.",
+      "body": [
+        "Kim Young Hee won her first Daesang at the 2026 KBS Entertainment Awards, taking the Grand Prize for her work on comedy program \"Gag Concert\" and its spin-off \"Malja Show.\"",
+        "The win makes Kim the fourth woman to receive the ceremony's top honor, according to Soompi. The awards were held at KBS Hall, with Shin Dong Yup, Sung Si Kyung and Nayeon serving as hosts.",
+        "Kim was in tears when her name was announced. In her acceptance speech, she thanked viewers and the audience members who shared their concerns on \"Malja Show,\" as well as the colleagues and friends who supported her through difficult periods.",
+        "She also spoke about performing stand-up comedy at a beer hall when work was scarce, saying that those experiences helped shape her Malja character. Kim thanked fellow comedian Jung Beom Kyun for his encouragement and expressed hope that her award would give younger comedians strength.",
+        "\"Mr. House Husband\" won Program of the Year for the second consecutive year. The award is determined in part by text voting.",
+        "Kim Jin Gon of \"Gag Concert\" and DinDin of \"2 Days & 1 Night\" received Top Excellence Awards in the show and variety category. In reality, the equivalent honors went to Eun Ji Won of \"Mr. House Husband\" and Jung Ji Sun of \"Boss in the Mirror.\"",
+        "Other winners included Kim Jae Joong and Lee Chan Won, who received Popularity Awards. Kim Jae Won and Bang Jeemin were among the Best Couple Award recipients for \"Music Bank,\" while Kim Jae Won also won a Rookie Award in show and variety."
+      ],
+      "socialCaption": "Kim Young Hee has won her first KBS Entertainment Awards Grand Prize. Read on HallyuScope for more winners and highlights from her speech.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimYoungHee",
+        "#KBSEntertainmentAwards",
+        "#GagConcert",
+        "#MrHouseHusband"
+      ],
+      "seoDescription": "Kim Young Hee wins her first Grand Prize at the 2026 KBS Entertainment Awards, while Mr. House Husband takes Program of the Year for a second year.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "b6fe913abdb8",
       "createdAt": "2026-12-26T11:01:51.193Z",
