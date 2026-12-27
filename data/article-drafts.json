@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-27T10:01:48.355Z",
+  "updatedAt": "2026-12-27T11:02:08.210Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "d606bb3818c5",
+      "createdAt": "2026-12-27T11:02:06.264Z",
+      "status": "published",
+      "publishedAt": "2026-12-27T11:02:06.264Z",
+      "sourcePublishedAt": "2026-12-27T10:45:53.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "gong-yoo-son-ye-jin-and-more-k-drama-stars-who-made-their-screen-debuts-in-2001",
+      "source": {
+        "publisher": "Soompi",
+        "title": "10 K-Drama Actors Who Made Their Screen Debut 25 Years Ago",
+        "url": "https://www.soompi.com/article/1897867wpp/10-k-drama-actors-who-made-their-screen-debut-25-years-ago"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1897867wpp/10-k-drama-actors-who-made-their-screen-debut-25-years-ago",
+          "chars": 5688,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-27T11:02:06.263Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d606bb3818c5.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/27114017/Son-Ye-Jin-Gong-Yoo-Shin-Min-Ah.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Gong Yoo, Son Ye Jin and More K-Drama Stars Who Made Their Screen Debuts in 2001",
+      "dek": "From the classrooms of “School 4” to the family sitcom “Honey Honey,” these 10 actors began their screen careers 25 years ago.",
+      "body": [
+        "Gong Yoo, Son Ye Jin and Shin Min Ah are among 10 Korean actors whose screen debuts in 2001 put them on paths to some of K-drama’s best-known titles, according to Soompi.",
+        "Gong Yoo was part of the rookie cast of KBS teen drama “School 4,” playing aspiring musician Hwang Tae Young. He later broke out as cafe owner Choi Han Gyul in “Coffee Prince” and went on to star in series including “Guardian: The Lonely and Great God” and “The Trunk.”",
+        "Two other actors on the list also got their start in “School 4.” Lee Yoo Ri played Park Seo Won before appearing in dramas such as “Jang Bo Ri Is Here!” and “Lie After Lie.” Lim Soo Jung played Oh Hye Ra and later starred in the film “A Tale of Two Sisters” and series including “I’m Sorry, I Love You” and “Search: WWW.”",
+        "Son Ye Jin’s first on-screen role was the lead in MBC’s “Delicious Proposal,” following a voice role the previous year. Her later credits include the film “The Classic” and dramas “Something in the Rain” and “Crash Landing on You.” Kwon Sang Woo also debuted in “Delicious Proposal” after working as a fashion model, then appeared in “Shinhwa” that same year.",
+        "Shin Min Ah moved from modeling into acting with appearances in the SBS drama “Beautiful Days” and film “Volcano High.” Her subsequent television roles include “My Girlfriend Is a Gumiho” and “Hometown Cha-Cha-Cha.”",
+        "Kim Tae Hee’s screen debut came in the film “Last Present,” in which she played the younger version of Lee Young Ae’s character. She later drew attention in “Stairway to Heaven,” which also featured Kwon Sang Woo.",
+        "The 2001 group also includes Namkoong Min, who debuted in “Bungee Jumping of Their Own”; Choi Tae Joon, who appeared as a child actor in “Piano”; and Kang Ye Won, who began in the sitcom “Honey Honey” under her birth name, Kim Ji Eun."
+      ],
+      "socialCaption": "Gong Yoo, Son Ye Jin and more stars made their screen debuts in 2001. Read on HallyuScope to see where all 10 got their start.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GongYoo",
+        "#SonYeJin",
+        "#ShinMinAh",
+        "#KDrama"
+      ],
+      "seoDescription": "Gong Yoo, Son Ye Jin and Shin Min Ah are among 10 Korean actors who made their screen debuts in 2001. Explore their early roles and later drama credits.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "720e33bdb3ce",
       "createdAt": "2026-12-27T06:02:08.830Z",
