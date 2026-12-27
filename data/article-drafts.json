@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-27T19:31:50.224Z",
+  "updatedAt": "2026-12-27T20:32:03.240Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "5c491290ea85",
+      "createdAt": "2026-12-27T20:32:00.913Z",
+      "status": "published",
+      "publishedAt": "2026-12-27T20:32:00.913Z",
+      "sourcePublishedAt": "2026-12-27T19:46:12.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "stray-kids-return-to-no-1-on-billboard-world-albums-chart",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Stray Kids, CORTIS, TXT, ATEEZ, ILLIT, ENHYPEN, P1Harmony, NewJeans, And More Sweep Top Spots On Billboard World Albums Chart",
+        "url": "https://www.soompi.com/article/1900685wpp/stray-kids-cortis-txt-ateez-illit-enhypen-p1harmony-newjeans-and-more-sweep-top-spots-on-billboard-world-albums-chart"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900685wpp/stray-kids-cortis-txt-ateez-illit-enhypen-p1harmony-newjeans-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+          "chars": 2148,
+          "depth": 1
+        },
+        {
+          "publisher": "Billboard",
+          "url": "https://www.billboard.com/charts/world-albums",
+          "chars": 435,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "re-entered the Billboard 200 seven months after its release"
+        ],
+        "missingKeyFacts": [
+          "BTS's “Map of the Soul: 7 ~The Journey~” ranked No. 13, and “Love Yourself: Tear” re-entered at No. 23."
+        ],
+        "checkedAt": "2026-12-27T20:32:00.911Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/5c491290ea85.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28043757/Stray-Kids-CORTIS-TXT-ATEEZ.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Stray Kids Return to No. 1 on Billboard World Albums Chart",
+      "dek": "THIS & THAT leads the chart for a ninth non-consecutive week, while CORTIS, TXT, ATEEZ and ILLIT round out the top five.",
+      "body": [
+        "Stray Kids have returned to the top of Billboard's World Albums chart with “THIS & THAT,” securing the album's ninth non-consecutive week at No. 1 on the chart dated December 26.",
+        "The group placed four releases on the chart, according to Soompi. “KARMA” climbed to No. 10, “DO IT” rose to No. 14 and “ATE” reached No. 21. “THIS & THAT” also moved back up to No. 115 on the Billboard 200 in its 19th week on that chart.",
+        "CORTIS followed at No. 2 on World Albums with “GREENGREEN,” which re-entered the Billboard 200 seven months after its release. The group's earlier EP “COLOR OUTSIDE THE LINES” held at No. 16.",
+        "TXT's “PERFECT STORM” came in at No. 3 after three weeks at the top. ATEEZ's “GOLDEN HOUR : Part.6” took No. 4, while the group's “GOLDEN HOUR : Part.5” climbed to No. 9.",
+        "ILLIT also had multiple entries, led by “BREAK EVEN” at No. 5. The group's “bomb” and “MAMIHLAPINATAPAI” ranked at Nos. 22 and 25, respectively. ENHYPEN's “THE SIN : BLISS” rose to No. 6, and P1Harmony's “BLOW UP” reached No. 8.",
+        "Elsewhere, NewJeans' “Get Up” climbed to No. 12 in its 171st week on the chart. BTS had two entries, while aespa's “KISS N TELL” placed No. 17 and LE SSERAFIM's “PUREFLOW” came in at No. 20."
+      ],
+      "socialCaption": "Stray Kids are back at No. 1, with several K-pop acts close behind. Read the full chart roundup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#StrayKids",
+        "#CORTIS",
+        "#TXT",
+        "#ATEEZ"
+      ],
+      "seoDescription": "Stray Kids return to No. 1 on Billboard's World Albums chart, followed by CORTIS, TXT, ATEEZ and ILLIT. See this week's K-pop chart highlights.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "d595071c384a",
       "createdAt": "2026-12-27T19:31:47.919Z",
