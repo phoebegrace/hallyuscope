@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-27T21:28:33.361Z",
+  "updatedAt": "2026-12-27T22:31:53.944Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "a5ff8172ecda",
+      "createdAt": "2026-12-27T22:31:51.863Z",
+      "status": "published",
+      "publishedAt": "2026-12-27T22:31:51.863Z",
+      "sourcePublishedAt": "2026-12-27T22:08:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ateez-agency-kq-entertainment-plans-criminal-complaints-over-malicious-posts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "ATEEZ&#8217;s Agency Announces Legal Action Against False Rumors And Malicious Posts",
+        "url": "https://www.soompi.com/article/1900697wpp/ateezs-agency-announces-legal-action-against-false-rumors-and-malicious-posts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900697wpp/ateezs-agency-announces-legal-action-against-false-rumors-and-malicious-posts",
+          "chars": 2396,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "dissemination of false information, malicious slander, defamation and insults"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-27T22:31:51.862Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/a5ff8172ecda.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28070635/ATEEZ.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "ATEEZ agency KQ Entertainment plans criminal complaints over malicious posts",
+      "dek": "KQ Entertainment says it is collecting evidence and pursuing legal action over false information and malicious content targeting ATEEZ.",
+      "body": [
+        "KQ Entertainment says it is proceeding with criminal complaints over false rumors and malicious posts targeting ATEEZ, following what it described as widespread circulation of the content online.",
+        "In a statement released at midnight KST on December 28, the agency said the posts had appeared on social media platforms and online communities in Korea and overseas. KQ said the continued creation and spread of false information had harmed the group's reputation and personal rights.",
+        "According to Soompi, KQ explained that it had previously avoided commenting on individual matters to prevent unfounded rumors from reaching a wider audience. The agency said it had nevertheless been gathering evidence through its own monitoring and reports from fans.",
+        "The material collected includes alleged dissemination of false information, malicious slander, defamation and insults. KQ said it would also gather evidence of recently identified posts and continue pursuing legal action.",
+        "The agency said it intends to hold accountable both the people who first create and post false information and those who reproduce or distribute it. Its zero-tolerance policy applies to unlawful activity on domestic and international platforms, KQ said, adding that it would not offer settlements or leniency.",
+        "KQ also thanked fans for their support and said it would continue working to protect its artists' rights and prevent similar incidents."
+      ],
+      "socialCaption": "KQ Entertainment is pursuing criminal complaints over malicious posts targeting ATEEZ. Read the agency's plans on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ATEEZ",
+        "#KQEntertainment",
+        "#ATINY",
+        "#ATEEZNews"
+      ],
+      "seoDescription": "KQ Entertainment says it is pursuing criminal complaints over false rumors and malicious posts targeting ATEEZ on Korean and international platforms.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "5c491290ea85",
       "createdAt": "2026-12-27T20:32:00.913Z",
