@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-27T05:01:49.280Z",
+  "updatedAt": "2026-12-27T06:02:11.411Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "720e33bdb3ce",
+      "createdAt": "2026-12-27T06:02:08.830Z",
+      "status": "published",
+      "publishedAt": "2026-12-27T06:02:08.830Z",
+      "sourcePublishedAt": "2026-12-27T05:13:54.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "atheart-s-agency-prepares-legal-response-to-false-claims-about-nahyun",
+      "source": {
+        "publisher": "Soompi",
+        "title": "AtHeart&#8217;s Agency Threatens Legal Action Against False Rumors About Nahyun",
+        "url": "https://www.soompi.com/article/1900603wpp/athearts-agency-threatens-legal-action-against-false-rumors-about-nahyun"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900603wpp/athearts-agency-threatens-legal-action-against-false-rumors-about-nahyun",
+          "chars": 949,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/311/0002093336",
+          "chars": 955,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-27T06:02:08.828Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/720e33bdb3ce.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/27141108/Nahyun.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "AtHeart's Agency Prepares Legal Response to False Claims About Nahyun",
+      "dek": "TITAN CONTENT says it is collecting evidence and monitoring online posts to protect the AtHeart member's rights and reputation.",
+      "body": [
+        "TITAN CONTENT has warned that it will take legal action over false claims and malicious comments about AtHeart member Nahyun.",
+        "In a statement released on December 26, the agency said unverified information, baseless claims and false statements about the singer had been circulating online. It said it had been monitoring the situation and decided to take action to protect her reputation and rights.",
+        "The company is collecting relevant material and preparing a legal response, according to the statement. It added that it would pursue strong legal measures, depending on the circumstances, if it identifies further violations of the artist's rights, including the spread of false information or malicious slander.",
+        "TITAN CONTENT also said it would continue working to protect its artists' rights.",
+        "Nahyun's group AtHeart debuted with \"Plot Twist\" and has since released songs including \"Push Back\" and \"Good Girl,\" according to Xports News. The group is scheduled to return on January 18, 2027, with its second mini album, \"Dear. Eve.\""
+      ],
+      "socialCaption": "TITAN CONTENT is preparing legal action over false claims about AtHeart's Nahyun. Read the agency's response and the group's upcoming plans on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#AtHeart",
+        "#Nahyun",
+        "#TITANCONTENT",
+        "#DearEve"
+      ],
+      "seoDescription": "TITAN CONTENT says it is preparing legal action over false claims about AtHeart's Nahyun as the group prepares to return with Dear. Eve.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "c21b46daea48",
       "createdAt": "2026-12-26T18:14:01.031Z",
