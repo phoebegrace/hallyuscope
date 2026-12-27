@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-27T18:31:31.576Z",
+  "updatedAt": "2026-12-27T19:31:50.224Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "d595071c384a",
+      "createdAt": "2026-12-27T19:31:47.919Z",
+      "status": "published",
+      "publishedAt": "2026-12-27T19:31:47.919Z",
+      "sourcePublishedAt": "2026-12-27T19:00:16.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "nmixx-s-sullyoon-misses-taipei-concert-after-feeling-unwell",
+      "source": {
+        "publisher": "Soompi",
+        "title": "NMIXX&#8217;s Sullyoon Sits Out 2026 K-WONDER Concert Due To Health",
+        "url": "https://www.soompi.com/article/1900682wpp/nmixxs-sullyoon-sits-out-2026-k-wonder-concert-due-to-health"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900682wpp/nmixxs-sullyoon-sits-out-2026-k-wonder-concert-due-to-health",
+          "chars": 957,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "NMIXX's Sullyoon was unable to join her group on stage at the 2026 K-WONDER Concert in Taipei",
+          "the decision was made after considering her condition and well-being",
+          "The agency apologized to fans who had been looking forward to the show and asked for their understanding."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-27T19:31:47.918Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d595071c384a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28035927/Sullyoon.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "NMIXX's Sullyoon misses Taipei concert after feeling unwell",
+      "dek": "JYP Entertainment said NMIXX would perform at the 2026 K-WONDER Concert with five members while Sullyoon focused on recovery.",
+      "body": [
+        "NMIXX's Sullyoon was unable to join her group on stage at the 2026 K-WONDER Concert in Taipei after feeling unwell, JYP Entertainment announced.",
+        "In a statement released on December 27 local time, the agency said Sullyoon would not take part in the concert's band stage. Lily, Haewon, Bae, Jiwoo and Kyujin were set to perform as five.",
+        "JYP said Sullyoon had wanted to perform, but the decision was made after considering her condition and well-being. The agency apologized to fans who had been looking forward to the show and asked for their understanding.",
+        "The company added that its artists' health and well-being remained its priority and that it would support Sullyoon as she focused on recovery, according to Soompi."
+      ],
+      "socialCaption": "Sullyoon sat out NMIXX's Taipei concert appearance after feeling unwell. Read JYP Entertainment's update on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NMIXX",
+        "#Sullyoon",
+        "#KWONDERConcert",
+        "#JYPEntertainment"
+      ],
+      "seoDescription": "NMIXX's Sullyoon missed the 2026 K-WONDER Concert in Taipei after feeling unwell. JYP Entertainment said the group would perform with five members.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "d606bb3818c5",
       "createdAt": "2026-12-27T11:02:06.264Z",
