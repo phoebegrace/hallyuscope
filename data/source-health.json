@@ -1,23 +1,25 @@
 {
-  "updatedAt": "2026-12-27T03:00:44.928Z",
+  "updatedAt": "2026-12-27T04:01:36.712Z",
   "sources": [
     {
       "source": "HYBE LABELS",
       "sourceId": "hybe-labels-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
-      "ok": true,
-      "count": 15,
-      "ms": 98
+      "ok": false,
+      "count": 0,
+      "ms": 234,
+      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA"
     },
     {
       "source": "JYP Entertainment",
       "sourceId": "jyp-entertainment-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
-      "ok": true,
-      "count": 15,
-      "ms": 838
+      "ok": false,
+      "count": 0,
+      "ms": 492,
+      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg"
     },
     {
       "source": "Soompi",
@@ -25,7 +27,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 344
+      "ms": 348
     },
     {
       "source": "Kpopmap",
@@ -33,7 +35,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 142
+      "ms": 161
     },
     {
       "source": "Google News · K-pop",
@@ -41,23 +43,23 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 495
+      "ms": 583
     },
     {
       "source": "Google News · PH concerts",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen",
-      "sourceClass": "publisher",
-      "ok": true,
-      "count": 61,
-      "ms": 432
+      "ok": false,
+      "count": 0,
+      "ms": 390,
+      "error": "429 Too Many Requests for https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
       "source": "Google News · PH shows",
       "url": "https://news.google.com/rss/search?q=%28%22in+Manila%22+OR+%22Manila+concert%22+OR+%22Philippine+Arena%22+OR+%22Araneta+Coliseum%22+OR+%22MOA+Arena%22+OR+Bulacan+OR+Cebu%29+%28%22ticket+prices%22+OR+%22seat+plan%22+OR+fancon+OR+%22fan+meeting%22+OR+%22fan+concert%22+OR+%22world+tour%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen",
-      "sourceClass": "publisher",
-      "ok": true,
-      "count": 100,
-      "ms": 484
+      "ok": false,
+      "count": 0,
+      "ms": 365,
+      "error": "429 Too Many Requests for https://news.google.com/rss/search?q=%28%22in+Manila%22+OR+%22Manila+concert%22+OR+%22Philippine+Arena%22+OR+%22Araneta+Coliseum%22+OR+%22MOA+Arena%22+OR+Bulacan+OR+Cebu%29+%28%22ticket+prices%22+OR+%22seat+plan%22+OR+fancon+OR+%22fan+meeting%22+OR+%22fan+concert%22+OR+%22world+tour%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
       "source": "Google News · PH announcements",
@@ -65,7 +67,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 51,
-      "ms": 460
+      "ms": 534
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +75,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 541
+      "ms": 551
     }
   ]
 }
