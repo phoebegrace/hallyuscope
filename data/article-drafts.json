@@ -1,8 +1,144 @@
 {
-  "updatedAt": "2026-12-28T08:32:22.708Z",
+  "updatedAt": "2026-12-28T09:32:04.834Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "243ad31dda7e",
+      "createdAt": "2026-12-28T09:31:51.909Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T09:31:51.909Z",
+      "sourcePublishedAt": "2026-12-28T09:28:33.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-ji-hun-inherits-trouble-in-first-teaser-for-hometown-amor",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Ji Hun&#8217;s Life Takes A Chaotic Turn After Inheriting A Building In New Drama “Hometown Amor” Teaser",
+        "url": "https://www.soompi.com/article/1900815wpp/watch-kim-ji-huns-life-takes-a-chaotic-turn-after-inheriting-a-building-in-new-drama-hometown-amor-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900815wpp/watch-kim-ji-huns-life-takes-a-chaotic-turn-after-inheriting-a-building-in-new-drama-hometown-amor-teaser",
+          "chars": 2065,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/629/0000565634",
+          "chars": 1052,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "from gambling dens to funeral halls",
+          "chased by a dog, kicked by a cow"
+        ],
+        "missingKeyFacts": [
+          "Ho Tae unexpectedly becomes president of the market merchants' association."
+        ],
+        "checkedAt": "2026-12-28T09:31:51.907Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/243ad31dda7e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28145945/kim-ji-hoon.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Ji Hun Inherits Trouble in First Teaser for Hometown Amor",
+      "dek": "The upcoming romantic comedy sends a debt collection lawyer to a countryside market, where he clashes with Park Ju Hyun's character.",
+      "body": [
+        "Kim Ji Hun's character gets more than he bargained for in the first episode teaser for Hometown Amor, a romantic comedy premiering January 4, 2027, at 10 p.m. KST.",
+        "Kim plays Gi Ho Tae, a debt collection lawyer whose pursuit of money takes him from gambling dens to funeral halls. After receiving a three-month suspension, he learns that his grandfather has left him a two-story commercial building in the countryside.",
+        "His arrival at Myeongsan Market is anything but peaceful. The teaser shows him handing documents to Kim Il Bong, played by Jo Jae Yoon, and pressing Bae Ju Mi, played by Yewon, to settle her debt within a week.",
+        "Park Ju Hyun plays Hong Mi Jin, who questions whether Ho Tae really is the late owner's grandson. After watching his dealings with the market's residents, she warns him to leave them alone.",
+        "The preview also offers a glimpse of Ho Tae's difficult adjustment to rural life. He is chased by a dog, kicked by a cow and taken to a hospital, before being seen trapped and calling for help.",
+        "According to Soompi, the drama follows Ho Tae's personal growth as he adapts to the countryside and becomes entangled with Mi Jin. The 12-episode series will air on TV Chosun."
+      ],
+      "socialCaption": "Kim Ji Hun's latest character inherits a building and finds trouble at every turn. Read on HallyuScope for the first teaser details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HometownAmor",
+        "#KimJiHun",
+        "#ParkJuHyun",
+        "#JoJaeYoon"
+      ],
+      "seoDescription": "Kim Ji Hun faces a chaotic start to rural life alongside Park Ju Hyun in the first episode teaser for Hometown Amor, premiering January 4, 2027.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "b29becbf87fc",
+      "createdAt": "2026-12-28T09:32:03.307Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T09:32:03.307Z",
+      "sourcePublishedAt": "2026-12-28T08:33:58.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "yum-jung-ah-and-mun-ka-young-meet-for-two-pieces-script-reading",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Yum Jung Ah And Mun Ka Young Immerse Into Their Roles At Script Reading For New Film",
+        "url": "https://www.soompi.com/article/1900779wpp/yum-jung-ah-and-mun-ka-young-immerse-into-their-roles-at-script-reading-for-new-film"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900779wpp/yum-jung-ah-and-mun-ka-young-immerse-into-their-roles-at-script-reading-for-new-film",
+          "chars": 1381,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/468/0001290257",
+          "chars": 700,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The production team released photos from the reading on December 28",
+          "a high-end apartment overlooking the Han River",
+          "Mi Young becomes caught up in unexpected situations"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-28T09:32:03.306Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b29becbf87fc.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28124555/yum-jung-ah-moon-ka-young.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Yum Jung Ah and Mun Ka Young Meet for ‘Two Pieces’ Script Reading",
+      "dek": "The actors play a housekeeper and her wealthy employer in director Min Yong Geun’s upcoming thriller, which began filming on December 20.",
+      "body": [
+        "Yum Jung Ah and Mun Ka Young have gathered for the first script reading of their upcoming film “Two Pieces,” a thriller about two women whose lives intersect in a luxury apartment.",
+        "The production team released photos from the reading on December 28, Soompi reported. Director Min Yong Geun joined the two stars at the session.",
+        "Yum plays Mi Young, a housekeeper hired to work in a high-end apartment overlooking the Han River. To get the job, she must meet exacting standards that call for discretion, quick thinking and skill. Once inside a world unlike her own, Mi Young becomes caught up in unexpected situations.",
+        "Mun plays Hyun Ah, Mi Young’s young employer and a wealthy woman with an unpredictable personality. She lives in a luxury apartment on the 42nd floor, where the two women, despite coming from very different worlds, become entangled.",
+        "“Two Pieces,” a literal title, is directed by Min, whose previous films include “Re-Encounter” and “Soulmate.” The film began shooting on December 20."
+      ],
+      "socialCaption": "Yum Jung Ah and Mun Ka Young are teaming up for the thriller “Two Pieces.” Read on HallyuScope for a look at their characters and the film’s first script reading.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#YumJungAh",
+        "#MunKaYoung",
+        "#TwoPieces",
+        "#MinYongGeun"
+      ],
+      "seoDescription": "Yum Jung Ah and Mun Ka Young join director Min Yong Geun for the first script reading of upcoming Korean thriller Two Pieces, now filming.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8751d0ce68bd",
       "createdAt": "2026-12-28T08:32:21.519Z",
