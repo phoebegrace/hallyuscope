@@ -1,8 +1,79 @@
 {
-  "updatedAt": "2026-12-28T07:32:08.824Z",
+  "updatedAt": "2026-12-28T08:32:22.708Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8751d0ce68bd",
+      "createdAt": "2026-12-28T08:32:21.519Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T08:32:21.519Z",
+      "sourcePublishedAt": "2026-12-28T08:00:38.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "signal-part-2-finale-stills-show-park-hae-young-in-captivity",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Soo, Lee Je Hoon, And Ahn Jae Hong Take Their Last Shot At Bringing Down Jo Woo Jin In “Signal: Part 2”",
+        "url": "https://www.soompi.com/article/1900753wpp/kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-take-their-last-shot-at-bringing-down-jo-woo-jin-in-signal-part-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900753wpp/kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-take-their-last-shot-at-bringing-down-jo-woo-jin-in-signal-part-2",
+          "chars": 1327,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/609/0001200810",
+          "chars": 843,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The evidence being sought is against Lee Kyo Shin.",
+          "Park Hae Young stares at something beyond the frame."
+        ],
+        "copiedPhrases": [
+          "held captive by members of the cult"
+        ],
+        "missingKeyFacts": [
+          "The sequel's broadcast was delayed after Cho Jin Woong's past juvenile protective disposition became public following filming."
+        ],
+        "checkedAt": "2026-12-28T08:32:21.517Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8751d0ce68bd.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28115450/signal-part-2-3.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Signal: Part 2 Finale Stills Show Park Hae Young in Captivity",
+      "dek": "New images preview a confrontation with Lee Kyo Shin as the detectives face the final episode of the sequel.",
+      "body": [
+        "The final episode of “Signal: Part 2” is approaching, and newly released stills show Park Hae Young in danger as the search for evidence against Lee Kyo Shin continues.",
+        "In the images reported by Soompi, Park, played by Lee Je Hoon, has a bloodied face and is being held captive by members of the cult. He stares at something beyond the frame, while a separate preview has him urging someone not to give up.",
+        "Evidence left by Bae Geum Ju, played by Ahn Jae Hong, is also at the center of the finale preview. Lee Kyo Shin, portrayed by Jo Woo Jin, searches for it, while Bae signals that he is determined not to let events end as they are.",
+        "Kim Hye Soo's Cha Su Hyeon, meanwhile, warns Lee Kyo Shin that he will not escape this time, setting up a final confrontation.",
+        "“Signal: Part 2” is the second season of the 2016 drama “Signal,” which followed detectives communicating across the past and present through a walkie-talkie as they investigated long-unsolved cases. The sequel's cast also includes Cho Jin Woong.",
+        "The final episode airs December 28 at 10 p.m. KST."
+      ],
+      "socialCaption": "Park Hae Young is held captive as Signal: Part 2 heads toward its finale. Read HallyuScope for the latest stills and broadcast time.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#LeeJeHoon",
+        "#KimHyeSoo",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Signal: Part 2 releases finale stills showing Park Hae Young in captivity and Cha Su Hyeon preparing to confront Lee Kyo Shin. See when it airs.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "538fb44992ec",
       "createdAt": "2026-12-28T07:31:54.662Z",
