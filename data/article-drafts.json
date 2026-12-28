@@ -1,8 +1,136 @@
 {
-  "updatedAt": "2026-12-28T05:32:05.091Z",
+  "updatedAt": "2026-12-28T06:32:26.397Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "89838e26f772",
+      "createdAt": "2026-12-28T06:32:11.928Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T06:32:11.928Z",
+      "sourcePublishedAt": "2026-12-28T06:26:42.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "the-boyz-s-younghoon-announces-mid-february-military-enlistment-at-concert",
+      "source": {
+        "publisher": "Soompi",
+        "title": "THE BOYZ’s Younghoon Personally Announces Military Enlistment Plans At Concert",
+        "url": "https://www.soompi.com/article/1900795wpp/the-boyzs-younghoon-personally-announces-military-enlistment-plans-at-concert"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900795wpp/the-boyzs-younghoon-personally-announces-military-enlistment-plans-at-concert",
+          "chars": 1300,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/009/0005783502",
+          "chars": 797,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Born in 1997, Younghoon debuted with THE BOYZ in 2017."
+        ],
+        "missingKeyFacts": [
+          "THE BOYZ members filed a legal action against One Hundred Label, and nine members, excluding New, subsequently continued group activities under Seven Eight Records.",
+          "Younghoon signed with Namoo Actors for his individual activities."
+        ],
+        "checkedAt": "2026-12-28T06:32:11.926Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/89838e26f772.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28142727/younghoon-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "THE BOYZ's Younghoon announces mid-February military enlistment at concert",
+      "dek": "Younghoon shared his plans on the final night of ZENERATION III in Seoul, reassuring fans that THE BOYZ will continue their activities.",
+      "body": [
+        "THE BOYZ member Younghoon has announced that he will enlist for military service in mid-February, sharing the news with fans during the group's ZENERATION III concert in Seoul.",
+        "According to Soompi, Younghoon made the announcement on December 27, the final day of the concert at KSPO Dome. He said he received his enlistment notice during rehearsals the day before the show.",
+        "Younghoon asked fans not to worry, saying he viewed his service as a chance to become healthier. He also told the audience that the members would continue their activities even while he and Hyunjae were away for military service.",
+        "Born in 1997, Younghoon debuted with THE BOYZ in 2017. The group's songs include “The Stealer,” “THRILL RIDE” and “MAVERICK.” He will be the second member of the group to enlist, following Sangyeon.",
+        "Younghoon began acting in the 2020 drama “Love Revolution” and has since appeared in productions including “One the Woman,” “Tale of the Nine Tailed 1938” and the film “Love And Wifi In The Palace.”"
+      ],
+      "socialCaption": "Younghoon shared his military enlistment plans during THE BOYZ's Seoul concert. Read more about his announcement on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#THEBOYZ",
+        "#Younghoon",
+        "#ZENERATIONIII",
+        "#TheB"
+      ],
+      "seoDescription": "THE BOYZ's Younghoon announced his mid-February military enlistment at ZENERATION III in Seoul, sharing a reassuring message with fans.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "d17c6d904a46",
+      "createdAt": "2026-12-28T06:32:24.810Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T06:32:24.810Z",
+      "sourcePublishedAt": "2026-12-28T05:51:50.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "hybe-labels-update-fans-on-legal-action-over-malicious-posts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "HYBE Shares Updates On Legal Action For Malicious Acts Against Their Artists",
+        "url": "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2",
+          "chars": 16000,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "The labels said they would pursue the BTS and TXT cases without settlement or leniency."
+        ],
+        "checkedAt": "2026-12-28T06:32:24.810Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d17c6d904a46.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28144154/HYBE-2.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "HYBE Labels Update Fans on Legal Action Over Malicious Posts",
+      "dek": "The labels shared updates on complaints involving artists including BTS and TXT, while warning against privacy violations and the spread of malicious content.",
+      "body": [
+        "HYBE labels have shared updates on legal action to protect their artists, addressing malicious online posts, privacy violations and other alleged misconduct.",
+        "According to Soompi, the labels posted notices on December 28 through artists’ official Weverse accounts. The updates covered acts including BTS, TXT, SEVENTEEN, LE SSERAFIM and ENHYPEN. ADOR, the agency behind NewJeans, had issued a separate notice about legal action against malicious posts on December 18.",
+        "In its BTS update, the label said it had filed complaints over posts on Korean online communities, music platforms and overseas social media services. It also said fines had been finalized for individuals who were summarily indicted in the previous quarter, while investigations into some newly filed cases were underway.",
+        "The label said it was collecting evidence related to false rumors about BTS and monitoring artist impersonation and unauthorized concert footage uploads. It also warned against following or excessively filming the members at airports, accommodations and other locations during overseas tours.",
+        "The TXT notice said legal action was underway over false information and rumors addressed in an October 22 notice. The label said its latest complaints drew on fan reports and its own monitoring, and that it would pursue action against people who create or spread malicious posts. It also cited cases involving the acquisition and distribution of members’ personal contact information and repeated attempts to contact them.",
+        "Fans can submit reports through HYBE’s Artist Rights Violation Reporting Website."
+      ],
+      "socialCaption": "HYBE labels have shared legal updates involving BTS, TXT and other artists. Read HallyuScope for the key details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HYBE",
+        "#BTS",
+        "#TXT",
+        "#Kpop"
+      ],
+      "seoDescription": "HYBE labels share legal updates on malicious posts and privacy violations involving BTS, TXT and other artists, and invite fans to report concerns.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9ee478ee0e43",
       "createdAt": "2026-12-28T01:31:54.843Z",
