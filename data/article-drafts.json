@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-28T09:32:04.834Z",
+  "updatedAt": "2026-12-28T09:54:33.340Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "00366f283574",
+      "createdAt": "2026-12-28T09:54:32.736Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T09:54:32.736Z",
+      "sourcePublishedAt": "2026-12-28T09:46:21.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "young-k-a2o-lite-and-bebe-set-for-2026-sbs-drama-awards-performances",
+      "source": {
+        "publisher": "Soompi",
+        "title": "DAY6’s Young K, A2O LITE, And BEBE To Perform At 2026 SBS Drama Awards",
+        "url": "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards",
+          "chars": 1007,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/629/0000565633",
+          "chars": 1008,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "“GO! GO!” is an OST from the SBS drama “Agent Kim Reactivated.”",
+          "“Season of Us” is an OST from the SBS drama “My Royal Nemesis.”"
+        ],
+        "checkedAt": "2026-12-28T09:54:32.735Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/00366f283574.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28184600/young-k-a2o-lite-bebe.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Young K, A2O LITE and BEBE Set for 2026 SBS Drama Awards Performances",
+      "dek": "The December 31 ceremony will feature a dance opening from BEBE, a live set from DAY6's Young K and a performance by rookie group A2O LITE.",
+      "body": [
+        "DAY6's Young K, A2O LITE and dance crew BEBE will perform at the 2026 SBS Drama Awards, SBS announced on December 28, according to Soompi.",
+        "BEBE will open the ceremony with a Grand Opening Show featuring a K-pop medley. The crew will follow it with a stage set to “GO! GO!,” an original soundtrack song by ALPHA DRIVE ONE. BEBE previously won the second season of Mnet's dance competition “Street Woman Fighter.”",
+        "Young K's live set will include the drama soundtrack song “Season of Us,” along with two DAY6 songs, “You Were Beautiful” and “Time of Our Life.”",
+        "A2O LITE will also take the stage at the awards. The rookie group debuted in October with the single “NEON.”",
+        "The ceremony, built around an “SBS Drama Universe” concept, will bring together stars from SBS dramas to look back on their work during the year. It will air live on December 31 at 8:50 p.m. KST."
+      ],
+      "socialCaption": "Young K, A2O LITE and BEBE are joining the 2026 SBS Drama Awards. Read on HallyuScope for the performance lineup and broadcast time.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#YoungK",
+        "#DAY6",
+        "#A2OLITE",
+        "#BEBE"
+      ],
+      "seoDescription": "Young K, A2O LITE and BEBE will perform at the 2026 SBS Drama Awards. See the announced songs and find out when the ceremony airs live on December 31.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "243ad31dda7e",
       "createdAt": "2026-12-28T09:31:51.909Z",
