@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-27T23:31:55.901Z",
+  "updatedAt": "2026-12-28T00:31:58.302Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8fbdaa1479e0",
+      "createdAt": "2026-12-28T00:31:56.310Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T00:31:56.310Z",
+      "sourcePublishedAt": "2026-12-27T23:53:16.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-seon-ho-and-kim-yun-seok-team-up-across-worlds-in-my-ghostly-running-mate-poster",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Seon Ho And Kim Yun Seok Forge An Unusual Partnership In &#8220;My Ghostly Running Mate&#8221;",
+        "url": "https://www.soompi.com/article/1900700wpp/kim-seon-ho-and-kim-yun-seok-forge-an-unusual-partnership-in-my-ghostly-running-mate"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900700wpp/kim-seon-ho-and-kim-yun-seok-forge-an-unusual-partnership-in-my-ghostly-running-mate",
+          "chars": 1698,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "an ordinary civil servant with no political ambitions",
+          "a six-term National Assembly member and an influential political kingmaker"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-28T00:31:56.308Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8fbdaa1479e0.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28084908/Kim-Seon-Ho-Kim-Yun-Seok-1.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Seon Ho and Kim Yun Seok Team Up Across Worlds in My Ghostly Running Mate Poster",
+      "dek": "The upcoming tvN drama pairs a reluctant political newcomer with the ghost of a veteran lawmaker.",
+      "body": [
+        "Kim Seon Ho and Kim Yun Seok make an unlikely political duo in a new poster for tvN's upcoming drama “My Ghostly Running Mate,” Soompi reports.",
+        "Kim Seon Ho plays Cha Jae Rim, an ordinary civil servant with no political ambitions. His life takes an unexpected turn when he encounters Goo Young Jin, a veteran politician played by Kim Yun Seok who has returned to the past as a ghost. Jae Rim is the only person who can see him.",
+        "Before his sudden death in a mysterious incident, Young Jin was a six-term National Assembly member and an influential political kingmaker. The encounter gives him a new opportunity, while drawing Jae Rim into a world he knows little about.",
+        "The poster shows Jae Rim wearing a National Assembly member's badge and looking determined. Behind him, Young Jin keeps watch with a relaxed smile, suggesting the contrast between the rookie and his experienced companion.",
+        "Based on a web novel, “My Ghostly Running Mate” premieres January 16, 2027, at 9:10 p.m. KST."
+      ],
+      "socialCaption": "Kim Seon Ho has a ghostly political partner in Kim Yun Seok. Read more about their new drama on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimSeonHo",
+        "#KimYunSeok",
+        "#MyGhostlyRunningMate",
+        "#tvNDrama"
+      ],
+      "seoDescription": "Kim Seon Ho and Kim Yun Seok form an unlikely political partnership in the new poster for tvN drama My Ghostly Running Mate, premiering in 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "a5ff8172ecda",
       "createdAt": "2026-12-27T22:31:51.863Z",
