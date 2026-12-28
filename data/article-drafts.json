@@ -1,8 +1,140 @@
 {
-  "updatedAt": "2026-12-28T06:32:26.397Z",
+  "updatedAt": "2026-12-28T07:32:08.824Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "538fb44992ec",
+      "createdAt": "2026-12-28T07:31:54.662Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T07:31:54.662Z",
+      "sourcePublishedAt": "2026-12-28T07:15:35.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-young-kwang-reveals-vampire-transformation-for-portraits-of-delusion",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Young Kwang Exudes An Unsettling Aura As A Pure-Blood Vampire In New Drama “Portraits Of Delusion”",
+        "url": "https://www.soompi.com/article/1900743wpp/kim-young-kwang-exudes-an-unsettling-aura-as-a-pure-blood-vampire-in-new-drama-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900743wpp/kim-young-kwang-exudes-an-unsettling-aura-as-a-pure-blood-vampire-in-new-drama-portraits-of-delusion",
+          "chars": 1916,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001312689",
+          "chars": 779,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Han also said he saw an unexpected appeal in casting an actor with a boyish appearance as a villain"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-28T07:31:54.661Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/538fb44992ec.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28112544/portraits-of-delusion-9.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Young Kwang Reveals Vampire Transformation for ‘Portraits of Delusion’",
+      "dek": "The actor will make a special appearance as a powerful vampire alongside Kim Seon Ho and Suzy in the Disney+ mystery series.",
+      "body": [
+        "Kim Young Kwang is entering the world of “Portraits of Delusion” as a pure-blood vampire named K. Disney+ has released new character stills ahead of the series’ January 6, 2027 premiere.",
+        "The vampire mystery, based on a webtoon, is set in 1935 Gyeongseong. Kim Seon Ho plays Yun Iho, an artist hired to paint Song Jeong Hwa, a mysterious woman played by Suzy. She has not appeared in public for more than half a century, and the artist begins to uncover her secrets.",
+        "Kim Young Kwang will make a special appearance as K, a vampire with no human blood who can mesmerize anyone who sees him. He has spent decades out of sight, building his power while avoiding an organization that hunts vampires.",
+        "The newly released stills show the actor with long hair, a dark robe and sharp claws. Kim also performed intense action scenes for the role, according to the Korean report cited by Soompi.",
+        "K’s past connection to Song Jeong Hwa is another mystery in the series. Director Han Jae Rim said he chose Kim while considering who could play a villain with the beauty and mystery of the character in the original webtoon.",
+        "Han also said he saw an unexpected appeal in casting an actor with a boyish appearance as a villain, and praised Kim’s portrayal of K’s imposing presence."
+      ],
+      "socialCaption": "Kim Young Kwang takes on a vampire role in ‘Portraits of Delusion.’ Read on HallyuScope for a closer look at his character.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimYoungKwang",
+        "#PortraitsOfDelusion",
+        "#KimSeonHo",
+        "#Suzy"
+      ],
+      "seoDescription": "Kim Young Kwang transforms into a pure-blood vampire in new stills for Disney+ mystery series Portraits of Delusion, starring Kim Seon Ho and Suzy.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "778ea8f67488",
+      "createdAt": "2026-12-28T07:32:06.768Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T07:32:06.768Z",
+      "sourcePublishedAt": "2026-12-28T06:34:28.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hee-ae-leads-jtbc-s-gold-digger-as-a-divorced-publishing-ceo",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hee Ae Transforms Into A Successful Divorcée In New Drama &#8220;Gold Digger&#8221;",
+        "url": "https://www.soompi.com/article/1900747wpp/kim-hee-ae-transforms-into-a-successful-divorcee-in-new-drama-gold-digger"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900747wpp/kim-hee-ae-transforms-into-a-successful-divorcee-in-new-drama-gold-digger",
+          "chars": 1445,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001312695",
+          "chars": 630,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the CEO of publishing company Summer and a mother of three",
+          "A Korean remake of the British series of the same name"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-28T07:32:06.767Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/778ea8f67488.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28152453/gold-digger.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Kim Hee Ae Leads JTBC's Gold Digger as a Divorced Publishing CEO",
+      "dek": "New stills offer a glimpse of Kim Hee Ae's character before and after she meets a younger man played by Noh Sang Hyun.",
+      "body": [
+        "Kim Hee Ae is returning to television as a successful publishing executive whose life changes when a younger man enters it. JTBC has released new character stills from its upcoming weekend drama \"Gold Digger,\" which premieres January 23, 2027.",
+        "The actor plays Min Young Joo, the CEO of publishing company Summer and a mother of three. Although Young Joo has built a successful career, her relationship with her children is strained after her divorce, and they resent her.",
+        "Noh Sang Hyun plays Jung Jae Hee, the young man who approaches Young Joo. As their relationship develops, she questions whether his feelings are genuine or whether he is deceiving her. Their doubts about each other become part of the drama's psychological tension.",
+        "The newly released images contrast Young Joo's life at work and her time with Jae Hee. She appears composed as a publishing CEO, while moments alone reveal a more exhausted side. With Jae Hee, her expression is more relaxed and happy.",
+        "A Korean remake of the British series of the same name, \"Gold Digger\" will air on JTBC on Saturdays and Sundays. Its first episode is scheduled for 10:40 p.m. KST."
+      ],
+      "socialCaption": "Kim Hee Ae and Noh Sang Hyun lead JTBC's new drama Gold Digger. Read on HallyuScope for a closer look at their characters and the premiere date.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimHeeAe",
+        "#NohSangHyun",
+        "#GoldDigger",
+        "#JTBCDrama"
+      ],
+      "seoDescription": "Kim Hee Ae plays a publishing CEO drawn to Noh Sang Hyun's character in JTBC's Gold Digger. See what the new stills reveal and when the drama premieres.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "89838e26f772",
       "createdAt": "2026-12-28T06:32:11.928Z",
