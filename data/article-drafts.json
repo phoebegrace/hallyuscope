@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-28T00:31:58.302Z",
+  "updatedAt": "2026-12-28T01:31:57.332Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9ee478ee0e43",
+      "createdAt": "2026-12-28T01:31:54.843Z",
+      "status": "published",
+      "publishedAt": "2026-12-28T01:31:54.843Z",
+      "sourcePublishedAt": "2026-12-27T15:59:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "sm-entertainment-sets-january-debut-for-nine-member-boy-group-xtns",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Update: SM&#8217;s New Boy Group XTNS Reveals Debut Date And Members",
+        "url": "https://www.soompi.com/article/1900651wpp/watch-sms-new-boy-group-xtns-launches-tiktok-account-with-debut-teasers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900651wpp/watch-sms-new-boy-group-xtns-launches-tiktok-account-with-debut-teasers",
+          "chars": 1030,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/277/0005861394",
+          "chars": 481,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-28T01:31:54.842Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9ee478ee0e43.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28102652/xtns-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "SM Entertainment Sets January Debut for Nine-Member Boy Group XTNS",
+      "dek": "The group, whose name stands for Extreme Teenage Spirit, has introduced its lineup and launched an official TikTok account.",
+      "body": [
+        "SM Entertainment has announced that its new nine-member boy group XTNS will debut on January 11, Soompi reported.",
+        "The lineup includes Hanbi, Songha, Daniel, Hyunjun, Hamin, Justin, Haruta, Charlie and Yeoun. XTNS will be SM's first new boy group since NCT WISH debuted in February 2024.",
+        "Eight of the nine members, all except Yeoun, were previously introduced as part of SM's trainee team SMTR25. They also appeared at SMTOWN LIVE 2025, the concert celebrating the company's 30th anniversary.",
+        "The name XTNS comes from Extreme Teenage Spirit and reflects the members coming together around dreams, friendship, curiosity and a sense of adventure.",
+        "SM opened the group's official TikTok account at midnight Korean time on December 28, alongside its first teaser videos. One video shows all nine members putting their hands together and shouting a cheer. More related videos are scheduled to be released through December 31."
+      ],
+      "socialCaption": "XTNS is on the way. Read on HallyuScope for the debut date and the full lineup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#XTNS",
+        "#SMEntertainment",
+        "#SMTR25",
+        "#SMTOWN"
+      ],
+      "seoDescription": "SM Entertainment's new boy group XTNS will debut on January 11. Meet the nine members and find out about their first TikTok teasers.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8fbdaa1479e0",
       "createdAt": "2026-12-28T00:31:56.310Z",
