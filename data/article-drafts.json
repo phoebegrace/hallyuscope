@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-29T23:01:56.454Z",
+  "updatedAt": "2026-12-29T23:28:18.215Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "1cfa44002a25",
+      "createdAt": "2026-12-29T23:28:17.570Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T23:28:17.570Z",
+      "sourcePublishedAt": "2026-12-29T19:16:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "music-bank-global-festival-in-japan-opens-with-covers-and-group-stages",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Performances From 2026 Music Bank Global Festival In Japan Day 1",
+        "url": "https://www.soompi.com/article/1901426wpp/watch-performances-from-2026-music-bank-global-festival-in-japan-day-1"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901426wpp/watch-performances-from-2026-music-bank-global-festival-in-japan-day-1",
+          "chars": 933,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T23:28:17.569Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1cfa44002a25.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30081653/2026-Music-Bank-Global-Festival-Day-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Music Bank Global Festival in Japan Opens With Covers and Group Stages",
+      "dek": "The first day of the 2026 festival aired on KBS with performances from TWICE members, aespa, RIIZE and more.",
+      "body": [
+        "The 2026 Music Bank Global Festival in Japan brought K-pop groups and solo performers to the Japan National Stadium for two days of music on December 12 and 13. KBS broadcast the first day on December 29, with the second day's broadcast set for December 30, Soompi reported.",
+        "Day 1 featured several special covers alongside the artists' own songs. ALPHA DRIVE ONE performed SHINee's \"Replay,\" while Kim Jae Won joined KickFlip's Minje and ALPHA DRIVE ONE members Junseo and Sangwon for Girls' Generation's \"Kissing You.\"",
+        "TWS members Shinyu, Dohoon, Youngjae and Kyungmin also took on a cover, performing BESTie's \"Love Options.\"",
+        "ALPHA DRIVE ONE's other stages included \"BORN DIRE,\" \"Raw Flame\" and \"FORMULA.\" INI performed the Korean version of \"You Know What To Do,\" and RIIZE took the stage with \"D-D-Done\" and \"Do your dance.\"",
+        "TWICE's Nayeon performed \"POP!\" and \"BABY ANGEL,\" while fellow TWICE members MISAMO presented \"Identity\" and \"Confetti.\" aespa's set included \"LEMONADE,\" \"SHAKIN'\" and \"WDA (Whole Different Animal).\""
+      ],
+      "socialCaption": "From SHINee and Girls' Generation covers to stages by aespa and TWICE members, explore the Day 1 lineup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MusicBankGlobalFestival",
+        "#aespa",
+        "#TWICE",
+        "#RIIZE"
+      ],
+      "seoDescription": "See the 2026 Music Bank Global Festival in Japan Day 1 lineup, including performances by aespa, RIIZE, Nayeon and MISAMO, plus special covers.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "481fbc49fb7a",
       "createdAt": "2026-12-29T17:01:12.799Z",
