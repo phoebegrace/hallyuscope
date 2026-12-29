@@ -1,8 +1,139 @@
 {
-  "updatedAt": "2026-12-29T02:01:48.617Z",
+  "updatedAt": "2026-12-29T03:01:25.834Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "3acdbc76b6d8",
+      "createdAt": "2026-12-29T03:01:14.501Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T03:01:14.501Z",
+      "sourcePublishedAt": "2026-12-29T02:45:52.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-byung-hun-and-go-youn-jung-lead-cast-of-historical-action-film-nambeol",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Byung Hun, Lee Dong Wook, Go Youn Jung, Lee Do Hyun, And More Impress At Script Reading For Upcoming Historical Action Film",
+        "url": "https://www.soompi.com/article/1900937wpp/lee-byung-hun-lee-dong-wook-go-youn-jung-lee-do-hyun-and-more-impress-at-script-reading-for-upcoming-historical-action-film"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900937wpp/lee-byung-hun-lee-dong-wook-go-youn-jung-lee-do-hyun-and-more-impress-at-script-reading-for-upcoming-historical-action-film",
+          "chars": 3650,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/421/0009369402",
+          "chars": 2033,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Set in the early Joseon dynasty, the martial arts film follows nine warriors from different social ranks as they travel to Tsushima Island to rescue people abducted by Japanese pirates."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T03:01:14.500Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3acdbc76b6d8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29111540/nambeol.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Byung Hun and Go Youn Jung Lead Cast of Historical Action Film 'Nambeol'",
+      "dek": "The early Joseon-era film has begun production, with Lee Dong Wook, Lee Do Hyun and WOODZ among its cast.",
+      "body": [
+        "Historical action film \"Nambeol\" has started filming, bringing together Lee Byung Hun, Lee Dong Wook, Go Youn Jung and Lee Do Hyun for a story about a perilous rescue mission.",
+        "Soompi reported that filming began on December 23. The production released photos from the cast's script reading on December 29, alongside details of the ensemble.",
+        "Set in the early Joseon dynasty, the martial arts film follows nine warriors from different social ranks as they travel to Tsushima Island to rescue people abducted by Japanese pirates. Cinematographer Lee Mo Gae makes his directorial debut with the project, following work on films including \"12.12: The Day,\" \"Exhuma\" and \"Hunt.\"",
+        "Lee Byung Hun plays Im Eok, the leader of the mission, while Lee Dong Wook takes the role of his longtime companion Yoon Gwan, a skilled fighter who wields two swords. Go Youn Jung plays Ae Ryeong, who joins the expedition to save her younger sibling, and Lee Do Hyun portrays Bo Gyeong, a warrior at the front of the force.",
+        "Park Hae Joon plays Miyoshi, the leader of the pirates based on Tsushima Island. The cast also includes Lee Kwang Soo as explosives expert Hwa Bong, Lee Sang Yi as assault captain Seung Sam, Ryu Kyung Soo as Japanese general Sogo and Park Yu Rim as pirate hunter So Hwa.",
+        "WOODZ, also known as Cho Seung Youn, plays archer Cheot Nom, who joins the expedition to support his family. Cho Jun Young appears as Chang Rak, the force's youngest member, while Go Woo Jin plays Cheot Nom's younger brother, Set Nom."
+      ],
+      "socialCaption": "Lee Byung Hun, Go Youn Jung and WOODZ join the cast of historical action film Nambeol. Read on HallyuScope for the cast and character details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Nambeol",
+        "#LeeByungHun",
+        "#GoYounJung",
+        "#WOODZ"
+      ],
+      "seoDescription": "Lee Byung Hun, Go Youn Jung and WOODZ join the cast of Nambeol, a historical action film about a rescue mission set in the early Joseon era.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "e7f0f5c80b9b",
+      "createdAt": "2026-12-29T03:01:25.043Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T03:01:25.043Z",
+      "sourcePublishedAt": "2026-12-29T02:34:49.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "youn-yuh-jung-signs-with-galaxy-corporation",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Youn Yuh Jung Signs With Galaxy Corporation",
+        "url": "https://www.soompi.com/article/1900944wpp/youn-yuh-jung-signs-with-galaxy-corporation"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900944wpp/youn-yuh-jung-signs-with-galaxy-corporation",
+          "chars": 1447,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/629/0000565942",
+          "chars": 666,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "In 2021, she became the first Korean actress to win the Academy Award for Best Supporting Actress"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T03:01:25.042Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e7f0f5c80b9b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29111436/youn-yuh-jung.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Youn Yuh Jung Signs With Galaxy Corporation",
+      "dek": "The Oscar-winning actress joins an agency roster that includes G-Dragon, Taemin and Song Kang Ho.",
+      "body": [
+        "Youn Yuh Jung has signed an exclusive contract with Galaxy Corporation, the agency announced on December 29.",
+        "Galaxy said it was honored to work with the actress and would support her activities in Korea and abroad, according to Soompi. Youn joins a roster that also includes singers G-Dragon, Taemin and Kim Jong Kook, as well as actors Song Kang Ho, Ryu Jun Yeol and Jung Il Woo.",
+        "Youn made her debut in 1966 through TBC's third open talent recruitment class. Since then, she has built a career across film and television spanning nearly six decades. In 2021, she became the first Korean actress to win the Academy Award for Best Supporting Actress for her performance in \"Minari.\"",
+        "Her recent screen work includes the Apple TV+ series \"Pachinko\" and the second season of Netflix's \"Beef.\" She also received an Emmy nomination for Outstanding Supporting Actress for \"Beef\" Season 2.",
+        "The actress is preparing for the release of her film \"Heaven: To the Land of Happiness\" and for filming on the Disney+ original sitcom \"Mama Lee,\" a working title."
+      ],
+      "socialCaption": "Youn Yuh Jung has joined Galaxy Corporation. Read on HallyuScope for her upcoming projects and the stars on her new agency's roster.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#YounYuhJung",
+        "#GalaxyCorporation",
+        "#Minari",
+        "#Pachinko"
+      ],
+      "seoDescription": "Oscar winner Youn Yuh Jung signs with Galaxy Corporation, joining G-Dragon and Song Kang Ho as she prepares for new film and television projects.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "00366f283574",
       "createdAt": "2026-12-28T09:54:32.736Z",
