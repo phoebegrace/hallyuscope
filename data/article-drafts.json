@@ -1,8 +1,201 @@
 {
-  "updatedAt": "2026-12-29T08:02:01.206Z",
+  "updatedAt": "2026-12-29T09:02:36.254Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "e0dee4575cd5",
+      "createdAt": "2026-12-29T09:02:04.035Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T09:02:04.035Z",
+      "sourcePublishedAt": "2026-12-29T08:41:22.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-faces-a-supernatural-threat-at-school-in-new-excitatio-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Lee Jun Hyuk Uncovers Evil Spirits Preying On Students Driven By Academic Pressure In “EXCITATIO”",
+        "url": "https://www.soompi.com/article/1901087wpp/watch-lee-jun-hyuk-uncovers-evil-spirits-preying-on-students-driven-by-academic-pressure-in-excitatio"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901087wpp/watch-lee-jun-hyuk-uncovers-evil-spirits-preying-on-students-driven-by-academic-pressure-in-excitatio",
+          "chars": 1940,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/416/0000329017",
+          "chars": 893,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The teaser opens in an academy district that remains brightly lit late at night."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T09:02:04.034Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/e0dee4575cd5.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29174110/EXCITATIO-teaser-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Lee Jun Hyuk Faces a Supernatural Threat at School in New EXCITATIO Teaser",
+      "dek": "The upcoming SBS drama follows an exorcist priest as students under intense academic pressure become targets of evil spirits.",
+      "body": [
+        "Lee Jun Hyuk plays an exorcist priest confronting a threat tied to South Korea's competitive college entrance exam system in a new teaser for SBS drama \"EXCITATIO.\"",
+        "The series follows students drawn to a mysterious stimulant that promises better grades. After taking the drug, they become targets of evil spirits, and students begin to die. Lee's character, Father Antonio, puts his own soul at risk as he tries to save them.",
+        "The teaser opens in an academy district that remains brightly lit late at night. Kang Hee Kyung, played by Yoon Sea, urges her niece and transfer student Gong Ha Rang, played by Oh Ye Ju, to keep working toward being first.",
+        "Ha Rang, who hopes to enter a prestigious medical school, takes a pink pill and soon finds herself confused by her own behavior. Elsewhere, Kim Ye Jin, played by Ryu Da In, asks whether her mother would abandon her if she failed to get into medical school.",
+        "As strange incidents unfold at Seongryeong High School, Father Antonio warns that evil spirits can exploit people consumed by excessive desire. The teaser closes with Ha Rang predicting that everyone will eventually kill one another.",
+        "\"EXCITATIO\" premieres January 15, 2027, at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "A mysterious pill and a school under pressure draw Lee Jun Hyuk's priest into danger. Read about the new EXCITATIO teaser on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXCITATIO",
+        "#LeeJunHyuk",
+        "#OhYeJu",
+        "#RyuDaIn"
+      ],
+      "seoDescription": "Lee Jun Hyuk plays an exorcist priest in the new EXCITATIO teaser, as academic pressure and a mysterious pill put students in danger.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "1fb562ae8bd2",
+      "createdAt": "2026-12-29T09:02:21.076Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T09:02:21.076Z",
+      "sourcePublishedAt": "2026-12-29T08:39:49.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "7-korean-dramas-and-films-that-put-action-on-the-road",
+      "source": {
+        "publisher": "Soompi",
+        "title": "7 K-Dramas And Films That Know How To Give You That Rush Of Adrenaline",
+        "url": "https://www.soompi.com/article/1899915wpp/7-k-dramas-and-films-that-know-how-to-give-you-that-rush-of-adrenaline"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1899915wpp/7-k-dramas-and-films-that-know-how-to-give-you-that-rush-of-adrenaline",
+          "chars": 6058,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The Soompi roundup is new; the source material provides no publication date."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T09:02:21.075Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/1fb562ae8bd2.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29133657/Taxi-Driver-Crash-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "7 Korean Dramas and Films That Put Action on the Road",
+      "dek": "From the crime investigations of Crash 2 to the dystopian deliveries of Black Knight, these seven titles bring driving action into the mix.",
+      "body": [
+        "Car chases, motorcycle escapes and dangerous deliveries take center stage in a new Soompi roundup of seven Korean dramas and films. The selection moves from police investigations to vigilante missions and a polluted future where supplies can mean survival.",
+        "In Crash 2, the Traffic Crime Investigation team expands into a nationwide unit tackling cases involving reckless drivers and autonomous vehicles. Lee Min Ki, Kwak Sun Young and Heo Sung Tae play members of the squad, whose work includes highway pursuits and confrontations with suspects.",
+        "Taxi Driver follows Kim Do Gi, played by Lee Je Hoon, a former special forces officer working for a covert vigilante group disguised as a cab service. His team includes hacker Ahn Go Eun, played by Pyo Ye Jin. Do Gi uses disguises as well as driving skills on missions for people wronged by the law.",
+        "Ji Chang Wook appears twice on the list. In The K2, he plays former soldier Kim Je Ha, who becomes a bodyguard after being falsely accused of murder. In The Manipulated, he plays Park Tae Joong, a man seeking revenge after being framed for a crime. Doh Kyung Soo plays Yo Han, the mastermind behind his downfall.",
+        "Vagabond stars Lee Seung Gi as stuntman Cha Dal Gun, who joins forces with intelligence agent Go Hae Ri, played by Suzy, after his nephew dies in a plane crash. Their search leads to a conspiracy, with action sequences including car chases in Morocco.",
+        "Black Knight takes its road action into a future ravaged by toxic air pollution. Kim Woo Bin plays delivery driver 5-8, who transports essential supplies and joins a rebellion. Rounding out the selection is the 2019 film Hit-and-Run Squad, starring Ryu Jun Yeol and Kong Hyo Jin as police officers pursuing a former Formula One racer played by Cho Jung Seok."
+      ],
+      "socialCaption": "From Crash 2 to Black Knight, these Korean screen picks take action on the road. Read on HallyuScope for all seven titles.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Crash2",
+        "#TaxiDriver",
+        "#BlackKnight",
+        "#HitAndRunSquad"
+      ],
+      "seoDescription": "Explore seven Korean dramas and films with road action, from Crash 2 and Taxi Driver to Black Knight and the crime film Hit-and-Run Squad.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "d2ced1e1b436",
+      "createdAt": "2026-12-29T09:02:35.646Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T09:02:35.646Z",
+      "sourcePublishedAt": "2026-12-29T08:19:29.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bestie-rescene-and-amutta-join-2026-sbs-entertainment-awards-performance-lineup",
+      "source": {
+        "publisher": "Soompi",
+        "title": "2026 SBS Entertainment Awards Announces Performer And Presenter Lineup",
+        "url": "https://www.soompi.com/article/1901230wpp/2026-sbs-entertainment-awards-announces-performer-and-presenter-lineup"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901230wpp/2026-sbs-entertainment-awards-announces-performer-and-presenter-lineup",
+          "chars": 1409,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/144/0001157279",
+          "chars": 535,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "RESCENE will perform its remake of KARA’s “Pretty Girl.”"
+        ],
+        "missingKeyFacts": [
+          "The SBS ceremony is the only one of the three major terrestrial broadcasters’ year-end entertainment awards where BESTie will perform."
+        ],
+        "checkedAt": "2026-12-29T09:02:35.645Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d2ced1e1b436.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29171739/rescene-bestie-song-ji-hyo-kim-do-hyun.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BESTie, RESCENE and AmuttA Join 2026 SBS Entertainment Awards Performance Lineup",
+      "dek": "The live ceremony will also feature a duet from Jung Seung Hwan and Kim So Yeon, with Song Ji Hyo and Kim Do Hyun among the presenters.",
+      "body": [
+        "BESTie and RESCENE are set to perform at the 2026 SBS Entertainment Awards, joining a lineup that includes the cast of “The Ballad of Us 2” and project band AmuttA.",
+        "The ceremony will air live on December 30 at 8:50 p.m. KST, with Jun Hyun Moo, Cha Tae Hyun and Joo Woo Jae hosting. Cha is also a member of AmuttA, which will take the stage during the show.",
+        "BESTie’s appearance follows a resurgence for “Love Options,” 13 years after the song’s release. The renewed attention also brought the group its first music show win. RESCENE will perform its remake of KARA’s “Pretty Girl.”",
+        "For the “The Ballad of Us 2” stage, singer Jung Seung Hwan will team up with the show’s winner, Kim So Yeon, for a duet. All six members of the program’s TOP 6 will also perform together.",
+        "The presenter lineup brings together Song Ji Hyo and Kim Do Hyun, who previously worked together on tvN’s “100 Days of Deception.” They will be joined by RESCENE’s Woni, singer Seo In Young, comedian Kim Won Hoon, Choi Mina Sue and Japanese actress Ayaka Miyoshi."
+      ],
+      "socialCaption": "BESTie and RESCENE are headed to the SBS Entertainment Awards stage. Read on HallyuScope for the full performer and presenter lineup.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SBSEntertainmentAwards",
+        "#BESTie",
+        "#RESCENE",
+        "#AmuttA"
+      ],
+      "seoDescription": "BESTie, RESCENE and AmuttA will perform at the 2026 SBS Entertainment Awards. See the presenter lineup and live broadcast time for the ceremony.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "8697b4b0a723",
       "createdAt": "2026-12-29T08:01:59.624Z",
