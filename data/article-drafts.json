@@ -1,8 +1,79 @@
 {
-  "updatedAt": "2026-12-29T10:01:47.742Z",
+  "updatedAt": "2026-12-29T11:01:18.724Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "03231292972e",
+      "createdAt": "2026-12-29T11:01:18.146Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T11:01:18.146Z",
+      "sourcePublishedAt": "2026-12-29T10:58:52.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-reflect-on-the-end-of-signal-part-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Hye Soo, Lee Je Hoon, And Ahn Jae Hong Share Closing Remarks Following “Signal: Part 2” Finale",
+        "url": "https://www.soompi.com/article/1901210wpp/kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-share-closing-remarks-following-signal-part-2-finale"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901210wpp/kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-share-closing-remarks-following-signal-part-2-finale",
+          "chars": 2660,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/609/0001201005",
+          "chars": 2161,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "trusting and waiting for someone",
+          "the character's determination to keep going"
+        ],
+        "missingKeyFacts": [
+          "After the past changes, Cha Soo Hyun and Park Hae Young reunite and find Lee Jae Han; the three agree to form a joint police-prosecution cold-case team.",
+          "Cho Jin Woong retired from acting following allegations about past conduct, but appeared in the series without being edited out."
+        ],
+        "checkedAt": "2026-12-29T11:01:18.145Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/03231292972e.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29155804/signal-2_934df0.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "Kim Hye Soo, Lee Je Hoon and Ahn Jae Hong Reflect on the End of Signal: Part 2",
+      "dek": "The actors thanked viewers and their colleagues as the second season of the crime drama came to a close.",
+      "body": [
+        "Kim Hye Soo, Lee Je Hoon and Ahn Jae Hong have shared their thoughts after the finale of Signal: Part 2, thanking the viewers and production team who joined them for the drama's second season.",
+        "The follow-up to 2016's Signal brought back a world where detectives in different time periods communicate through a walkie-talkie to investigate long-unsolved cases. The cast also includes Cho Jin Woong.",
+        "Kim, who played Cha Soo Hyun, thanked fans for remembering the story and waiting for its return, Soompi reported. She said she hoped the moments viewers spent laughing and crying with the characters would remain warm memories.",
+        "The actress also reflected on the series' message about trusting and waiting for someone. She said she was happy to have played Cha Soo Hyun in writer Kim Eun Hee's Signal series.",
+        "Lee, who returned as Park Hae Young, said it was meaningful to conclude his character's story after 10 years. He recalled experiencing a range of emotions while following Park's cases and choices, and said the character's determination to keep going would stay with him.",
+        "Ahn, who played Bae Geum Ju, thanked the staff and said he was delighted to take on the role. He asked viewers to remember his character.",
+        "In the finale, Bae risked his life to preserve evidence against Lee Gyo Shin. Park learned of his actions through the walkie-talkie, while Cha found the evidence and arrested Lee Gyo Shin."
+      ],
+      "socialCaption": "The stars of Signal: Part 2 are saying goodbye. Read their closing thoughts on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SignalPart2",
+        "#KimHyeSoo",
+        "#LeeJeHoon",
+        "#AhnJaeHong"
+      ],
+      "seoDescription": "Kim Hye Soo, Lee Je Hoon and Ahn Jae Hong share closing thoughts and thank viewers after the finale of Korean crime drama Signal: Part 2.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "e0dee4575cd5",
       "createdAt": "2026-12-29T09:02:04.035Z",
