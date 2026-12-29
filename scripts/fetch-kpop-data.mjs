@@ -253,11 +253,16 @@ const editorialFeeds = [
 
 const latest = clean(editorialFeeds.filter(looksLikeKpop), MAX_LATEST);
 const artistNames = await loadArtistNames();
+const previousConcerts = await readFile(new URL('concert-candidates.json', OUT), 'utf8')
+  .then((raw) => JSON.parse(raw).items || [], () => []);
 const concertCandidates = tagConcertCandidates(clean([
   ...(bySource['Google News · PH concerts'] || []),
   ...(bySource['Google News · PH shows'] || []),
   ...(bySource['Google News · PH announcements'] || []),
-  ...editorialFeeds
+  ...editorialFeeds,
+  // Keep what earlier runs found: a news search that fails for one run must
+  // not wipe its stories. tagConcertCandidates drops them after 45 days.
+  ...previousConcerts
 ].filter(looksLikeConcert), MAX_CANDIDATES * 2), artistNames).slice(0, MAX_CANDIDATES);
 const comebackCandidates = clean([
   ...(bySource['Google News · comebacks'] || []),
