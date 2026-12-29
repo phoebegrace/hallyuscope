@@ -1,25 +1,23 @@
 {
-  "updatedAt": "2026-12-29T05:01:24.834Z",
+  "updatedAt": "2026-12-29T06:01:55.690Z",
   "sources": [
     {
       "source": "HYBE LABELS",
       "sourceId": "hybe-labels-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
-      "ok": false,
-      "count": 0,
-      "ms": 175,
-      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA"
+      "ok": true,
+      "count": 15,
+      "ms": 60
     },
     {
       "source": "JYP Entertainment",
       "sourceId": "jyp-entertainment-youtube",
       "sourceClass": "official",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
-      "ok": false,
-      "count": 0,
-      "ms": 173,
-      "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg"
+      "ok": true,
+      "count": 15,
+      "ms": 59
     },
     {
       "source": "Soompi",
@@ -27,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 390
+      "ms": 275
     },
     {
       "source": "Kpopmap",
@@ -35,14 +33,14 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 246
+      "ms": 124
     },
     {
       "source": "Google News · K-pop",
       "url": "https://news.google.com/rss/search?q=K-pop+when%3A7d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "ok": false,
       "count": 0,
-      "ms": 482,
+      "ms": 543,
       "error": "429 Too Many Requests for https://news.google.com/rss/search?q=K-pop+when%3A7d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
@@ -51,7 +49,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 73,
-      "ms": 543
+      "ms": 343
     },
     {
       "source": "Google News · PH shows",
@@ -59,14 +57,14 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 720
+      "ms": 448
     },
     {
       "source": "Google News · PH announcements",
       "url": "https://news.google.com/rss/search?q=%28Korean+OR+K-pop+OR+Kpop+OR+idol%29+%28%22to+hold%22+OR+%22set+to%22+OR+%22coming+to%22+OR+%22returns+to%22+OR+announces%29+%28Manila+OR+Philippines%29+%28concert+OR+fancon+OR+%22fan+meeting%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "ok": false,
       "count": 0,
-      "ms": 558,
+      "ms": 485,
       "error": "429 Too Many Requests for https://news.google.com/rss/search?q=%28Korean+OR+K-pop+OR+Kpop+OR+idol%29+%28%22to+hold%22+OR+%22set+to%22+OR+%22coming+to%22+OR+%22returns+to%22+OR+announces%29+%28Manila+OR+Philippines%29+%28concert+OR+fancon+OR+%22fan+meeting%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
@@ -75,7 +73,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 846
+      "ms": 439
     }
   ]
 }

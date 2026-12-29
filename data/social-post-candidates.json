@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-29T05:01:36.113Z",
+  "updatedAt": "2026-12-29T06:02:04.928Z",
   "note": "Additive social review queue. Existing live site data files are unchanged.",
   "items": [
+    {
+      "id": "728f98a54110",
+      "title": "Hanteo Music Awards 2026 Announces 1st Lineup",
+      "url": "https://www.soompi.com/article/1901086wpp/hanteo-music-awards-2026-announces-1st-lineup",
+      "publishedAt": "2026-12-29T05:56:30.000Z",
+      "source": "Soompi",
+      "description": "Hanteo Music Awards (HMA) 2026 has revealed its first lineup of artists! On December 29, HMA 2026 officially announced that RESCENE, BESTie, xikers, Young Tak, tripleS, and CLOSE YOUR EYES will attend this year’s awards ceremony, bringing together artists from different generations and musical genres for a diverse lineup of performances. This year’s ceremony will&#8230; Continue reading Hanteo Music Awards 2026 Announces 1st Lineup The post Hanteo Music Awards 2026 Announces 1st Lineup appeared first on Soompi .",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "Hanteo Music Awards (HMA) 2026 has revealed its first lineup of artists! On December 29, HMA 2026 officially announced that RESCENE, BESTie, xikers, Young Tak, tripleS, and CLOSE YOUR EYES will attend this year’s awards ceremony, bringing together artists from different generations and musical genres for a diverse lineup of performances. This year’s ceremony will&#8230; Continue reading Hanteo Music Awards 2026 Announces 1st Lineup The post Hanteo Music Awards 2026 Announces 1st Lineup appeared first on Soompi .",
+      "articleUrl": "https://www.soompi.com/article/1901086wpp/hanteo-music-awards-2026-announces-1st-lineup",
+      "imageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29131752/hanteo-music-awards-2026-2.jpg",
+      "social": {
+        "category": "TRENDING",
+        "headline": "HANTEO MUSIC AWARDS 2026 ANNOUNCES 1ST LINEUP: SOOMPI",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "TRENDING",
+          "Headline": "HANTEO MUSIC AWARDS 2026 ANNOUNCES 1ST LINEUP: SOOMPI",
+          "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/29131752/hanteo-music-awards-2026-2.jpg"
+        },
+        "canvaDesignId": null
+      }
+    },
     {
       "id": "3acdbc76b6d8",
       "title": "Lee Byung Hun, Lee Dong Wook, Go Youn Jung, Lee Do Hyun, And More Impress At Script Reading For Upcoming Historical Action Film",
@@ -62,15 +86,15 @@
       "sourceSummary": "IU to hold historic two-day stadium solo concert in the Philippines in January &nbsp;&nbsp; allkpop",
       "artist": "IU",
       "upcoming": true,
-      "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaE1rd1ZGTzl6UFM3cUJlcEFxMjUxYUlvUGo0RFBHNGNmODRUajFGaVZpLUMxUU9CeUg5VVJkRjBWUkRRYkN5cDZ3bXBQdnRxcmhzNmh0R0dJTEtfemJkMDZRQ3pVRzhUMHE5OTBteHExdnRmTzI3dWMxdzdRaFk3SW1nemJlSXN1WW1CUDZwMngwM0d1STZqYTBwSDhNejlhLUZ0ZUJUNWh3R3lVRUJrUm51WUN4Q01zTGc?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaE1rd1ZGTzl6UFM3cUJlcEFxMjUxYUlvUGo0RFBHNGNmODRUajFGaVZpLUMxUU9CeUg5VVJkRjBWUkRRYkN5cDZ3bXBQdnRxcmhzNmh0R0dJTEtfemJkMDZRQ3pVRzhUMHE5OTBteHExdnRmTzI3dWMxdzdRaFk3SW1nemJlSXN1WW1CUDZwMngwM0d1STZqYTBwSDhNejlhLUZ0ZUJUNWh3R3lVRUJrUm51WUN4Q01zTGc",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "CONCERT NEWS",
-        "headline": "IU IS SET TO HOLD HISTORIC TWO-DAY STADIUM SOLO CONCERT IN THE PHILIPPINES IN JANUARY",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "CONCERT NEWS",
-          "Headline": "IU IS SET TO HOLD HISTORIC TWO-DAY STADIUM SOLO CONCERT IN THE PHILIPPINES IN JANUARY",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -350,15 +374,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "IU, Lee Know lead January's K-pop comeback race &nbsp;&nbsp; The Korea Times",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUNpbXk4eVFGdkpiaF9aRFdhMTZSdFM3WWY5LUl6VDFjSXJ0bG1WNTJkMVBjNkRaTG1KUDd4MW9TSGJmVldjd3pyNXRqWXhoeVJwejFrWmlxSzBCUlhDX2VSTlFWaHVoeF9xQUxyc3V6ZmtIanNpSjNhM24yT2xtYVZKcENTbXgxY2gwWEZFTG1sS0hKaVJObUpCT01hQzNOb0dVUkVB0gGrAUFVX3lxTE9yUFkzUVd4VS1iMDBTajZSSlZsTXJHcUFRTjR5bFVQbnpXUkxtUnI1MlZvSjZyeDJPTk1SMVMyODZTTnpRR2xBYmJDNjhLYkJ2OVNlQkJ2LUhWUGJqYVc0ZEpxQjNfWm52NzFUcE5rM29jN0dFS0ZiX3pmQmJIOE1qbDRnS1ZOdTNhNl9aNkd4eGJYSHdycEdiY24tMFU0bDY3NkZCdGROTlU2MA?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUNpbXk4eVFGdkpiaF9aRFdhMTZSdFM3WWY5LUl6VDFjSXJ0bG1WNTJkMVBjNkRaTG1KUDd4MW9TSGJmVldjd3pyNXRqWXhoeVJwejFrWmlxSzBCUlhDX2VSTlFWaHVoeF9xQUxyc3V6ZmtIanNpSjNhM24yT2xtYVZKcENTbXgxY2gwWEZFTG1sS0hKaVJObUpCT01hQzNOb0dVUkVB0gGrAUFVX3lxTE9yUFkzUVd4VS1iMDBTajZSSlZsTXJHcUFRTjR5bFVQbnpXUkxtUnI1MlZvSjZyeDJPTk1SMVMyODZTTnpRR2xBYmJDNjhLYkJ2OVNlQkJ2LUhWUGJqYVc0ZEpxQjNfWm52NzFUcE5rM29jN0dFS0ZiX3pmQmJIOE1qbDRnS1ZOdTNhNl9aNkd4eGJYSHdycEdiY24tMFU0bDY3NkZCdGROTlU2MA",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "IU, LEE KNOW LEAD JANUARY'S K-POP COMEBACK RACE",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "IU, LEE KNOW LEAD JANUARY'S K-POP COMEBACK RACE",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -631,6 +655,31 @@
       }
     },
     {
+      "id": "6027164e0299",
+      "title": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V",
+      "url": "https://www.youtube.com/watch?v=bpFcPxOWBgU",
+      "publishedAt": "2026-12-26T13:00:02.000Z",
+      "source": "JYP Entertainment",
+      "sourceClass": "official",
+      "confidence": "primary",
+      "sourceId": "jyp-entertainment-youtube",
+      "description": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V oftheblue 1st EP 〈out of the blue〉 ➫ 2027.01.11 6PM (KST) Pre-Save ➫ http://oftheblue.lnk.to/outoftheblue oftheblue Official YouTube ▶ https://www.youtube.com/@oblu_official oftheblue Official Website ▶ https://oftheblue.jype.com/ oftheblue Official X ▶ https://x.com/oblu_official oftheblue Official Instagram ▶ https://www.instagram.com/oftheblue_official/ oftheblue Official Facebook ▶ https://www.facebook.com/oftheblueofficial oftheblue Official TikTok ▶ https://www.tiktok.com/@oftheblue_official ⓒ 2026 JYP Entertainment. All Rights Reserved #oftheblue #out_of_the_blue #Dont_Forget_Sweet #oftheblue_DontForgetSweet",
+      "sourceSummary": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V oftheblue 1st EP 〈out of the blue〉 ➫ 2027.01.11 6PM (KST) Pre-Save ➫ http://oftheblue.lnk.to/outoftheblue oftheblue Official YouTube ▶ https://www.youtube.com/@oblu_official oftheblue Official Website ▶ https://oftheblue.jype.com/ oftheblue Official X ▶ https://x.com/oblu_official oftheblue Official Instagram ▶ https://www.instagram.com/oftheblue_official/ oftheblue Official Facebook ▶ https://www.facebook.com/oftheblueofficial oftheblue Official TikTok ▶ https://www.tiktok.com/@oftheblue_official ⓒ 2026 JYP Entertainment. All Rights Reserved #oftheblue #out_of_the_blue #Dont_Forget_Sweet #oftheblue_DontForgetSweet",
+      "articleUrl": "https://www.youtube.com/watch?v=bpFcPxOWBgU",
+      "imageUrl": null,
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "OFTHEBLUE(오브더블루) “DON’T FORGET SWEET” M/V",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "OFTHEBLUE(오브더블루) “DON’T FORGET SWEET” M/V",
+          "FeatureImage": null
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
       "id": "b6fe913abdb8",
       "title": "Kim Woo Bin Is Torn Over Whether To Step In For Han Si Hyun In &#8220;GIFT&#8221;",
       "url": "https://www.soompi.com/article/1900568wpp/kim-woo-bin-is-torn-over-whether-to-step-in-for-han-si-hyun-in-gift",
@@ -664,15 +713,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "The CD Comeback: How Gen Z and K-pop Are Driving Growth in Physical Music Sales &nbsp;&nbsp; KarloBag.eu",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUGxWRnVaSlU5NzV2TE5EYlJER0RsLTFlUWlQYWVlMndEdnRReTlUNnp2Vm5iUm91Wk00SzlaLXR4ZjYxamJRd0FjaG5aN1dwUURGaDMwXzc2aUhXQXJWTHRoQ2xiRVc2RFg5YVVBMk1sbW1zZzRUUEdoc2dzRDhoWXc4dTBBSHJrX3FLdWlMcUxCcEZQTDVCeml2TDVXM2xnemNVdGVEYWlXc0hpcUFxVmJaOE4",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUGxWRnVaSlU5NzV2TE5EYlJER0RsLTFlUWlQYWVlMndEdnRReTlUNnp2Vm5iUm91Wk00SzlaLXR4ZjYxamJRd0FjaG5aN1dwUURGaDMwXzc2aUhXQXJWTHRoQ2xiRVc2RFg5YVVBMk1sbW1zZzRUUEdoc2dzRDhoWXc4dTBBSHJrX3FLdWlMcUxCcEZQTDVCeml2TDVXM2xnemNVdGVEYWlXc0hpcUFxVmJaOE4?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "THE CD COMEBACK: HOW GEN Z AND K-POP ARE DRIVING GROWTH IN PHYSICAL MUSIC SALES",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "THE CD COMEBACK: HOW GEN Z AND K-POP ARE DRIVING GROWTH IN PHYSICAL MUSIC SALES",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -736,16 +785,41 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "\"You Can Tell Lee Soo-man's Instincts Are Still Alive\": The Comeback of K-Pop's 30-Year-Aged \"Seed Soy Sauce\" [Soup] &nbsp;&nbsp; news.sbs.co.kr",
-      "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ubWllWWRDVG4xd0RpY0R2VVNPX3JkS0dwX3dRZS1SNWhuQV9lZ3BtRGczRmtsZ1dyYU9Qby03aVVkSmZ0SXRrV2NrNTVqcTJNTDNwUk54RUZFamZmUm5xTVc5UXM1R1FJX2RkeE9B?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ubWllWWRDVG4xd0RpY0R2VVNPX3JkS0dwX3dRZS1SNWhuQV9lZ3BtRGczRmtsZ1dyYU9Qby03aVVkSmZ0SXRrV2NrNTVqcTJNTDNwUk54RUZFamZmUm5xTVc5UXM1R1FJX2RkeE9B",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "\"YOU CAN TELL LEE SOO-MAN'S INSTINCTS ARE STILL ALIVE\": THE COMEBACK OF K-POP'S 30-YEAR-AGED \"SEED…",
+        "headline": "GOOGLE NEWS",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "\"YOU CAN TELL LEE SOO-MAN'S INSTINCTS ARE STILL ALIVE\": THE COMEBACK OF K-POP'S 30-YEAR-AGED \"SEED…",
+          "Headline": "GOOGLE NEWS",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "78e70b0f495c",
+      "title": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V Teaser",
+      "url": "https://www.youtube.com/watch?v=xR-DUoiqAzQ",
+      "publishedAt": "2026-12-25T13:00:03.000Z",
+      "source": "JYP Entertainment",
+      "sourceClass": "official",
+      "confidence": "primary",
+      "sourceId": "jyp-entertainment-youtube",
+      "description": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V Teaser oftheblue 1st EP 〈out of the blue〉 ➫ 2027.01.11 6PM (KST) Pre-Save ➫ http://oftheblue.lnk.to/outoftheblue oftheblue Official YouTube ▶ https://www.youtube.com/@oblu_official oftheblue Official Website ▶ https://oftheblue.jype.com/ oftheblue Official X ▶ https://x.com/oblu_official oftheblue Official Instagram ▶ https://www.instagram.com/oftheblue_official/ oftheblue Official Facebook ▶ https://www.facebook.com/oftheblueofficial oftheblue Official TikTok ▶ https://www.tiktok.com/@oftheblue_official ⓒ 2026 JYP Entertainment. All Rights Reserved #oftheblue #out_of_the_blue #Dont_Forget_Sweet #oftheblue_DontForgetSweet",
+      "sourceSummary": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V Teaser oftheblue 1st EP 〈out of the blue〉 ➫ 2027.01.11 6PM (KST) Pre-Save ➫ http://oftheblue.lnk.to/outoftheblue oftheblue Official YouTube ▶ https://www.youtube.com/@oblu_official oftheblue Official Website ▶ https://oftheblue.jype.com/ oftheblue Official X ▶ https://x.com/oblu_official oftheblue Official Instagram ▶ https://www.instagram.com/oftheblue_official/ oftheblue Official Facebook ▶ https://www.facebook.com/oftheblueofficial oftheblue Official TikTok ▶ https://www.tiktok.com/@oftheblue_official ⓒ 2026 JYP Entertainment. All Rights Reserved #oftheblue #out_of_the_blue #Dont_Forget_Sweet #oftheblue_DontForgetSweet",
+      "articleUrl": "https://www.youtube.com/watch?v=xR-DUoiqAzQ",
+      "imageUrl": null,
+      "social": {
+        "category": "COMEBACK NEWS",
+        "headline": "OFTHEBLUE(오브더블루) “DON’T FORGET SWEET” M/V TEASER",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "COMEBACK NEWS",
+          "Headline": "OFTHEBLUE(오브더블루) “DON’T FORGET SWEET” M/V TEASER",
+          "FeatureImage": null
         },
         "canvaDesignId": null
       }
@@ -823,6 +897,31 @@
       }
     },
     {
+      "id": "28890279631c",
+      "title": "호시 (HOSHI) 'TTEOKBOKKI' Special Film",
+      "url": "https://www.youtube.com/shorts/_rqcj8sWl0s",
+      "publishedAt": "2026-12-25T09:04:12.000Z",
+      "source": "HYBE LABELS",
+      "sourceClass": "official",
+      "confidence": "primary",
+      "sourceId": "hybe-labels-youtube",
+      "description": "호시 (HOSHI) 'TTEOKBOKKI' Special Film #HOSHI #호시#SEVENTEEN #세븐틴#TTEOKBOKKI",
+      "sourceSummary": "호시 (HOSHI) 'TTEOKBOKKI' Special Film #HOSHI #호시#SEVENTEEN #세븐틴#TTEOKBOKKI",
+      "articleUrl": "https://www.youtube.com/shorts/_rqcj8sWl0s",
+      "imageUrl": null,
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "호시 (HOSHI) 'TTEOKBOKKI' SPECIAL FILM",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "호시 (HOSHI) 'TTEOKBOKKI' SPECIAL FILM",
+          "FeatureImage": null
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
       "id": "ee3686feeb66",
       "title": "Stars Celebrate Christmas On The Red Carpet At 2026 SBS Gayo Daejeon &#8211; Day 2",
       "url": "https://www.soompi.com/article/1900423wpp/stars-celebrate-christmas-on-the-red-carpet-at-2026-sbs-gayo-daejeon-day-2",
@@ -882,16 +981,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Wrap 2026: BTS carries K-pop as few keep pace &nbsp;&nbsp; Aju Press",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfRDZ4UVZmMXZTcnl6OUl1MDJUY2h0akJxVkVtYmR1MlhkN3ZJT3NSTlcyby1KeHFaRnlCRVhENGtqNEYtRS04OU1KUVFHQ3NCQ2xTQW0tcm9TeHc?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfRDZ4UVZmMXZTcnl6OUl1MDJUY2h0akJxVkVtYmR1MlhkN3ZJT3NSTlcyby1KeHFaRnlCRVhENGtqNEYtRS04OU1KUVFHQ3NCQ2xTQW0tcm9TeHc",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "WRAP 2026: BTS CARRIES K-POP AS FEW KEEP PACE",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "WRAP 2026: BTS CARRIES K-POP AS FEW KEEP PACE",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -906,16 +1005,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "ICON DROP Unveils First Teaser on Christmas Eve, Blending K-Pop and Fashion &nbsp;&nbsp; 매일경제",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1weklaM0NKODBoTVlMOE4xMkdjb0U4dnFVdVM2RzhMYVNoMXBCYnVTZkpIMXdZQkVudmlNMWNDTmtNajJUUXVfa3dSQllRdEVRT0R4QQ?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1weklaM0NKODBoTVlMOE4xMkdjb0U4dnFVdVM2RzhMYVNoMXBCYnVTZkpIMXdZQkVudmlNMWNDTmtNajJUUXVfa3dSQllRdEVRT0R4QQ",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "ICON DROP UNVEILS FIRST TEASER ON CHRISTMAS EVE, BLENDING K-POP AND FASHION",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "ICON DROP UNVEILS FIRST TEASER ON CHRISTMAS EVE, BLENDING K-POP AND FASHION",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -954,16 +1053,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "MISAMO teases their comeback with “Made Me Singular” and launches their official fanclub. : TWICE &nbsp;&nbsp; Complex",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EX0lFYzNaQUZQMlJmVmFibEFEaUJ6bUE5bDRWcFZZTTlQVy1Cb1JEbjVvcDN6R3RKMG9INWZXamhoTDhjdkVzMm1vZ0FfX21pR2JaZlA5NUw1aGQtSThkamxpRnFveVFVWHc?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EX0lFYzNaQUZQMlJmVmFibEFEaUJ6bUE5bDRWcFZZTTlQVy1Cb1JEbjVvcDN6R3RKMG9INWZXamhoTDhjdkVzMm1vZ0FfX21pR2JaZlA5NUw1aGQtSThkamxpRnFveVFVWHc",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "MISAMO TEASES THEIR COMEBACK WITH “MADE ME SINGULAR” AND LAUNCHES THEIR OFFICIAL FANCLUB.: TWICE",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "MISAMO TEASES THEIR COMEBACK WITH “MADE ME SINGULAR” AND LAUNCHES THEIR OFFICIAL FANCLUB.: TWICE",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1002,16 +1101,16 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-pop singer Ailee and 'Single's Inferno' star Choi Si-hun divorce 20 months after wedding &nbsp;&nbsp; VnExpress International",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWXo0ZjcxNWtOSEVUbFduZDdSMS1jalAyZi1XREV0RUcwcVUzcVRhOEJlWnNOTXpiNFhfM2UtelBZNGlDU0tIWlBVcGRXbEt1UXlwdHNwV29UMHJ1SU1MWmxNaEZzU1ZhSUNmSWgtaG1HSUVNYVNBLUZzTHRhRnBVTC1HNmRfU05Mb0Z3cUp6SE14a2FZOHR2YXBZU0pjOWF2S1BYWkMyalc2djVKOWsxVWdqXzJjT0NwbVdoTUJuNS1INVpJaGxlNDV5THh5V1laZ3dQV0EtcG5mbHpmVHQxbQ?oc=5",
-      "imageUrl": null,
+      "articleUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWXo0ZjcxNWtOSEVUbFduZDdSMS1jalAyZi1XREV0RUcwcVUzcVRhOEJlWnNOTXpiNFhfM2UtelBZNGlDU0tIWlBVcGRXbEt1UXlwdHNwV29UMHJ1SU1MWmxNaEZzU1ZhSUNmSWgtaG1HSUVNYVNBLUZzTHRhRnBVTC1HNmRfU05Mb0Z3cUp6SE14a2FZOHR2YXBZU0pjOWF2S1BYWkMyalc2djVKOWsxVWdqXzJjT0NwbVdoTUJuNS1INVpJaGxlNDV5THh5V1laZ3dQV0EtcG5mbHpmVHQxbQ",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "K-POP SINGER AILEE AND 'SINGLE'S INFERNO' STAR CHOI SI-HUN DIVORCE 20 MONTHS AFTER WEDDING",
+        "headline": "GOOGLE NEWS",
         "status": "needs_image",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "K-POP SINGER AILEE AND 'SINGLE'S INFERNO' STAR CHOI SI-HUN DIVORCE 20 MONTHS AFTER WEDDING",
-          "FeatureImage": null
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1026,15 +1125,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "Stray Kids’ Lee Know sets solo album release date &nbsp;&nbsp; The Korea Herald",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EQ3VReS1Mbkg0Z2EzeGItTmp5NmNyWDFCamktQ1A0Vnd0QjRMVHpkb2FsbDNfUG83LWxVSG5xUkNMdGdUeUltekFDWHM1WF9JX2ZvQkxSZw",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EQ3VReS1Mbkg0Z2EzeGItTmp5NmNyWDFCamktQ1A0Vnd0QjRMVHpkb2FsbDNfUG83LWxVSG5xUkNMdGdUeUltekFDWHM1WF9JX2ZvQkxSZw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "STRAY KIDS’ LEE KNOW SETS SOLO ALBUM RELEASE DATE",
         "status": "pending_review",
         "canvaFields": {
           "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "STRAY KIDS’ LEE KNOW SETS SOLO ALBUM RELEASE DATE",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
@@ -1083,6 +1182,56 @@
         "canvaFields": {
           "Category": "COMEBACK NEWS",
           "Headline": "THE TOP K-POP ALBUMS OF 2026: FULL ALBUMS",
+          "FeatureImage": null
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "58b1deacfcbe",
+      "title": "Lee Know \"KNOW\" Trailer",
+      "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
+      "publishedAt": "2026-12-22T15:00:02.000Z",
+      "source": "JYP Entertainment",
+      "sourceClass": "official",
+      "confidence": "primary",
+      "sourceId": "jyp-entertainment-youtube",
+      "description": "리노 (Lee Know) \"KNOW\" Trailer Listen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽 http://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 Stray Kids \"SKZ-REPLAY 2026 Pt.2\" iTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic Spotify: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/Spotify Stray Kids Official YouTube: https://www.youtube.com/c/StrayKids Stray Kids Official Twitter: https://twitter.com/Stray_Kids Stray Kids Official Instagram: https://www.instagram.com/realstraykids/ Stray Kids Official TikTok: https://www.tiktok.com/@jypestraykids Stray Kids Official Facebook: https://www.facebook.com/JYPEStrayKids/ Stray Kids Official Threads: https://www.threads.com/@realstraykids Stray Kids Official FANS (Android) https://play.google.com/store/apps/details?id=com.jype.fans Stray Kids Official FANS (iOS) https://apps.apple.com/app/fans-for-fans-artists/id6474999628 #StrayKids #스트레이키즈 #리노 #LeeKnow #KNOW #YouMakeStrayKidsStay Copyrights 2026 ⓒ JYP Entertainment. All Rights Reserved.",
+      "sourceSummary": "리노 (Lee Know) \"KNOW\" Trailer Listen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽 http://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 Stray Kids \"SKZ-REPLAY 2026 Pt.2\" iTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic Spotify: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/Spotify Stray Kids Official YouTube: https://www.youtube.com/c/StrayKids Stray Kids Official Twitter: https://twitter.com/Stray_Kids Stray Kids Official Instagram: https://www.instagram.com/realstraykids/ Stray Kids Official TikTok: https://www.tiktok.com/@jypestraykids Stray Kids Official Facebook: https://www.facebook.com/JYPEStrayKids/ Stray Kids Official Threads: https://www.threads.com/@realstraykids Stray Kids Official FANS (Android) https://play.google.com/store/apps/details?id=com.jype.fans Stray Kids Official FANS (iOS) https://apps.apple.com/app/fans-for-fans-artists/id6474999628 #StrayKids #스트레이키즈 #리노 #LeeKnow #KNOW #YouMakeStrayKidsStay Copyrights 2026 ⓒ JYP Entertainment. All Rights Reserved.",
+      "articleUrl": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
+      "imageUrl": null,
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "LEE KNOW \"KNOW\" TRAILER",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "LEE KNOW \"KNOW\" TRAILER",
+          "FeatureImage": null
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "890f57ce3624",
+      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+      "url": "https://www.youtube.com/shorts/yG5yerBT-l0",
+      "publishedAt": "2026-12-22T13:00:21.000Z",
+      "source": "HYBE LABELS",
+      "sourceClass": "official",
+      "confidence": "primary",
+      "sourceId": "hybe-labels-youtube",
+      "description": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film Executive Producer Kim Taeho Director hyunsukhyun (@thirdeyevideo @filmbausch) ⓒ BELIFT LAB Inc. All Rights Reserved Connect with ILLIT ILLIT Weverse: https://www.weverse.io/illit Official YouTube: https://www.youtube.com/@ILLIT_official Official X (Twitter): https://x.com/ILLIT_official Member X (Twitter): https://x.com/ILLIT_twt TikTok: https://www.tiktok.com/@illit_official Instagram: https://www.instagram.com/ILLIT_official Facebook: https://www.facebook.com/ILLIT.beliftlab Weibo: https://www.weibo.com/n/ILLIT_BELIFTLAB BILIBILI: https://space.bilibili.com/3546608109095338 Douyin: https://v.douyin.com/ikgST6Sw/ Japan X (Twitter): https://x.com/ILLITjpofficial #ILLIT #아일릿 #ILLIT_Pop",
+      "sourceSummary": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film Executive Producer Kim Taeho Director hyunsukhyun (@thirdeyevideo @filmbausch) ⓒ BELIFT LAB Inc. All Rights Reserved Connect with ILLIT ILLIT Weverse: https://www.weverse.io/illit Official YouTube: https://www.youtube.com/@ILLIT_official Official X (Twitter): https://x.com/ILLIT_official Member X (Twitter): https://x.com/ILLIT_twt TikTok: https://www.tiktok.com/@illit_official Instagram: https://www.instagram.com/ILLIT_official Facebook: https://www.facebook.com/ILLIT.beliftlab Weibo: https://www.weibo.com/n/ILLIT_BELIFTLAB BILIBILI: https://space.bilibili.com/3546608109095338 Douyin: https://v.douyin.com/ikgST6Sw/ Japan X (Twitter): https://x.com/ILLITjpofficial #ILLIT #아일릿 #ILLIT_Pop",
+      "articleUrl": "https://www.youtube.com/shorts/yG5yerBT-l0",
+      "imageUrl": null,
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "ILLIT (아일릿) 'POP (HOLIDAY VER.)' SPECIAL FILM",
+        "status": "needs_image",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "ILLIT (아일릿) 'POP (HOLIDAY VER.)' SPECIAL FILM",
           "FeatureImage": null
         },
         "canvaDesignId": null

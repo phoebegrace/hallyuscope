@@ -1,8 +1,69 @@
 {
-  "updatedAt": "2026-12-29T05:01:38.385Z",
+  "updatedAt": "2026-12-29T06:02:19.220Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "728f98a54110",
+      "createdAt": "2026-12-29T06:02:17.664Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T06:02:17.664Z",
+      "sourcePublishedAt": "2026-12-29T05:56:30.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "hanteo-music-awards-2026-names-first-six-artists-for-january-ceremony",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Hanteo Music Awards 2026 Announces 1st Lineup",
+        "url": "https://www.soompi.com/article/1901086wpp/hanteo-music-awards-2026-announces-1st-lineup"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901086wpp/hanteo-music-awards-2026-announces-1st-lineup",
+          "chars": 994,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the main event on the opening day of H-CON 2027, a global K-culture convention",
+          "a national research and development project commissioned by South Korea's Ministry of Culture, Sports and Tourism",
+          "The system will be applied to Hanteo Global's real-time data across physical albums, digital music, online portals, social media and authentication records."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T06:02:17.663Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/728f98a54110.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29131752/hanteo-music-awards-2026-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "Hanteo Music Awards 2026 Names First Six Artists for January Ceremony",
+      "dek": "RESCENE, BESTie, xikers, Young Tak, tripleS and CLOSE YOUR EYES are set to attend the ceremony at KINTEX.",
+      "body": [
+        "Hanteo Music Awards 2026 has announced its first artist lineup, with six acts set to attend the ceremony on January 29, 2027.",
+        "The lineup unveiled on December 29 includes RESCENE, BESTie, xikers, Young Tak, tripleS and CLOSE YOUR EYES. The artists represent a mix of generations and musical genres, according to Soompi.",
+        "The awards will be held at KINTEX as the main event on the opening day of H-CON 2027, a global K-culture convention.",
+        "The ceremony will also introduce a verification system based on the Korea Culture Performance Index, or KCPI. The index is a national research and development project commissioned by South Korea's Ministry of Culture, Sports and Tourism.",
+        "The system will be applied to Hanteo Global's real-time data across physical albums, digital music, online portals, social media and authentication records."
+      ],
+      "socialCaption": "Six acts have joined the first Hanteo Music Awards 2026 lineup. Read on HallyuScope for the full list and ceremony details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#HanteoMusicAwards",
+        "#RESCENE",
+        "#xikers",
+        "#tripleS"
+      ],
+      "seoDescription": "Hanteo Music Awards 2026 has named its first six artists, including xikers and tripleS. The ceremony will take place at KINTEX in January 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "3acdbc76b6d8",
       "createdAt": "2026-12-29T03:01:14.501Z",
