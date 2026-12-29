@@ -1,8 +1,78 @@
 {
-  "updatedAt": "2026-12-29T07:02:04.495Z",
+  "updatedAt": "2026-12-29T08:02:01.206Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "8697b4b0a723",
+      "createdAt": "2026-12-29T08:01:59.624Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T08:01:59.624Z",
+      "sourcePublishedAt": "2026-12-29T07:25:25.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-and-kim-seon-ho-s-vampire-hunter-past-emerges-in-portraits-of-delusion-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Suzy And Kim Seon Ho Were Once Members Of A Secret Vampire Hunter Group In New Drama &#8220;Portraits Of Delusion&#8221;",
+        "url": "https://www.soompi.com/article/1901174wpp/suzy-and-kim-seon-ho-were-once-members-of-a-secret-vampire-hunter-group-in-new-drama-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901174wpp/suzy-and-kim-seon-ho-were-once-members-of-a-secret-vampire-hunter-group-in-new-drama-portraits-of-delusion",
+          "chars": 2385,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/408/0000332754",
+          "chars": 1384,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a secret group that hunts vampires"
+        ],
+        "missingKeyFacts": [
+          "The stills show Song Jeong Hwa's transformation into a vampire.",
+          "The series is directed by Han Jae Rim."
+        ],
+        "checkedAt": "2026-12-29T08:01:59.622Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/8697b4b0a723.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29160129/portraits-of-delusion-0.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Suzy and Kim Seon Ho's Vampire Hunter Past Emerges in Portraits of Delusion Stills",
+      "dek": "New images from the Disney+ drama reveal a portrait commission and a shared history inside a secret vampire hunting group.",
+      "body": [
+        "Suzy and Kim Seon Ho share a connection that stretches across decades in new stills from Disney+'s upcoming vampire mystery drama \"Portraits of Delusion.\"",
+        "Based on a webtoon, the series is set in 1935 Gyeongseong. Kim plays Yun Iho, an artist hired to paint Song Jeong Hwa, played by Suzy. She has stayed out of public view for more than 50 years, attracting rumors that deepen as the painter approaches her secrets.",
+        "One newly released image shows Yun Iho painting Jeong Hwa by a lakeshore. Their tender gazes suggest a relationship growing closer after a wary first meeting, Soompi reported.",
+        "Other stills look back 50 years to Jeong Hwa's time at the hideout of Kyodan, a secret group that hunts vampires. There, she spends time with Cheon Jinlin, another character played by Kim. He teaches her to handle a rifle in one scene, while another shows her lying face down as he reads in a library.",
+        "Cheon Jinlin also appears at the center of a gathering of Kyodan hunters, offering a glimpse of his role as a leader. The images contrast Jeong Hwa's earlier, lighter days with her mysterious presence at Nammun Hotel.",
+        "The cast also includes Kim Young Kwang as K, a pure-blooded vampire, and Choi Hyun Wook as Woon Hak, a young hunter from Jangha. Lee Ju Yeon plays Ok Soon, who hunts a yaksha with her father Bayarma, played by Heo Joon Ho.",
+        "\"Portraits of Delusion\" premieres January 6, 2027, on Disney+."
+      ],
+      "socialCaption": "Suzy and Kim Seon Ho's characters share a mysterious past in Portraits of Delusion. Read about the new stills on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Suzy",
+        "#KimSeonHo",
+        "#PortraitsOfDelusion",
+        "#ChoiHyunWook"
+      ],
+      "seoDescription": "New Portraits of Delusion stills reveal Suzy and Kim Seon Ho's vampire hunting past ahead of the Disney+ drama's January 2027 premiere.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "3f92d8b918d1",
       "createdAt": "2026-12-29T07:02:04.019Z",
