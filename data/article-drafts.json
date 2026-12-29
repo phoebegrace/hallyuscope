@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-29T16:01:50.511Z",
+  "updatedAt": "2026-12-29T17:01:13.608Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "481fbc49fb7a",
+      "createdAt": "2026-12-29T17:01:12.799Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T17:01:12.799Z",
+      "sourcePublishedAt": "2026-12-29T16:47:36.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jyp-apologizes-after-stray-kids-supporters-account-reposts-false-hyunjin-claim",
+      "source": {
+        "publisher": "Soompi",
+        "title": "JYP Apologizes For And Clarifies Stray Kids Supporters Account Incident",
+        "url": "https://www.soompi.com/article/1901345wpp/jyp-apologizes-for-and-clarifies-stray-kids-supporters-account-incident"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901345wpp/jyp-apologizes-for-and-clarifies-stray-kids-supporters-account-incident",
+          "chars": 2873,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "the malicious spread of false information targeting the artist in connection with the incident"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T17:01:12.797Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/481fbc49fb7a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30014413/Stray-Kids-2.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "JYP Apologizes After Stray Kids Supporters Account Reposts False Hyunjin Claim",
+      "dek": "The agency says a third party may have accessed the official account and that it plans to pursue legal action.",
+      "body": [
+        "JYP Entertainment has apologized after its official Stray Kids Supporters account on X reposted a fan account's false claim that Hyunjin was stepping away from group activities.",
+        "The repost appeared on December 29, Korean time, and was deleted shortly afterward, according to Soompi. The claim was part of a prank post, but its appearance on the staff-run account drew criticism from fans.",
+        "In a statement later that day, JYP said it identified the repost at approximately 12:40 a.m. on December 29. The company said it removed the post and secured the account by updating access permissions and security settings.",
+        "JYP said an internal investigation found that access records from the time did not match those of the account administrator or other internal personnel. The agency said it believes a third party may have gained unauthorized access and intends to take legal action.",
+        "The company also said it would strengthen security across its official social media accounts, including X, and pursue civil and criminal action if those responsible are identified. It added that it would take legal action over the malicious spread of false information targeting the artist in connection with the incident.",
+        "JYP apologized to fans and the artist for the concern and distress caused."
+      ],
+      "socialCaption": "JYP has addressed a false Hyunjin claim reposted by the official Stray Kids Supporters account. Read the agency's response on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#StrayKids",
+        "#Hyunjin",
+        "#JYPEntertainment",
+        "#STAY"
+      ],
+      "seoDescription": "JYP Entertainment apologizes after the Stray Kids Supporters account reposted a false claim about Hyunjin, citing possible unauthorized access.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "03231292972e",
       "createdAt": "2026-12-29T11:01:18.146Z",
