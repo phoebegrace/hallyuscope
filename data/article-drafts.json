@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-29T06:02:19.220Z",
+  "updatedAt": "2026-12-29T07:02:04.495Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "3f92d8b918d1",
+      "createdAt": "2026-12-29T07:02:04.019Z",
+      "status": "published",
+      "publishedAt": "2026-12-29T07:02:04.019Z",
+      "sourcePublishedAt": "2026-12-29T06:36:29.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "class-y-triples-and-the-wind-members-graduate-from-hanlim-arts-school",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Stars Graduate From Hanlim Arts School",
+        "url": "https://www.soompi.com/article/1900990wpp/stars-graduate-from-hanlim-arts-school-4"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900990wpp/stars-graduate-from-hanlim-arts-school-4",
+          "chars": 904,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-29T07:02:04.018Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/3f92d8b918d1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/29150517/hanlim-1-.png",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "CLASS:y, tripleS and The Wind members graduate from Hanlim Arts School",
+      "dek": "Boeun, Riwon, Kwak YeonJi and An Chanwon were among the stars who graduated at Hanlim Arts School's December 29 ceremony.",
+      "body": [
+        "Several K-pop performers marked a school milestone as Hanlim Arts School held its graduation ceremony on December 29. The graduating class included members of CLASS:y, tripleS, The Wind and FANTASY BOYS, Soompi reported.",
+        "CLASS:y members Boeun and Riwon were among the graduates, alongside tripleS's Kwak YeonJi and The Wind's An Chanwon. An was joined by his fellow The Wind members for photos and videos celebrating the occasion.",
+        "TNAGR's Sihwan also graduated and appeared with his group members in material shared to celebrate the day. FANTASY BOYS' Oh Hyeon Tae and LNGSHOT's Woojin were among the other graduating performers.",
+        "The class also included A2O LITE's Young, idntt members Kwak GiWoong, Lee JooHeon and Choi GyeongBeen, and IDID members Baek Jun Hyuk and Jeong Semin.",
+        "H//PE Princess's Doi, ChoCo1's Yechan, HITGS' Seojin and Jung Seo Joo were also among the stars graduating from the arts high school."
+      ],
+      "socialCaption": "CLASS:y, tripleS and The Wind members are among Hanlim Arts School's latest graduates. Read the full list on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CLASSy",
+        "#tripleS",
+        "#TheWind",
+        "#HanlimArtsSchool"
+      ],
+      "seoDescription": "CLASS:y members Boeun and Riwon, tripleS's Kwak YeonJi and The Wind's An Chanwon were among the stars graduating from Hanlim Arts School.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "728f98a54110",
       "createdAt": "2026-12-29T06:02:17.664Z",
