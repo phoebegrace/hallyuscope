@@ -67,7 +67,7 @@
   function renderGrid() {
     const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Manila'}).format(new Date());
     const sorted = [...events].filter(e=>e.date>=today).sort((a, b) => String(a.date).localeCompare(String(b.date)));
-    if (countEl) countEl.textContent = events.length + ' shows';
+    if (countEl) countEl.textContent = sorted.length + ' shows';
     // Event list as structured data, so search engines can read every show.
     try{
       let ld=document.getElementById('concertListLd');
@@ -146,14 +146,18 @@
 
   // "In the news": Philippine show reports from the news feed that are not on
   // the calendar yet. Headlines only, each linked to its source.
+  // Old stories that news sites re-dated (letters and digits only, lowercase).
+  const HIDDEN_REPORTS = ['seoingukreturnstomanilaforheartcookie']; // from 2025
   function renderReported() {
     const box = document.getElementById('concertReported');
     const ul = document.getElementById('concertReportedList');
     if (!box || !ul) return;
     const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-    const today = new Date().toISOString().slice(0, 10);
+    // Shows from the last 30 days count as known too, so their old
+    // announcements don't come back as news.
+    const since = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
     const known = [];
-    events.filter(e => e.date >= today).forEach(e => {
+    events.filter(e => e.date >= since).forEach(e => {
       const a = String(e.artist || '');
       [a.replace(/\(.*?\)/g, ''), (a.match(/\((.*?)\)/) || [])[1]].forEach(n => { n = norm(n); if (n.length >= 2) known.push(n); });
     });
@@ -161,15 +165,16 @@
       .then(r => r.ok ? r.json() : Promise.reject())
       .then(data => {
         const cutoff = Date.now() - 21 * 864e5;
-        const seen = new Set();
+        const seen = [];
         const rows = (data.items || []).filter(x => {
           if (!x.upcoming || !x.title || !/^https?:\/\//.test(x.url || '')) return false;
           if ((Date.parse(x.publishedAt || 0) || 0) < cutoff) return false;
           const t = norm(x.title), a = norm(x.artist);
           if (known.some(k => (a && a === k) || t.includes(k))) return false;
-          const key = a || t.slice(0, 40);
-          if (seen.has(key)) return false;
-          seen.add(key);
+          if (HIDDEN_REPORTS.some(h => t.includes(h))) return false;
+          // Same artist again, even when spelled or tagged differently.
+          if (seen.some(p => (p.a && t.includes(p.a)) || (a && p.t.includes(a)) || p.t.slice(0, 40) === t.slice(0, 40))) return false;
+          seen.push({ a, t });
           return true;
         }).slice(0, 6);
         if (!rows.length) return;
