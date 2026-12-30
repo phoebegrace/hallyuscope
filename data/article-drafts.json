@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-30T01:32:07.657Z",
+  "updatedAt": "2026-12-30T01:54:31.031Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "44600a8de900",
+      "createdAt": "2026-12-30T01:54:30.536Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T01:54:30.536Z",
+      "sourcePublishedAt": "2026-12-30T01:35:16.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "chen-baekhyun-and-xiumin-to-leave-exo-as-sm-contracts-expire",
+      "source": {
+        "publisher": "Soompi",
+        "title": "SM Entertainment Officially Announces Chen, Baekhyun, And Xiumin’s Departure From EXO",
+        "url": "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo",
+          "chars": 1368,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-30T01:54:30.535Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/44600a8de900.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30102955/exo-cbx.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Chen, Baekhyun and Xiumin to Leave EXO as SM Contracts Expire",
+      "dek": "SM Entertainment says the three artists' contracts will end on January 7, 2027, after which they will no longer be EXO members.",
+      "body": [
+        "Chen, Baekhyun and Xiumin will leave EXO when their contracts with SM Entertainment expire, the agency announced in a December 30 statement, according to Soompi.",
+        "SM said the three artists' exclusive contracts and an agreement dated June 18, 2023, will end on January 7, 2027. From the following day, they will no longer hold their status as members of EXO, the company said.",
+        "The announcement also addresses the artists' use of material associated with EXO and their unit, EXO-CBX. SM said the three will no longer be able to use the groups' names, logos and images, or related content to which the company holds rights. That content includes music and videos by EXO and the three artists.",
+        "The agency said the change in usage permissions was a result of the existing contracts ending, rather than a separate action by the company.",
+        "In its statement, SM thanked the members who have supported EXO through various circumstances. The company also said it would continue supporting EXO's members as they share music and performances with fans."
+      ],
+      "socialCaption": "Chen, Baekhyun and Xiumin will leave EXO after their SM contracts expire. Read HallyuScope for the agency's announcement and timeline.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXO",
+        "#Chen",
+        "#Baekhyun",
+        "#Xiumin"
+      ],
+      "seoDescription": "SM Entertainment says Chen, Baekhyun and Xiumin will leave EXO in January 2027 as their contracts and permissions to use group content expire.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "2498e86f2a5a",
       "createdAt": "2026-12-30T01:32:07.009Z",
