@@ -1,8 +1,136 @@
 {
-  "updatedAt": "2026-12-30T08:02:06.563Z",
+  "updatedAt": "2026-12-30T09:02:29.262Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "4660a1a2e73f",
+      "createdAt": "2026-12-30T09:02:16.775Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T09:02:16.775Z",
+      "sourcePublishedAt": "2026-12-30T08:15:52.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-yoon-goes-undercover-at-high-school-in-action-comedy-teen-cop",
+      "source": {
+        "publisher": "Soompi",
+        "title": "3 Reasons To Anticipate Kim Hye Yoon And Yoon Kyung Ho’s Upcoming Film “Teen Cop”",
+        "url": "https://www.soompi.com/article/1901481wpp/3-reasons-to-anticipate-kim-hye-yoon-and-yoon-kyung-hos-upcoming-film-teen-cop"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901481wpp/3-reasons-to-anticipate-kim-hye-yoon-and-yoon-kyung-hos-upcoming-film-teen-cop",
+          "chars": 2960,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/movie/article/465/0000022003",
+          "chars": 1274,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a detective who looks much younger than her age",
+          "goes undercover at a high school to find clues for a case",
+          "through an earpiece from inside a vehicle"
+        ],
+        "missingKeyFacts": [
+          "The film is directed by Yang Jun Ho."
+        ],
+        "checkedAt": "2026-12-30T09:02:16.774Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4660a1a2e73f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30131357/teen-cop-7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Hye Yoon Goes Undercover at High School in Action Comedy 'Teen Cop'",
+      "dek": "Kim Hye Yoon plays a detective posing as a student, while Yoon Kyung Ho takes on the role of a teenager drawn into an investigation.",
+      "body": [
+        "Kim Hye Yoon and Yoon Kyung Ho are teaming up for the comedy-action film “Teen Cop,” which will open in theaters on January 13, 2027.",
+        "As Soompi reported, the film pairs a detective who looks much younger than her age with a high school student whose appearance makes him look older. Despite initial assumptions following the casting announcement, the story is not a body-swap comedy.",
+        "Kim plays Hee Yeon, a detective who goes undercover at a high school to find clues for a case. Yoon plays Kyu Jin, a student who transfers to the school on the same day. Their strengths turn out to be unexpected: Hee Yeon excels in mock exams, while Kyu Jin finds investigating more interesting than studying.",
+        "Kyu Jin also becomes involved with Narcotics Investigation Team 2, whose members mistake him for a National Intelligence Service agent. He works in the field while the team guides him through an earpiece from inside a vehicle.",
+        "Alongside the comedy, “Teen Cop” features action scenes in settings including gambling dens, restaurants and offices. Teasers released ahead of the film have offered glimpses of those sequences."
+      ],
+      "socialCaption": "Kim Hye Yoon is going undercover in 'Teen Cop,' while Yoon Kyung Ho plays a student with a knack for investigating. Read on HallyuScope for their characters' unusual partnership.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#KimHyeYoon",
+        "#YoonKyungHo",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "Kim Hye Yoon and Yoon Kyung Ho star in 'Teen Cop,' a Korean action comedy about an undercover detective and a student who joins an investigation.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "0039841dd9e7",
+      "createdAt": "2026-12-30T09:02:28.760Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T09:02:28.760Z",
+      "sourcePublishedAt": "2026-12-30T07:20:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "chen-baekhyun-and-xiumin-to-leave-exo-as-sm-contracts-expire-2",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Chen, Baekhyun, Xiumin to officially leave EXO in January 2027",
+        "url": "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo",
+          "chars": 1368,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "including music and videos by EXO and the three members"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-30T09:02:28.759Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0039841dd9e7.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Chen, Baekhyun and Xiumin to Leave EXO as SM Contracts Expire",
+      "dek": "SM Entertainment says the three artists will no longer be EXO members from January 8, 2027, when their contractual permissions to use group-related material also end.",
+      "body": [
+        "Chen, Baekhyun and Xiumin will leave EXO and SM Entertainment when their exclusive contracts expire, the agency announced on December 30.",
+        "In its statement, reported by Soompi, SM said the contracts and an agreement dated June 18, 2023, will end on January 7, 2027. The three artists will no longer hold their status as EXO members from January 8.",
+        "SM said the expiration will also end the artists' permission to use the names, logos and images associated with EXO and its unit EXO-CBX. According to the agency, the change extends to related content for which SM holds rights, including music and videos by EXO and the three members.",
+        "The agency said the restrictions are a consequence of existing permissions ending with the contracts, rather than a separate action by the company.",
+        "SM thanked the members who have continued to protect EXO and said it would keep supporting the group's members as they bring music and performances to fans."
+      ],
+      "socialCaption": "Chen, Baekhyun and Xiumin are set to leave EXO. Read HallyuScope for what SM said about their contracts and group-related rights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXO",
+        "#Chen",
+        "#Baekhyun",
+        "#Xiumin"
+      ],
+      "seoDescription": "SM Entertainment says Chen, Baekhyun and Xiumin will leave EXO in January 2027 as their contracts and permissions to use group material expire.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "78696f1002b8",
       "createdAt": "2026-12-30T08:01:49.893Z",
