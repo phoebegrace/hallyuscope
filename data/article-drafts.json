@@ -1,8 +1,143 @@
 {
-  "updatedAt": "2026-12-30T07:02:34.230Z",
+  "updatedAt": "2026-12-30T08:02:06.563Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "78696f1002b8",
+      "createdAt": "2026-12-30T08:01:49.893Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T08:01:49.893Z",
+      "sourcePublishedAt": "2026-12-30T07:50:30.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-watches-over-oh-ye-ju-in-new-excitatio-poster",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Jun Hyuk Takes Notice Of Oh Ye Ju’s Unusual Behavior In New Drama “EXCITATIO” Poster",
+        "url": "https://www.soompi.com/article/1901456wpp/lee-jun-hyuk-takes-notice-of-oh-ye-jus-unusual-behavior-in-new-drama-excitatio-poster"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901456wpp/lee-jun-hyuk-takes-notice-of-oh-ye-jus-unusual-behavior-in-new-drama-excitatio-poster",
+          "chars": 2019,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/076/0004479485",
+          "chars": 1358,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a secretive exorcist newly appointed as the spiritual adviser at Sungryeong High School"
+        ],
+        "missingKeyFacts": [
+          "EXCITATIO marks Lee Jun Hyuk’s first role as an exorcist priest."
+        ],
+        "checkedAt": "2026-12-30T08:01:49.892Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/78696f1002b8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30121859/excitatio_ac5c6f.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Lee Jun Hyuk Watches Over Oh Ye Ju in New EXCITATIO Poster",
+      "dek": "The upcoming SBS drama brings an exorcist priest and an ambitious transfer student together in a supernatural story set against Korea's college entrance exam system.",
+      "body": [
+        "Lee Jun Hyuk and Oh Ye Ju face danger at school in the new main poster for SBS drama “EXCITATIO,” which premieres on January 15, 2027.",
+        "Set amid the pressure of Korea's college entrance exams, the drama follows students who are drawn to a stimulant said to improve their grades. As they become targets of evil spirits and students begin to die, an exorcist priest puts his own soul at risk to save them.",
+        "Lee plays Father Antonio, a secretive exorcist newly appointed as the spiritual adviser at Sungryeong High School. Oh plays Gong Ha Rang, a transfer student who has moved to Seoul alone with the goal of entering a prestigious medical school. The prospect of better grades tempts her, leading to an unexpected change.",
+        "In the poster, Ha Rang climbs a staircase with a cold expression as Antonio follows and watches her. Their opposing aims set up the tension between them: Ha Rang is prepared to do whatever it takes to raise her grades, while Antonio is determined to save her.",
+        "Below them, a school hallway is strewn with exam papers, overturned chairs and broken holy water containers. Pink pills stand out among the debris beneath a cross-shaped beam of light.",
+        "“EXCITATIO” premieres at 9:50 p.m. KST on SBS."
+      ],
+      "socialCaption": "Lee Jun Hyuk and Oh Ye Ju enter a school shadowed by supernatural danger. Read more about the new EXCITATIO poster on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXCITATIO",
+        "#LeeJunHyuk",
+        "#OhYeJu",
+        "#SBSDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk and Oh Ye Ju appear in a new poster for SBS drama EXCITATIO, a supernatural story set amid Korea's college entrance exam pressures.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "90680eee43f8",
+      "createdAt": "2026-12-30T08:02:05.711Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T08:02:05.711Z",
+      "sourcePublishedAt": "2026-12-30T07:20:10.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jeon-somi-and-joo-jong-hyuk-join-tvn-show-taking-over-family-businesses",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Jeon Somi, Joo Jong Hyuk, And More To Take Over Their Parents’ Businesses In New Variety Show",
+        "url": "https://www.soompi.com/article/1901525wpp/jeon-somi-joo-jong-hyuk-and-more-to-take-over-their-parents-businesses-in-new-variety-show"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901525wpp/jeon-somi-joo-jong-hyuk-and-more-to-take-over-their-parents-businesses-in-new-variety-show",
+          "chars": 3068,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/009/0005783950",
+          "chars": 1313,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "Kim Min Jong will manage employees and serve customers for the first time. The source says it is his first time fully taking on his father's responsibilities, not necessarily his first time performing those individual tasks."
+        ],
+        "copiedPhrases": [
+          "including managing employees and serving customers"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-30T08:02:05.710Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/90680eee43f8.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30162000/jeon-somi-joo-jong-hyuk-kim-min-kyoung-kim-min-jong.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Jeon Somi and Joo Jong Hyuk Join tvN Show Taking Over Family Businesses",
+      "dek": "The singer and actor will join comedian Kim Min Kyoung and judoka Kim Min Jong in giving their parents five days away from work.",
+      "body": [
+        "Jeon Somi, Joo Jong Hyuk, Kim Min Kyoung and Kim Min Jong will step into their parents' workplaces for tvN's upcoming variety show \"Passionate Substitute Boss,\" Soompi reports.",
+        "The show, whose English title is a literal translation, follows the four participants as they take charge of family businesses while their parents get a five-day vacation. It is scheduled to premiere in the first half of 2027.",
+        "Somi will help run her parents' salmon specialty restaurant, following her experience cooking, serving and assisting customers on the variety show \"Street Food Bikers.\" Actor Joo will become a first-time director at the taekwondo academy his parents have operated for 37 years. He holds a fourth-dan rank in the martial art.",
+        "Comedian Kim Min Kyoung will take over the chueotang, or loach soup, restaurant run by her mother and older sister for 27 years. Judo athlete Kim Min Jong will head to his family's butcher shop, which has been operated across three generations. Although he helped there as a child, he will take on responsibilities including managing employees and serving customers for the first time.",
+        "Producing director Kwak Cheong Ah said the show grew from a question about what children might learn by experiencing the work their parents have done throughout their lives. Through the five-day stints, she hopes to show families understanding one another better and growing closer."
+      ],
+      "socialCaption": "Jeon Somi and Joo Jong Hyuk are joining a new tvN variety show. Read on HallyuScope to see which family businesses the cast will take over.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#JeonSomi",
+        "#JooJongHyuk",
+        "#KimMinKyoung",
+        "#KimMinJong"
+      ],
+      "seoDescription": "Jeon Somi, Joo Jong Hyuk and more will take over family businesses in tvN's new variety show, giving their parents five days off work.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "bb2604f6d888",
       "createdAt": "2026-12-30T07:02:07.263Z",
