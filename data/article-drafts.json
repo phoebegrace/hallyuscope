@@ -1,8 +1,206 @@
 {
-  "updatedAt": "2026-12-30T06:01:51.140Z",
+  "updatedAt": "2026-12-30T07:02:34.230Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "bb2604f6d888",
+      "createdAt": "2026-12-30T07:02:07.263Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T07:02:07.263Z",
+      "sourcePublishedAt": "2026-12-30T06:28:53.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-hye-yoon-and-yoon-kyung-ho-swap-expectations-in-new-teen-cop-teasers",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Hye Yoon, Yoon Kyung Ho, Yoo Su Bin, And Lee Seo Hwan Introduce Their Characters In “Teen Cop” Teasers",
+        "url": "https://www.soompi.com/article/1901499wpp/watch-kim-hye-yoon-yoon-kyung-ho-yoo-su-bin-and-lee-seo-hwan-introduce-their-characters-in-teen-cop-teasers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901499wpp/watch-kim-hye-yoon-yoon-kyung-ho-yoo-su-bin-and-lee-seo-hwan-introduce-their-characters-in-teen-cop-teasers",
+          "chars": 2540,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/437/0000527975",
+          "chars": 821,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a detective who looks much younger than her age, and Yoon as Kyu Jin, a high school student who has always looked older than his years"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-30T07:02:07.262Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/bb2604f6d888.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30145102/teen-cop-6-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Hye Yoon and Yoon Kyung Ho Swap Expectations in New Teen Cop Teasers",
+      "dek": "The action comedy introduces a young-looking detective, an older-looking student and the investigation team that brings them together.",
+      "body": [
+        "Kim Hye Yoon and Yoon Kyung Ho are turning appearances upside down in new character posters and a teaser for the upcoming film \"Teen Cop.\"",
+        "The comedy-action film stars Kim as Hee Yeon, a detective who looks much younger than her age, and Yoon as Kyu Jin, a high school student who has always looked older than his years. A series of misunderstandings and coincidences leads Kyu Jin to join Narcotics Investigation Team 2 on a case, while Hee Yeon finds studying easier than investigative work.",
+        "Lee Seo Hwan plays Team Leader Kang, and Yoo Su Bin takes the role of Detective Park, the team's youngest member. The new materials introduce all four characters, teasing Kang's promotion ambitions and Park's veteran-like spirit.",
+        "In the character video, Yoon responds with an embarrassed smile when discussing his transformation into a high school student. Behind-the-scenes footage then shows him settling into the role. Kim, meanwhile, is seen performing an awkward but enthusiastic self-introduction and taking on action scenes.",
+        "The cast also shared praise for their colleagues. Kim said the investigation team felt like family, while Lee praised Yoon's portrayal of 19-year-old Kyu Jin. Yoo said the cast had great chemistry on set.",
+        "\"Teen Cop\" is scheduled to open in theaters on January 13, 2027."
+      ],
+      "socialCaption": "Kim Hye Yoon plays a detective and Yoon Kyung Ho a high school student in Teen Cop. Read more about their characters on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TeenCop",
+        "#KimHyeYoon",
+        "#YoonKyungHo",
+        "#YooSuBin"
+      ],
+      "seoDescription": "Kim Hye Yoon and Yoon Kyung Ho introduce their unlikely investigation team in new Teen Cop character teasers ahead of the film's 2027 release.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "199c2adad0d1",
+      "createdAt": "2026-12-30T07:02:21.566Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T07:02:21.566Z",
+      "sourcePublishedAt": "2026-12-30T06:20:16.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "good-partner-2-sets-up-three-key-lawyer-relationships-for-its-final-episodes",
+      "source": {
+        "publisher": "Soompi",
+        "title": "3 Intriguing Relationships To Keep An Eye On In “Good Partner 2”",
+        "url": "https://www.soompi.com/article/1901487wpp/3-intriguing-relationships-to-keep-an-eye-on-in-good-partner-2"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901487wpp/3-intriguing-relationships-to-keep-an-eye-on-in-good-partner-2",
+          "chars": 3157,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/465/0000022012",
+          "chars": 1293,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "after discovering Kim Seok Hoon’s true nature"
+        ],
+        "missingKeyFacts": [
+          "Episode 12 achieved a series-high nationwide rating of 17.5%, just 0.2 percentage points below the first season’s peak.",
+          "Four episodes remained after episode 12."
+        ],
+        "checkedAt": "2026-12-30T07:02:21.566Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/199c2adad0d1.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30140414/good-partner-2-38.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Good Partner 2 Sets Up Three Key Lawyer Relationships for Its Final Episodes",
+      "dek": "Cha Eun Kyung and Kang Hye Seong face a shared family history as shifting loyalties shape the remaining episodes of the SBS drama.",
+      "body": [
+        "The lawyers of SBS drama “Good Partner 2” are facing personal ties and professional rivalries as the series heads into its final episodes, Soompi reports.",
+        "At the center are star divorce lawyer Cha Eun Kyung, played by Jang Nara, and fellow attorney Kang Hye Seong, played by Kim Hye Yoon. The two began as managing partner and associate, but their relationship changed after a connection between their families came to light.",
+        "Kim Seok Hoon, the man who had tormented Hye Seong for years as her mother’s lover, is also Eun Kyung’s biological father, who abandoned her. After initially resisting a joint defense because of the conflict of interest, Hye Seong came to see Eun Kyung as an equal partner. They now face allegations that Kim sought favors in a trial and pressured a judge.",
+        "Eun Kyung’s relationship with Park Tae Su, played by Park Hae Jin, could also take a turn. Once sharply competitive with her, Tae Su served as opposing counsel in her divorce case. Their conflict deepened over law firm ZEUS, but after discovering Kim Seok Hoon’s true nature, he approached Eun Kyung for answers.",
+        "Meanwhile, Jeon Eun Ho, played by P.O, has supported Hye Seong with advice drawn from his experience in divorce law. He has also helped her understand Eun Kyung’s approach to work. Both attorneys are building their skills at law firm REBOM.",
+        "Episode 13 is scheduled to air on January 1, 2027, at 9:50 p.m. KST."
+      ],
+      "socialCaption": "Alliances are shifting in Good Partner 2. Read on HallyuScope for the three lawyer relationships to watch.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GoodPartner2",
+        "#JangNara",
+        "#KimHyeYoon",
+        "#ParkHaeJin"
+      ],
+      "seoDescription": "Good Partner 2 heads toward its final episodes with a family revelation, a possible alliance and a supportive bond between lawyers at REBOM.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "413cf055212b",
+      "createdAt": "2026-12-30T07:02:33.670Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T07:02:33.670Z",
+      "sourcePublishedAt": "2026-12-30T06:03:09.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jung-kyung-ho-and-jeon-yeo-been-clash-in-first-synaptic-romance-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Jung Kyung Ho Gets Defensive As Jeon Yeo Been Suspects Him Of Premature Menopause In New Drama “Synaptic Romance” Teasers",
+        "url": "https://www.soompi.com/article/1901452wpp/watch-jung-kyung-ho-gets-defensive-as-jeon-yeo-been-suspects-him-of-premature-menopause-in-new-drama-synaptic-romance-teasers"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901452wpp/watch-jung-kyung-ho-gets-defensive-as-jeon-yeo-been-suspects-him-of-premature-menopause-in-new-drama-synaptic-romance-teasers",
+          "chars": 2990,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/241/0003548946",
+          "chars": 1419,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-30T07:02:33.669Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/413cf055212b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30113817/synaptic-romance-7.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Jung Kyung Ho and Jeon Yeo Been Clash in First 'Synaptic Romance' Teaser",
+      "dek": "The ENA drama follows a star anchor and a ratings-focused writer whose troubled working relationship takes a romantic turn.",
+      "body": [
+        "Jung Kyung Ho and Jeon Yeo Been are bringing workplace friction and awkward encounters to ENA's upcoming drama 'Synaptic Romance.' The series has released its first teaser and poster ahead of its January 25, 2027 premiere.",
+        "Jung plays Na Yi Joon, a polished star news anchor experiencing early-onset menopause, while Jeon plays Seo Hae Yoon, a broadcast writer preoccupied with ratings. As the pair try to rescue a program sitting at the bottom of the ratings, their efforts lead to an unexpected romance, Soompi reported.",
+        "The teaser initially places Yi Joon and Hae Yoon close enough for their noses to almost touch. The mood quickly changes when she asks about hot flashes and hormone testing. Yi Joon pushes back, but soon finds himself fanning his face and wiping away tears.",
+        "Their uncomfortable meetings continue when Hae Yoon walks into a treatment room and finds Yi Joon there with his pants down. He demands that she leave, and she promptly apologizes.",
+        "The poster also puts Yi Joon's symptoms on display, showing him tearful, flushed and sweating as Hae Yoon looks on. 'Synaptic Romance' premieres at 10 p.m. KST and will also be available on Genie TV and Coupang Play."
+      ],
+      "socialCaption": "Jung Kyung Ho and Jeon Yeo Been are off to an awkward start in 'Synaptic Romance.' Read on HallyuScope for a look at the first teaser.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#SynapticRomance",
+        "#JungKyungHo",
+        "#JeonYeoBeen",
+        "#ENADrama"
+      ],
+      "seoDescription": "Jung Kyung Ho and Jeon Yeo Been star in ENA's 'Synaptic Romance.' See what happens in the first teaser and when the drama premieres.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "5a63e786bfdf",
       "createdAt": "2026-12-30T05:02:07.760Z",
