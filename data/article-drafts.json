@@ -1,8 +1,67 @@
 {
-  "updatedAt": "2026-12-30T21:01:49.744Z",
+  "updatedAt": "2026-12-30T22:01:11.983Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "9a258e967f0b",
+      "createdAt": "2026-12-30T22:01:11.156Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T22:01:11.156Z",
+      "sourcePublishedAt": "2026-12-30T21:37:42.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "cortis-bestie-and-illit-lead-circle-s-weekly-charts",
+      "source": {
+        "publisher": "Soompi",
+        "title": "CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts",
+        "url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts",
+          "chars": 2350,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "BESTie's “Love Options” recently went viral 13 years after its release."
+        ],
+        "checkedAt": "2026-12-30T22:01:11.155Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9a258e967f0b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31063821/CORTIS-BESTie-ILLIT-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "CORTIS, BESTie and ILLIT Lead Circle's Weekly Charts",
+      "dek": "CORTIS topped the physical album chart, while BESTie and ILLIT held their positions on the global K-pop and social charts.",
+      "body": [
+        "CORTIS claimed the top spot on Circle Chart's weekly physical album ranking with “GREENGREEN_playextended” for the week of December 13 to 19, as BESTie and ILLIT led the global K-pop and social charts, respectively.",
+        "According to Soompi, the Weverse version of ENHYPEN's “THE SIN : PARALLEL WORLD” followed CORTIS at No. 2 on the album chart. ZEROBASEONE member Kim Ji Woong's solo debut EP “NOISE IN BLUE” entered at No. 3, ahead of H//PE Princess's “ARCH//PE 365” at No. 4 and the Nemo version of Kyuhyun's “CONTINUE” at No. 5.",
+        "AI project MEOMURU's “The Adult I Dreamed Of” spent a fifth consecutive week at No. 1 on both the overall digital and streaming charts. ILLIT's “You're Under Arrest” stayed at No. 2 on both rankings, while BESTie's “Love Options,” A2O LITE's “NEON” and RESCENE's “With” also made both top fives.",
+        "BESTie's “Love Options” held No. 1 on the global K-pop chart for a fifth straight week. The rest of the top five also remained unchanged, with MEOMURU at No. 2, CODE KUNST's “Love is Blind” featuring BTS's Jungkook at No. 3, ILLIT at No. 4 and HUNTR/X's “Golden” at No. 5.",
+        "Forestella's new holiday song “This is our Christmas” debuted atop the digital download chart, followed by Park Ji Hyeon's “Blues In The Night.” On the social chart, ILLIT stayed at No. 1, with BTS at No. 2 and BESTie rising to No. 3."
+      ],
+      "socialCaption": "CORTIS, BESTie and ILLIT led the latest Circle rankings. Read on HallyuScope for the week's chart highlights.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#CORTIS",
+        "#BESTie",
+        "#ILLIT",
+        "#CircleChart"
+      ],
+      "seoDescription": "CORTIS, BESTie and ILLIT lead Circle's weekly charts, while MEOMURU holds No. 1 on both the overall digital and streaming rankings.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "4660a1a2e73f",
       "createdAt": "2026-12-30T09:02:16.775Z",
