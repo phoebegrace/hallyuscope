@@ -1,8 +1,129 @@
 {
-  "updatedAt": "2026-12-29T23:28:18.215Z",
+  "updatedAt": "2026-12-30T00:31:18.387Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "611db1b0b131",
+      "createdAt": "2026-12-30T00:31:07.875Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T00:31:07.875Z",
+      "sourcePublishedAt": "2026-12-29T23:13:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "bts-leads-december-star-brand-reputation-rankings",
+      "source": {
+        "publisher": "Soompi",
+        "title": "December Star Brand Reputation Rankings Announced",
+        "url": "https://www.soompi.com/article/1901432wpp/december-star-brand-reputation-rankings-announced-6"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901432wpp/december-star-brand-reputation-rankings-announced-6",
+          "chars": 1250,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "media coverage, consumer participation, interaction and community awareness"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-30T00:31:07.873Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/611db1b0b131.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30091016/BTS-Park-Jinyoung-Yu-Jae-Seok.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "BTS Leads December Star Brand Reputation Rankings",
+      "dek": "Yu Jae Seok and Lim Young Woong rounded out the top three in the Korean Business Research Institute's December rankings.",
+      "body": [
+        "BTS took the top spot in the Korean Business Research Institute's December star brand reputation rankings, with a score of 9,690,561. The group's index rose 91.65 percent from November, according to Soompi.",
+        "Entertainer Yu Jae Seok climbed to second place with an index of 8,141,791, up 145.86 percent from the previous month. Singer Lim Young Woong remained in third with a score of 7,150,561, an increase of 115.93 percent.",
+        "GOT7's Park Jinyoung ranked fourth with an index of 4,033,291. Baseball player Won Tae In followed in fifth with 3,842,748, a 120.50 percent increase from November.",
+        "The institute compiled the rankings using data collected from November 30 to December 30. Its analysis considered measures of media coverage, consumer participation, interaction and community awareness across the stars included in the study.",
+        "The December results placed a group, two entertainers, a singer and a baseball player in the top five. Among those whose month-on-month changes were reported, Yu Jae Seok recorded the largest percentage increase."
+      ],
+      "socialCaption": "BTS leads the December star brand reputation rankings. Read on HallyuScope to see who joined the group in the top five.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#BTS",
+        "#YuJaeSeok",
+        "#LimYoungWoong",
+        "#ParkJinyoung"
+      ],
+      "seoDescription": "BTS tops the December star brand reputation rankings, followed by Yu Jae Seok and Lim Young Woong. See the top five and their scores.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "cc5ee8a23d52",
+      "createdAt": "2026-12-30T00:31:17.772Z",
+      "status": "published",
+      "publishedAt": "2026-12-30T00:31:17.772Z",
+      "sourcePublishedAt": "2026-12-29T19:45:00.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "suzy-and-lee-jin-uk-face-heartbreak-in-new-film-preview",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Suzy And Lee Jin Uk Struggle To Move On From Heartbreak In &#8220;Seven O&#8217;Clock Breakfast Club For The Brokenhearted&#8221; Preview",
+        "url": "https://www.soompi.com/article/1901429wpp/watch-suzy-and-lee-jin-uk-struggle-to-move-on-from-heartbreak-in-seven-oclock-breakfast-club-for-the-brokenhearted-preview"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901429wpp/watch-suzy-and-lee-jin-uk-struggle-to-move-on-from-heartbreak-in-seven-oclock-breakfast-club-for-the-brokenhearted-preview",
+          "chars": 1222,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Based on the 2012 novel of the same name, the film follows flight attendant Sa Gang, played by Suzy, and consultant Ji Hoon, played by Lee Jin Uk.",
+          "It’s over, but I want to end it.",
+          "becomes emotional as he looks through a box of belongings connected to his longtime girlfriend",
+          "Because I need to end things well in order to be able to start over again."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-30T00:31:17.771Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/cc5ee8a23d52.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/30084323/Seven-OClock-Breakfast-Club-for-the-Brokenhearted-9.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Suzy and Lee Jin Uk Face Heartbreak in New Film Preview",
+      "dek": "A new preview of Seven O'Clock Breakfast Club for the Brokenhearted introduces two people trying to move on from lost love.",
+      "body": [
+        "Suzy and Lee Jin Uk are confronting the aftermath of past relationships in a new preview of their upcoming film, Seven O'Clock Breakfast Club for the Brokenhearted.",
+        "Based on the 2012 novel of the same name, the film follows flight attendant Sa Gang, played by Suzy, and consultant Ji Hoon, played by Lee Jin Uk. The two meet at a breakfast gathering for people coping with heartbreak, where they exchange mementos and share their stories of lost love.",
+        "The preview opens with Sa Gang smoking alone at night, accompanied by a caption that reads, “It’s over, but I want to end it,” according to Soompi. Ji Hoon, meanwhile, becomes emotional as he looks through a box of belongings connected to his longtime girlfriend.",
+        "His caption points to his own struggle to move forward: “Because I need to end things well in order to be able to start over again.”",
+        "Seven O'Clock Breakfast Club for the Brokenhearted is set to open in theaters on December 30."
+      ],
+      "socialCaption": "Suzy and Lee Jin Uk are navigating lost love in a new film preview. Read on HallyuScope for a look at their characters and the story.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Suzy",
+        "#LeeJinUk",
+        "#SevenOClockBreakfastClubForTheBrokenhearted",
+        "#KoreanFilm"
+      ],
+      "seoDescription": "Suzy and Lee Jin Uk confront past relationships in a new preview of Seven O'Clock Breakfast Club for the Brokenhearted, opening December 30.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "1cfa44002a25",
       "createdAt": "2026-12-29T23:28:17.570Z",
