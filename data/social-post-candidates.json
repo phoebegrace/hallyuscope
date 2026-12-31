@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:30:53.427Z",
+  "updatedAt": "2026-12-31T15:21:56.496Z",
   "note": "Additive social review queue. Existing live site data files are unchanged.",
   "items": [
     {
@@ -238,6 +238,30 @@
           "Category": "CONCERT NEWS",
           "Headline": "NCT’S JAEHYUN ANNOUNCES FIRST SOLO CONCERT TOUR IN ASIA + NEW ALBUM RELEASE DATE: SOOMPI",
           "FeatureImage": "https://0.soompi.io/wp-content/uploads/2026/12/31145645/jaehyun-solo-con-1.jpg"
+        },
+        "canvaDesignId": null
+      }
+    },
+    {
+      "id": "fefb846e2f56",
+      "title": "KiiiKiii Tops Forbes' Most Acclaimed K-Pop Songs Of 2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3RXel9Nczk0bjRaUXRwYUxXeDlrTjVldUpvZHZBSXdPSjZ6ZUNvUXJpM1ZUelVFZTJic0k2b3ZWbW5kbGN1RmFfY2dkS3FwQW1DOG1jN3gzMXFhNEZXZVlPWGpKazBXNmFqQWtUUmEzdlRrSkk0clhBdVpqN0o0OXJ2VHU5aWRSQ3BzQXFR?oc=5",
+      "publishedAt": "2026-12-31T05:34:46.000Z",
+      "source": "조선일보",
+      "description": "KiiiKiii Tops Forbes' Most Acclaimed K-Pop Songs Of 2026 &nbsp;&nbsp; 조선일보",
+      "sourceClass": "publisher",
+      "confidence": "secondary",
+      "sourceSummary": "KiiiKiii Tops Forbes' Most Acclaimed K-Pop Songs Of 2026 &nbsp;&nbsp; 조선일보",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3RXel9Nczk0bjRaUXRwYUxXeDlrTjVldUpvZHZBSXdPSjZ6ZUNvUXJpM1ZUelVFZTJic0k2b3ZWbW5kbGN1RmFfY2dkS3FwQW1DOG1jN3gzMXFhNEZXZVlPWGpKazBXNmFqQWtUUmEzdlRrSkk0clhBdVpqN0o0OXJ2VHU5aWRSQ3BzQXFR",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "social": {
+        "category": "HALLYU NEWS",
+        "headline": "GOOGLE NEWS",
+        "status": "pending_review",
+        "canvaFields": {
+          "Category": "HALLYU NEWS",
+          "Headline": "GOOGLE NEWS",
+          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
       }
@@ -1400,30 +1424,6 @@
       }
     },
     {
-      "id": "2710e34b9936",
-      "title": "ZEROBASEONE Fine Control — K-pop Group Unveils Stunning 7th Mini Album Concept Photos",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WdEgzQjV1SFF2RVpIazdFdjAyQUNqT1dDOHItek12NDZuWk1aN0dSdVdkS3MxeVJmU3JOcHBzdE9qYUFwSjJ0cTlyNTdSTHIzSFBlc2pVa0xPZTl3VWZrUw?oc=5",
-      "publishedAt": "2026-12-30T06:42:34.000Z",
-      "source": "The Korea Daily",
-      "description": "ZEROBASEONE Fine Control — K-pop Group Unveils Stunning 7th Mini Album Concept Photos &nbsp;&nbsp; The Korea Daily",
-      "sourceClass": "publisher",
-      "confidence": "secondary",
-      "sourceSummary": "ZEROBASEONE Fine Control — K-pop Group Unveils Stunning 7th Mini Album Concept Photos &nbsp;&nbsp; The Korea Daily",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WdEgzQjV1SFF2RVpIazdFdjAyQUNqT1dDOHItek12NDZuWk1aN0dSdVdkS3MxeVJmU3JOcHBzdE9qYUFwSjJ0cTlyNTdSTHIzSFBlc2pVa0xPZTl3VWZrUw",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "social": {
-        "category": "COMEBACK NEWS",
-        "headline": "GOOGLE NEWS",
-        "status": "pending_review",
-        "canvaFields": {
-          "Category": "COMEBACK NEWS",
-          "Headline": "GOOGLE NEWS",
-          "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        "canvaDesignId": null
-      }
-    },
-    {
       "id": "bb2604f6d888",
       "title": "Watch: Kim Hye Yoon, Yoon Kyung Ho, Yoo Su Bin, And Lee Seo Hwan Introduce Their Characters In “Teen Cop” Teasers",
       "url": "https://www.soompi.com/article/1901499wpp/watch-kim-hye-yoon-yoon-kyung-ho-yoo-su-bin-and-lee-seo-hwan-introduce-their-characters-in-teen-cop-teasers",
@@ -2349,15 +2349,15 @@
       "sourceClass": "publisher",
       "confidence": "secondary",
       "sourceSummary": "K-pop star Rain faces call to cancel Myanmar show from Aung San Suu Kyi’s son &nbsp;&nbsp; South China Morning Post",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclNUUUxSWnl2MHFzcldZRlV6NW1KYV9xYjRrVFdKM3BJbVI0N2oxUklqWER3NXVqOFdNWk5ZWTgwU01lMjN4U2plbWdjeEl1YkNMT2NjcFkwb2tzNTFLamYwd3BoS1laVV9nYi1qZ3pxWWoxVU9jWEFOZTJ2MGVQV25LU25nUTY1ZWo4V3REazVlaFdGNU1nVGliV05ZYk41Q2JtQmpJLVdSTlpEY0ktTkhmV0F4ODh6QnZ6SnVIRk9JeWdPM2ZsYno3NzBIdDBtdDNv0gHTAUFVX3lxTE9YTUd3Q2JuaWV2WDlCdFhncWhmZ2YzU2N0eUR5UWRuZkhZMTFTQXlPQmJFaEVCc2h0akx6dklsTGEzd1pVbWZvbGM5LXJYam9XeHU1NkxISUlBNk9TaWFmSmtyN1ZyTzVzTi1tWldzMHZaSnBhaWJydzhmZWdwSjRTdlZlUldINUpZOFpvbWpBMllGSEhLOUdhWUwtLW9BeEZCOE1fSVFPQUpvR2RQZVlXcHdpaENuNVlxeUlCMV9nR21FWm1YUFJwYkthV0FyeDVFUDA",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclNUUUxSWnl2MHFzcldZRlV6NW1KYV9xYjRrVFdKM3BJbVI0N2oxUklqWER3NXVqOFdNWk5ZWTgwU01lMjN4U2plbWdjeEl1YkNMT2NjcFkwb2tzNTFLamYwd3BoS1laVV9nYi1qZ3pxWWoxVU9jWEFOZTJ2MGVQV25LU25nUTY1ZWo4V3REazVlaFdGNU1nVGliV05ZYk41Q2JtQmpJLVdSTlpEY0ktTkhmV0F4ODh6QnZ6SnVIRk9JeWdPM2ZsYno3NzBIdDBtdDNv0gHTAUFVX3lxTE9YTUd3Q2JuaWV2WDlCdFhncWhmZ2YzU2N0eUR5UWRuZkhZMTFTQXlPQmJFaEVCc2h0akx6dklsTGEzd1pVbWZvbGM5LXJYam9XeHU1NkxISUlBNk9TaWFmSmtyN1ZyTzVzTi1tWldzMHZaSnBhaWJydzhmZWdwSjRTdlZlUldINUpZOFpvbWpBMllGSEhLOUdhWUwtLW9BeEZCOE1fSVFPQUpvR2RQZVlXcHdpaENuNVlxeUlCMV9nR21FWm1YUFJwYkthV0FyeDVFUDA?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "social": {
         "category": "HALLYU NEWS",
-        "headline": "GOOGLE NEWS",
+        "headline": "K-POP STAR RAIN FACES CALL TO CANCEL MYANMAR SHOW FROM AUNG SAN SUU KYI’S SON",
         "status": "pending_review",
         "canvaFields": {
           "Category": "HALLYU NEWS",
-          "Headline": "GOOGLE NEWS",
+          "Headline": "K-POP STAR RAIN FACES CALL TO CANCEL MYANMAR SHOW FROM AUNG SAN SUU KYI’S SON",
           "FeatureImage": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         "canvaDesignId": null
