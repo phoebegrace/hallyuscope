@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-31T06:01:53.031Z",
+  "updatedAt": "2026-12-31T06:36:11.663Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "f094986090fe",
+      "createdAt": "2026-12-31T06:36:10.903Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T06:36:10.903Z",
+      "sourcePublishedAt": "2026-12-31T06:16:54.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "n-flying-s-kim-jae-hyun-to-miss-billboard-korea-countdown-performance",
+      "source": {
+        "publisher": "Soompi",
+        "title": "N.Flying’s Kim Jae Hyun To Sit Out Billboard Korea NIGHT : COUNTDOWN Due To Health",
+        "url": "https://www.soompi.com/article/1901769wpp/n-flyings-kim-jae-hyun-to-sit-out-billboard-korea-night-countdown-due-to-health"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901769wpp/n-flyings-kim-jae-hyun-to-sit-out-billboard-korea-night-countdown-due-to-health",
+          "chars": 808,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "apologized for the sudden announcement and for any concern it might cause fans who had been looking forward to the performance"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-31T06:36:10.901Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/f094986090fe.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31151645/n-flying-kim-jae-hyun-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "N.Flying’s Kim Jae Hyun to Miss Billboard Korea Countdown Performance",
+      "dek": "FNC Entertainment said the band will perform with four members after Kim Jae Hyun felt unwell.",
+      "body": [
+        "N.Flying will take the stage at Billboard Korea NIGHT : COUNTDOWN without Kim Jae Hyun, who is sitting out for health reasons.",
+        "FNC Entertainment announced the change on December 31, saying Kim was feeling unwell and would not be able to participate in that day’s event. The performance will go ahead with the group’s remaining four members, according to the agency.",
+        "In its statement, FNC apologized for the sudden announcement and for any concern it might cause fans who had been looking forward to the performance. The agency said it would prioritize Kim’s health and support his recovery, Soompi reported."
+      ],
+      "socialCaption": "N.Flying will perform without Kim Jae Hyun at Billboard Korea NIGHT : COUNTDOWN. Read FNC Entertainment’s update on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#NFlying",
+        "#KimJaeHyun",
+        "#BillboardKorea",
+        "#FNEntertainment"
+      ],
+      "seoDescription": "N.Flying’s Kim Jae Hyun will miss Billboard Korea NIGHT : COUNTDOWN after feeling unwell, while the band performs with its remaining four members.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "4189bf39bc7b",
       "createdAt": "2026-12-31T06:01:50.686Z",
