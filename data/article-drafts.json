@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-31T05:01:51.997Z",
+  "updatedAt": "2026-12-31T06:01:53.031Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "4189bf39bc7b",
+      "createdAt": "2026-12-31T06:01:50.686Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T06:01:50.686Z",
+      "sourcePublishedAt": "2026-12-31T05:57:05.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "nct-s-jaehyun-sets-first-solo-asia-tour-and-second-album-date",
+      "source": {
+        "publisher": "Soompi",
+        "title": "NCT’s Jaehyun Announces First Solo Concert Tour In Asia + New Album Release Date",
+        "url": "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date",
+          "chars": 1151,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/117/0004137437",
+          "chars": 814,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "Domestic fan club presales open on January 6, followed by global fan club presales on January 7 and general sales on January 8."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-31T06:01:50.685Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/4189bf39bc7b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31145645/jaehyun-solo-con-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "CONCERT NEWS",
+      "headline": "NCT's Jaehyun Sets First Solo Asia Tour and Second Album Date",
+      "dek": "Jaehyun will release his second solo album on January 25, 2027, before opening his first solo concert tour in Seoul in March.",
+      "body": [
+        "NCT's Jaehyun is heading out on his first solo concert tour, with 11 shows planned across eight Asian cities in 2027.",
+        "SM Entertainment announced the schedule for \"JAEHYUN CONCERT NO.001 : STEREO\" on December 31, Soompi reported. The tour will open with two concerts at KSPO DOME in Seoul's Olympic Park on March 13 and 14.",
+        "From there, Jaehyun will perform in Kuala Lumpur on April 3 and Macau on April 24. The tour continues in Bangkok on May 1 and 2, Jakarta on May 8, Hong Kong on May 15, Tokyo on May 22 and 23, and Kaohsiung on June 19.",
+        "The concerts carry the theme \"BEYOND THE FRAME\" and will bring together music, performance and visuals. The Seoul dates will mark Jaehyun's first solo concerts.",
+        "Before the tour begins, Jaehyun will release his second solo album on January 25. His first full-length solo album was titled \"J.\"",
+        "Tickets for the Seoul concerts will be sold through Melon Ticket. Domestic fan club presales open on January 6, followed by global fan club presales on January 7 and general sales on January 8."
+      ],
+      "socialCaption": "Jaehyun is taking his first solo concert tour across Asia after releasing his second album. Read HallyuScope for the dates and Seoul ticket schedule.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Jaehyun",
+        "#NCT",
+        "#JaehyunConcert",
+        "#NO001STEREO"
+      ],
+      "seoDescription": "NCT's Jaehyun announces his first solo Asia tour for 2027 and a January 25 album release. See the concert dates and Seoul ticket schedule.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "ca67dbacd3da",
       "createdAt": "2026-12-31T04:01:10.790Z",
