@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-31T09:31:03.195Z",
+  "updatedAt": "2026-12-31T10:32:06.172Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "047956ed864d",
+      "createdAt": "2026-12-31T10:32:05.194Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T10:32:05.194Z",
+      "sourcePublishedAt": "2026-12-31T10:31:10.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "han-hyo-joo-s-agent-proposes-a-showcase-for-gong-myoung-in-on-your-ground",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Han Hyo Joo Takes An Unprecedented Gamble To Revive Gong Myoung’s Baseball Career In “On Your Ground”",
+        "url": "https://www.soompi.com/article/1901819wpp/han-hyo-joo-takes-an-unprecedented-gamble-to-revive-gong-myoungs-baseball-career-in-on-your-ground"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901819wpp/han-hyo-joo-takes-an-unprecedented-gamble-to-revive-gong-myoungs-baseball-career-in-on-your-ground",
+          "chars": 2645,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/109/0005660223",
+          "chars": 1138,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The pair were each other's first loves in high school. The source establishes only that Seo Hee Seung was Kang Hae Hwan's first love."
+        ],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "A life-changing accident brought Kang Hae Hwan's promising baseball career to a halt."
+        ],
+        "checkedAt": "2026-12-31T10:32:05.192Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/047956ed864d.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31193102/on-your-ground-3-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Han Hyo Joo's Agent Proposes a Showcase for Gong Myoung in 'On Your Ground'",
+      "dek": "After Kang Hae Hwan is released by the Miracles, Seo Hee Seung looks for an unconventional way to help the pitcher return to baseball.",
+      "body": [
+        "Han Hyo Joo's Seo Hee Seung is taking a bold approach to reviving Gong Myoung's baseball career in MBC's romance drama \"On Your Ground.\"",
+        "Soompi reports that the drama's third episode will follow former star pitcher Kang Hae Hwan, played by Gong Myoung, after his release from the Miracles. Seo Hee Seung, a lawyer turned agent, sets out to find him another chance on the field.",
+        "The pair were each other's first loves in high school and reunited 13 years later. Hee Seung offered to become Hae Hwan's personal agent, but his release quickly complicated their plans.",
+        "Newly released stills show the two visiting the Miracles' headquarters, where they hope to persuade the team to reconsider its decision. Another image shows Hae Hwan meeting an official from a different team as he searches for an opportunity without the help of the Donghaeng agency.",
+        "Hee Seung, meanwhile, joins Dong Chi Young, played by Kim Shin Rock, to assess potential teams for the pitcher. They examine team rosters and starting rotations, but an unexpected obstacle leads Hee Seung to propose a showcase for released players.",
+        "Her plan also exposes a difference between the former sweethearts: Hee Seung moves ahead without Hae Hwan's consent, while he wants to tackle his comeback alone. The third episode airs January 1 at 9:40 p.m. KST."
+      ],
+      "socialCaption": "Han Hyo Joo has a plan to help Gong Myoung's pitcher get back in the game. Read HallyuScope for what to expect in the next episode of 'On Your Ground.'",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#OnYourGround",
+        "#HanHyoJoo",
+        "#GongMyoung",
+        "#KimShinRock"
+      ],
+      "seoDescription": "Han Hyo Joo's character proposes a showcase to help Gong Myoung's released pitcher find a new team in MBC's romance drama 'On Your Ground.'",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "be2919134546",
       "createdAt": "2026-12-31T07:33:34.068Z",
