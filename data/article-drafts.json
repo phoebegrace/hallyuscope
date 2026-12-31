@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2026-12-31T02:01:51.257Z",
+  "updatedAt": "2026-12-31T03:01:56.859Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "58a8ec7b1e69",
+      "createdAt": "2026-12-31T03:01:54.729Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T03:01:54.729Z",
+      "sourcePublishedAt": "2026-12-31T02:31:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-jun-hyuk-and-oh-ye-ju-face-off-in-new-excitatio-stills",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Lee Jun Hyuk Sits Down With Oh Ye Ju Who Shows Ominous Symptoms In New Drama &#8220;EXCITATIO&#8221;",
+        "url": "https://www.soompi.com/article/1901727wpp/lee-jun-hyuk-sits-down-with-oh-ye-ju-who-shows-ominous-symptoms-in-new-drama-excitatio"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901727wpp/lee-jun-hyuk-sits-down-with-oh-ye-ju-who-shows-ominous-symptoms-in-new-drama-excitatio",
+          "chars": 1504,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/312/0000791249",
+          "chars": 798,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-31T03:01:54.728Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/58a8ec7b1e69.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31112120/excitatio-3_b10747.jpeg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Lee Jun Hyuk and Oh Ye Ju Face Off in New EXCITATIO Stills",
+      "dek": "The upcoming SBS drama brings an exorcist priest and a transfer student together as strange events unfold at a competitive high school.",
+      "body": [
+        "SBS has released new stills from EXCITATIO, offering a look at a tense meeting between Lee Jun Hyuk's exorcist priest and Oh Ye Ju's transfer student.",
+        "Set against South Korea's competitive college entrance exam system, the drama follows students drawn to a mysterious stimulant that promises better grades. They become targets of evil spirits, and an exorcist priest puts his soul on the line to save them as students begin to die.",
+        "Lee plays Father Antonio, who has recently been appointed spiritual adviser at Sungryeong High School. After finding traces of an evil spirit exploiting students' desire to improve their grades, he investigates the strange events taking place at the school.",
+        "Oh plays Gong Ha Rang, a transfer student who moved to Seoul alone with the goal of entering a prestigious medical school. Her growing fixation on grades and unusual symptoms draw Antonio's attention.",
+        "In the newly released images, the pair sit across from each other in the chaplain's office. Antonio watches Ha Rang calmly, while she returns his gaze with suspicion, a change in attitude for a student previously known for being exemplary.",
+        "EXCITATIO premieres January 15 at 9:50 p.m. KST on SBS, following Good Partner 2."
+      ],
+      "socialCaption": "Lee Jun Hyuk and Oh Ye Ju meet under uneasy circumstances in EXCITATIO. Read more about their characters and the drama on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#EXCITATIO",
+        "#LeeJunHyuk",
+        "#OhYeJu",
+        "#SBSDrama"
+      ],
+      "seoDescription": "Lee Jun Hyuk and Oh Ye Ju meet in new stills from SBS drama EXCITATIO, a supernatural story set amid South Korea's college entrance exam competition.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "71708c28e244",
       "createdAt": "2026-12-31T02:01:37.292Z",
