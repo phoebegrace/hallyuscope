@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2026-12-31T06:36:11.663Z",
+  "updatedAt": "2026-12-31T07:33:34.868Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "be2919134546",
+      "createdAt": "2026-12-31T07:33:34.068Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T07:33:34.068Z",
+      "sourcePublishedAt": "2026-12-31T07:13:26.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "from-spy-romance-to-underground-boxing-soompi-lists-130-k-dramas-of-2026",
+      "source": {
+        "publisher": "Soompi",
+        "title": "130 Dramas Of 2026 (K-Drama Masterlist)",
+        "url": "https://www.soompi.com/article/1847188wpp/2026-k-drama-masterlist"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1847188wpp/2026-k-drama-masterlist",
+          "chars": 16000,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "dramas that began in 2025 and ended in 2026, as well as those that premiered in 2026 and are set to conclude in 2027",
+          "becomes an undercover spy for the independence movement"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-31T07:33:34.067Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/be2919134546.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/06/31153216/2026.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "From Spy Romance to Underground Boxing, Soompi Lists 130 K-Dramas of 2026",
+      "dek": "The year-end masterlist spans period romance, action sequels and short dramas, including shows that crossed into 2026 from the previous year.",
+      "body": [
+        "Soompi has compiled a masterlist of 130 Korean dramas that aired in 2026, bringing together stories across romance, action, suspense and comedy. The list also includes dramas that began in 2025 and ended in 2026, as well as those that premiered in 2026 and are set to conclude in 2027.",
+        "Among the period romances is “100 Days of Deception,” starring Kim You Jung as Lee Ga Kyeong, a skilled pickpocket who becomes an undercover spy for the independence movement. Park Jinyoung plays interpreter Kim Tae Woong, who also uses the name Sato Hideo. The drama aired from October 10 to November 29.",
+        "Action fans can find returning characters in the second seasons of “A Shop for Killers” and “Bloodhounds.” In “A Shop for Killers,” Kim Hye Joon and Lee Dong Wook return as Jeong Ji An and her uncle Jeong Jin Man, who fight the global forces of Babylon. In “Bloodhounds,” Woo Do Hwan and Lee Sang Yi face an underground boxing league led by a character played by Rain.",
+        "The list also features quieter relationship stories. “A Love Other Than Yours” stars Seo Kang Jun and Ahn Eun Jin as a couple navigating emotional changes in their 10th year together. In “Azure Spring,” Kim Ye Rim, also known as Yeri, and Kang Sang Jun play two people who grow through their connection while working as divers.",
+        "Short dramas from the KBS Drama Special anthology “Sound:Track” appear as well, including “A Letter for You,” starring Woo Davi as a singer-songwriter coping with stage fright after losing her cat."
+      ],
+      "socialCaption": "Spy romance, action sequels and stories of starting over made Soompi's 2026 K-drama masterlist. Read HallyuScope for highlights from the list.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KDrama",
+        "#100DaysOfDeception",
+        "#AShopForKillers",
+        "#Bloodhounds"
+      ],
+      "seoDescription": "Soompi's 2026 K-drama masterlist spans 130 titles, from 100 Days of Deception to new seasons of A Shop for Killers and Bloodhounds, plus short dramas.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "f094986090fe",
       "createdAt": "2026-12-31T06:36:10.903Z",
