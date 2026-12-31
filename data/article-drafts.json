@@ -1,8 +1,139 @@
 {
-  "updatedAt": "2026-12-31T01:01:58.868Z",
+  "updatedAt": "2026-12-31T02:01:51.257Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "71708c28e244",
+      "createdAt": "2026-12-31T02:01:37.292Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T02:01:37.293Z",
+      "sourcePublishedAt": "2026-12-31T01:57:03.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "jang-ki-yong-navigates-bank-politics-in-teaser-for-mbc-s-law-of-the-line",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Jang Ki Yong And Oh Jung Se Begin Strategic Brain Games In New Drama Teaser",
+        "url": "https://www.soompi.com/article/1901719wpp/watch-jang-ki-yong-and-oh-jung-se-begin-strategic-brain-games-in-new-drama-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901719wpp/watch-jang-ki-yong-and-oh-jung-se-begin-strategic-brain-games-in-new-drama-teaser",
+          "chars": 1830,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/408/0000333095",
+          "chars": 1494,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "enters the world of corporate politics",
+          "A graduate of a regional university"
+        ],
+        "missingKeyFacts": [
+          "The drama is scheduled to air on Fridays and Saturdays."
+        ],
+        "checkedAt": "2026-12-31T02:01:37.291Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/71708c28e244.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31105328/law-of-the-line.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Jang Ki Yong Navigates Bank Politics in Teaser for MBC's 'Law of the Line'",
+      "dek": "The office drama, also starring Oh Jung Se, is set to premiere in February 2027.",
+      "body": [
+        "Jang Ki Yong is stepping into a high-stakes workplace power struggle in MBC's upcoming drama “Law of the Line,” a literal translation of its Korean title. The series has released a teaser ahead of its February 2027 premiere, Soompi reported.",
+        "Jang plays Tak Do Il, an employee at Nara Bank who enters the world of corporate politics without influential connections or institutional support. A graduate of a regional university, he must navigate a workplace shaped by competing factions, betrayals and battles over management and personnel decisions.",
+        "Oh Jung Se plays Chun Kyung Ho, the bank's vice president in charge of its sales group. The teaser leaves his relationship with Tak Do Il uncertain, suggesting he could become either an ally or an adversary.",
+        "First unveiled at the 2026 MBC Drama Awards, the teaser introduces Tak Do Il as a skilled political operator whose tactics have earned him a reputation for scheming and betrayal. It also hints at a setback for the confident banker, as someone grabs his tie and compares it to gold plating that can easily wear away.",
+        "The drama is directed by Kim Sung Yong, with Eun Ki Baek credited as writer and Kang Eun Kyung as creator."
+      ],
+      "socialCaption": "Jang Ki Yong and Oh Jung Se enter a world of bank politics in the new “Law of the Line” teaser. Read HallyuScope for the cast and premiere details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#JangKiYong",
+        "#OhJungSe",
+        "#LawOfTheLine",
+        "#MBCDrama"
+      ],
+      "seoDescription": "Jang Ki Yong and Oh Jung Se face corporate power struggles in the first teaser for MBC's 'Law of the Line,' premiering in February 2027.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "9fb246d83d21",
+      "createdAt": "2026-12-31T02:01:50.399Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T02:01:50.399Z",
+      "sourcePublishedAt": "2026-12-31T01:23:53.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kang-ha-neul-starts-over-in-psychiatry-in-mind-doctor-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kang Ha Neul And Kim Hye Jun Meet As Psychiatry Residents In New Drama &#8220;Mind Doctor&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1901705wpp/watch-kang-ha-neul-and-kim-hye-jun-meet-as-psychiatry-residents-in-new-drama-mind-doctor-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901705wpp/watch-kang-ha-neul-and-kim-hye-jun-meet-as-psychiatry-residents-in-new-drama-mind-doctor-teaser",
+          "chars": 1560,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/382/0001313390",
+          "chars": 728,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2026-12-31T02:01:50.399Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/9fb246d83d21.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31101848/mind-doctor.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kang Ha Neul Starts Over in Psychiatry in 'Mind Doctor' Teaser",
+      "dek": "Kang Ha Neul and Kim Hye Jun play psychiatry residents in MBC's upcoming drama, premiering in May 2027.",
+      "body": [
+        "Kang Ha Neul is leaving surgery behind for a new role in “Mind Doctor,” an upcoming MBC drama that pairs him with Kim Hye Jun as fellow psychiatry residents.",
+        "The Friday-Saturday series follows Lee Si Chan, a gifted surgeon who begins again in psychiatry after the death of his older brother. Soompi reports that the show will explore healing through his journey toward becoming a doctor who cares for the heart as well as the body.",
+        "In the newly released teaser, Si Chan announces his decision to start over as a psychiatry resident. He meets Go Jung Hyun, played by Kim Hye Jun, a second-year resident who becomes his mentor.",
+        "Jung Hyun tells him that psychiatric patients have a critical window for treatment, too. The preview then shows a change in the previously cold Si Chan as he rushes forward, urgently calling for someone to live. At the end, he says he wants to stop something from happening this time.",
+        "The project marks Kang Ha Neul's first medical drama. Heo Joon Ho and Kim Sun Young also join the cast, according to Dong-A.com. The special teaser was first revealed during the 2026 MBC Drama Awards, ahead of the drama's May 2027 premiere."
+      ],
+      "socialCaption": "Kang Ha Neul and Kim Hye Jun meet in psychiatry in the first “Mind Doctor” teaser. Read on HallyuScope for the story and premiere plans.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MindDoctor",
+        "#KangHaNeul",
+        "#KimHyeJun",
+        "#MBCDrama"
+      ],
+      "seoDescription": "Kang Ha Neul and Kim Hye Jun play psychiatry residents in MBC's Mind Doctor. Watch for the medical drama's premiere in May 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "9a258e967f0b",
       "createdAt": "2026-12-30T22:01:11.156Z",
