@@ -1,8 +1,141 @@
 {
-  "updatedAt": "2026-12-31T03:01:56.859Z",
+  "updatedAt": "2026-12-31T04:01:22.216Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "ca67dbacd3da",
+      "createdAt": "2026-12-31T04:01:10.790Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T04:01:10.790Z",
+      "sourcePublishedAt": "2026-12-31T03:45:15.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "choi-hyun-wook-hunts-suzy-s-reclusive-character-in-portraits-of-delusion",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Choi Hyun Wook Is A Mysterious Vampire Hunter In &#8220;Portraits Of Delusion&#8221;",
+        "url": "https://www.soompi.com/article/1901735wpp/choi-hyun-wook-is-a-mysterious-vampire-hunter-in-portraits-of-delusion"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901735wpp/choi-hyun-wook-is-a-mysterious-vampire-hunter-in-portraits-of-delusion",
+          "chars": 1790,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/312/0000791248",
+          "chars": 1092,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "free-spirited, instinctive performance"
+        ],
+        "missingKeyFacts": [
+          "The main trailer garnered 13.17 million global views within 48 hours.",
+          "The series was the only Korean drama on Deadline's list of 15 anticipated international dramas for 2027."
+        ],
+        "checkedAt": "2026-12-31T04:01:10.789Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ca67dbacd3da.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/31124501/Portraits-of-Delusion-1-3.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Choi Hyun Wook Hunts Suzy's Reclusive Character in Portraits of Delusion",
+      "dek": "New stills introduce the actor as Woon Hak, a vampire hunter searching for Song Jeong Hwa in Disney+'s upcoming mystery thriller.",
+      "body": [
+        "Choi Hyun Wook is on the trail of Suzy's mysterious character in Portraits of Delusion, the upcoming Disney+ series set in 1935 Gyeongseong. Newly released stills offer a look at his role as Woon Hak, a vampire hunter with a mission.",
+        "Based on a webtoon, the series stars Kim Seon Ho as Yun Iho, an artist hired to paint Song Jeong Hwa, played by Suzy. Song has stayed out of public view for more than 50 years, and Yun's work brings him closer to the secrets behind the rumors surrounding her.",
+        "Woon Hak comes from Jangha and returns to Gyeongseong after 50 years. As he searches for Song, he approaches Bayarma, played by Heo Joon Ho, and Ok Soon, played by Lee Ju Yeon, before making his way toward Nammun Hotel. He keeps his intentions hidden while remaining close to Song.",
+        "One still shows Woon Hak on a motorcycle in sunglasses, a leather jacket and gloves. In another, he fixes an intense stare on someone in Song's garden. Choi will also perform action scenes built around minimal movement, according to Soompi.",
+        "Director Han Jae Rim said he wanted a youthful actor who could bring a different quality to the vampire hunter role. He praised Choi's free-spirited, instinctive performance for bringing out Woon Hak's charm.",
+        "Portraits of Delusion premieres on Disney+ on January 6, 2027."
+      ],
+      "socialCaption": "Choi Hyun Wook joins the hunt in Portraits of Delusion. Read HallyuScope for a closer look at his character and the new stills.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ChoiHyunWook",
+        "#PortraitsOfDelusion",
+        "#Suzy",
+        "#KimSeonHo"
+      ],
+      "seoDescription": "Choi Hyun Wook plays a vampire hunter searching for Suzy's character in Portraits of Delusion, premiering January 6, 2027, on Disney+.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "0ae8a47b51eb",
+      "createdAt": "2026-12-31T04:01:21.190Z",
+      "status": "published",
+      "publishedAt": "2026-12-31T04:01:21.190Z",
+      "sourcePublishedAt": "2026-12-31T03:15:08.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "five-k-dramas-soompi-highlighted-on-viki-in-december-2026",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Top 5 K-Dramas On Viki In December 2026",
+        "url": "https://www.soompi.com/article/1900846wpp/top-5-k-dramas-on-viki-in-december-2026"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1900846wpp/top-5-k-dramas-on-viki-in-december-2026",
+          "chars": 1941,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The Viki roundup covers December 2026."
+        ],
+        "copiedPhrases": [
+          "whose competing desires and personal struggles draw them toward an irreversible crime on the day of the college entrance exam"
+        ],
+        "missingKeyFacts": [
+          "Kwon Do Hyuk has no sense of taste."
+        ],
+        "checkedAt": "2026-12-31T04:01:21.189Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/0ae8a47b51eb.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/28170203/viki-top-5-dec.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "Five K-Dramas Soompi Highlighted on Viki in December 2026",
+      "dek": "Soompi's December Viki roundup spans crime thrillers, a legal drama, a family revenge story and romance.",
+      "body": [
+        "Soompi has named five K-dramas that received the most love on Viki in December 2026, with returning series and new stories across several genres making the roundup.",
+        "In the second season of \"Family Matters,\" Bae Doona returns as Young Soo, a mother who can edit people's memories. Her family moves to a new city, where they confront their past while pursuing revenge against evildoers.",
+        "Crime thriller \"The Substitute\" follows three young men whose competing desires and personal struggles draw them toward an irreversible crime on the day of the college entrance exam. Bae Hyeon Seong plays Nam Jae Yeop, alongside Cha Kang Yoon as Kang Geon Tae and Park Yoon Ho as Joo Hee Dong.",
+        "The new season of \"Good Partner\" brings together Jang Nara's Cha Eun Kyung, a star lawyer devoted to divorce cases, and Kim Hye Yoon's Kang Hye Seong, an experienced lawyer who takes the work seriously. The two become partners as they navigate divorce cases.",
+        "\"Crash 2\" returns to the traffic crime team at Namgang Police Station, now a regional investigation unit handling cases nationwide. Its cast includes Lee Min Ki, Kwak Sun Young and NCT's Jisung.",
+        "Rounding out the selection is \"What a Boss Wants,\" a romance based on a web novel. Sung Hoon plays Kwon Do Hyuk, a chaebol boss searching for a woman whose voice he heard on an album. Oh Se Young stars as Lee Eun Chae, the lead vocalist of an indie band."
+      ],
+      "socialCaption": "From returning favorites to a new romance, see which five K-dramas made Soompi's December Viki roundup on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#FamilyMatters",
+        "#TheSubstitute",
+        "#GoodPartner",
+        "#Crash2"
+      ],
+      "seoDescription": "Explore five K-dramas highlighted in Soompi's December 2026 Viki roundup, including Family Matters, Good Partner and Crash 2.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "58a8ec7b1e69",
       "createdAt": "2026-12-31T03:01:54.729Z",
