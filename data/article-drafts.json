@@ -1,8 +1,129 @@
 {
-  "updatedAt": "2027-01-01T10:01:57.800Z",
+  "updatedAt": "2027-01-01T11:01:55.850Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "5e791cdbc36f",
+      "createdAt": "2027-01-01T11:01:33.490Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T11:01:33.490Z",
+      "sourcePublishedAt": "2027-01-01T10:50:44.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "mbc-music-festival-brings-k-pop-artists-together-for-covers-and-collaborations",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Performances From 2026 MBC Music Festival",
+        "url": "https://www.soompi.com/article/1901951wpp/watch-performances-from-2026-mbc-music-festival"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1901951wpp/watch-performances-from-2026-mbc-music-festival",
+          "chars": 3380,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T11:01:33.489Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/5e791cdbc36f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/01023026/mbc-1.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "MBC Music Festival Brings K-pop Artists Together for Covers and Collaborations",
+      "dek": "SHINee's Minho, aespa's Karina and TWS's Dohoon hosted the year-end show, which featured performances from Stray Kids, TXT, ATEEZ and more.",
+      "body": [
+        "The 2026 MBC Music Festival welcomed the new year with a mix of group performances, covers and collaborations across the K-pop lineup. SHINee's Minho, aespa's Karina and TWS's Dohoon hosted the December 31 event, Soompi reported.",
+        "Among the joint stages, Stray Kids' Hyunjin and RIIZE's Shotaro performed \"SMACK TALK,\" while ATEEZ's Wooyoung and ALLDAY PROJECT's Bailey teamed up for Taeyang's \"I Need A Girl.\" TXT's Soobin also joined singer Choi Yu Ree for \"Let's Stay Well.\"",
+        "Several artists came together to reinterpret songs by other groups. RESCENE's Minami, MEOVV's Anna, izna's Bang Jeemin and ALLDAY PROJECT's Youngseo performed Red Velvet's \"Bad Boy.\" KiiiKiii covered TWICE's \"What is Love?,\" and TWS took on GFRIEND's \"ROUGH.\"",
+        "The festival also paired NEXZ and KickFlip for Park Jin Young's \"Don't Leave Me.\" In another collaboration, BOYNEXTDOOR's Sungho, TWS's Dohoon, ALPHA DRIVE ONE's Sangwon and AND2BLE's Gyuvin performed \"Sherlock (Clue + Note).\"",
+        "Group sets included Stray Kids' \"SLASH\" and \"RUN IT,\" TXT's \"Angel Bite\" and \"Higher Love,\" and ATEEZ's \"UP\" and \"BAD.\" ENHYPEN, RIIZE, BOYNEXTDOOR and NCT WISH were also among the performers. The show closed with all performers singing Girls' Generation's \"Way To Go.\""
+      ],
+      "socialCaption": "From Hyunjin and Shotaro's stage to a Red Velvet cover, see more MBC Music Festival highlights on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#MBCMusicFestival",
+        "#StrayKids",
+        "#RIIZE",
+        "#TWS"
+      ],
+      "seoDescription": "Catch highlights from the 2026 MBC Music Festival, including K-pop collaborations, cover stages and performances by Stray Kids, TXT and ATEEZ.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "6bfdea8347c4",
+      "createdAt": "2027-01-01T11:01:44.324Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T11:01:44.324Z",
+      "sourcePublishedAt": "2027-01-01T10:49:29.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "heo-nam-jun-enters-an-inheritance-contest-in-first-teaser-for-deadly-rich",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Heo Nam Jun Sets Out To Turn His Life Around In High-Stakes Inheritance Game In “Deadly Rich” Teaser",
+        "url": "https://www.soompi.com/article/1902079wpp/watch-heo-nam-jun-sets-out-to-turn-his-life-around-in-high-stakes-inheritance-game-in-deadly-rich-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902079wpp/watch-heo-nam-jun-sets-out-to-turn-his-life-around-in-high-stakes-inheritance-game-in-deadly-rich-teaser",
+          "chars": 1457,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/465/0000022063",
+          "chars": 696,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T11:01:44.323Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/6bfdea8347c4.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01194909/deadly-rich.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Heo Nam Jun Enters an Inheritance Contest in First Teaser for Deadly Rich",
+      "dek": "The upcoming SBS drama stars Heo Nam Jun as a man competing for a vast fortune left by his biological father.",
+      "body": [
+        "Heo Nam Jun is stepping into a high-stakes inheritance contest in the first teaser for SBS's upcoming drama “Deadly Rich.”",
+        "The survival revenge drama follows Yoo Il Han, played by Heo, whose life was ruined over a small amount of money. He enters a test to qualify for an enormous inheritance left by his biological father, a chaebol.",
+        "SBS introduced the teaser during the 2026 SBS Drama Awards. It opens in a dark warehouse stacked with 50,000-won bills before moving between a gambling hall, a city skyline and farmland, where Heo's character walks in a black suit.",
+        "The footage then shows a building turning into a pile of cash and collapsing. Banknotes fall around Yoo Il Han, who later sets a bill alight with a lighter.",
+        "Based on a popular Kakao webtoon of the same name, “Deadly Rich” also stars Jang Keun Suk and Park Hee Soon. The series reunites writer Oh Sang Ho of the “Taxi Driver” series with director Park Shin Woo of “The Manipulated.”",
+        "The drama is scheduled to premiere in the second half of 2027."
+      ],
+      "socialCaption": "Heo Nam Jun faces an inheritance contest in the first Deadly Rich teaser. Read on HallyuScope for the story behind the upcoming drama.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#DeadlyRich",
+        "#HeoNamJun",
+        "#JangKeunSuk",
+        "#ParkHeeSoon"
+      ],
+      "seoDescription": "Heo Nam Jun stars in the first teaser for SBS drama Deadly Rich, playing a man who enters a high-stakes contest for his father's vast inheritance.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "59401f8e197b",
       "createdAt": "2027-01-01T10:01:55.432Z",
