@@ -1,8 +1,72 @@
 {
-  "updatedAt": "2027-01-01T09:02:01.995Z",
+  "updatedAt": "2027-01-01T10:01:57.800Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "59401f8e197b",
+      "createdAt": "2027-01-01T10:01:55.432Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T10:01:55.432Z",
+      "sourcePublishedAt": "2027-01-01T09:34:05.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kbs-previews-five-dramas-in-2027-lineup",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: KBS Unveils 2027 Drama Lineup",
+        "url": "https://www.soompi.com/article/1902064wpp/watch-kbs-unveils-2027-drama-lineup"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902064wpp/watch-kbs-unveils-2027-drama-lineup",
+          "chars": 2379,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "an air traffic controller who can see his former lover's emotions through the weather",
+          "marries into the wealthy Haesung family under a false identity"
+        ],
+        "missingKeyFacts": [
+          "Joo Hye Ran believes her daughter died in a bus accident 30 years earlier.",
+          "Hong Eun Pa seeks revenge because the Haesung family ruined her and her adoptive father's lives."
+        ],
+        "checkedAt": "2027-01-01T10:01:55.430Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/59401f8e197b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01183344/2027-kbs-drama-lineup.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "K-DRAMA NEWS",
+      "headline": "KBS previews five dramas in 2027 lineup",
+      "dek": "The upcoming slate includes a weather-linked romance starring Song Joong Ki and Park Ji Hyun and a college story led by Lee Jung Eun.",
+      "body": [
+        "KBS has previewed five dramas in its 2027 lineup, introducing projects ranging from a Joseon-era romance to a family story set on a college campus. The network shared the preview during the KBS Drama Awards on December 31, Soompi reported.",
+        "In the disaster romance \"Love Cloud,\" Song Joong Ki plays Kang Woo Joo, an air traffic controller who can see his former lover's emotions through the weather. Park Ji Hyun stars as his ex-girlfriend, pilot Ahn Ha Ni, whose emotions become reflected in the weather after an unexpected accident.",
+        "\"Sleeping Doctor\" takes viewers to a struggling private psychiatric clinic. Jin Ki Joo plays rookie clinic owner Hong Gyeong, while Kim Sung Cheol plays Nam Ji Oh, a versatile doctor working at the clinic. The romantic comedy follows their efforts to revive the business.",
+        "Chae Jong Hyeop and Won Ji An star in \"Nameless Lantern,\" a webtoon-based historical romance set in the Joseon era. The story follows a woman whose fate is tied to both a king and a traitor, and a Grand Prince who wants to protect her. It marks the first historical drama for both actors.",
+        "Daily drama \"The Uninvited\" follows Joo Hye Ran, played by Oh Yoon Ah, and her lost daughter Hong Eun Pa, played by Solbin. Hye Ran marries into the wealthy Haesung family under a false identity, while Eun Pa seeks revenge on the family. The series premieres January 18.",
+        "Weekend drama \"I Went to School\" stars Lee Jung Eun as a mother who goes to college later in life. Girls' Generation's Sooyoung, Lee Sung Jae, Jeon Sung Woo and WINNER's Kang Seung Yoon also star. It premieres February 13."
+      ],
+      "socialCaption": "KBS has revealed five dramas for 2027. Read HallyuScope for the cast and story details.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KBSDrama",
+        "#SongJoongKi",
+        "#ParkJiHyun",
+        "#ChaeJongHyeop"
+      ],
+      "seoDescription": "KBS previews its 2027 drama lineup, including Song Joong Ki and Park Ji Hyun's Love Cloud and Lee Jung Eun's I Went to School.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "65cafc17ce6f",
       "createdAt": "2027-01-01T08:01:54.703Z",
