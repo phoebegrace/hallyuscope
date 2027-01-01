@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:15:10.712Z",
+  "updatedAt": "2027-01-01T12:31:39.809Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": true,
       "count": 15,
-      "ms": 127
+      "ms": 181
     },
     {
       "source": "JYP Entertainment",
@@ -17,7 +17,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": true,
       "count": 15,
-      "ms": 120
+      "ms": 176
     },
     {
       "source": "Soompi",
@@ -25,7 +25,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 343
+      "ms": 310
     },
     {
       "source": "Kpopmap",
@@ -33,7 +33,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 139
+      "ms": 189
     },
     {
       "source": "Google News · K-pop",
@@ -41,7 +41,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 517
+      "ms": 797
     },
     {
       "source": "Google News · PH concerts",
@@ -49,7 +49,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 71,
-      "ms": 398
+      "ms": 591
     },
     {
       "source": "Google News · PH shows",
@@ -57,15 +57,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 433
+      "ms": 597
     },
     {
       "source": "Google News · PH announcements",
       "url": "https://news.google.com/rss/search?q=%28Korean+OR+K-pop+OR+Kpop+OR+idol%29+%28%22to+hold%22+OR+%22set+to%22+OR+%22coming+to%22+OR+%22returns+to%22+OR+announces%29+%28Manila+OR+Philippines%29+%28concert+OR+fancon+OR+%22fan+meeting%22%29+when%3A30d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "sourceClass": "publisher",
       "ok": true,
-      "count": 54,
-      "ms": 458
+      "count": 52,
+      "ms": 605
     },
     {
       "source": "Google News · comebacks",
@@ -73,7 +73,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 475
+      "ms": 660
     }
   ]
 }

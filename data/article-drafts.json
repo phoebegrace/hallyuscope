@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2027-01-01T11:15:34.304Z",
+  "updatedAt": "2027-01-01T12:32:15.143Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "052e953fe6ce",
+      "createdAt": "2027-01-01T12:32:11.473Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T12:32:11.473Z",
+      "sourcePublishedAt": "2027-01-01T12:26:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-moo-yul-leads-a-double-life-in-first-teaser-for-sbs-drama-mr-barcode",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Moo Yul’s Secret Agent Past Is Filled With Classified Codes In “Mr. Barcode” Teaser",
+        "url": "https://www.soompi.com/article/1902093wpp/watch-kim-moo-yuls-secret-agent-past-is-filled-with-classified-codes-in-mr-barcode-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902093wpp/watch-kim-moo-yuls-secret-agent-past-is-filled-with-classified-codes-in-mr-barcode-teaser",
+          "chars": 1489,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The actor plays Yoon Jung Kook, a former top-secret intelligence assassin whose career comes to an abrupt end when a daughter he never knew he had appears after 13 years.",
+          "He goes on to run a convenience store, while taking on villains in the streets at night as a hobby."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T12:32:11.471Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/052e953fe6ce.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01212214/mr-barcode.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Moo Yul Leads a Double Life in First Teaser for SBS Drama 'Mr. Barcode'",
+      "dek": "The actor plays a former intelligence assassin turned convenience store owner in the upcoming Friday-Saturday drama.",
+      "body": [
+        "Kim Moo Yul is stepping into a secret agent's past in the first teaser for SBS's upcoming drama “Mr. Barcode.” The preview aired during the 2026 SBS Drama Awards, ahead of the show's scheduled September 2027 premiere.",
+        "The actor plays Yoon Jung Kook, a former top-secret intelligence assassin whose career comes to an abrupt end when a daughter he never knew he had appears after 13 years. He goes on to run a convenience store, while taking on villains in the streets at night as a hobby.",
+        "The teaser introduces Yoon through classified information, identifying him by the codename “1046” and giving him a top-secret clearance level. It also sets out an agency rule barring agents from having families and refers to a three-person team named Alpha, Beta and Gamma.",
+        "Alongside the confidential files, the preview features the kinds of codes found in a convenience store, including price tags, checkout barcodes and QR codes. The contrast brings together the two sides of Yoon's life, from his former work as an elite agent to his current job behind the counter.",
+        "SBS has scheduled “Mr. Barcode” as a Friday-Saturday drama."
+      ],
+      "socialCaption": "Kim Moo Yul trades secret missions for a convenience store in the first 'Mr. Barcode' teaser. Read more about his character on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#KimMooYul",
+        "#MrBarcode",
+        "#SBSDrama",
+        "#KDrama"
+      ],
+      "seoDescription": "Kim Moo Yul plays a former intelligence assassin turned convenience store owner in the first teaser for SBS drama 'Mr. Barcode,' due in September 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "5e791cdbc36f",
       "createdAt": "2027-01-01T11:01:33.490Z",
