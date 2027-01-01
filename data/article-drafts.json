@@ -1,8 +1,68 @@
 {
-  "updatedAt": "2027-01-01T01:02:24.973Z",
+  "updatedAt": "2027-01-01T02:02:11.086Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "31140bb71b73",
+      "createdAt": "2027-01-01T02:02:00.175Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T02:02:00.175Z",
+      "sourcePublishedAt": "2027-01-01T01:51:39.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "woo-do-hwan-and-chae-soo-bin-face-a-dangerous-lie-in-first-flowers-are-bait-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Woo Do Hwan And Chae Soo Bin Become Dangerously Entangled In First Teaser For &#8220;Flowers Are Bait&#8221;",
+        "url": "https://www.soompi.com/article/1902003wpp/watch-woo-do-hwan-and-chae-soo-bin-become-dangerously-entangled-in-first-teaser-for-flowers-are-bait"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902003wpp/watch-woo-do-hwan-and-chae-soo-bin-become-dangerously-entangled-in-first-teaser-for-flowers-are-bait",
+          "chars": 1806,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "a tree doctor who nearly died because of him",
+          "the man on the second floor has woken up"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T02:02:00.173Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/31140bb71b73.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01104832/Flowers-Are-Bait.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Woo Do Hwan and Chae Soo Bin Face a Dangerous Lie in First Flowers Are Bait Teaser",
+      "dek": "SBS has unveiled the first teaser for its 2027 dark romance, based on a web novel.",
+      "body": [
+        "Woo Do Hwan and Chae Soo Bin are caught in a dangerous living arrangement in the first teaser for SBS drama “Flowers Are Bait,” which is set to premiere in 2027.",
+        "Aired during the 2026 SBS Drama Awards, the preview introduces a dark romance between Kwon Chae Woo, played by Woo, and So Yi Yeon, played by Chae. The drama is based on a web novel, and its English title is a literal translation.",
+        "Kwon Chae Woo is a man unable to feel love, while So Yi Yeon is a tree doctor who nearly died because of him. The teaser shows them encountering each other in the woods on a stormy night, before a frightened Yi Yeon runs away.",
+        "The preview later finds Yi Yeon alarmed by news that the man on the second floor has woken up. She goes on to pretend to be Chae Woo’s wife, beginning a deception that places them under the same roof.",
+        "Despite her fear, Yi Yeon grows attached to him and compares him to a tree in her care. Chae Woo, meanwhile, questions why she married him and finds himself drawn to her, even as she insists he cannot feel love."
+      ],
+      "socialCaption": "Woo Do Hwan and Chae Soo Bin share a dangerous secret in the first Flowers Are Bait teaser. Read on HallyuScope for the story behind their characters.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#WooDoHwan",
+        "#ChaeSooBin",
+        "#FlowersAreBait",
+        "#SBSDramas"
+      ],
+      "seoDescription": "Woo Do Hwan and Chae Soo Bin star in the first teaser for SBS dark romance Flowers Are Bait, a web novel adaptation set to premiere in 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "ff5cf63c0f84",
       "createdAt": "2027-01-01T01:02:22.567Z",
