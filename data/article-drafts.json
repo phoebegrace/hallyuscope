@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2027-01-01T00:01:52.817Z",
+  "updatedAt": "2027-01-01T01:02:24.973Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "ff5cf63c0f84",
+      "createdAt": "2027-01-01T01:02:22.567Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T01:02:22.567Z",
+      "sourcePublishedAt": "2027-01-01T00:44:38.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "lee-min-ho-and-park-gyu-young-bring-a-secret-idol-crush-to-the-office-in-virtual-love-teas",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Park Gyu Young&#8217;s Scary Boss Lee Min Ho Is Secretly Her Idol Bias In &#8220;Virtual Love&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1902000wpp/watch-park-gyu-youngs-scary-boss-lee-min-ho-is-secretly-her-idol-bias-in-virtual-love-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902000wpp/watch-park-gyu-youngs-scary-boss-lee-min-ho-is-secretly-her-idol-bias-in-virtual-love-teaser",
+          "chars": 1853,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T01:02:22.566Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/ff5cf63c0f84.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01094328/Virtual-Love.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Lee Min Ho and Park Gyu Young Bring a Secret Idol Crush to the Office in 'Virtual Love' Teaser",
+      "dek": "The SBS romantic comedy follows a game company director whose virtual idol persona has an unexpected fan in an employee who dislikes him.",
+      "body": [
+        "Lee Min Ho and Park Gyu Young are heading for an unusual workplace romance in the first teaser for SBS's upcoming drama “Virtual Love,” Soompi reports.",
+        "Lee plays Cha Wook Hyun, a demanding game company director, while Park stars as Tak So Na, an employee who cannot stand her boss. Outside the office, though, So Na is a devoted fan of Dan, the youngest member of a virtual boy group. What she does not know is that Dan is Wook Hyun's alter ego.",
+        "The teaser, shown during the 2026 SBS Drama Awards, introduces Wook Hyun as a perfectionist feared by his colleagues. In one scene, he scolds So Na in front of other employees. The footage then shifts to her enthusiasm for Dan, setting up a secret that connects the pair beyond the workplace.",
+        "Wook Hyun is not initially pleased to learn that his virtual character is 20 years old and the group's youngest member. Still, he commits himself to practicing and performing, rediscovering dreams he had long left behind.",
+        "As Wook Hyun tries to keep his second job hidden from So Na, the two grow closer in real life. “Virtual Love,” a literal title, is scheduled to premiere in the second half of 2027."
+      ],
+      "socialCaption": "Park Gyu Young's favorite virtual idol has a secret connection to her boss, played by Lee Min Ho. Read more about the teaser on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#VirtualLove",
+        "#LeeMinHo",
+        "#ParkGyuYoung"
+      ],
+      "seoDescription": "Lee Min Ho and Park Gyu Young star in SBS's 'Virtual Love,' a workplace romance about a feared boss and his secret life as a virtual idol.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "047956ed864d",
       "createdAt": "2026-12-31T10:32:05.194Z",
