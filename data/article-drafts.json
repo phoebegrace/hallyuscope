@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2027-01-01T04:01:42.321Z",
+  "updatedAt": "2027-01-01T05:01:59.670Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "d5cb16c27b0b",
+      "createdAt": "2027-01-01T05:01:57.534Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T05:01:57.534Z",
+      "sourcePublishedAt": "2027-01-01T04:36:47.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "ive-s-liz-donates-to-oil-spill-recovery-efforts-in-her-hometown-of-jeju",
+      "source": {
+        "publisher": "Soompi",
+        "title": "IVE&#8217;s Liz Makes Heartfelt Donation To Help Oil Spill Recovery Efforts",
+        "url": "https://www.soompi.com/article/1902021wpp/ives-liz-makes-heartfelt-donation-to-help-oil-spill-recovery-efforts"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902021wpp/ives-liz-makes-heartfelt-donation-to-help-oil-spill-recovery-efforts",
+          "chars": 970,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/003/0014419308",
+          "chars": 970,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "The contribution will support recovery work and the safety and operations of people responding on the ground, including Coast Guard personnel, public officials, Marine Corps service members and volunteers."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T05:01:57.533Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/d5cb16c27b0b.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01133540/Liz.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "IVE's Liz Donates to Oil Spill Recovery Efforts in Her Hometown of Jeju",
+      "dek": "The singer's contribution will support cleanup efforts and personnel responding to an oil spill that reached Jeju's coast.",
+      "body": [
+        "IVE member Liz has donated to recovery efforts after oil from a tanker accident near Jindo reached the coast of her hometown, Jeju.",
+        "Hope Bridge Korea Disaster Relief Association announced the donation on January 1. The contribution will support recovery work and the safety and operations of people responding on the ground, including Coast Guard personnel, public officials, Marine Corps service members and volunteers. The amount will remain private at Liz's request.",
+        "Liz said she wanted to help after hearing about people working to remove oil in Jeju despite the cold and sea winds on New Year's Day. She also expressed hope that those involved would stay safe and healthy, and that Jeju's waters would recover quickly, according to Soompi.",
+        "The spill followed a vessel collision off Jindo on December 25. An estimated 422,000 liters of bunker C oil leaked, with oil reaching Jeju's northeastern coast. Strong winds and high waves have raised concerns that cleanup work could take longer.",
+        "IVE has previously supported disaster relief through Hope Bridge. In March 2025, the group donated 200 million won to help people affected by major wildfires in the Yeongnam region and firefighters. The group also contributed their voices to an initiative supporting firefighters in October 2026."
+      ],
+      "socialCaption": "IVE's Liz has donated to oil spill recovery efforts in her hometown of Jeju. Read more about the response on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#IVE",
+        "#Liz",
+        "#Jeju",
+        "#OilSpillRecovery"
+      ],
+      "seoDescription": "IVE's Liz has donated to oil spill recovery efforts after oil from a tanker accident near Jindo reached the coast of her hometown, Jeju.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "2d2d03980626",
       "createdAt": "2027-01-01T04:01:21.306Z",
