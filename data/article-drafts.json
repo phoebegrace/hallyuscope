@@ -1,8 +1,136 @@
 {
-  "updatedAt": "2027-01-01T07:01:26.923Z",
+  "updatedAt": "2027-01-01T08:02:16.204Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "65cafc17ce6f",
+      "createdAt": "2027-01-01T08:01:54.703Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T08:01:54.703Z",
+      "sourcePublishedAt": "2027-01-01T07:24:02.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "yoon-kye-sang-faces-a-financial-fraud-scheme-in-first-pyramid-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Yoon Kye Sang’s Desperation To Escape Poverty Drives Him Toward A Dark Transformation In “Pyramid”",
+        "url": "https://www.soompi.com/article/1902047wpp/watch-yoon-kye-sangs-desperation-to-escape-poverty-drives-him-toward-a-dark-transformation-in-pyramid"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902047wpp/watch-yoon-kye-sangs-desperation-to-escape-poverty-drives-him-toward-a-dark-transformation-in-pyramid",
+          "chars": 2529,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/416/0000329161",
+          "chars": 1565,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Lee Jang Hoon eventually becomes the biggest fraudster in the nation’s history."
+        ],
+        "checkedAt": "2027-01-01T08:01:54.702Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/65cafc17ce6f.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01162338/pyramid-teaser.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Yoon Kye Sang Faces a Financial Fraud Scheme in First 'Pyramid' Teaser",
+      "dek": "The upcoming SBS drama follows a detective whose efforts to protect his family draw him into the world of financial fraud.",
+      "body": [
+        "SBS has unveiled the first teaser for “Pyramid,” an upcoming drama starring Yoon Kye Sang as a detective whose encounter with a massive financial scheme sets him on a path toward becoming a fraudster.",
+        "The special preview aired during the 2026 SBS Drama Awards, Soompi reported. Set to premiere in 2027, the Friday-Saturday drama charts the rise and fall of Lee Jang Hoon, who becomes involved in fraud while trying to protect his family.",
+        "The teaser introduces Lee as a detective at the National Investigation Headquarters investigating Eden, a financial pyramid scheme linked to 3 trillion won in losses. His inquiry brings him face-to-face with Song Kyung Pil, played by Choi Dae Hoon, as Song is taken into custody.",
+        "Lee is also seen sharing a joyful moment with his wife, Choi Eun Joo, played by Choo Ja Hyun. That warmth gives way to a confrontation with Song, who warns Lee that his life could be ruined if he speaks.",
+        "Meanwhile, Eden founder Choi Byung Gap, played by Park Young Gyu, plans another scheme after leaving prison. Kang Han Na plays Kim Do Hee, who visits him and later warns that Lee and his family could be destroyed. The preview also shows victims in distress and Lee grappling with his failure to stop the scheme.",
+        "“Pyramid” is directed by Park Sun Ho and written by Park Kyung Soo. The production team said the teaser was intended to show how the characters' desires change around money and lead to conflict."
+      ],
+      "socialCaption": "Yoon Kye Sang takes on a detective drawn into financial fraud in SBS's “Pyramid.” Read HallyuScope for what the first teaser reveals.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Pyramid",
+        "#YoonKyeSang",
+        "#KangHanNa",
+        "#ChoiDaeHoon"
+      ],
+      "seoDescription": "Yoon Kye Sang stars as a detective drawn into financial fraud in the first teaser for SBS drama Pyramid, set to premiere in 2027.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "306f82118d3a",
+      "createdAt": "2027-01-01T08:02:05.342Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T08:02:05.342Z",
+      "sourcePublishedAt": "2027-01-01T07:21:18.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-nam-gil-and-lee-yoo-mi-take-justice-into-dreams-in-the-knight-watch-teaser",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Kim Nam Gil And Lee Yoo Mi Punish Criminals Through Nightmares In &#8220;The Knight Watch&#8221; Teaser",
+        "url": "https://www.soompi.com/article/1902046wpp/watch-kim-nam-gil-and-lee-yoo-mi-punish-criminals-through-nightmares-in-the-knight-watch-teaser"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902046wpp/watch-kim-nam-gil-and-lee-yoo-mi-punish-criminals-through-nightmares-in-the-knight-watch-teaser",
+          "chars": 1720,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [
+          "The preview is the first special teaser for The Knight Watch."
+        ],
+        "copiedPhrases": [
+          "a police officer with mysterious abilities",
+          "This is your prison."
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T08:02:05.342Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/306f82118d3a.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01161907/The-Knight-Watch.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Kim Nam Gil and Lee Yoo Mi Take Justice Into Dreams in The Knight Watch Teaser",
+      "dek": "The upcoming SBS drama follows a vigilante group that traps criminals beyond the reach of the law in nightmares.",
+      "body": [
+        "Kim Nam Gil and Lee Yoo Mi are crossing into the world of dreams in the first special teaser for SBS drama The Knight Watch.",
+        "Aired during the 2026 SBS Drama Awards, the preview introduces a team of vigilantes who target criminals they believe cannot be punished through the legal system. Their solution is to confine them in nightmares rather than prison.",
+        "Kim plays detective Kim Tae Yi, who appears in action as the teaser introduces the idea of turning dreams into reality. Lee plays Jang Gyu Eun, a police officer with mysterious abilities who suggests entering a criminal's dream and turning it into a nightmare.",
+        "The preview also shows a criminal boasting that people like him do not go to prison. Kim Tae Yi and his team set out to prove otherwise, with the detective declaring, “This is your prison.”",
+        "Previously known as Nightmare, The Knight Watch is set to premiere in the first half of 2027."
+      ],
+      "socialCaption": "Kim Nam Gil and Lee Yoo Mi enter criminals' dreams in The Knight Watch. Read on HallyuScope for what the teaser reveals.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#TheKnightWatch",
+        "#KimNamGil",
+        "#LeeYooMi",
+        "#SBSDRAMA"
+      ],
+      "seoDescription": "Kim Nam Gil and Lee Yoo Mi star in The Knight Watch, an SBS drama about vigilantes who trap criminals in nightmares. Watch for it in 2027.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "d5cb16c27b0b",
       "createdAt": "2027-01-01T05:01:57.534Z",
