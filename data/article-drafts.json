@@ -1,8 +1,131 @@
 {
-  "updatedAt": "2027-01-01T02:47:41.924Z",
+  "updatedAt": "2027-01-01T04:01:42.321Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "2d2d03980626",
+      "createdAt": "2027-01-01T04:01:21.306Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T04:01:21.306Z",
+      "sourcePublishedAt": "2027-01-01T03:42:56.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "aespa-s-winter-marks-birthday-with-donations-to-patients-and-military-community",
+      "source": {
+        "publisher": "Soompi",
+        "title": "aespa&#8217;s Winter Makes Generous Donations On Her Birthday, Including One In Fan Club&#8217;s Name",
+        "url": "https://www.soompi.com/article/1902015wpp/aespas-winter-makes-generous-donations-on-her-birthday-including-one-in-fan-clubs-name"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902015wpp/aespas-winter-makes-generous-donations-on-her-birthday-including-one-in-fan-clubs-name",
+          "chars": 956,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/312/0000791445",
+          "chars": 626,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "failed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [
+          "died in the line of duty or were injured during their service"
+        ],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T04:01:21.304Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/2d2d03980626.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01124142/Winter.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "TRENDING",
+      "headline": "aespa's Winter marks birthday with donations to patients and military community",
+      "dek": "Winter donated 200 million won to two causes, including a gift made in the name of aespa's fan club, MY.",
+      "body": [
+        "aespa's Winter celebrated her January 1 birthday by donating a total of 200 million won to support patients facing medical costs and members of the military.",
+        "SM Entertainment said Winter gave 100 million won each to Samsung Medical Center's Patient Happiness Fund and the Hoguk Scholarship Foundation, Soompi reported. The total is approximately $150,000.",
+        "The hospital donation was made under the name of MY, aespa's official fan club. It will help cover medical expenses for patients experiencing financial hardship.",
+        "Winter, who grew up in a military family, also donated to the Hoguk Scholarship Foundation to express gratitude to service members. The contribution is intended to support military personnel who died in the line of duty or were injured during their service.",
+        "The birthday gifts follow another round of donations last March, when Winter gave 100 million won each to the Korean Committee for UNICEF and Samsung Medical Center's Patient Happiness Fund. She also joined the UNICEF Honors Club, a group for major donors.",
+        "Across the two rounds of giving, her donations total 400 million won. Winter's group aespa is also set to begin the European leg of its fourth world tour, SYNK : COMPLæXITY, in Manchester on January 14."
+      ],
+      "socialCaption": "Winter marked her birthday with gifts to two causes, including one in MY's name. Read more about the donations on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#aespa",
+        "#Winter",
+        "#MY",
+        "#SYNKCOMPLæXITY"
+      ],
+      "seoDescription": "aespa's Winter donated 200 million won for her birthday, supporting patients and military personnel, with one gift made in the name of fan club MY.",
+      "sourceNote": "Source: Soompi"
+    },
+    {
+      "id": "7e1673b4ef41",
+      "createdAt": "2027-01-01T04:01:31.401Z",
+      "status": "published",
+      "publishedAt": "2027-01-01T04:01:31.401Z",
+      "sourcePublishedAt": "2027-01-01T03:05:40.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "shin-hae-sun-faces-a-case-close-to-home-in-first-teaser-for-sbs-drama-dash",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Watch: Shin Hae Sun Is A Prosecutor Whose Husband Becomes A Murder Suspect In Teaser For New Drama &#8220;Dash&#8221;",
+        "url": "https://www.soompi.com/article/1902011wpp/watch-shin-hae-sun-is-a-prosecutor-whose-husband-becomes-a-murder-suspect-in-teaser-for-new-drama-dash"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902011wpp/watch-shin-hae-sun-is-a-prosecutor-whose-husband-becomes-a-murder-suspect-in-teaser-for-new-drama-dash",
+          "chars": 1963,
+          "depth": 1
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-01T04:01:31.400Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/7e1673b4ef41.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/01120720/Dash.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "COMEBACK NEWS",
+      "headline": "Shin Hae Sun Faces a Case Close to Home in First Teaser for SBS Drama 'Dash'",
+      "dek": "The mystery romance stars Shin Hae Sun as a prosecutor searching for answers after her husband becomes a murder suspect.",
+      "body": [
+        "Shin Hae Sun's pursuit of justice takes a personal turn in the first teaser for SBS's upcoming drama \"Dash.\" The mystery romance premieres February 24 at 9 p.m. KST.",
+        "Shin plays Min Hwa Young, a prosecutor whose life is upended when her husband, Seo Dae Won, becomes a murder suspect. Kim Jun Han plays Dae Won, a painter with amnesia.",
+        "The preview, which aired during the 2026 SBS Drama Awards, opens on happier moments from the couple's life. Alongside a glimpse of their wedding, it shows Hwa Young being sworn in as a prosecutor and Dae Won reassuring her of his support.",
+        "Hwa Young soon finds herself working on a murder case linked to Kim Nan Hee, a powerful conglomerate CEO played by Park Bo Kyung. The teaser sets up a confrontation between the two women, with Hwa Young determined to bring her opponent to justice.",
+        "By the end of the preview, the investigation has reached Hwa Young's own home. Dae Won appears with blood on his face as a voice tells her that her husband is a murderer. Hwa Young then asks him what he did the previous night, setting the stage for her search for the truth."
+      ],
+      "socialCaption": "Shin Hae Sun's new drama puts her husband's secrets under scrutiny. Read more about the first teaser for Dash on HallyuScope.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#Dash",
+        "#ShinHaeSun",
+        "#KimJunHan",
+        "#ParkBoKyung"
+      ],
+      "seoDescription": "Shin Hae Sun plays a prosecutor whose husband becomes a murder suspect in the first teaser for SBS mystery romance Dash, premiering February 24.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "31140bb71b73",
       "createdAt": "2027-01-01T02:02:00.175Z",
