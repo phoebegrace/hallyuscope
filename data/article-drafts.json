@@ -1,8 +1,73 @@
 {
-  "updatedAt": "2027-01-02T02:01:55.416Z",
+  "updatedAt": "2027-01-02T03:01:23.644Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "70f290ed58ba",
+      "createdAt": "2027-01-02T03:01:11.853Z",
+      "status": "published",
+      "publishedAt": "2027-01-02T03:01:11.853Z",
+      "sourcePublishedAt": "2027-01-02T02:47:06.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "park-bo-young-and-gong-myoung-reported-to-be-dating-as-agency-checks-claim",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Park Bo Young And Gong Myoung Reported To Be Dating By Dispatch; Agency Currently &#8220;Checking&#8221;",
+        "url": "https://www.soompi.com/article/1902244wpp/park-bo-young-and-gong-myoung-reported-to-be-dating-by-dispatch-agency-currently-checking"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902244wpp/park-bo-young-and-gong-myoung-reported-to-be-dating-by-dispatch-agency-currently-checking",
+          "chars": 1383,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/now/article/433/0000133617",
+          "chars": 864,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [
+          "Dispatch reported that Park Bo Young lives about 300 meters from Gong Myoung’s parents in Guri’s Achiul Village."
+        ],
+        "checkedAt": "2027-01-02T03:01:11.852Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/70f290ed58ba.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/02114504/Gong-Myoung-Park-Bo-Young.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Park Bo Young and Gong Myoung Reported to Be Dating as Agency Checks Claim",
+      "dek": "BH Entertainment says it is checking a Dispatch report that the two actors are in a relationship.",
+      "body": [
+        "Park Bo Young and Gong Myoung are facing dating reports after Dispatch claimed on January 2 that the actors are in a relationship. Their shared agency, BH Entertainment, said it was checking whether the report was true.",
+        "According to Dispatch, Gong Myoung visited Park on days off from filming his drama “On Your Ground.” The outlet said it had seen the pair together on four occasions, including Christmas Eve.",
+        "Dispatch also cited an acquaintance who described the actors as similar in personality and said they were both cautious and serious. The report did not establish when the alleged relationship began.",
+        "The actors are both represented by BH Entertainment. Gong Myoung signed with the agency in October, joining Park on its roster.",
+        "Soompi reported the agency’s response shortly after the Dispatch story was published. BH Entertainment had not confirmed the dating claim at the time of its statement."
+      ],
+      "socialCaption": "Park Bo Young and Gong Myoung are facing dating reports. Read HallyuScope for the agency’s response and what Dispatch reported.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#ParkBoYoung",
+        "#GongMyoung",
+        "#BHEntertainment",
+        "#OnYourGround"
+      ],
+      "seoDescription": "Park Bo Young and Gong Myoung are reported to be dating. Their agency, BH Entertainment, says it is checking the claim made by Dispatch.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "052e953fe6ce",
       "createdAt": "2027-01-01T12:32:11.473Z",
