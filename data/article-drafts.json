@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2027-01-02T07:01:20.733Z",
+  "updatedAt": "2027-01-02T07:48:27.840Z",
   "autoPublish": true,
   "note": "Auto-publish is ON. Newly generated HallyuScope articles publish immediately.",
   "items": [
+    {
+      "id": "b875e1b3b781",
+      "createdAt": "2027-01-02T07:48:16.473Z",
+      "status": "published",
+      "publishedAt": "2027-01-02T07:48:16.473Z",
+      "sourcePublishedAt": "2027-01-02T07:22:53.000Z",
+      "model": "gpt-6.1-terra",
+      "qualityVersion": 3,
+      "slug": "kim-woo-bin-coaches-cha-been-through-a-night-of-batting-practice-in-gift",
+      "source": {
+        "publisher": "Soompi",
+        "title": "Kim Woo Bin Spends All Night Training Cha Been In &#8220;GIFT&#8221;",
+        "url": "https://www.soompi.com/article/1902273wpp/kim-woo-bin-spends-all-night-training-cha-been-in-gift"
+      },
+      "researchSources": [
+        {
+          "publisher": "Soompi",
+          "url": "https://www.soompi.com/article/1902273wpp/kim-woo-bin-spends-all-night-training-cha-been-in-gift",
+          "chars": 1383,
+          "depth": 1
+        },
+        {
+          "publisher": "Naver",
+          "url": "https://m.entertain.naver.com/home/article/213/0001413557",
+          "chars": 498,
+          "depth": 2
+        }
+      ],
+      "verification": {
+        "status": "passed",
+        "unsupportedClaims": [],
+        "copiedPhrases": [],
+        "missingKeyFacts": [],
+        "checkedAt": "2027-01-02T07:48:16.472Z"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/phoebegrace/hallyuscope/live-data/assets/editorial/b875e1b3b781.svg",
+      "imageType": "hallyuscope_original",
+      "sourceImageUrl": "https://0.soompi.io/wp-content/uploads/2027/01/02162139/GIFT.jpg",
+      "imagePolicy": {
+        "type": "hallyuscope_original",
+        "note": "Competitor/news-site thumbnail is retained only as internal reference. Published image is HallyuScope original unless explicitly replaced with a verified official asset."
+      },
+      "category": "HALLYU NEWS",
+      "headline": "Kim Woo Bin Coaches Cha Been Through a Night of Batting Practice in GIFT",
+      "dek": "New stills preview a late-night training session as Cha Been's character adjusts to a new role on tvN's baseball drama.",
+      "body": [
+        "Kim Woo Bin's coach is putting Cha Been's baseball player through intensive batting practice in the upcoming episode of tvN's GIFT.",
+        "Based on a webtoon, the sports drama follows Jung Min Yong, played by Kim, a former professional baseball pitching coach who gains the ability to see players' talents after an accident. He goes on to lead Deokcheon High School's baseball team, which ranks last in the country.",
+        "Cha plays Heo Seung Il, a hardworking player who had long been a pitcher. Earlier in the series, Jung moved him to center field after recognizing his potential as a batter. Jung also proposed that Heo face Cha Tae Hoon, played by Han Si Hyun, in a pitching matchup as Heo tried to keep his place on the mound.",
+        "In newly released stills for episode 9, Jung hands Heo a bat shorter than a standard one and pitches to him himself. The practice continues into the night, with Jung watching sternly as Heo works on his batting stance under the field lights.",
+        "Preview material also shows Deokcheon's former coach, played by Jang In Seop, questioning Jung's approach to Heo's transition into a batter. The next episode airs January 2 at 9:10 p.m. KST."
+      ],
+      "socialCaption": "A new position brings a long night of practice for Cha Been in GIFT. Read on HallyuScope for the episode preview.",
+      "socialHashtags": [
+        "#HallyuScope",
+        "#GIFT",
+        "#KimWooBin",
+        "#ChaBeen",
+        "#KDrama"
+      ],
+      "seoDescription": "Kim Woo Bin trains Cha Been late into the night in new GIFT stills, as the tvN baseball drama prepares for its next episode on January 2.",
+      "sourceNote": "Source: Soompi"
+    },
     {
       "id": "70f290ed58ba",
       "createdAt": "2027-01-02T03:01:11.853Z",
