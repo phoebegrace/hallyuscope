@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:01:19.658Z",
+  "updatedAt": "2027-01-02T06:01:48.696Z",
   "sources": [
     {
       "source": "HYBE LABELS",
@@ -8,7 +8,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
       "ok": false,
       "count": 0,
-      "ms": 90,
+      "ms": 917,
       "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA"
     },
     {
@@ -18,7 +18,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
       "ok": false,
       "count": 0,
-      "ms": 91,
+      "ms": 243,
       "error": "503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg"
     },
     {
@@ -27,7 +27,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 60,
-      "ms": 265
+      "ms": 287
     },
     {
       "source": "Kpopmap",
@@ -35,7 +35,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 0,
-      "ms": 149
+      "ms": 144
     },
     {
       "source": "Google News · K-pop",
@@ -43,14 +43,14 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 696
+      "ms": 727
     },
     {
       "source": "Google News · PH concerts",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen",
       "ok": false,
       "count": 0,
-      "ms": 410,
+      "ms": 432,
       "error": "429 Too Many Requests for https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28Manila+OR+Philippines%29+%28concert+OR+tour+OR+fancon+OR+%22fan+meeting%22%29+when%3A60d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     },
     {
@@ -59,7 +59,7 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 100,
-      "ms": 500
+      "ms": 467
     },
     {
       "source": "Google News · PH announcements",
@@ -67,15 +67,15 @@
       "sourceClass": "publisher",
       "ok": true,
       "count": 53,
-      "ms": 533
+      "ms": 507
     },
     {
       "source": "Google News · comebacks",
       "url": "https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28comeback+OR+album+OR+single+OR+teaser%29+when%3A21d&hl=en-PH&gl=PH&ceid=PH%3Aen",
-      "sourceClass": "publisher",
-      "ok": true,
-      "count": 100,
-      "ms": 549
+      "ok": false,
+      "count": 0,
+      "ms": 378,
+      "error": "429 Too Many Requests for https://news.google.com/rss/search?q=%28K-pop+OR+Kpop%29+%28comeback+OR+album+OR+single+OR+teaser%29+when%3A21d&hl=en-PH&gl=PH&ceid=PH%3Aen"
     }
   ]
 }
